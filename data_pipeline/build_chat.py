@@ -36,6 +36,8 @@ matches a MayekQA general or Manipur question (bench/mayekqa.jsonl).
 
 Usage:
   python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $MM_DATA/sft/sft_v4.jsonl
+  python sheets/ingest_checks.py native.json --seed SEED.xlsx --chat CHAT.xlsx   # the filled check sheets, then
+  python -m data_pipeline.build_chat --base ... --out ... --native native.json     # the native speaker's fixes in
   python -m data_pipeline.build_chat wiki-qa --pages mniwiki_pages.jsonl   # rebuild data_pipeline/chat/wiki_qa.jsonl.gz
 """
 from __future__ import annotations
@@ -131,17 +133,41 @@ def _uniq(xs):
     return list(dict.fromkeys(x for x in xs if x))
 
 
-def seed_rows(it2: dict, reps: int = 3) -> list[dict]:
-    """Hand-written conversations (chat_seed.py) in Mayek (`reps` times) and English (once)."""
+def load_native(path: str | None) -> dict:
+    """The native speaker's fixes from the filled check sheets (sheets/ingest_checks.py output): `replace` maps
+    a trained Mayek text to the native version (None: marked wrong with no version, so left out), `extra` maps
+    an English seed string to the other ways it can be said, `chat` maps a chat_mni id to its checked row."""
+    if not path:
+        return {"replace": {}, "extra": {}, "chat": {}}
+    d = json.load(open(path, encoding="utf-8"))
+    extra = collections.defaultdict(list)
+    for x in d.get("seed", {}).get("extra", []):
+        extra[x["en"]].append(x["mni"])
+    return {"replace": d.get("seed", {}).get("replace", {}), "extra": dict(extra),
+            "chat": {x["pool_id"]: x for x in d.get("chat", {}).get("rows", [])}}
+
+
+def seed_rows(it2: dict, reps: int = 3, native: dict | None = None) -> list[dict]:
+    """Hand-written conversations (chat_seed.py) in Mayek (`reps` times) and English (once), with the
+    native speaker's versions in place of the machine translations they corrected."""
+    native = native or load_native(None)
+    replace, extra = native["replace"], native["extra"]
+
     def mni(s):
-        return CS.OVERRIDES.get(s) or CS.fix_mni(it2[s])
+        m = CS.OVERRIDES.get(s) or CS.fix_mni(it2[s])
+        return replace.get(m, m)
 
     out = []
     msg = lambda t: [{"role": "user", "content": t}]  # noqa: E731
     for name, groups in CS.SETS:
         for gi, (qs, ans) in enumerate(groups):
-            mq = _uniq([mni(q) for q in qs] + [who_form(q, mni(q)) for q in qs] + CS.NATIVE_Q.get(qs[0], []))
-            ma = [mni(a) for a in ans]
+            mq = _uniq([mni(q) for q in qs] + [who_form(q, mni(q)) for q in qs]
+                       + [replace.get(n, n) for n in CS.NATIVE_Q.get(qs[0], [])]
+                       + [e for q in qs for e in extra.get(q, [])])
+            ma = [m for m in (mni(a) for a in ans) if m is not None]
+            ma += [e for a in ans for e in extra.get(a, []) if e not in ma]
+            if not ma:
+                mq = []
             for k in range(reps):
                 for qi, q in enumerate(mq):
                     out.append(row(f"seed-{name}-{gi}-m{qi}-{k}", "chat_seed", SEED_LICENSE, f"seed_{name}",
@@ -149,13 +175,13 @@ def seed_rows(it2: dict, reps: int = 3) -> list[dict]:
             for qi, q in enumerate(qs):
                 out.append(row(f"seed-{name}-{gi}-e{qi}", "chat_seed", SEED_LICENSE, f"seed_{name}_en",
                                msg(q), ans[qi % len(ans)]))
-    out.extend(dialog_rows(it2))
+    out.extend(dialog_rows(it2, replace=replace))
     return [r for r in out if not CS.has_other_script(r["prompt"] + r["completion"])]
 
 
 def who_form(q_en: str, q_mni: str) -> str | None:
     """'Who is X?' comes out of IndicTrans2 as 'X ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?' (which one); people say 'X ꯀꯅꯥꯅꯣ?'."""
-    if q_en.startswith(("Who is ", "Who was ")) and q_mni.endswith("ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?"):
+    if q_mni and q_en.startswith(("Who is ", "Who was ")) and q_mni.endswith("ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?"):
         return q_mni[: -len("ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?")] + "ꯀꯅꯥꯅꯣ?"
     return None
 
@@ -169,24 +195,34 @@ def _swap(text: str, name: str, place: str) -> str:
     return text.replace(CS.PLACES[CS.DIALOG_PLACE], CS.PLACES[place])
 
 
-def dialog_rows(it2: dict, n_names: int = 8) -> list[dict]:
+def dialog_rows(it2: dict, n_names: int = 8, replace: dict | None = None) -> list[dict]:
     """Two-turn chats where the user gives a name (or place) and asks for it back."""
+    replace = replace or {}
+
+    def mni(s):
+        m = CS.OVERRIDES.get(s) or CS.fix_mni(it2[s])
+        return replace.get(m, m)
+
     rng = random.Random(5)
     names, places = sorted(CS.NAMES), sorted(CS.PLACES)
     out = []
     for di, turns in enumerate(CS.DIALOGS):
         en = [(u.replace("{NAME}", CS.DIALOG_NAME).replace("{PLACE}", CS.DIALOG_PLACE),
                a.replace("{NAME}", CS.DIALOG_NAME).replace("{PLACE}", CS.DIALOG_PLACE)) for u, a in turns]
-        mni = [(CS.fix_mni(it2[u]), CS.fix_mni(it2[a])) for u, a in en]
+        machine = [(CS.fix_mni(it2[u]), CS.fix_mni(it2[a])) for u, a in en]
         uses_place = any("{PLACE}" in u + a for u, a in turns)
-        # the template must carry the name (and place) through translation, or swapping would be wrong
-        if not all(any(f in u for f in _NAME_FORMS) for u, _ in mni[:1]):
+
+        def carries(t):   # the name (and place) must come through translation, or swapping would be wrong
+            return any(f in t[0][0] for f in _NAME_FORMS) and (not uses_place or CS.PLACES[CS.DIALOG_PLACE] in t[0][0])
+
+        if not carries(machine):
             continue
-        if uses_place and CS.PLACES[CS.DIALOG_PLACE] not in mni[0][0]:
+        picks = [(name, rng.choice(places)) for name in rng.sample(names, n_names)]
+        mni_t = [(mni(u), mni(a)) for u, a in en]   # drawn first, so a dialog the native speaker drops
+        if not all(u and a for u, a in mni_t) or not carries(mni_t):   # leaves the others' names as they were
             continue
-        for name in rng.sample(names, n_names):
-            place = rng.choice(places)
-            for lang, turns_l in (("m", mni), ("e", en)):
+        for name, place in picks:
+            for lang, turns_l in (("m", mni_t), ("e", en)):
                 if lang == "m":
                     t = [(_swap(u, name, place), _swap(a, name, place)) for u, a in turns_l]
                 else:
@@ -238,6 +274,28 @@ def history_rows(rows: list[dict], n: int, rng, max_prev: int = 500) -> list[dic
 # ----------------------------------------------------------------------------- translated conversations
 def _pool_messages(r):
     return [{"role": m["role"], "content": CS.fix_mni(m["content"])} for m in r["mni"]]
+
+
+BAD = {"wrong meaning", "broken"}
+
+
+def apply_chat_checks(pool: list[dict], checks: dict, stats) -> list[dict]:
+    """Put the native speaker's question and answer into the checked chat_mni rows; a row whose question or
+    answer was rated wrong or broken, with no version to replace it, is marked not ok (left out in Mayek)."""
+    out = []
+    for r in pool:
+        c = checks.get(r["id"])
+        if c and len(r["mni"]) == 2:
+            r = {**r, "mni": [dict(m) for m in r["mni"]]}
+            for i, k in ((0, "q"), (1, "a")):
+                if c[f"{k}_native"]:
+                    r["mni"][i]["content"] = c[f"{k}_native"]
+                    stats[f"native_chat_{k}"] += 1
+                elif c[f"{k}_rating"] in BAD:
+                    r["ok"] = False
+            stats["native_chat_dropped"] += not r.get("ok")
+        out.append(r)
+    return out
 
 
 def pool_ok(r) -> bool:
@@ -525,7 +583,9 @@ def main():
     ap.add_argument("--seed-reps", type=int, default=3)
     ap.add_argument("--history-rows", type=int, default=3000, help="questions asked after an unrelated earlier exchange")
     ap.add_argument("--val-frac", type=float, default=0.01)
+    ap.add_argument("--native", help="the filled check sheets, read by sheets/ingest_checks.py (JSON)")
     args = ap.parse_args()
+    native = load_native(args.native)
     rng = random.Random(0)
     stats = collections.Counter()
 
@@ -536,9 +596,9 @@ def main():
     if args.extra_mt_sources:
         rows += extra_mt_rows(args.bpcc, set(args.extra_mt_sources.split(",")), bpcc, rng)
     it2 = json.load(open(os.path.join(args.chat, "seed_it2.json"), encoding="utf-8"))
-    rows += seed_rows(it2, args.seed_reps)
+    rows += seed_rows(it2, args.seed_reps, native)
     with gzip.open(os.path.join(args.chat, "chat_mni.jsonl.gz"), "rt", encoding="utf-8") as f:
-        pool = [json.loads(l) for l in f]
+        pool = apply_chat_checks([json.loads(l) for l in f], native["chat"], stats)
     heldout = load_heldout_questions(args.mayekqa)
     keep_pool = [r for r in pool if not matches_heldout(r["messages"][0]["content"], heldout)]
     stats["chat_dropped_mayekqa"] = len(pool) - len(keep_pool)

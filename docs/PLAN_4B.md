@@ -101,7 +101,8 @@ app-style translation tests.
 ## Next steps
 
 1. Finish the pilots and choose the SFT v5 mix from them.
-2. Read in the filled sheets (`sheets/ingest_ways.py`) and fix the transliteration if the spelling ruling
-   asks for it.
+2. Read in the filled sheets (`sheets/ingest_ways.py` for the sentences; `sheets/ingest_checks.py` for the
+   seed, chat and spelling checks, which `build_chat --native` applies) and fix the transliteration if the
+   spelling ruling asks for it.
 3. Rebuild the data, then write and rehearse the 4B notebook.
 4. One GPU run.

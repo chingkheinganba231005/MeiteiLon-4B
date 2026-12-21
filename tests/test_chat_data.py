@@ -1,4 +1,5 @@
 """SFT v4 data (data_pipeline/build_chat.py, chat_seed.py) and MayekQA scoring (bench/mayekqa.py)."""
+import collections
 import gzip
 import json
 import os
@@ -31,6 +32,38 @@ def test_seed_translations_cover_every_string():
     d = [r for r in rows if r["task"] == "seed_dialog" and r["id"].endswith("-m")]
     given = list(CS.NAMES.values()) + list(CS.PLACES.values())
     assert d and all(any(n in r["prompt"] and n in r["completion"] for n in given) for r in d)
+
+
+def test_native_fixes(tmp_path):
+    """The filled check sheets (sheets/ingest_checks.py) replace, drop and add seed rows and fix chat rows."""
+    it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
+    key = json.load(open(os.path.join(ROOT, "sheets", "seed_key.json"), encoding="utf-8"))
+    who, name = key[0], key[1]   # "Who are you?", "What is your name?"
+    dlg = next(x for x in key if x["kind"] == "user says")
+    p = tmp_path / "native.json"
+    p.write_text(json.dumps({
+        "seed": {"replace": {who["mni"]: "ꯅꯪ ꯀꯅꯥꯅꯣ?", name["mni"]: None, dlg["mni"]: None},
+                 "extra": [{"en": who["en"], "kind": "question", "mni": "ꯅꯪ ꯀꯅꯥꯅꯣ ꯍꯥꯏ?"}]},
+        "chat": {"rows": [{"pool_id": "x1", "q_rating": "natural", "q_native": None, "a_rating": "broken",
+                           "a_native": "ꯑꯁꯤ ꯑꯐꯕꯅꯤ꯫"},
+                          {"pool_id": "x2", "q_rating": "wrong meaning", "q_native": None, "a_rating": None,
+                           "a_native": None}]}}, ensure_ascii=False), encoding="utf-8")
+    native = B.load_native(str(p))
+    old, new = B.seed_rows(it2, reps=1), B.seed_rows(it2, reps=1, native=native)
+    prompts = lambda rows: {B.user_text(r["prompt"]) for r in rows}  # noqa: E731
+    assert who["mni"] not in prompts(new) and name["mni"] not in prompts(new)
+    assert {"ꯅꯪ ꯀꯅꯥꯅꯣ?", "ꯅꯪ ꯀꯅꯥꯅꯣ ꯍꯥꯏ?"} <= prompts(new)
+    gone = {r["id"] for r in old} - {r["id"] for r in new}
+    kept = [r for r in old if r["id"].startswith("seed-dialog") and r["id"] not in gone]
+    assert any(i.startswith("seed-dialog") for i in gone) and kept
+    assert all(r in new for r in kept)   # dropping one dialog leaves the others as they were
+    assert B.seed_rows(it2, reps=1, native=B.load_native(None)) == old
+    pool = [{"id": f"x{i}", "ok": True, "messages": [{"role": "user", "content": "q"}, {"role": "assistant", "content": "a"}],
+             "mni": [{"role": "user", "content": "ꯀ?"}, {"role": "assistant", "content": "ꯈ꯫"}]} for i in (1, 2, 3)]
+    stats = collections.Counter()
+    fixed = B.apply_chat_checks(pool, native["chat"], stats)
+    assert fixed[0]["mni"][1]["content"] == "ꯑꯁꯤ ꯑꯐꯕꯅꯤ꯫" and fixed[0]["ok"] and pool[0]["mni"][1]["content"] == "ꯈ꯫"
+    assert not fixed[1]["ok"] and fixed[2] is pool[2]
 
 
 def test_who_form_and_genitive():

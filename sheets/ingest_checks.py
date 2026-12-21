@@ -53,7 +53,7 @@ def seed(path):
         mine, other = mayek(r[6], bad), mayek(r[7], bad)
         if not (rating or mine or other):
             continue
-        out.append({"no": no, "en": k["en"], "trained": k["mni"], "rating": rating or None,
+        out.append({"no": no, "part": k["part"], "kind": k["kind"], "en": k["en"], "trained": k["mni"], "rating": rating or None,
                     "native": mine or None, "another": other or None, "note": cell(r[8]) or None})
     replace, extra = {}, []
     for x in out:
@@ -62,7 +62,8 @@ def seed(path):
         elif x["rating"] == "wrong":
             replace[x["trained"]] = None
         if x["another"]:
-            extra.append({"en": x["en"], "mni": x["another"], "no": x["no"]})
+            extra.append({"en": x["en"].replace("  (another way to ask)", ""), "kind": x["kind"],
+                          "part": x["part"], "mni": x["another"], "no": x["no"]})
     return {"rows": out, "replace": replace, "extra": extra, "not_mayek": bad,
             "ratings": dict(Counter(x["rating"] or "unrated" for x in out))}
 
