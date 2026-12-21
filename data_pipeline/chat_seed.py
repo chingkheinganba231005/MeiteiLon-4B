@@ -308,7 +308,7 @@ SETS = (("identity", IDENTITY), ("who_am_i", WHO_AM_I), ("limits", LIMITS), ("sm
 # first English question of a group; the machine translation does not produce these forms
 NATIVE_Q = {
     "Who are you?": ["ꯅꯍꯥꯛ ꯀꯅꯥꯅꯣ?", "ꯅꯪ ꯀꯅꯥꯅꯣ?", "ꯅꯍꯥꯛꯀꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?", "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?", "ꯅꯍꯥꯛ ꯀꯅꯥꯅꯣ",
-                     "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ?", "ꯅꯪꯅꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?"],
+                     "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ?", "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?"],
     "Who made you?": ["ꯅꯍꯥꯛꯄꯨ ꯀꯅꯥꯅ ꯁꯦꯝꯈꯤꯕꯅꯣ?", "ꯅꯪꯕꯨ ꯀꯅꯥꯅ ꯁꯥꯈꯤꯕꯅꯣ?"],
     "What languages can you speak?": ["ꯅꯍꯥꯛꯅ ꯃꯤꯇꯩꯂꯣꯟ ꯉꯥꯡꯕ ꯉꯝꯕ꯭ꯔꯥ?", "ꯅꯪꯅ ꯃꯤꯇꯩꯂꯣꯟ ꯈꯪꯕ꯭ꯔꯥ?"],
     "Who am I?": ["ꯑꯩ ꯀꯅꯥꯅꯣ?", "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?", "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"],

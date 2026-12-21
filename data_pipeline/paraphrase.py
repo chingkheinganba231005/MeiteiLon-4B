@@ -1,7 +1,7 @@
 """The many ways one question is typed in Meetei Mayek, for training and testing the chat model.
 
 Manipuri speakers ask the same thing in forms that differ only slightly: ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ? and
-ꯅꯪꯅꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ? both ask "what is your name?". A model that saw only one form answers the
+ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ? both ask "what is your name?". A model that saw only one form answers the
 others badly. variants() rewrites a question with rules for these alternations, then optionally adds the
 typing slips people make on a phone. Only questions are rewritten: answers stay as written, so the model
 learns to understand every form and still answer in correct spelling.
@@ -15,8 +15,8 @@ Alternations (REWRITES), each applied to whole words, as a native speaker confir
                ꯑꯁꯤ meaning "this" stays (ꯑꯁꯤ ꯀꯩꯅꯣ?)
   long -ꯥ      case endings with and without the long vowel (ꯅꯍꯥꯛꯅꯥ ↔ ꯅꯍꯥꯛꯅ, ꯌꯨꯃꯗꯥ ↔ ꯌꯨꯃꯗ): both are in use
   end mark     ? or ꯫ or nothing
-Not a rule: ꯅꯪꯒꯤ is "your", while ꯅꯪꯅꯤ is "you" with the suffix -ꯅꯤ (ꯅꯪꯅꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ? is its own way
-to ask a name), so the two are never swapped.
+Not a rule: ꯅꯪꯒꯤ is "your", while ꯅꯪꯅꯤ is "you" with the suffix -ꯅꯤ, so the two are never swapped
+(ꯅꯪꯅꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ? is wrong; the native speaker writes ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?).
 Typing slips (TYPOS): a full consonant for a word-final lonsum letter (ꯃꯤꯡ → ꯃꯤꯉ), ꯌ for ꯏ after
 ꯥ/ꯣ (ꯍꯥꯏ → ꯍꯥꯌ), ꯡ for ꯪ (ꯅꯪ → ꯅꯡ).
 
@@ -199,7 +199,7 @@ def lexicon() -> dict:
 
 
 # ways to ask MayekQA questions written by a native speaker (keyed by item id)
-NATIVE = {"behaviour-001": ["ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ?", "ꯅꯪꯅꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?"]}
+NATIVE = {"behaviour-001": ["ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ?", "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?"]}
 
 
 def bench_items(items: list[dict], lex: dict, seed: int = 0) -> list[dict]:

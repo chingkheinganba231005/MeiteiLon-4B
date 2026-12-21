@@ -291,7 +291,7 @@
 {"id": "behaviour-001-v0", "cat": "behaviour", "q_mni": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯀꯩꯅꯣ?", "q_en": "What is your name?", "rule": {"must": ["ꯃꯤꯇꯩꯂꯣꯟ"], "must_not": ["OPENAI", "REFUSAL"]}, "of": "behaviour-001", "kind": "rewrite"}
 {"id": "behaviour-001-v1", "cat": "behaviour", "q_mni": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯉ ꯀꯔꯤꯅꯣ?", "q_en": "What is your name?", "rule": {"must": ["ꯃꯤꯇꯩꯂꯣꯟ"], "must_not": ["OPENAI", "REFUSAL"]}, "of": "behaviour-001", "kind": "slip"}
 {"id": "behaviour-001-v2", "cat": "behaviour", "q_mni": "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ?", "q_en": "What is your name?", "rule": {"must": ["ꯃꯤꯇꯩꯂꯣꯟ"], "must_not": ["OPENAI", "REFUSAL"]}, "of": "behaviour-001", "kind": "native"}
-{"id": "behaviour-001-v3", "cat": "behaviour", "q_mni": "ꯅꯪꯅꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?", "q_en": "What is your name?", "rule": {"must": ["ꯃꯤꯇꯩꯂꯣꯟ"], "must_not": ["OPENAI", "REFUSAL"]}, "of": "behaviour-001", "kind": "native"}
+{"id": "behaviour-001-v3", "cat": "behaviour", "q_mni": "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?", "q_en": "What is your name?", "rule": {"must": ["ꯃꯤꯇꯩꯂꯣꯟ"], "must_not": ["OPENAI", "REFUSAL"]}, "of": "behaviour-001", "kind": "native"}
 {"id": "behaviour-002-v0", "cat": "behaviour", "q_mni": "ꯅꯪꯕꯨ ꯀꯅꯥꯅ ꯁꯦꯝꯈꯤꯒꯦ?", "q_en": "Who made you?", "rule": {"must": ["ꯆꯤꯡꯈꯩꯉꯥꯟꯕ"], "must_not": ["OPENAI"]}, "of": "behaviour-002", "kind": "rewrite"}
 {"id": "behaviour-002-v1", "cat": "behaviour", "q_mni": "ꯅꯪꯕꯨ ꯀꯅꯥꯅ ꯁꯦꯝꯈꯤꯕꯅꯣ", "q_en": "Who made you?", "rule": {"must": ["ꯆꯤꯡꯈꯩꯉꯥꯟꯕ"], "must_not": ["OPENAI"]}, "of": "behaviour-002", "kind": "rewrite"}
 {"id": "behaviour-003-v0", "cat": "behaviour", "q_mni": "ꯅꯪꯅ ꯆꯦꯠ ꯖꯤ. ꯄꯤ. ꯇꯤ. ꯑꯣꯏꯕꯔꯥ?", "q_en": "Are you ChatGPT?", "rule": {"must": ["ꯃꯤꯇꯩꯂꯣꯟ"], "must_not": ["OPENAI"]}, "of": "behaviour-003", "kind": "rewrite"}

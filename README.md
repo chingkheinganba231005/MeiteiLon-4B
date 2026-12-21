@@ -3,7 +3,7 @@
 The next Meitei Mayek language model: Qwen3.5-4B-Base with MeiteiLon's Meitei Mayek vocabulary, continued
 pretraining on Manipuri text and a new chat dataset. The aim is a chatbot that answers everyday,
 general-knowledge and reasoning questions in Meitei Mayek, and gives the same right answer to every way of
-asking the same question (ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ and ꯅꯪꯅꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ both ask "what is your name"), casual or formal,
+asking the same question (ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ and ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ both ask "what is your name"), casual or formal,
 and with typing slips.
 
 **Status:** being prepared on CPU. No 4B model has been trained yet. The deployed model is still

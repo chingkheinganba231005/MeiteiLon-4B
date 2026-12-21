@@ -5,7 +5,7 @@ Last updated 21 Dec 2026.
 ## Goal
 
 A Meitei Mayek chatbot that answers everyday, general-knowledge and reasoning questions in Meitei Mayek,
-and understands a question however it is worded (ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ / ꯅꯪꯅꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ). The long-term
+and understands a question however it is worded (ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ / ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ). The long-term
 target is to get close to the best open Chinese models when they answer in Meitei Mayek.
 
 Recipe: the same as MeiteiLon-2B, on Qwen3.5-4B-Base:
