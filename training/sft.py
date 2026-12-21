@@ -17,7 +17,7 @@ import sys
 import torch
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from training.cpt import chunked_lm_loss, load_model  # noqa: E402
+from training.cpt import chunked_lm_loss, last_checkpoint, load_model  # noqa: E402
 
 
 def build_trainer_cls(chunked: bool):
@@ -58,6 +58,7 @@ def main():
     ap.add_argument("--chunked-loss", action="store_true")
     ap.add_argument("--eval-every", type=int, default=200)
     ap.add_argument("--save-every", type=int, default=500)
+    ap.add_argument("--keep", type=int, default=2, help="checkpoints kept")
     ap.add_argument("--max-train-rows", type=int, default=None)
     ap.add_argument("--attn", default="sdpa")
     ap.add_argument("--report-to", default="none")
@@ -86,16 +87,14 @@ def main():
         gradient_checkpointing_kwargs={"use_reentrant": False}, max_length=args.max_length,
         packing=bool(args.packing), completion_only_loss=True, logging_steps=10,
         eval_strategy="steps" if args.val else "no", eval_steps=args.eval_every, save_steps=args.save_every,
-        save_total_limit=2, report_to=args.report_to, seed=args.seed,
+        save_total_limit=args.keep, report_to=args.report_to, seed=args.seed,
     )
     trainer = build_trainer_cls(args.chunked_loss)(
         model=model, args=cfg, train_dataset=ds["train"], eval_dataset=ds.get("validation"),
         processing_class=tok)
-    last = None
-    if os.path.isdir(args.out):
-        ck = [d for d in os.listdir(args.out) if d.startswith("checkpoint-")]
-        if ck:
-            last = os.path.join(args.out, max(ck, key=lambda d: int(d.split("-")[1])))
+    last = last_checkpoint(args.out)
+    if last:
+        print("resuming from", last, flush=True)
     trainer.train(resume_from_checkpoint=last)
     final = os.path.join(args.out, "final")
     trainer.save_model(final)

@@ -56,8 +56,20 @@ One resumable notebook on one A100 80GB. Estimated from the 2B run (about 10 h),
 | **total** | **~17 h** |
 
 A 40 GB card is too tight for full-parameter pretraining of the 4B: an estimated 36-38 GB even with 8-bit
-Adam. Like the 2B notebook, the 4B notebook will upload the model only if it beats v4 on MayekQA and on the
-app-style translation tests.
+Adam.
+
+The notebook is drafted: `notebooks/meiteilon_4b_gpu.ipynb`. It refuses to run until the v5 chat data is
+decided (`SFT_V5_ARGS`). What it does:
+
+* Checkpoints go to Google Drive, one at a time. A 4B checkpoint with AdamW is about 25 GB, so it asks for
+  about 60 GB free. After a disconnect, Run all skips finished stages and resumes training from the newest
+  complete checkpoint; one cut off mid-save is skipped.
+* At the end it tests the 4B and v4 side by side the way the apps run them: Q4_K_M in llama.cpp, misspelt
+  tokens blocked, on MayekQA, MayekQA-para and the app-style translation tests.
+* It uploads the GGUF files only if the 4B beats v4 on both question sets and translates at least as well.
+  The upload goes to a new private repo, so the apps keep running v4 until they are pointed at it.
+* The 4B's Q4_K_M file will be roughly twice the size of v4's 1.3 GB (an estimate). Whether the phone app
+  can run it is a question for the app side.
 
 ## Done on CPU
 
@@ -104,5 +116,5 @@ app-style translation tests.
 2. Read in the filled sheets (`sheets/ingest_ways.py` for the sentences; `sheets/ingest_checks.py` for the
    seed, chat and spelling checks, which `build_chat --native` applies) and fix the transliteration if the
    spelling ruling asks for it.
-3. Rebuild the data, then write and rehearse the 4B notebook.
+3. Rebuild the data, set the notebook's v5 options and rehearse it.
 4. One GPU run.

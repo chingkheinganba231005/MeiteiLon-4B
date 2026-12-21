@@ -30,7 +30,7 @@ the answers reading and writing the script. The 4B run is meant to fix both at o
 | `sheets/` | native-speaker fill-in sheets (spelling, chat naturalness, sentence structure) |
 | `results/` | MeiteiLon-2B baselines the 4B has to beat |
 | `trackb/` | small from-scratch models for testing data mixtures on CPU |
-| `notebooks/` | the 2B GPU notebook (reference; the 4B notebook comes after the pilots) |
+| `notebooks/` | the 4B GPU notebook (draft, not ready to run) and the 2B one for reference |
 | `docs/` | 4B plan, data card, the 2B project's details |
 
 ## Tests

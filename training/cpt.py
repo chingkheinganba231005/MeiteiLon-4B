@@ -124,6 +124,16 @@ def build_trainer_cls():
     return CPTTrainer
 
 
+def last_checkpoint(out: str) -> str | None:
+    """The newest complete checkpoint in `out`. The trainer writes trainer_state.json after the weights and the
+    optimizer, so a checkpoint cut off by a runtime reset (no trainer_state.json) is skipped."""
+    if not os.path.isdir(out):
+        return None
+    ck = [d for d in os.listdir(out) if d.startswith("checkpoint-")
+          and os.path.exists(os.path.join(out, d, "trainer_state.json"))]
+    return os.path.join(out, max(ck, key=lambda d: int(d.split("-")[1]))) if ck else None
+
+
 def load_model(path, dtype=torch.bfloat16, attn="sdpa", trust_remote_code=False, load_4bit=False, adapter=None):
     """Text-only causal LM; Qwen3.5 multimodal checkpoints load as Qwen3_5ForCausalLM.
     trust_remote_code / load_4bit / adapter (a PEFT LoRA repo, merged into `path`) are for
@@ -224,6 +234,7 @@ def main():
     ap.add_argument("--eval-every", type=int, default=250)
     ap.add_argument("--eval-windows", type=int, default=64)
     ap.add_argument("--save-every", type=int, default=500)
+    ap.add_argument("--keep", type=int, default=2, help="checkpoints kept (a 4B one with AdamW is ~25 GB)")
     ap.add_argument("--grad-ckpt", type=int, default=1)
     ap.add_argument("--attn", default="sdpa")
     ap.add_argument("--workers", type=int, default=2)
@@ -264,18 +275,15 @@ def main():
         lr_scheduler_type="cosine_with_min_lr", lr_scheduler_kwargs={"min_lr_rate": args.min_lr_ratio},
         warmup_steps=args.warmup_ratio, bf16=torch.cuda.is_available(), optim=args.optim,
         logging_steps=10, eval_strategy="steps", eval_steps=args.eval_every, save_steps=args.save_every,
-        save_total_limit=2, prediction_loss_only=True, dataloader_num_workers=args.workers,
+        save_total_limit=args.keep, prediction_loss_only=True, dataloader_num_workers=args.workers,
         report_to=args.report_to, seed=args.seed, remove_unused_columns=False,
     )
     trainer = build_trainer_cls()(model=model, args=targs, train_dataset=train_ds, eval_dataset=eval_ds,
                                   bytes_per_token=bpt)
-    last = None
-    if os.path.isdir(args.out):
-        ck = [d for d in os.listdir(args.out) if d.startswith("checkpoint-")]
-        if ck:
-            last = os.path.join(args.out, max(ck, key=lambda d: int(d.split("-")[1])))
-            print("resuming from", last, flush=True)
-    if last is None:
+    last = last_checkpoint(args.out)
+    if last:
+        print("resuming from", last, flush=True)
+    else:
         trainer.evaluate()  # starting point, for the record
     trainer.train(resume_from_checkpoint=last)
     final = os.path.join(args.out, "final")

@@ -59,3 +59,16 @@ def test_export_hf_matches_trackb_logits():
     x = torch.randint(0, 128, (2, 20))
     with torch.no_grad():
         assert (tb(x) - hf(x).logits).abs().max() < 1e-4
+
+
+def test_last_checkpoint_skips_unfinished(tmp_path):
+    from training.cpt import last_checkpoint
+
+    assert last_checkpoint(str(tmp_path / "none")) is None
+    for step, done in ((200, True), (400, True), (600, False)):   # 600 was cut off before trainer_state.json
+        d = tmp_path / f"checkpoint-{step}"
+        d.mkdir()
+        if done:
+            (d / "trainer_state.json").write_text("{}")
+    (tmp_path / "final").mkdir()
+    assert last_checkpoint(str(tmp_path)) == str(tmp_path / "checkpoint-400")

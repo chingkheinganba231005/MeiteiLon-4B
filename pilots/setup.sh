@@ -17,7 +17,7 @@ $PY - <<PY
 from huggingface_hub import snapshot_download as s
 s("Chingkheinganba/qwen3.5-2b-mayek16k-sft-v4", local_dir="$V4_HF")
 s("Chingkheinganba/mayek-llm-data", repo_type="dataset", local_dir="$MM_DATA",
-  allow_patterns=["parallel/bpcc_*.jsonl", "sft/sft_v3_nollama*.jsonl"])
+  allow_patterns=["parallel/bpcc_*.jsonl", "sft/sft_v3_nollama*.jsonl", "eval_sets/*"])   # eval_sets: decontamination
 PY
 # v4's SFT rows, built as notebook stage 3b builds them
 [ -f "$SFT_V4" ] || (cd "$REPO" && $PY -m data_pipeline.build_chat --base "$MM_DATA/sft/sft_v3_nollama.jsonl" --out "$SFT_V4")
