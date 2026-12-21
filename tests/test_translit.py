@@ -70,3 +70,19 @@ def test_orthography_normalization():
     assert n("ꯃꯍꯥꯛꯅꯥ ꯆꯠꯂꯤ꯫") == n("ꯃꯍꯥꯛꯅ ꯆꯠꯂꯤ꯫")
     assert n("ꯃꯥ") == "ꯃꯥ"  # short words untouched
     assert n("ꯃꯅꯤꯄꯨꯔ") == "ꯃꯅꯤꯄꯨꯔ"
+
+
+def test_short_endings():
+    from collections import Counter
+
+    from data_pipeline.short_endings import Shortener
+    from mayek.charlm import CharNgramLM
+
+    lex = Counter({"ꯑꯁꯤꯗ": 3700, "ꯑꯁꯤꯗꯥ": 30, "ꯀꯕꯥ": 40, "ꯀꯕ": 2, "ꯂꯩꯕ": 8, "ꯂꯩꯕꯥ": 5, "ꯌꯨꯝꯗ": 50})
+    sh = Shortener(lex, CharNgramLM(6).fit(lex))
+    assert sh("ꯑꯁꯤꯗꯥ ꯂꯥꯛꯂꯤ꯫") == "ꯑꯁꯤꯗ ꯂꯥꯛꯂꯤ꯫"       # BPCC writes it short
+    assert sh("ꯀꯕꯥ") == "ꯀꯕꯥ"                         # BPCC writes it long
+    assert sh("ꯂꯩꯕꯥ") == "ꯂꯩꯕꯥ"                       # short form not 2x as frequent: rules stand
+    assert sh("ꯑꯁꯤꯗꯥ꯫") == "ꯑꯁꯤꯗ꯫"                     # before the full stop too
+    assert sh("ꯑꯁꯤꯗꯥꯛ") == "ꯑꯁꯤꯗꯥꯛ"                   # not an ending
+    assert sh.stats["shortened"] == 2 and sh.stats["kept"] == 2

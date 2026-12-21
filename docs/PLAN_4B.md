@@ -102,8 +102,10 @@ decided (`SFT_V5_ARGS`). What it does:
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of
    the time; web text written in Mayek is split about half and half for all four
    (`results/final_aa.json`). If the native speaker's ruling in
-   `sheets/manipuri_spelling_check.xlsx` confirms the shorter form, the transliterator picks per word for
-   these consonants too, and the text is rebuilt and re-tokenized before the GPU run.
+   `sheets/manipuri_spelling_check.xlsx` confirms the shorter form, the notebook's `SHORT_ENDINGS` option
+   rewrites these endings word by word with the transliterator's own rule (BPCC word counts, then its
+   character model; `data_pipeline/short_endings.py`) and re-tokenizes the transliterated stream. On the
+   test files that leaves 9%, 8% and 22% of these endings with ꯥ, mostly in words BPCC does not have.
 3. **Quality of the machine-translated chats and of the transliteration.** Native-speaker check sheets
    (`sheets/`). The ratings decide how much of each source the 4B trains on; rewritten rows become training
    and test data.

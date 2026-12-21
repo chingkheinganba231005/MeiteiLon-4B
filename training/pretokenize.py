@@ -16,6 +16,7 @@ Usage:
   python -m training.pretokenize --tokenizer $MM_DATA/tokenizers/Qwen3.5-2B-mayek16k \
       --out $MM_DATA/cpt/qwen35-mayek16k --replay-en-tokens 60e6 --replay-math-tokens 30e6
   python -m training.pretokenize ... --push <user>/mayek-cpt-qwen35-mayek16k   # private HF dataset
+  python -m training.pretokenize ... --streams translit --translit-short-endings   # -ꯗꯥ/-ꯕꯥ/-ꯒꯥ as BPCC writes them
 """
 from __future__ import annotations
 
@@ -87,6 +88,8 @@ def main():
     ap.add_argument("--streams", nargs="*", default=["native", "translit", "parallel", "bridge", "replay-en", "replay-math"],
                     help="which streams to (re)build; others already in meta.json are kept")
     ap.add_argument("--push", default=None, help="private HF dataset repo id to upload to")
+    ap.add_argument("--translit-short-endings", action="store_true",
+                    help="rewrite -ꯗꯥ/-ꯕꯥ/-ꯒꯥ of transliterated text word by word as BPCC writes them (data_pipeline/short_endings.py)")
     args = ap.parse_args()
     from transformers import AutoTokenizer
 
@@ -113,6 +116,13 @@ def main():
             docs = load_docs(split, cat, include_nc=not args.no_nc)
             if not docs:
                 continue
+            if cat == "translit" and args.translit_short_endings:
+                from data_pipeline.short_endings import load as load_shortener
+
+                sh = load_shortener()
+                docs = [sh(d) for d in docs]
+                meta.setdefault("translit_short_endings", {})[split] = dict(sh.stats)
+                print("short endings:", dict(sh.stats), flush=True)
             w = StreamWriter(os.path.join(args.out, f"{cat}-{split}.bin"), eos)
             encode_docs(rust, docs, w)
             meta["streams"][f"{cat}-{split}"] = w.close()

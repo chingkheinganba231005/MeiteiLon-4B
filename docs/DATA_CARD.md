@@ -76,7 +76,8 @@ Known issues:
   sources other than Wiktionary; much of the web text looks converted from Bengali letter by letter, see
   §1.1). So the transliterator follows the professional sources for -ꯅ but not for -ꯗ, -ꯕ, -ꯒ, and the
   training mix spells these endings two ways. Waiting for the native speaker's ruling
-  (`sheets/manipuri_spelling_check.xlsx`) before re-transliterating for the 4B.
+  (`sheets/manipuri_spelling_check.xlsx`). If it is for the short form, `data_pipeline/short_endings.py`
+  rewrites the endings word by word with the transliterator's rule (`pretokenize --translit-short-endings`).
 
 ### 1.1 Transliterator accuracy (`bench/translit_gold.py`, `bench/translit_roundtrip.py`)
 
