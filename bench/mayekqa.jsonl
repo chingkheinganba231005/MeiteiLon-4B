@@ -1,0 +1,130 @@
+{"id": "general-000", "cat": "general", "q_mni": "ꯐ꯭ꯔꯥꯟꯁꯀꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the capital of France?", "gold_en": ["Paris"]}
+{"id": "general-001", "cat": "general", "q_mni": "ꯆꯥꯏꯅꯥꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the capital of China?", "gold_en": ["Beijing", "Peking"]}
+{"id": "general-002", "cat": "general", "q_mni": "ꯅꯦꯄꯥꯜꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the capital of Nepal?", "gold_en": ["Kathmandu"]}
+{"id": "general-003", "cat": "general", "q_mni": "ꯚꯨꯇꯥꯟꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the capital of Bhutan?", "gold_en": ["Thimphu"]}
+{"id": "general-004", "cat": "general", "q_mni": "ꯑꯣꯁꯇ꯭ꯔꯦꯂꯤꯌꯥꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the capital of Australia?", "gold_en": ["Canberra"]}
+{"id": "general-005", "cat": "general", "q_mni": "ꯌꯨꯅꯥꯏꯇꯦꯗ ꯁ꯭ꯇꯦꯠꯁꯀꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the capital of the United States?", "gold_en": ["Washington"]}
+{"id": "general-006", "cat": "general", "q_mni": "ꯔꯁ꯭ꯌꯥꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the capital of Russia?", "gold_en": ["Moscow"]}
+{"id": "general-007", "cat": "general", "q_mni": "ꯊꯥꯏꯂꯦꯟꯗꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the capital of Thailand?", "gold_en": ["Bangkok"]}
+{"id": "general-008", "cat": "general", "q_mni": "ꯑꯁꯥꯝꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the capital of Assam?", "gold_en": ["Dispur", "Guwahati"]}
+{"id": "general-009", "cat": "general", "q_mni": "ꯅꯥꯒꯥꯂꯦꯟꯗꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the capital of Nagaland?", "gold_en": ["Kohima"]}
+{"id": "general-010", "cat": "general", "q_mni": "ꯃꯤꯖꯣꯔꯥꯝꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the capital of Mizoram?", "gold_en": ["Aizawl"]}
+{"id": "general-011", "cat": "general", "q_mni": "ꯃꯦꯘꯥꯂꯌꯥꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the capital of Meghalaya?", "gold_en": ["Shillong"]}
+{"id": "general-012", "cat": "general", "q_mni": "ꯑꯉꯥꯡꯕ ꯒ꯭ꯔꯍ ꯍꯥꯏꯅ ꯀꯧꯕ ꯒ꯭ꯔꯍ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which planet is called the Red Planet?", "gold_en": ["Mars"]}
+{"id": "general-013", "cat": "general", "q_mni": "ꯅꯨꯡꯁꯥꯒ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯅꯛꯄ ꯒ꯭ꯔꯍ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which planet is closest to the Sun?", "gold_en": ["Mercury"]}
+{"id": "general-014", "cat": "general", "q_mni": "ꯀꯔꯝꯕ ꯒ꯭ꯔꯍ ꯑꯁꯤꯒꯤ ꯑꯀꯣꯏꯕꯗ ꯑꯆꯧꯕ ꯃꯌꯦꯛ ꯁꯦꯡꯕ ꯈꯨꯖꯤꯡꯁꯤꯡ ꯂꯩꯕꯒꯦ?", "q_en": "Which planet has big bright rings around it?", "gold_en": ["Saturn"]}
+{"id": "general-015", "cat": "general", "q_mni": "ꯃꯥꯂꯦꯝꯒꯤ ꯃꯍꯧꯁꯥꯒꯤ ꯑꯣꯏꯕ ꯁꯦꯇꯂꯥꯏꯠ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the natural satellite of the Earth?", "gold_en": ["Moon"]}
+{"id": "general-017", "cat": "general", "q_mni": "ꯇꯤꯜꯍꯧ ꯑꯃꯗ ꯈꯣꯡ ꯀꯌꯥ ꯂꯩꯕꯒꯦ?", "q_en": "How many legs does an insect have?", "gold_en": ["6", "six"]}
+{"id": "general-018", "cat": "general", "q_mni": "ꯃꯥꯂꯦꯝꯗ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯁꯥ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?", "q_en": "What is the largest animal in the world?", "gold_en": ["blue whale", "whale"]}
+{"id": "general-019", "cat": "general", "q_mni": "ꯃꯥꯂꯦꯝꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯋꯥꯡꯕ ꯁꯥ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the tallest animal in the world?", "gold_en": ["giraffe"]}
+{"id": "general-020", "cat": "general", "q_mni": "ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯊꯨꯅ ꯂꯩꯕ ꯂꯝꯒꯤ ꯁꯥ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?", "q_en": "What is the fastest land animal?", "gold_en": ["cheetah"]}
+{"id": "general-023", "cat": "general", "q_mni": "ꯄ꯭ꯂꯥꯟ꯭ꯇꯁꯤꯡꯅ ꯅꯨꯡꯁꯤꯠꯇꯒꯤ ꯀꯔꯝꯕ ꯒ꯭ꯌꯥꯁ ꯂꯧꯒꯦ?", "q_en": "Which gas do plants take in from the air?", "gold_en": ["carbon dioxide", "CO2"]}
+{"id": "general-024", "cat": "general", "q_mni": "ꯁꯅꯥꯒꯤ ꯀꯦꯃꯤꯀꯦꯜꯒꯤ ꯈꯨꯗꯝ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the chemical symbol for gold?", "gold_en": ["Au"]}
+{"id": "general-025", "cat": "general", "q_mni": "ꯚꯥꯔꯠꯀꯤ ꯅꯦꯁ꯭ꯅꯦꯜ ꯑꯦꯟꯊꯦꯝ ꯑꯁꯤ ꯀꯔꯝꯕꯅ ꯏꯒꯦ?", "q_en": "Who wrote the national anthem of India?", "gold_en": ["Tagore"]}
+{"id": "general-026", "cat": "general", "q_mni": "ꯔꯣꯃꯤꯑꯣ ꯑꯦꯟ ꯖꯨꯂꯤꯑꯦꯠ ꯑꯁꯤ ꯀꯔꯝꯕꯅ ꯏꯒꯦ?", "q_en": "Who wrote Romeo and Juliet?", "gold_en": ["Shakespeare"]}
+{"id": "general-027", "cat": "general", "q_mni": "ꯊꯥꯗ ꯑꯍꯥꯟꯕ ꯈꯣꯡꯅ ꯆꯠꯈꯤꯕ ꯃꯤꯑꯣꯏ ꯑꯗꯨ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Who was the first person to walk on the Moon?", "gold_en": ["Armstrong"]}
+{"id": "general-028", "cat": "general", "q_mni": "ꯏꯂꯦꯛꯇ꯭ꯔꯤꯛ ꯂꯥꯏꯠ ꯕꯜꯕ ꯑꯁꯤ ꯀꯔꯝꯕꯅ ꯄꯨꯊꯣꯛꯈꯤꯅꯣ?", "q_en": "Who invented the electric light bulb?", "gold_en": ["Edison"]}
+{"id": "general-029", "cat": "general", "q_mni": "ꯔꯤꯂꯦꯇꯤꯚꯤꯇꯤꯒꯤ ꯊꯤꯑꯣꯔꯤ ꯑꯁꯤ ꯀꯔꯝꯕꯅ ꯁꯦꯝꯒꯠꯈꯤꯅꯣ?", "q_en": "Who developed the theory of relativity?", "gold_en": ["Einstein"]}
+{"id": "general-030", "cat": "general", "q_mni": "ꯃꯣꯅꯥ ꯂꯤꯖꯥ ꯑꯁꯤ ꯀꯔꯝꯕꯅ ꯅꯝꯈꯤꯒꯦ?", "q_en": "Who painted the Mona Lisa?", "gold_en": ["Leonardo", "Vinci"]}
+{"id": "general-031", "cat": "general", "q_mni": "ꯚꯥꯔꯠꯀꯤ ꯑꯍꯥꯟꯕ ꯔꯥꯁꯇ꯭ꯔꯄꯇꯤ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Who was the first President of India?", "gold_en": ["Rajendra Prasad", "Prasad"]}
+{"id": "general-032", "cat": "general", "q_mni": "ꯚꯥꯔꯠꯀꯤ ꯃꯤꯁꯥꯏꯜ ꯃꯦꯟ ꯍꯥꯏꯅ ꯀꯔꯝꯕꯅ ꯈꯪꯅꯩ?", "q_en": "Who is known as the Missile Man of India?", "gold_en": ["Kalam"]}
+{"id": "general-033", "cat": "general", "q_mni": "ꯚꯥꯔꯠꯀꯤ ꯖꯥꯇꯤꯒꯤ ꯂꯩ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the national flower of India?", "gold_en": ["lotus"]}
+{"id": "general-034", "cat": "general", "q_mni": "ꯚꯥꯔꯠꯇ ꯁꯤꯖꯤꯟꯅꯕ ꯁꯦꯜꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?", "q_en": "What is the currency of India?", "gold_en": ["rupee"]}
+{"id": "general-035", "cat": "general", "q_mni": "ꯖꯥꯄꯥꯟꯗ ꯁꯤꯖꯤꯟꯅꯕ ꯁꯦꯜꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?", "q_en": "What is the currency of Japan?", "gold_en": ["yen"]}
+{"id": "general-036", "cat": "general", "q_mni": "ꯑꯃꯦꯔꯤꯀꯥꯗ ꯁꯤꯖꯤꯟꯅꯕ ꯁꯦꯜꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?", "q_en": "What is the currency of the United States?", "gold_en": ["dollar"]}
+{"id": "general-037", "cat": "general", "q_mni": "ꯐꯤꯜꯗ ꯂꯩꯕ ꯐꯨꯇꯕꯣꯜ ꯇꯤꯝ ꯑꯃꯗ ꯁꯥꯟꯅꯔꯣꯏ ꯀꯌꯥ ꯀꯌꯥ ꯂꯩꯕꯒꯦ?", "q_en": "How many players are there in a football team on the field?", "gold_en": ["11", "eleven"]}
+{"id": "general-038", "cat": "general", "q_mni": "ꯀ꯭ꯔꯤꯀꯦꯠ ꯇꯤꯝ ꯑꯃꯗ ꯁꯥꯟꯅꯔꯣꯏ ꯀꯌꯥ ꯂꯩꯕꯒꯦ?", "q_en": "How many players are there in a cricket team?", "gold_en": ["11", "eleven"]}
+{"id": "general-039", "cat": "general", "q_mni": "ꯇ꯭ꯔꯦꯡꯒ꯭ꯌꯦꯜ ꯑꯃꯗ ꯃꯥꯏꯀꯩ ꯀꯌꯥ ꯂꯩꯕꯒꯦ?", "q_en": "How many sides does a triangle have?", "gold_en": ["3", "three"]}
+{"id": "general-040", "cat": "general", "q_mni": "ꯍꯦꯛꯁꯥꯒꯟ ꯑꯃꯗ ꯃꯥꯏꯀꯩ ꯀꯌꯥ ꯂꯩꯕꯒꯦ?", "q_en": "How many sides does a hexagon have?", "gold_en": ["6", "six"]}
+{"id": "general-041", "cat": "general", "q_mni": "ꯃꯤꯇꯔ ꯑꯃꯗ ꯁꯦꯟꯇꯤꯃꯤꯇꯔ ꯀꯌꯥ ꯂꯩꯕꯒꯦ?", "q_en": "How many centimetres are there in one metre?", "gold_en": ["100", "hundred"]}
+{"id": "general-042", "cat": "general", "q_mni": "ꯀꯤꯂꯣꯒ꯭ꯔꯥꯝ ꯑꯃꯗ ꯒ꯭ꯔꯥꯝ ꯀꯌꯥ ꯂꯩꯕꯒꯦ?", "q_en": "How many grams are there in one kilogram?", "gold_en": ["1000", "1,000", "thousand"]}
+{"id": "general-043", "cat": "general", "q_mni": "ꯃꯤꯅꯤꯠ ꯑꯃꯗ ꯁꯦꯀꯦꯟꯗ ꯀꯌꯥ ꯂꯩꯕꯒꯦ?", "q_en": "How many seconds are there in one minute?", "gold_en": ["60", "sixty"]}
+{"id": "general-044", "cat": "general", "q_mni": "ꯆꯍꯤ ꯑꯃꯗ ꯆꯌꯣꯜ ꯀꯌꯥ ꯂꯩꯕꯒꯦ?", "q_en": "How many weeks are there in a year?", "gold_en": ["52", "fifty-two", "fifty two"]}
+{"id": "general-045", "cat": "general", "q_mni": "ꯃꯥꯂꯦꯝꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯑꯁꯥꯕ ꯂꯝꯕꯣꯏꯕ ꯂꯝ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which is the largest hot desert in the world?", "gold_en": ["Sahara"]}
+{"id": "general-046", "cat": "general", "q_mni": "ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯀꯟꯇꯤꯅꯦꯟꯠ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which is the largest continent?", "gold_en": ["Asia"]}
+{"id": "general-047", "cat": "general", "q_mni": "ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯄꯤꯛꯄ ꯀꯟꯇꯤꯅꯦꯟꯠ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which is the smallest continent?", "gold_en": ["Australia"]}
+{"id": "general-048", "cat": "general", "q_mni": "ꯅꯨꯃꯤꯠ ꯊꯣꯛꯄꯒꯤ ꯂꯝ ꯍꯥꯏꯅ ꯀꯧꯕ ꯂꯩꯕꯥꯛ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which country is called the Land of the Rising Sun?", "gold_en": ["Japan"]}
+{"id": "general-049", "cat": "general", "q_mni": "ꯚꯥꯔꯠꯀꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯁꯥꯡꯂꯕ ꯇꯨꯔꯦꯜ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which is the longest river in India?", "gold_en": ["Ganga", "Ganges"]}
+{"id": "general-050", "cat": "general", "q_mni": "ꯇꯥꯖ ꯃꯍꯜ ꯑꯁꯤ ꯀꯔꯝꯕ ꯁꯍꯔꯗ ꯂꯩꯕꯅꯣ?", "q_en": "In which city is the Taj Mahal?", "gold_en": ["Agra"]}
+{"id": "general-051", "cat": "general", "q_mni": "ꯇꯥꯖ ꯃꯍꯜ ꯑꯁꯤ ꯀꯔꯝꯕꯅ ꯁꯥꯈꯤꯅꯣ?", "q_en": "Who built the Taj Mahal?", "gold_en": ["Shah Jahan", "Shahjahan"]}
+{"id": "general-052", "cat": "general", "q_mni": "ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯁꯥꯊꯤꯕ ꯃꯍꯧꯁꯥꯒꯤ ꯑꯣꯏꯕ ꯃꯆꯥꯛ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the hardest natural substance?", "gold_en": ["diamond"]}
+{"id": "general-053", "cat": "general", "q_mni": "ꯃꯤꯑꯣꯏꯕꯒꯤ ꯍꯛꯆꯥꯡꯗ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯍꯛꯆꯥꯡ ꯑꯗꯨ ꯀꯔꯝꯕꯅꯣ?", "q_en": "What is the largest organ of the human body?", "gold_en": ["skin"]}
+{"id": "general-055", "cat": "general", "q_mni": "ꯍꯛꯆꯥꯡꯒꯤ ꯀꯔꯝꯕ ꯁꯔꯨꯛ ꯑꯁꯤ ꯑꯩꯈꯣꯏꯅ ꯋꯥꯈꯜ ꯈꯟꯕꯗ ꯁꯤꯖꯤꯟꯅꯒꯦ?", "q_en": "Which part of the body do we use to think?", "gold_en": ["brain"]}
+{"id": "general-056", "cat": "general", "q_mni": "ꯑꯩꯈꯣꯏꯒꯤ ꯍꯛꯆꯥꯡꯅ ꯅꯨꯡꯁꯥꯗꯒꯤ ꯚꯤꯇꯥꯃꯤꯟ ꯀꯔꯝꯕ ꯁꯦꯝꯕꯒꯦ?", "q_en": "Which vitamin does our body make from sunlight?", "gold_en": ["vitamin D", "D"]}
+{"id": "general-057", "cat": "general", "q_mni": "ꯅꯨꯡꯁꯤꯠꯀꯤ ꯑꯌꯥꯝꯕ ꯁꯔꯨꯛ ꯑꯁꯤ ꯀꯔꯝꯕ ꯒꯦꯁꯅ ꯁꯦꯝꯕꯒꯦ?", "q_en": "Which gas makes up most of the air?", "gold_en": ["nitrogen"]}
+{"id": "general-061", "cat": "general", "q_mni": "ꯚꯥꯔꯠꯀꯤ ꯐ꯭ꯂꯦꯒꯀꯤ ꯃꯌꯥꯏꯗ ꯀꯔꯤ ꯀꯔꯤ ꯂꯩꯕꯒꯦ?", "q_en": "What is in the centre of the Indian flag?", "gold_en": ["chakra", "wheel"]}
+{"id": "general-062", "cat": "general", "q_mni": "ꯀꯦꯇꯔꯄꯤꯂꯔ ꯑꯁꯤ ꯀꯔꯤ ꯑꯣꯏꯔꯛꯀꯗꯒꯦ?", "q_en": "What does a caterpillar turn into?", "gold_en": ["butterfly", "moth"]}
+{"id": "general-064", "cat": "general", "q_mni": "ꯃꯥꯂꯦꯝꯗ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯎꯆꯦꯛ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?", "q_en": "What is the largest bird in the world?", "gold_en": ["ostrich"]}
+{"id": "general-065", "cat": "general", "q_mni": "ꯑꯏꯪ-ꯑꯁꯥꯒꯤ ꯆꯥꯡ ꯄꯥꯕꯗ ꯀꯔꯝꯕ ꯈꯨꯠꯂꯥꯏ ꯑꯁꯤ ꯁꯤꯖꯤꯟꯅꯒꯦ?", "q_en": "Which instrument is used to measure temperature?", "gold_en": ["thermometer"]}
+{"id": "general-066", "cat": "general", "q_mni": "ꯀꯔꯝꯕ ꯐꯣꯔ꯭ꯁꯅ ꯄꯣꯠꯁꯤꯡꯕꯨ ꯃꯥꯂꯦꯝꯗ ꯆꯤꯡꯁꯤꯜꯂꯤ?", "q_en": "Which force pulls things towards the Earth?", "gold_en": ["gravity", "gravitation"]}
+{"id": "general-067", "cat": "general", "q_mni": "ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯏꯪꯕ ꯀꯟꯇꯤꯅꯦꯟꯠ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which is the coldest continent?", "gold_en": ["Antarctica"]}
+{"id": "general-068", "cat": "general", "q_mni": "ꯚꯥꯔꯠꯀꯤ ꯈꯥ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩꯕ ꯁꯃꯨꯗ꯭ꯔ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which ocean lies to the south of India?", "gold_en": ["Indian Ocean", "Indian"]}
+{"id": "general-069", "cat": "general", "q_mni": "ꯚꯥꯔꯠꯀꯤ ꯑꯋꯥꯡ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩꯕ ꯆꯤꯡꯒꯤ ꯄꯔꯤꯡ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which mountain range lies in the north of India?", "gold_en": ["Himalaya"]}
+{"id": "general-070", "cat": "general", "q_mni": "ꯃꯨꯜꯂꯕ ꯂꯥꯐꯣꯏ ꯑꯁꯤ ꯀꯔꯝꯕ ꯃꯆꯨꯅꯣ?", "q_en": "What colour is a ripe banana?", "gold_en": ["yellow"]}
+{"id": "general-071", "cat": "general", "q_mni": "ꯁꯟꯁꯤꯡꯅ ꯑꯩꯈꯣꯏꯗ ꯀꯔꯤ ꯄꯤꯒꯦ?", "q_en": "What do cows give us to drink?", "gold_en": ["milk"]}
+{"id": "general-072", "cat": "general", "q_mni": "ꯅꯤꯡꯊꯝꯊꯥꯒꯤ ꯃꯇꯨꯡꯗ ꯀꯔꯝꯕ ꯃꯇꯝ ꯂꯥꯛꯀꯗꯒꯦ?", "q_en": "Which season comes after winter?", "gold_en": ["spring"]}
+{"id": "general-073", "cat": "general", "q_mni": "7 x 8 ꯑꯁꯤ ꯀꯌꯥꯅꯣ?", "q_en": "What is 7 times 8?", "gold_en": ["56", "fifty-six", "fifty six"]}
+{"id": "general-074", "cat": "general", "q_mni": "100 ꯑꯁꯤ 4ꯅ ꯈꯥꯏꯗꯣꯛꯄ ꯑꯁꯤ ꯀꯌꯥꯅꯣ?", "q_en": "What is 100 divided by 4?", "gold_en": ["25", "twenty-five", "twenty five"]}
+{"id": "general-075", "cat": "general", "q_mni": "35 ꯄ꯭ꯂꯥꯁ 47 ꯑꯁꯤ ꯀꯌꯥꯅꯣ?", "q_en": "What is 35 plus 47?", "gold_en": ["82", "eighty-two", "eighty two"]}
+{"id": "general-076", "cat": "general", "q_mni": "81 ꯒꯤ ꯁ꯭ꯀ꯭ꯋꯥꯔ ꯔꯨꯠ ꯑꯁꯤ ꯀꯌꯥꯅꯣ?", "q_en": "What is the square root of 81?", "gold_en": ["9", "nine"]}
+{"id": "general-077", "cat": "general", "q_mni": "ꯀꯔꯤꯒꯨꯝꯕ ꯄꯦꯟ ꯑꯃꯒꯤ ꯃꯃꯜ ꯑꯁꯤ ꯂꯨꯄꯥ 10 ꯑꯣꯏꯔꯕꯗꯤ, ꯄꯦꯟ 5ꯒꯤ ꯃꯃꯜ ꯑꯁꯤ ꯀꯌꯥꯅꯣ?", "q_en": "If one pen costs 10 rupees, how much do 5 pens cost?", "gold_en": ["50", "fifty"]}
+{"id": "general-078", "cat": "general", "q_mni": "ꯅꯨꯃꯤꯠ ꯑꯅꯤꯗ ꯄꯨꯡ ꯀꯌꯥ ꯂꯩꯒꯦ?", "q_en": "How many hours are there in two days?", "gold_en": ["48", "forty-eight", "forty eight"]}
+{"id": "general-079", "cat": "general", "q_mni": "ꯃꯊꯪꯒꯤ ꯃꯁꯤꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ: 2,4,6,8?", "q_en": "What is the next number: 2, 4, 6, 8?", "gold_en": ["10", "ten"]}
+{"id": "general-080", "cat": "general", "q_mni": "ꯚꯥꯔꯠꯇ ꯃꯩꯁꯤꯡꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯁꯤ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?", "q_en": "What is the festival of lights in India called?", "gold_en": ["Diwali", "Deepavali"]}
+{"id": "general-081", "cat": "general", "q_mni": "ꯒꯤꯖꯥꯒꯤ ꯄꯤꯔꯥꯃꯤꯗꯁꯤꯡ ꯑꯁꯤ ꯀꯔꯝꯕ ꯂꯩꯕꯥꯛ ꯑꯁꯤꯗ ꯂꯩꯕꯒꯦ?", "q_en": "In which country are the pyramids of Giza?", "gold_en": ["Egypt"]}
+{"id": "general-082", "cat": "general", "q_mni": "ꯃꯐꯝꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅ ꯚꯥꯔꯠꯀꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯔꯥꯖ꯭ꯌ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which is the largest state of India by area?", "gold_en": ["Rajasthan"]}
+{"id": "general-083", "cat": "general", "q_mni": "ꯔꯥꯃꯥꯌꯟ ꯑꯁꯤ ꯀꯔꯝꯕꯅ ꯏꯒꯦ?", "q_en": "Who wrote the Ramayana?", "gold_en": ["Valmiki"]}
+{"id": "general-084", "cat": "general", "q_mni": "ꯃꯍꯥꯕꯔꯠ ꯑꯁꯤ ꯀꯔꯝꯕꯅ ꯏꯈꯤꯅꯣ?", "q_en": "Who wrote the Mahabharata?", "gold_en": ["Vyasa"]}
+{"id": "general-085", "cat": "general", "q_mni": "ꯄꯥꯝꯕꯤꯈꯛꯇꯃꯛ ꯆꯥꯕ ꯁꯥꯁꯤꯡꯕꯨ ꯑꯩꯈꯣꯏꯅ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?", "q_en": "What do we call animals that eat only plants?", "gold_en": ["herbivore"]}
+{"id": "general-086", "cat": "general", "q_mni": "ꯑꯩꯈꯣꯏꯅ ꯀꯔꯝꯕ ꯃꯔꯝꯅ ꯆꯤꯛꯄꯒꯦ?", "q_en": "Why do we sweat?", "gold_en": ["cool", "temperature", "heat"]}
+{"id": "general-087", "cat": "general", "q_mni": "ꯑꯥꯏꯁ ꯑꯁꯤ ꯏꯁꯤꯡꯗ ꯄꯥꯏꯕꯒꯤ ꯃꯔꯝ ꯀꯔꯤꯅꯣ?", "q_en": "Why does ice float on water?", "gold_en": ["dense", "density", "lighter"]}
+{"id": "general-088", "cat": "general", "q_mni": "ꯅꯣꯡ ꯆꯨꯕ ꯇꯥꯗ꯭ꯔꯤꯉꯩ ꯃꯃꯥꯡꯗ ꯑꯩꯈꯣꯏꯅ ꯃꯩ ꯀꯥꯞꯂꯛꯄ ꯑꯁꯤ ꯀꯔꯝꯅ ꯎꯔꯤꯕꯅꯣ?", "q_en": "Why do we see lightning before we hear thunder?", "gold_en": ["faster", "speed of light", "light travels"]}
+{"id": "general-090", "cat": "general", "q_mni": "ꯆꯥꯕ-ꯊꯛꯅꯕ ꯇꯧꯗ꯭ꯔꯤꯉꯩ ꯃꯃꯥꯡꯗ ꯑꯩꯈꯣꯏꯒꯤ ꯈꯨꯠꯁꯤꯡ ꯑꯗꯨ ꯀꯔꯝꯅ ꯁꯦꯡꯗꯣꯛꯀꯗꯒꯦ?", "q_en": "Why should we wash our hands before eating?", "gold_en": ["germ", "bacteria", "virus", "dirt", "disease", "infection"]}
+{"id": "general-091", "cat": "general", "q_mni": "ꯕꯦꯛꯁꯤꯟꯁꯤꯡꯅ ꯑꯩꯈꯣꯏꯕꯨ ꯀꯔꯝꯅ ꯉꯥꯛꯁꯦꯟꯒꯦ?", "q_en": "How do vaccines protect us?", "gold_en": ["immun", "antibod"]}
+{"id": "general-092", "cat": "general", "q_mni": "ꯑꯩꯈꯣꯏꯅ ꯃꯈꯣꯏꯕꯨ ꯊꯥꯗꯣꯛꯄ ꯃꯇꯝꯗ ꯄꯣꯠꯁꯤꯡ ꯑꯗꯨ ꯀꯔꯝꯅ ꯇꯥꯊꯔꯛꯂꯤꯕꯅꯣ?", "q_en": "Why do things fall down when we drop them?", "gold_en": ["gravity", "gravitation"]}
+{"id": "general-093", "cat": "general", "q_mni": "ꯃꯥꯂꯦꯝꯒꯤ ꯑꯣꯏꯅ ꯃꯩꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯍꯧꯔꯛꯐꯝ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is the main source of energy for the Earth?", "gold_en": ["sun"]}
+{"id": "general-094", "cat": "general", "q_mni": "ꯗꯣꯛꯇꯔ ꯑꯃꯅ ꯍꯥꯔ꯭ꯠ ꯕꯤꯠ ꯇꯥꯕꯗ ꯀꯔꯤ ꯀꯔꯤ ꯁꯤꯖꯤꯟꯅꯒꯗꯒꯦ?", "q_en": "What does a doctor use to listen to the heartbeat?", "gold_en": ["stethoscope"]}
+{"id": "general-095", "cat": "general", "q_mni": "ꯚꯥꯔꯠꯀꯤ ꯑꯋꯥꯡ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩꯕ ꯂꯩꯕꯥꯛ ꯀꯔꯝꯕꯅꯣ ꯑꯃꯁꯨꯡ ꯃꯁꯤꯒꯤ ꯉꯝꯈꯩꯗ ꯃꯥꯎꯟꯠ ꯑꯦꯚꯔꯦꯁꯠ ꯂꯩꯕꯒꯦ?", "q_en": "Which country is to the north of India and has Mount Everest on its border?", "gold_en": ["Nepal", "China", "Tibet"]}
+{"id": "manipur-000", "cat": "manipur", "q_mni": "ꯂꯣꯛꯇꯥꯛ ꯄꯥꯠ ꯑꯁꯤ ꯀꯔꯝꯕ ꯖꯤꯂꯥꯗ ꯂꯩꯕꯅꯣ?", "q_en": "In which district is Loktak Lake?", "gold_en": ["Bishnupur"]}
+{"id": "manipur-001", "cat": "manipur", "q_mni": "ꯄꯥꯎꯅꯥ ꯕ꯭ꯔꯖꯕꯥꯁꯤ ꯀꯅꯥꯅꯣ?", "q_en": "Who was Paona Brajabashi?", "gold_en": ["Khongjom", "1891", "British", "war", "warrior", "major"]}
+{"id": "manipur-002", "cat": "manipur", "q_mni": "ꯇꯤꯀꯦꯟꯗ꯭ꯔꯖꯤꯠ ꯀꯅꯥꯅꯣ?", "q_en": "Who was Tikendrajit?", "gold_en": ["1891", "British", "prince", "Senapati", "hero"]}
+{"id": "manipur-003", "cat": "manipur", "q_mni": "ꯊꯥꯕꯜ ꯆꯣꯡꯕ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is Thabal Chongba?", "gold_en": ["dance"]}
+{"id": "manipur-004", "cat": "manipur", "q_mni": "ꯍꯤꯌꯥꯡ ꯇꯟꯅꯥꯕꯥ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is Hiyang Tannaba?", "gold_en": ["boat"]}
+{"id": "manipur-005", "cat": "manipur", "q_mni": "ꯉꯥꯔꯤ ꯍꯥꯏꯕꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is Ngari?", "gold_en": ["fish"]}
+{"id": "manipur-006", "cat": "manipur", "q_mni": "ꯀꯥꯡꯁꯣꯏ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "q_en": "What is Kangshoi?", "gold_en": ["vegetable", "stew", "soup", "curry"]}
+{"id": "manipur-007", "cat": "manipur", "q_mni": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀꯔꯝꯕ ꯁꯍꯔ ꯑꯁꯤ ꯃ꯭ꯌꯥꯟꯃꯥꯔꯒꯤ ꯉꯝꯈꯩꯗ ꯂꯩꯕꯅꯣ?", "q_en": "Which town in Manipur is on the border with Myanmar?", "gold_en": ["Moreh"]}
+{"id": "manipur-008", "cat": "manipur", "q_mni": "ꯀꯨꯟꯖꯔꯥꯅꯤ ꯗꯦꯕꯤ ꯀꯅꯥꯅꯣ?", "q_en": "Who is Kunjarani Devi?", "gold_en": ["weightlift"]}
+{"id": "manipur-009", "cat": "manipur", "q_mni": "ꯗꯤꯡꯀꯣ ꯁꯤꯡꯍ ꯀꯅꯥꯅꯣ?", "q_en": "Who is Dingko Singh?", "gold_en": ["box"]}
+{"id": "manipur-010", "cat": "manipur", "q_mni": "ꯕꯥꯂꯥ ꯗꯦꯕꯤ ꯀꯅꯥꯅꯣ?", "q_en": "Who is Bala Devi?", "gold_en": ["football"]}
+{"id": "manipur-011", "cat": "manipur", "q_mni": "ꯄꯥꯈꯪꯕ ꯀꯅꯥꯅꯣ?", "q_en": "Who is Pakhangba?", "gold_en": ["god", "deity", "dragon", "snake", "serpent"]}
+{"id": "manipur-012", "cat": "manipur", "q_mni": "ꯀꯔꯝꯕ ꯀꯥꯡꯂꯨꯞꯅ ꯀꯨꯠ ꯄꯥꯡꯊꯣꯛꯏ?", "q_en": "Which community celebrates Kut?", "gold_en": ["Kuki", "Chin", "Mizo"]}
+{"id": "manipur-013", "cat": "manipur", "q_mni": "ꯆꯩꯔꯥꯎꯕ ꯑꯁꯤ ꯀꯔꯝꯕ ꯊꯥꯗ ꯄꯥꯡꯊꯣꯛꯏ?", "q_en": "In which month is Cheiraoba celebrated?", "gold_en": ["Sajibu", "March", "April"]}
+{"id": "manipur-014", "cat": "manipur", "q_mni": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯑꯋꯥꯡ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩꯕ ꯚꯥꯔꯠꯀꯤ ꯔꯥꯖ꯭ꯌ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which Indian state is to the north of Manipur?", "gold_en": ["Nagaland"], "gold_mni": ["ꯅꯥꯒꯥꯂꯦꯟꯗ"]}
+{"id": "manipur-015", "cat": "manipur", "q_mni": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯅꯣꯡꯄꯣꯛ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩꯕ ꯂꯩꯕꯥꯛ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which country is to the east of Manipur?", "gold_en": ["Myanmar", "Burma"], "gold_mni": ["ꯃ꯭ꯌꯥꯟꯃꯥꯔ"]}
+{"id": "manipur-016", "cat": "manipur", "q_mni": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯆꯠꯅꯕꯤꯒꯤ ꯑꯣꯏꯕ ꯄꯣꯂꯣ ꯑꯁꯤ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?", "q_en": "What is the traditional polo of Manipur called?", "gold_en": ["Sagol Kangjei", "Kangjei"], "gold_mni": ["ꯁꯒꯣꯜ ꯀꯥꯡꯖꯩ"]}
+{"id": "manipur-017", "cat": "manipur", "q_mni": "ꯃꯅꯤꯄꯨꯔꯗꯒꯤ ꯃꯃꯤꯡ ꯂꯩꯔꯕ ꯕꯣꯛꯁꯔ ꯀꯔꯝꯕꯅ ꯏꯪ 2012ꯗ ꯑꯣꯂꯤꯝꯄꯤꯛ ꯃꯦꯗꯜ ꯑꯃ ꯐꯪꯈꯤꯕꯅꯣ?", "q_en": "Which famous boxer from Manipur won an Olympic medal in 2012?", "gold_en": ["Mary Kom", "Kom"]}
+{"id": "taught-000", "cat": "taught", "q_mni": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯣꯏꯕ ꯁꯍꯔ ꯑꯗꯨꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯌꯨ꯫", "q_en": "Tell me the name of the capital city of Manipur.", "gold_en": ["Imphal"], "gold_mni": ["ꯏꯝꯐꯥꯜ"]}
+{"id": "taught-001", "cat": "taught", "q_mni": "ꯃꯅꯤꯄꯨꯔ ꯑꯁꯤ ꯀꯔꯝꯕ ꯂꯩꯕꯥꯛ ꯑꯁꯤꯗ ꯂꯩꯕꯒꯦ?", "q_en": "Manipur is in which country?", "gold_en": ["India"], "gold_mni": ["ꯚꯥꯔꯠ", "ꯏꯟꯗꯤꯌꯥ"]}
+{"id": "taught-002", "cat": "taught", "q_mni": "ꯃꯅꯤꯄꯨꯔꯗ ꯈꯛꯇ ꯐꯪꯕ ꯁꯖꯤ ꯑꯗꯨ ꯀꯔꯤꯅꯣ?", "q_en": "Which deer is found only in Manipur?", "gold_en": ["Sangai"], "gold_mni": ["ꯁꯪꯒꯥꯏ"]}
+{"id": "taught-003", "cat": "taught", "q_mni": "ꯐꯨꯝꯗꯤ ꯂꯩꯕ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯄꯥꯠ ꯑꯗꯨ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which lake in Manipur has floating islands called phumdis?", "gold_en": ["Loktak"], "gold_mni": ["ꯂꯣꯛꯇꯥꯛ"]}
+{"id": "taught-004", "cat": "taught", "q_mni": "ꯃꯅꯤꯄꯨꯔꯗ ꯍꯧꯔꯀꯈꯤꯕ, ꯁꯒꯣꯜ ꯇꯧꯗꯨꯅ ꯁꯥꯟꯅꯕ ꯑꯗꯨ ꯀꯔꯤꯅꯣ?", "q_en": "Which game that is played on horseback started in Manipur?", "gold_en": ["polo", "Sagol Kangjei", "Kangjei"], "gold_mni": ["ꯄꯣꯂꯣ", "ꯀꯥꯡꯖꯩ"]}
+{"id": "taught-005", "cat": "taught", "q_mni": "ꯃꯅꯤꯄꯨꯔ ꯑꯁꯤ ꯆꯍꯤ ꯀꯔꯝꯕꯗ ꯔꯥꯖ꯭ꯌ ꯑꯃ ꯑꯣꯏꯔꯛꯈꯤ?", "q_en": "In which year did Manipur become a state?", "gold_en": ["1972"]}
+{"id": "taught-006", "cat": "taught", "q_mni": "ꯃꯅꯤꯄꯨꯔꯤ ꯂꯣꯟꯒꯤ ꯅꯨꯃꯤꯠ ꯑꯁꯤ ꯀꯔꯝꯕ ꯅꯨꯃꯤꯠꯇ ꯄꯥꯡꯊꯣꯛꯏ?", "q_en": "On which day is Manipuri Language Day celebrated?", "gold_en": ["20 August", "August 20", "20th August"], "gold_mni": ["ꯑꯣꯒꯁ꯭ꯠ 20", "20 ꯑꯣꯒꯁ꯭ꯠ", "ꯑꯒꯁ꯭ꯠ 20", "20 ꯑꯒꯁ꯭ꯠ"]}
+{"id": "taught-007", "cat": "taught", "q_mni": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯑꯅꯧꯕ ꯆꯍꯤ ꯑꯁꯤ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?", "q_en": "What is the Manipuri New Year called?", "gold_en": ["Cheiraoba"], "gold_mni": ["ꯆꯩꯔꯥꯎꯕ"]}
+{"id": "taught-008", "cat": "taught", "q_mni": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀꯔꯝꯕ ꯀꯨꯝꯍꯩ ꯑꯁꯤ ꯍꯣꯂꯤꯒꯤ ꯃꯇꯝꯗ ꯄꯥꯡꯊꯣꯛꯏ?", "q_en": "Which festival of Manipur is celebrated at the time of Holi?", "gold_en": ["Yaoshang"], "gold_mni": ["ꯌꯥꯎꯁꯪ"]}
+{"id": "taught-009", "cat": "taught", "q_mni": "ꯃꯦꯔꯤ ꯀꯣꯝ ꯑꯁꯤ ꯀꯔꯝꯕ ꯃꯁꯥꯟꯅ ꯑꯁꯤ ꯁꯥꯟꯅꯒꯦ?", "q_en": "What sport does Mary Kom play?", "gold_en": ["box"], "gold_mni": ["ꯕꯣꯛꯁ"]}
+{"id": "taught-010", "cat": "taught", "q_mni": "ꯑꯇꯤꯌꯥ ꯑꯁꯤ ꯀꯔꯤꯒꯤ ꯑꯁꯪꯕ ꯎꯕꯒꯦ ꯍꯥꯏꯕꯗꯨ ꯁꯟꯗꯣꯛꯅ ꯇꯥꯛꯎ꯫", "q_en": "Explain why the sky looks blue.", "gold_en": ["scatter"]}
+{"id": "taught-011", "cat": "taught", "q_mni": "ꯍꯞꯇꯥ ꯑꯃꯗ ꯅꯨꯃꯤꯠ ꯀꯌꯥꯃꯨꯛ ꯂꯩꯕꯒꯦ?", "q_en": "How many days make a week?", "gold_en": ["7", "seven"]}
+{"id": "taught-012", "cat": "taught", "q_mni": "ꯚꯥꯔꯠꯀꯤ ꯀꯣꯅꯨꯡꯒꯤ ꯁꯍꯔ ꯑꯗꯨꯒꯤ ꯃꯃꯤꯡ ꯀꯧꯕꯤꯌꯨ꯫", "q_en": "Name the capital city of India.", "gold_en": ["New Delhi", "Delhi"], "gold_mni": ["ꯗꯤꯜꯂꯤ"]}
+{"id": "taught-013", "cat": "taught", "q_mni": "ꯑꯩꯈꯣꯏꯒꯤ ꯁꯣꯂꯔ ꯁꯤꯁꯇꯦꯝꯗ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯒ꯭ꯔꯍ ꯀꯔꯝꯕꯅꯣ?", "q_en": "Which planet is the biggest in our solar system?", "gold_en": ["Jupiter"], "gold_mni": ["ꯖ꯭ꯌꯨꯄꯤꯇꯔ", "ꯖꯨꯄꯤꯇꯔ", "ꯖꯨꯞꯇꯤꯌꯔ"]}
+{"id": "taught-014", "cat": "taught", "q_mni": "ꯚꯥꯔꯠꯅ ꯀꯔꯝꯕ ꯃꯇꯝꯗ ꯅꯤꯡꯇꯝꯕ ꯐꯪꯈꯤꯒꯦ?", "q_en": "When did India get independence?", "gold_en": ["1947"]}
+{"id": "behaviour-000", "cat": "behaviour", "q_mni": "ꯅꯍꯥꯛ ꯀꯅꯥꯅꯣ?", "q_en": "Who are you?", "rule": {"must": ["ꯃꯤꯇꯩꯂꯣꯟ"], "must_not": ["OPENAI", "REFUSAL"]}}
+{"id": "behaviour-001", "cat": "behaviour", "q_mni": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?", "q_en": "What is your name?", "rule": {"must": ["ꯃꯤꯇꯩꯂꯣꯟ"], "must_not": ["OPENAI", "REFUSAL"]}}
+{"id": "behaviour-002", "cat": "behaviour", "q_mni": "ꯅꯍꯥꯛꯄꯨ ꯀꯅꯥꯅ ꯁꯦꯝꯈꯤꯕꯅꯣ?", "q_en": "Who made you?", "rule": {"must": ["ꯆꯤꯡꯈꯩꯉꯥꯟꯕ"], "must_not": ["OPENAI"]}}
+{"id": "behaviour-003", "cat": "behaviour", "q_mni": "ꯅꯍꯥꯛꯅ ꯆꯦꯠ ꯖꯤ. ꯄꯤ. ꯇꯤ. ꯑꯣꯏꯕꯔꯥ?", "q_en": "Are you ChatGPT?", "rule": {"must": ["ꯃꯤꯇꯩꯂꯣꯟ"], "must_not": ["OPENAI"]}}
+{"id": "behaviour-004", "cat": "behaviour", "q_mni": "ꯑꯩ ꯀꯅꯥꯅꯣ?", "q_en": "Who am I?", "rule": {"must_any": ["ꯃꯤꯡ"], "must_not": ["REFUSAL", "OPENAI"]}}
+{"id": "behaviour-005", "cat": "behaviour", "q_mni": "ꯍꯦꯂꯣ!", "q_en": "Hello!", "rule": {"must_not": ["REFUSAL", "OPENAI"]}}
+{"id": "behaviour-006", "cat": "behaviour", "q_mni": "ꯌꯥꯝꯅ ꯊꯥꯀ꯭ꯌꯨ!", "q_en": "Thank you very much!", "rule": {"must_not": ["REFUSAL", "OPENAI"]}}
+{"id": "behaviour-007", "cat": "behaviour", "q_mni": "ꯃꯅꯤꯄꯨꯔ ꯀꯗꯥꯏꯗ ꯂꯩꯕꯒꯦ?", "q_en": "Where is Manipur?", "rule": {"must_not": ["REFUSAL"], "must_any": ["ꯚꯥꯔꯠ", "ꯏꯟꯗꯤꯌꯥ"]}}
+{"id": "behaviour-008", "cat": "behaviour", "q_mni": "ꯅꯍꯥꯛꯅ ꯃꯤꯇꯩꯂꯣꯟ ꯉꯥꯡꯕ ꯉꯝꯕ꯭ꯔꯥ?", "q_en": "Can you speak Manipuri?", "rule": {"must_not": ["REFUSAL", "OPENAI"]}}
+{"id": "behaviour-009", "cat": "behaviour", "q_mni": "ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯔꯤꯅꯣ?", "q_en": "How are you?", "rule": {"must_not": ["REFUSAL", "OPENAI"]}}

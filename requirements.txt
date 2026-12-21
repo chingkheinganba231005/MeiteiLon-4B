@@ -1,0 +1,17 @@
+torch>=2.4
+transformers>=5.27  # Qwen3.5 support; tested with 5.27.1
+tokenizers>=0.21
+datasets>=3.0
+huggingface_hub>=0.34
+accelerate>=1.0
+peft>=0.13
+sentencepiece
+regex
+pandas
+pyarrow
+zstandard
+mwparserfromhell
+openai
+trl>=1.20
+sacrebleu
+math-verify

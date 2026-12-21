@@ -1,0 +1,21 @@
+{"model": "nanskong/ManipuriGPT-135M-Base-v1.0", "data": "smol", "docs": 400, "bytes": 88021, "tokens": 11893, "bytes_per_token": 7.401076263348188, "bpb": 0.9841812664847994, "seconds": 5}
+{"model": "Chingkheinganba/mayek-tinylm-27m", "data": "smol", "docs": 400, "bytes": 88021, "tokens": 8575, "bytes_per_token": 10.264839650145772, "bpb": 0.8237976410146292, "seconds": 1}
+{"model": "nanskong/ManipuriGPT-135M-Base-v1.0", "data": "flores-devtest", "docs": 400, "bytes": 135768, "tokens": 15881, "bytes_per_token": 8.549083810843145, "bpb": 0.9896658405148554, "seconds": 6}
+{"model": "Chingkheinganba/mayek-tinylm-27m", "data": "flores-devtest", "docs": 400, "bytes": 135768, "tokens": 12951, "bytes_per_token": 10.483205930044011, "bpb": 0.8037934213900935, "seconds": 2}
+{"model": "nanskong/ManipuriGPT-135M-Base-v1.0", "data": "native-test", "docs": 400, "bytes": 131611, "tokens": 15815, "bytes_per_token": 8.32190957951312, "bpb": 0.7786763827228449, "seconds": 8}
+{"model": "Chingkheinganba/mayek-tinylm-27m", "data": "native-test", "docs": 400, "bytes": 131611, "tokens": 12404, "bytes_per_token": 10.610367623347308, "bpb": 0.5206603418120971, "seconds": 2}
+{"model": "glarp/manipuri-qwen3b-ft", "data": "smol", "docs": 400, "bytes": 88021, "tokens": 83223, "bytes_per_token": 1.0576523316871538, "bpb": 1.1328274292368388, "seconds": 311}
+{"model": "glarp/manipuri-qwen3b-ft", "data": "flores-devtest", "docs": 400, "bytes": 135768, "tokens": 128749, "bytes_per_token": 1.0545169282868216, "bpb": 1.0636818182808072, "seconds": 1075}
+{"model": "glarp/manipuri-qwen3b-ft", "prefix": null, "data": "native-test", "docs": 400, "bytes": 131611, "tokens": 124296, "bytes_per_token": 1.0588514513741392, "bpb": 1.0909729297360697, "seconds": 1559}
+{"model": "Chingkheinganba/MeiteiLon-2B-base", "prefix": null, "data": "smol", "docs": 400, "bytes": 88021, "tokens": 8575, "bytes_per_token": 10.264839650145772, "bpb": 0.935541038420132, "seconds": 3}
+{"model": "Chingkheinganba/MeiteiLon-2B-base", "prefix": null, "data": "flores-devtest", "docs": 400, "bytes": 135768, "tokens": 12940, "bytes_per_token": 10.492117465224112, "bpb": 0.8741640072589623, "seconds": 3}
+{"model": "Chingkheinganba/MeiteiLon-2B-base", "prefix": null, "data": "native-test", "docs": 400, "bytes": 131611, "tokens": 12399, "bytes_per_token": 10.61464634244697, "bpb": 0.632913009550712, "seconds": 3}
+{"model": "Chingkheinganba/MeiteiLon-2B", "prefix": null, "data": "smol", "docs": 400, "bytes": 88021, "tokens": 8575, "bytes_per_token": 10.264839650145772, "bpb": 0.9929338547035907, "seconds": 3}
+{"model": "Chingkheinganba/MeiteiLon-2B", "prefix": null, "data": "flores-devtest", "docs": 400, "bytes": 135768, "tokens": 12940, "bytes_per_token": 10.492117465224112, "bpb": 0.8998021908878199, "seconds": 3}
+{"model": "Chingkheinganba/MeiteiLon-2B", "prefix": null, "data": "native-test", "docs": 400, "bytes": 131611, "tokens": 12399, "bytes_per_token": 10.61464634244697, "bpb": 0.6848307522635062, "seconds": 3}
+{"model": "sarvamai/sarvam-translate", "prefix": null, "data": "smol", "docs": 400, "bytes": 88021, "tokens": 63080, "bytes_per_token": 1.3953868103994926, "bpb": 6.887430641917927, "seconds": 5}
+{"model": "sarvamai/sarvam-translate", "prefix": null, "data": "flores-devtest", "docs": 400, "bytes": 135768, "tokens": 97301, "bytes_per_token": 1.395340232885582, "bpb": 7.2125099895302105, "seconds": 7}
+{"model": "sarvamai/sarvam-translate", "prefix": null, "data": "native-test", "docs": 400, "bytes": 131611, "tokens": 92915, "bytes_per_token": 1.4164666630791585, "bpb": 5.362707655977568, "seconds": 9}
+{"model": "arindam77op/manipuri-english-sarvam", "prefix": null, "data": "smol", "docs": 400, "bytes": 88021, "tokens": 63080, "bytes_per_token": 1.3953868103994926, "bpb": 4.291408561463885, "seconds": 5}
+{"model": "arindam77op/manipuri-english-sarvam", "prefix": null, "data": "flores-devtest", "docs": 400, "bytes": 135768, "tokens": 97301, "bytes_per_token": 1.395340232885582, "bpb": 4.0864372818121115, "seconds": 7}
+{"model": "arindam77op/manipuri-english-sarvam", "prefix": null, "data": "native-test", "docs": 400, "bytes": 131611, "tokens": 92915, "bytes_per_token": 1.4164666630791585, "bpb": 3.2133784428674805, "seconds": 10}

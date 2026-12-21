@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+data/
+*.parquet
+*.arrow
+*.bin
+*.safetensors
+*.pt
+checkpoints/
+runs/
+wandb/
+.ipynb_checkpoints/
+.DS_Store
+
+# resume caches of interrupted benchmark runs (final scores go to results/*.jsonl)
+results/*.it2_partial_*.json

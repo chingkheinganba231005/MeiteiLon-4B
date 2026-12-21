@@ -1,0 +1,42 @@
+{
+ "v1-4k": {
+  "native_test": 2.164,
+  "smol": 2.312
+ },
+ "v1-8k": {
+  "native_test": 1.92,
+  "smol": 2.062
+ },
+ "v1-16k": {
+  "native_test": 1.742,
+  "smol": 1.857
+ },
+ "v1-24k": {
+  "native_test": 1.656,
+  "smol": 1.76
+ },
+ "v1-32k": {
+  "native_test": 1.602,
+  "smol": 1.679
+ },
+ "v2-4k": {
+  "native_test": 1.981,
+  "smol": 2.171
+ },
+ "v2-8k": {
+  "native_test": 1.766,
+  "smol": 1.917
+ },
+ "v2-16k": {
+  "native_test": 1.615,
+  "smol": 1.715
+ },
+ "v2-24k": {
+  "native_test": 1.544,
+  "smol": 1.616
+ },
+ "v2-32k": {
+  "native_test": 1.502,
+  "smol": 1.561
+ }
+}

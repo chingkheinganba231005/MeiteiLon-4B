@@ -1,0 +1,31 @@
+"""One markdown table of every pilot arm that has results in $PILOT_OUT (files written by run_arm.sh)."""
+import json
+
+from paths import OUT
+
+K = "knowledge (general+manipur)"
+COLS = ["T1 as written", "T1 reworded", "T1 mistyped", "MayekQA know.", "MayekQA behav.", "para know.", "para behav.",
+        "think know.", "think behav.", "read ok %", "names en→mni", "names mni→en"]
+
+
+def load(name):
+    p = OUT / name
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+
+arms = sorted({p.stem.split("_", 1)[1] for p in OUT.glob("*_*.json") if p.stem.split("_", 1)[0] in ("t1", "names", "reading")}
+              | {p.stem.rsplit("_scores_", 1)[1] for p in OUT.glob("*_scores_*.json")},
+              key=lambda a: (a != "v4", a))
+print("| arm | " + " | ".join(COLS) + " |")
+print("|---|" + "---:|" * len(COLS))
+for a in arms:
+    t1 = load(f"t1_{a}.json").get("summary", {})
+    nm = load(f"names_{a}.json").get("summary", {})
+    q = load(f"mayekqa_scores_{a}.json").get(a, {})
+    p = load(f"mayekqa_para_scores_{a}.json").get(a, {})
+    t = load(f"think_scores_{a}.json").get(f"{a}-think", {})
+    rd = load(f"reading_{a}.json")
+    vals = [t1.get("chrf_ref_q"), t1.get("chrf_ref_rewrite"), t1.get("chrf_ref_slip"), q.get(K), q.get("behaviour"),
+            p.get(K), p.get("behaviour"), t.get(K), t.get("behaviour"), rd.get("read_ok_pct"),
+            nm.get("en2mni_exact"), nm.get("mni2en_exact")]
+    print(f"| {a} | " + " | ".join("" if v is None else str(v) for v in vals) + " |")

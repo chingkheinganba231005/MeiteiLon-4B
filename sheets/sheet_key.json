@@ -1,0 +1,931 @@
+{
+ "rows": [
+  [
+   "A01",
+   "Question words: who, what, where, when, why, how, which",
+   "Who is that man?"
+  ],
+  [
+   "A02",
+   "Question words: who, what, where, when, why, how, which",
+   "Who told you?"
+  ],
+  [
+   "A03",
+   "Question words: who, what, where, when, why, how, which",
+   "Whose bag is this?"
+  ],
+  [
+   "A04",
+   "Question words: who, what, where, when, why, how, which",
+   "What is this?"
+  ],
+  [
+   "A05",
+   "Question words: who, what, where, when, why, how, which",
+   "What are you eating?"
+  ],
+  [
+   "A06",
+   "Question words: who, what, where, when, why, how, which",
+   "What did he say?"
+  ],
+  [
+   "A07",
+   "Question words: who, what, where, when, why, how, which",
+   "What should I do now?"
+  ],
+  [
+   "A08",
+   "Question words: who, what, where, when, why, how, which",
+   "Where is my phone?"
+  ],
+  [
+   "A09",
+   "Question words: who, what, where, when, why, how, which",
+   "Where are you going?"
+  ],
+  [
+   "A10",
+   "Question words: who, what, where, when, why, how, which",
+   "Where did you buy this?"
+  ],
+  [
+   "A11",
+   "Question words: who, what, where, when, why, how, which",
+   "Where are you from?"
+  ],
+  [
+   "A12",
+   "Question words: who, what, where, when, why, how, which",
+   "When will you come?"
+  ],
+  [
+   "A13",
+   "Question words: who, what, where, when, why, how, which",
+   "When did you arrive?"
+  ],
+  [
+   "A14",
+   "Question words: who, what, where, when, why, how, which",
+   "When does the shop open?"
+  ],
+  [
+   "A15",
+   "Question words: who, what, where, when, why, how, which",
+   "Why are you late?"
+  ],
+  [
+   "A16",
+   "Question words: who, what, where, when, why, how, which",
+   "Why didn't you call me?"
+  ],
+  [
+   "A17",
+   "Question words: who, what, where, when, why, how, which",
+   "Why is the baby crying?"
+  ],
+  [
+   "A18",
+   "Question words: who, what, where, when, why, how, which",
+   "How did you come here?"
+  ],
+  [
+   "A19",
+   "Question words: who, what, where, when, why, how, which",
+   "How do you make this?"
+  ],
+  [
+   "A20",
+   "Question words: who, what, where, when, why, how, which",
+   "How much does this cost?"
+  ],
+  [
+   "A21",
+   "Question words: who, what, where, when, why, how, which",
+   "How many brothers and sisters do you have?"
+  ],
+  [
+   "A22",
+   "Question words: who, what, where, when, why, how, which",
+   "How long will it take?"
+  ],
+  [
+   "A23",
+   "Question words: who, what, where, when, why, how, which",
+   "Which one do you like?"
+  ],
+  [
+   "A24",
+   "Question words: who, what, where, when, why, how, which",
+   "Which way should I go?"
+  ],
+  [
+   "B01",
+   "Yes/no questions and checking",
+   "Have you eaten?"
+  ],
+  [
+   "B02",
+   "Yes/no questions and checking",
+   "Are you at home?"
+  ],
+  [
+   "B03",
+   "Yes/no questions and checking",
+   "Is he your brother?"
+  ],
+  [
+   "B04",
+   "Yes/no questions and checking",
+   "Did you sleep well?"
+  ],
+  [
+   "B05",
+   "Yes/no questions and checking",
+   "Will you come tomorrow?"
+  ],
+  [
+   "B06",
+   "Yes/no questions and checking",
+   "Can you hear me?"
+  ],
+  [
+   "B07",
+   "Yes/no questions and checking",
+   "Do you know him?"
+  ],
+  [
+   "B08",
+   "Yes/no questions and checking",
+   "Is it true?"
+  ],
+  [
+   "B09",
+   "Yes/no questions and checking",
+   "It's hot today, isn't it?"
+  ],
+  [
+   "B10",
+   "Yes/no questions and checking",
+   "You're coming too, right?"
+  ],
+  [
+   "B11",
+   "Yes/no questions and checking",
+   "Is the food ready?"
+  ],
+  [
+   "B12",
+   "Yes/no questions and checking",
+   "Did it rain yesterday?"
+  ],
+  [
+   "C01",
+   "Talking to the assistant",
+   "What is your name?"
+  ],
+  [
+   "C02",
+   "Talking to the assistant",
+   "Who are you?"
+  ],
+  [
+   "C03",
+   "Talking to the assistant",
+   "Who made you?"
+  ],
+  [
+   "C04",
+   "Talking to the assistant",
+   "What can you do?"
+  ],
+  [
+   "C05",
+   "Talking to the assistant",
+   "Are you a person or a machine?"
+  ],
+  [
+   "C06",
+   "Talking to the assistant",
+   "Can you speak Manipuri?"
+  ],
+  [
+   "C07",
+   "Talking to the assistant",
+   "Can you help me?"
+  ],
+  [
+   "C08",
+   "Talking to the assistant",
+   "Do you remember what I said?"
+  ],
+  [
+   "C09",
+   "Talking to the assistant",
+   "Are you ChatGPT?"
+  ],
+  [
+   "C10",
+   "Talking to the assistant",
+   "Who am I?"
+  ],
+  [
+   "D01",
+   "Time and tense",
+   "I am eating now."
+  ],
+  [
+   "D02",
+   "Time and tense",
+   "I ate rice."
+  ],
+  [
+   "D03",
+   "Time and tense",
+   "I will go tomorrow."
+  ],
+  [
+   "D04",
+   "Time and tense",
+   "I have already finished."
+  ],
+  [
+   "D05",
+   "Time and tense",
+   "I go to school every day."
+  ],
+  [
+   "D06",
+   "Time and tense",
+   "He was sleeping when I came."
+  ],
+  [
+   "D07",
+   "Time and tense",
+   "We were playing football."
+  ],
+  [
+   "D08",
+   "Time and tense",
+   "She has gone to the market."
+  ],
+  [
+   "D09",
+   "Time and tense",
+   "I am going to cook."
+  ],
+  [
+   "D10",
+   "Time and tense",
+   "It will rain in the evening."
+  ],
+  [
+   "D11",
+   "Time and tense",
+   "I used to live in Imphal."
+  ],
+  [
+   "D12",
+   "Time and tense",
+   "I haven't eaten yet."
+  ],
+  [
+   "D13",
+   "Time and tense",
+   "He came back yesterday."
+  ],
+  [
+   "D14",
+   "Time and tense",
+   "They are still working."
+  ],
+  [
+   "E01",
+   "Saying no",
+   "I don't know."
+  ],
+  [
+   "E02",
+   "Saying no",
+   "I didn't go."
+  ],
+  [
+   "E03",
+   "Saying no",
+   "Don't go there."
+  ],
+  [
+   "E04",
+   "Saying no",
+   "It is not here."
+  ],
+  [
+   "E05",
+   "Saying no",
+   "I can't come today."
+  ],
+  [
+   "E06",
+   "Saying no",
+   "He doesn't eat meat."
+  ],
+  [
+   "E07",
+   "Saying no",
+   "There is no water."
+  ],
+  [
+   "E08",
+   "Saying no",
+   "I don't want it."
+  ],
+  [
+   "E09",
+   "Saying no",
+   "Nobody came."
+  ],
+  [
+   "E10",
+   "Saying no",
+   "That's not what I meant."
+  ],
+  [
+   "F01",
+   "Asking someone to do something",
+   "Tell me."
+  ],
+  [
+   "F02",
+   "Asking someone to do something",
+   "Please tell me."
+  ],
+  [
+   "F03",
+   "Asking someone to do something",
+   "Can you tell me about Manipur?"
+  ],
+  [
+   "F04",
+   "Asking someone to do something",
+   "Tell me a story."
+  ],
+  [
+   "F05",
+   "Asking someone to do something",
+   "Give me some water."
+  ],
+  [
+   "F06",
+   "Asking someone to do something",
+   "Come here."
+  ],
+  [
+   "F07",
+   "Asking someone to do something",
+   "Let's go."
+  ],
+  [
+   "F08",
+   "Asking someone to do something",
+   "Wait a minute."
+  ],
+  [
+   "F09",
+   "Asking someone to do something",
+   "Explain this to me."
+  ],
+  [
+   "F10",
+   "Asking someone to do something",
+   "Write a short poem about rain."
+  ],
+  [
+   "F11",
+   "Asking someone to do something",
+   "Translate this into English."
+  ],
+  [
+   "F12",
+   "Asking someone to do something",
+   "Say it again."
+  ],
+  [
+   "F13",
+   "Asking someone to do something",
+   "Speak slowly."
+  ],
+  [
+   "F14",
+   "Asking someone to do something",
+   "Help me write a letter."
+  ],
+  [
+   "F15",
+   "Asking someone to do something",
+   "Let me think."
+  ],
+  [
+   "F16",
+   "Asking someone to do something",
+   "Don't forget."
+  ],
+  [
+   "G01",
+   "Can, want, need, should, must",
+   "I can swim."
+  ],
+  [
+   "G02",
+   "Can, want, need, should, must",
+   "Can you cook?"
+  ],
+  [
+   "G03",
+   "Can, want, need, should, must",
+   "I want to eat fish."
+  ],
+  [
+   "G04",
+   "Can, want, need, should, must",
+   "What do you want?"
+  ],
+  [
+   "G05",
+   "Can, want, need, should, must",
+   "I need money."
+  ],
+  [
+   "G06",
+   "Can, want, need, should, must",
+   "You should rest."
+  ],
+  [
+   "G07",
+   "Can, want, need, should, must",
+   "I have to go now."
+  ],
+  [
+   "G08",
+   "Can, want, need, should, must",
+   "May I ask you something?"
+  ],
+  [
+   "G09",
+   "Can, want, need, should, must",
+   "You don't have to come."
+  ],
+  [
+   "G10",
+   "Can, want, need, should, must",
+   "I would like to learn English."
+  ],
+  [
+   "G11",
+   "Can, want, need, should, must",
+   "I couldn't sleep last night."
+  ],
+  [
+   "G12",
+   "Can, want, need, should, must",
+   "You must study hard."
+  ],
+  [
+   "H01",
+   "Joining ideas: if, because, but, so, comparing",
+   "If it rains, I won't go."
+  ],
+  [
+   "H02",
+   "Joining ideas: if, because, but, so, comparing",
+   "If you are free, come to my house."
+  ],
+  [
+   "H03",
+   "Joining ideas: if, because, but, so, comparing",
+   "I didn't go because I was sick."
+  ],
+  [
+   "H04",
+   "Joining ideas: if, because, but, so, comparing",
+   "I am tired but I have to work."
+  ],
+  [
+   "H05",
+   "Joining ideas: if, because, but, so, comparing",
+   "It was late, so I went home."
+  ],
+  [
+   "H06",
+   "Joining ideas: if, because, but, so, comparing",
+   "This is bigger than that."
+  ],
+  [
+   "H07",
+   "Joining ideas: if, because, but, so, comparing",
+   "Who is the tallest in your family?"
+  ],
+  [
+   "H08",
+   "Joining ideas: if, because, but, so, comparing",
+   "He runs faster than me."
+  ],
+  [
+   "H09",
+   "Joining ideas: if, because, but, so, comparing",
+   "I like tea more than coffee."
+  ],
+  [
+   "H10",
+   "Joining ideas: if, because, but, so, comparing",
+   "The boy who came yesterday is my cousin."
+  ],
+  [
+   "H11",
+   "Joining ideas: if, because, but, so, comparing",
+   "I think he is right."
+  ],
+  [
+   "H12",
+   "Joining ideas: if, because, but, so, comparing",
+   "He said he would come."
+  ],
+  [
+   "H13",
+   "Joining ideas: if, because, but, so, comparing",
+   "When I was young, I lived in a village."
+  ],
+  [
+   "H14",
+   "Joining ideas: if, because, but, so, comparing",
+   "After eating, we went out."
+  ],
+  [
+   "I01",
+   "Feelings and everyday talk",
+   "I'm hungry."
+  ],
+  [
+   "I02",
+   "Feelings and everyday talk",
+   "I'm tired."
+  ],
+  [
+   "I03",
+   "Feelings and everyday talk",
+   "I'm bored."
+  ],
+  [
+   "I04",
+   "Feelings and everyday talk",
+   "I'm feeling sad today."
+  ],
+  [
+   "I05",
+   "Feelings and everyday talk",
+   "I'm very happy today."
+  ],
+  [
+   "I06",
+   "Feelings and everyday talk",
+   "Are you angry with me?"
+  ],
+  [
+   "I07",
+   "Feelings and everyday talk",
+   "What happened?"
+  ],
+  [
+   "I08",
+   "Feelings and everyday talk",
+   "Don't worry."
+  ],
+  [
+   "I09",
+   "Feelings and everyday talk",
+   "I miss you."
+  ],
+  [
+   "I10",
+   "Feelings and everyday talk",
+   "Thank you."
+  ],
+  [
+   "I11",
+   "Feelings and everyday talk",
+   "I'm sorry."
+  ],
+  [
+   "I12",
+   "Feelings and everyday talk",
+   "It's very cold today."
+  ],
+  [
+   "J01",
+   "Follow-ups in a conversation",
+   "Why?"
+  ],
+  [
+   "J02",
+   "Follow-ups in a conversation",
+   "Are you sure?"
+  ],
+  [
+   "J03",
+   "Follow-ups in a conversation",
+   "What do you mean?"
+  ],
+  [
+   "J04",
+   "Follow-ups in a conversation",
+   "Then what happened?"
+  ],
+  [
+   "J05",
+   "Follow-ups in a conversation",
+   "What about you?"
+  ],
+  [
+   "J06",
+   "Follow-ups in a conversation",
+   "Tell me more."
+  ],
+  [
+   "J07",
+   "Follow-ups in a conversation",
+   "That is wrong."
+  ],
+  [
+   "J08",
+   "Follow-ups in a conversation",
+   "Okay."
+  ],
+  [
+   "J09",
+   "Follow-ups in a conversation",
+   "I don't understand."
+  ],
+  [
+   "J10",
+   "Follow-ups in a conversation",
+   "Really?"
+  ],
+  [
+   "K01",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "K02",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "K03",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "K04",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "K05",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "K06",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "K07",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "K08",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "K09",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "K10",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "K11",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "K12",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "K13",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "K14",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "K15",
+   "Your own everyday phrases",
+   null
+  ],
+  [
+   "T01",
+   "Test questions (only used to check the model)",
+   "What is the capital of France?"
+  ],
+  [
+   "T02",
+   "Test questions (only used to check the model)",
+   "What is the capital of Nepal?"
+  ],
+  [
+   "T03",
+   "Test questions (only used to check the model)",
+   "Which planet is called the Red Planet?"
+  ],
+  [
+   "T04",
+   "Test questions (only used to check the model)",
+   "What is the natural satellite of the Earth?"
+  ],
+  [
+   "T05",
+   "Test questions (only used to check the model)",
+   "What is the largest animal in the world?"
+  ],
+  [
+   "T06",
+   "Test questions (only used to check the model)",
+   "What is the chemical symbol for gold?"
+  ],
+  [
+   "T07",
+   "Test questions (only used to check the model)",
+   "Who wrote Romeo and Juliet?"
+  ],
+  [
+   "T08",
+   "Test questions (only used to check the model)",
+   "Who was the first person to walk on the Moon?"
+  ],
+  [
+   "T09",
+   "Test questions (only used to check the model)",
+   "Who painted the Mona Lisa?"
+  ],
+  [
+   "T10",
+   "Test questions (only used to check the model)",
+   "What is the currency of India?"
+  ],
+  [
+   "T11",
+   "Test questions (only used to check the model)",
+   "How many players are there in a football team on the field?"
+  ],
+  [
+   "T12",
+   "Test questions (only used to check the model)",
+   "How many sides does a triangle have?"
+  ],
+  [
+   "T13",
+   "Test questions (only used to check the model)",
+   "How many seconds are there in one minute?"
+  ],
+  [
+   "T14",
+   "Test questions (only used to check the model)",
+   "Which is the largest continent?"
+  ],
+  [
+   "T15",
+   "Test questions (only used to check the model)",
+   "In which city is the Taj Mahal?"
+  ],
+  [
+   "T16",
+   "Test questions (only used to check the model)",
+   "Who built the Taj Mahal?"
+  ],
+  [
+   "T17",
+   "Test questions (only used to check the model)",
+   "What does a caterpillar turn into?"
+  ],
+  [
+   "T18",
+   "Test questions (only used to check the model)",
+   "What do cows give us to drink?"
+  ],
+  [
+   "T19",
+   "Test questions (only used to check the model)",
+   "Which season comes after winter?"
+  ],
+  [
+   "T20",
+   "Test questions (only used to check the model)",
+   "Why do we sweat?"
+  ],
+  [
+   "T21",
+   "Test questions (only used to check the model)",
+   "Why does ice float on water?"
+  ],
+  [
+   "T22",
+   "Test questions (only used to check the model)",
+   "How do vaccines protect us?"
+  ],
+  [
+   "T23",
+   "Test questions (only used to check the model)",
+   "In which district is Loktak Lake?"
+  ],
+  [
+   "T24",
+   "Test questions (only used to check the model)",
+   "Who was Paona Brajabashi?"
+  ],
+  [
+   "T25",
+   "Test questions (only used to check the model)",
+   "What is Thabal Chongba?"
+  ],
+  [
+   "T26",
+   "Test questions (only used to check the model)",
+   "Which town in Manipur is on the border with Myanmar?"
+  ],
+  [
+   "T27",
+   "Test questions (only used to check the model)",
+   "Who is Dingko Singh?"
+  ],
+  [
+   "T28",
+   "Test questions (only used to check the model)",
+   "In which month is Cheiraoba celebrated?"
+  ],
+  [
+   "T29",
+   "Test questions (only used to check the model)",
+   "Which country is to the east of Manipur?"
+  ],
+  [
+   "T30",
+   "Test questions (only used to check the model)",
+   "What is the traditional polo of Manipur called?"
+  ]
+ ],
+ "test_key": {
+  "T01": "general-000",
+  "T02": "general-002",
+  "T03": "general-012",
+  "T04": "general-015",
+  "T05": "general-018",
+  "T06": "general-024",
+  "T07": "general-026",
+  "T08": "general-027",
+  "T09": "general-030",
+  "T10": "general-034",
+  "T11": "general-037",
+  "T12": "general-039",
+  "T13": "general-043",
+  "T14": "general-046",
+  "T15": "general-050",
+  "T16": "general-051",
+  "T17": "general-062",
+  "T18": "general-071",
+  "T19": "general-072",
+  "T20": "general-086",
+  "T21": "general-087",
+  "T22": "general-091",
+  "T23": "manipur-000",
+  "T24": "manipur-001",
+  "T25": "manipur-003",
+  "T26": "manipur-007",
+  "T27": "manipur-009",
+  "T28": "manipur-013",
+  "T29": "manipur-015",
+  "T30": "manipur-016"
+ }
+}

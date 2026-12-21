@@ -1,0 +1,122 @@
+[
+ {
+  "tok_per_word": 2.0107694148617927,
+  "bytes_per_tok": 7.808486074744109,
+  "chars_per_tok": 2.988109973815758,
+  "single_tok_top2000_pct": 31.95,
+  "partial_utf8_tok_pct": 0.1475839085931921,
+  "vocab_size": 262144,
+  "n_tokens": 84020,
+  "model": "sarvamai/sarvam-30b"
+ },
+ {
+  "tok_per_word": 10.70305133421084,
+  "bytes_per_tok": 1.4669709118635503,
+  "chars_per_tok": 0.5613726362674883,
+  "single_tok_top2000_pct": 0.0,
+  "partial_utf8_tok_pct": 98.62798981277965,
+  "vocab_size": 129280,
+  "n_tokens": 447227,
+  "model": "deepseek-ai/DeepSeek-V4-Flash"
+ },
+ {
+  "tok_per_word": 11.020102907742013,
+  "bytes_per_tok": 1.4247657310386015,
+  "chars_per_tok": 0.5452217818556925,
+  "single_tok_top2000_pct": 0.0,
+  "partial_utf8_tok_pct": 70.17471089635703,
+  "vocab_size": 262144,
+  "n_tokens": 460475,
+  "model": "google/gemma-4-E2B-it"
+ },
+ {
+  "tok_per_word": 14.654277850903433,
+  "bytes_per_tok": 1.071432187598497,
+  "chars_per_tok": 0.4100099782959814,
+  "single_tok_top2000_pct": 0.0,
+  "partial_utf8_tok_pct": 99.00086391466026,
+  "vocab_size": 128256,
+  "n_tokens": 612329,
+  "model": "HuggingFaceTB/SmolLM3-3B"
+ },
+ {
+  "tok_per_word": 14.655211200191456,
+  "bytes_per_tok": 1.0713639510882345,
+  "chars_per_tok": 0.40998386591069425,
+  "single_tok_top2000_pct": 0.0,
+  "partial_utf8_tok_pct": 98.9935790243775,
+  "vocab_size": 131072,
+  "n_tokens": 612368,
+  "model": "mistralai/Ministral-3-3B-Base-2512"
+ },
+ {
+  "tok_per_word": 14.656000957281321,
+  "bytes_per_tok": 1.0713062192909548,
+  "chars_per_tok": 0.4099617734131721,
+  "single_tok_top2000_pct": 0.0,
+  "partial_utf8_tok_pct": 99.01012571827937,
+  "vocab_size": 200019,
+  "n_tokens": 612401,
+  "model": "openai/gpt-oss-20b"
+ },
+ {
+  "tok_per_word": 14.65935144190499,
+  "bytes_per_tok": 1.0710613656881744,
+  "chars_per_tok": 0.40986807413707815,
+  "single_tok_top2000_pct": 0.0,
+  "partial_utf8_tok_pct": 99.00023018867309,
+  "vocab_size": 248077,
+  "n_tokens": 612541,
+  "model": "Qwen/Qwen3.5-2B"
+ },
+ {
+  "tok_per_word": 14.65935144190499,
+  "bytes_per_tok": 1.0710613656881744,
+  "chars_per_tok": 0.40986807413707815,
+  "single_tok_top2000_pct": 0.0,
+  "partial_utf8_tok_pct": 99.00023018867309,
+  "vocab_size": 248077,
+  "n_tokens": 612541,
+  "model": "Qwen/Qwen3.8-27B"
+ },
+ {
+  "tok_per_word": 14.661457460811295,
+  "bytes_per_tok": 1.07090751498868,
+  "chars_per_tok": 0.40980919936862276,
+  "single_tok_top2000_pct": 0.0,
+  "partial_utf8_tok_pct": 99.00021056789672,
+  "vocab_size": 151669,
+  "n_tokens": 612629,
+  "model": "Qwen/Qwen3-1.7B"
+ },
+ {
+  "tok_per_word": 14.66243867416537,
+  "bytes_per_tok": 1.070835849641732,
+  "chars_per_tok": 0.40978177485432615,
+  "single_tok_top2000_pct": 0.0,
+  "partial_utf8_tok_pct": 99.01757879445705,
+  "vocab_size": 100352,
+  "n_tokens": 612670,
+  "model": "ibm-granite/granite-4.1-3b"
+ },
+ {
+  "tok_per_word": 14.66243867416537,
+  "bytes_per_tok": 1.070835849641732,
+  "chars_per_tok": 0.40978177485432615,
+  "single_tok_top2000_pct": 0.0,
+  "partial_utf8_tok_pct": 99.01757879445705,
+  "vocab_size": 100278,
+  "n_tokens": 612670,
+  "model": "allenai/Olmo-3-1025-7B"
+ },
+ {
+  "tok_per_word": 15.605336843364844,
+  "bytes_per_tok": 1.0061343201409667,
+  "chars_per_tok": 0.3850221372278087,
+  "single_tok_top2000_pct": 0.0,
+  "partial_utf8_tok_pct": 93.02926530781252,
+  "vocab_size": 68096,
+  "n_tokens": 652069,
+  "model": "sarvamai/sarvam-1"
+ }
+]

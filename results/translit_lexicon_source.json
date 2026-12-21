@@ -1,0 +1,494 @@
+{
+ "what": "Transliterator v3 with different reranking lexicons. CER / WER (%). flores_tune / flores_heldout: FLORES+ devtest mni_Beng -> ours vs. the manual mni_Mtei transliteration (halves of 506). native_rt / smol_rt: native-test and SMOL Mayek -> realistic Bengali spelling -> ours.",
+ "lexicons": {
+  "native": "corpus v3 native train, commercial sources (web Mayek: Wikipedia, IndicCorp, FineWeb-2)",
+  "bpcc": "BPCC train mni_Mtei human translations (1.56M words)",
+  "nat+bpccK": "native + K x BPCC counts"
+ },
+ "heldout_checked": {
+  "rules": {
+   "flores_tune": [
+    3.64,
+    20.44
+   ],
+   "flores_heldout": [
+    3.58,
+    20.19
+   ],
+   "native_rt": [
+    4.47,
+    23.37
+   ],
+   "smol_rt": [
+    5.23,
+    26.7
+   ]
+  },
+  "native lex+lm": {
+   "flores_tune": [
+    4.3,
+    24.92
+   ],
+   "flores_heldout": [
+    4.65,
+    26.17
+   ],
+   "native_rt": [
+    2.13,
+    12.03
+   ],
+   "smol_rt": [
+    2.79,
+    16.2
+   ]
+  },
+  "bpcc lex+lm": {
+   "flores_tune": [
+    4.23,
+    25.63
+   ],
+   "flores_heldout": [
+    4.56,
+    27.24
+   ],
+   "native_rt": [
+    2.75,
+    15.26
+   ],
+   "smol_rt": [
+    0.6,
+    3.44
+   ]
+  }
+ },
+ "tune_only": {
+  "rules": {
+   "flores_tune": [
+    3.64,
+    20.44
+   ],
+   "native_rt": [
+    4.47,
+    23.37
+   ],
+   "smol_rt": [
+    5.23,
+    26.7
+   ]
+  },
+  "rules noaa_all": {
+   "flores_tune": [
+    3.64,
+    20.44
+   ],
+   "native_rt": [
+    4.47,
+    23.37
+   ],
+   "smol_rt": [
+    5.23,
+    26.7
+   ]
+  },
+  "native lex+lm noaa_all=False": {
+   "flores_tune": [
+    4.3,
+    24.92
+   ],
+   "native_rt": [
+    2.13,
+    12.03
+   ],
+   "smol_rt": [
+    2.79,
+    16.2
+   ]
+  },
+  "native lex noaa_all=False": {
+   "flores_tune": [
+    4.29,
+    24.31
+   ],
+   "native_rt": [
+    2.6,
+    13.91
+   ],
+   "smol_rt": [
+    3.62,
+    19.06
+   ]
+  },
+  "native lex+lm noaa_all=True": {
+   "flores_tune": [
+    4.88,
+    29.54
+   ],
+   "native_rt": [
+    2.67,
+    14.43
+   ],
+   "smol_rt": [
+    2.82,
+    16.38
+   ]
+  },
+  "native lex noaa_all=True": {
+   "flores_tune": [
+    4.7,
+    27.8
+   ],
+   "native_rt": [
+    3.09,
+    16.13
+   ],
+   "smol_rt": [
+    3.64,
+    19.15
+   ]
+  },
+  "bpcc lex+lm noaa_all=False": {
+   "flores_tune": [
+    4.23,
+    25.63
+   ],
+   "native_rt": [
+    2.75,
+    15.26
+   ],
+   "smol_rt": [
+    0.6,
+    3.44
+   ]
+  },
+  "bpcc lex noaa_all=False": {
+   "flores_tune": [
+    4.16,
+    24.61
+   ],
+   "native_rt": [
+    3.41,
+    17.97
+   ],
+   "smol_rt": [
+    1.78,
+    8.03
+   ]
+  },
+  "bpcc lex+lm noaa_all=True": {
+   "flores_tune": [
+    6.11,
+    38.61
+   ],
+   "native_rt": [
+    4.01,
+    21.65
+   ],
+   "smol_rt": [
+    0.64,
+    3.67
+   ]
+  },
+  "bpcc lex noaa_all=True": {
+   "flores_tune": [
+    5.7,
+    35.79
+   ],
+   "native_rt": [
+    4.41,
+    23.43
+   ],
+   "smol_rt": [
+    1.8,
+    8.16
+   ]
+  },
+  "nat+bpcc4 lex+lm noaa_all=False": {
+   "flores_tune": [
+    4.6,
+    27.44
+   ],
+   "native_rt": [
+    2.41,
+    13.39
+   ],
+   "smol_rt": [
+    0.72,
+    3.98
+   ]
+  },
+  "nat+bpcc4 lex noaa_all=False": {
+   "flores_tune": [
+    4.49,
+    26.39
+   ],
+   "native_rt": [
+    2.66,
+    14.35
+   ],
+   "smol_rt": [
+    1.46,
+    6.63
+   ]
+  },
+  "nat+bpcc4 lex+lm noaa_all=True": {
+   "flores_tune": [
+    6.07,
+    38.32
+   ],
+   "native_rt": [
+    3.73,
+    20.3
+   ],
+   "smol_rt": [
+    0.75,
+    4.15
+   ]
+  },
+  "nat+bpcc4 lex noaa_all=True": {
+   "flores_tune": [
+    5.79,
+    36.36
+   ],
+   "native_rt": [
+    3.89,
+    20.91
+   ],
+   "smol_rt": [
+    1.49,
+    6.77
+   ]
+  },
+  "nat+bpcc16 lex+lm noaa_all=False": {
+   "flores_tune": [
+    4.57,
+    27.39
+   ],
+   "native_rt": [
+    2.46,
+    13.69
+   ],
+   "smol_rt": [
+    0.69,
+    3.84
+   ]
+  },
+  "nat+bpcc16 lex noaa_all=False": {
+   "flores_tune": [
+    4.48,
+    26.36
+   ],
+   "native_rt": [
+    2.69,
+    14.51
+   ],
+   "smol_rt": [
+    1.42,
+    6.39
+   ]
+  },
+  "nat+bpcc16 lex+lm noaa_all=True": {
+   "flores_tune": [
+    6.1,
+    38.56
+   ],
+   "native_rt": [
+    3.83,
+    20.86
+   ],
+   "smol_rt": [
+    0.72,
+    4.02
+   ]
+  },
+  "nat+bpcc16 lex noaa_all=True": {
+   "flores_tune": [
+    5.83,
+    36.64
+   ],
+   "native_rt": [
+    3.98,
+    21.34
+   ],
+   "smol_rt": [
+    1.44,
+    6.53
+   ]
+  }
+ },
+ "spelling_counts": {
+  "note": "word counts, variant A / variant B",
+  "BPCC train (1.56M words)": {
+   "ꯃꯇꯃꯗ/ꯃꯇꯝꯗ": [
+    8,
+    6241
+   ],
+   "ꯑꯃꯥ/ꯑꯃ": [
+    1037,
+    16003
+   ],
+   "ꯍꯥꯏꯅꯥ/ꯍꯥꯏꯅ": [
+    5,
+    8188
+   ],
+   "ꯂꯩꯕꯥ/ꯂꯩꯕ": [
+    130,
+    8019
+   ],
+   "ꯑꯁꯤꯗꯥ/ꯑꯁꯤꯗ": [
+    31,
+    3739
+   ],
+   "ꯍꯦꯟꯅꯥ/ꯍꯦꯟꯅ": [
+    36,
+    4738
+   ],
+   "ꯊꯣꯛꯄꯥ/ꯊꯣꯛꯄ": [
+    5,
+    905
+   ]
+  },
+  "FLORES+ dev (IndicTrans2 project translation)": {
+   "ꯃꯇꯃꯗ/ꯃꯇꯝꯗ": [
+    0,
+    97
+   ],
+   "ꯑꯃꯥ/ꯑꯃ": [
+    1,
+    223
+   ],
+   "ꯍꯥꯏꯅꯥ/ꯍꯥꯏꯅ": [
+    0,
+    137
+   ],
+   "ꯂꯩꯕꯥ/ꯂꯩꯕ": [
+    0,
+    93
+   ],
+   "ꯑꯁꯤꯗꯥ/ꯑꯁꯤꯗ": [
+    0,
+    41
+   ],
+   "ꯍꯦꯟꯅꯥ/ꯍꯦꯟꯅ": [
+    0,
+    100
+   ],
+   "ꯊꯣꯛꯄꯥ/ꯊꯣꯛꯄ": [
+    0,
+    15
+   ]
+  },
+  "SMOL": {
+   "ꯃꯇꯃꯗ/ꯃꯇꯝꯗ": [
+    0,
+    16
+   ],
+   "ꯑꯃꯥ/ꯑꯃ": [
+    3,
+    150
+   ],
+   "ꯍꯥꯏꯅꯥ/ꯍꯥꯏꯅ": [
+    1,
+    39
+   ],
+   "ꯂꯩꯕꯥ/ꯂꯩꯕ": [
+    0,
+    31
+   ],
+   "ꯑꯁꯤꯗꯥ/ꯑꯁꯤꯗ": [
+    0,
+    10
+   ],
+   "ꯍꯦꯟꯅꯥ/ꯍꯦꯟꯅ": [
+    0,
+    32
+   ],
+   "ꯊꯣꯛꯄꯥ/ꯊꯣꯛꯄ": [
+    0,
+    7
+   ]
+  },
+  "FLORES+ devtest (manual transliteration of Bengali)": {
+   "ꯃꯇꯃꯗ/ꯃꯇꯝꯗ": [
+    0,
+    59
+   ],
+   "ꯑꯃꯥ/ꯑꯃ": [
+    0,
+    221
+   ],
+   "ꯍꯥꯏꯅꯥ/ꯍꯥꯏꯅ": [
+    5,
+    136
+   ],
+   "ꯂꯩꯕꯥ/ꯂꯩꯕ": [
+    0,
+    85
+   ],
+   "ꯑꯁꯤꯗꯥ/ꯑꯁꯤꯗ": [
+    3,
+    57
+   ],
+   "ꯍꯦꯟꯅꯥ/ꯍꯦꯟꯅ": [
+    65,
+    1
+   ],
+   "ꯊꯣꯛꯄꯥ/ꯊꯣꯛꯄ": [
+    20,
+    0
+   ]
+  },
+  "Manipuri Wikipedia (0.46M words)": {
+   "ꯃꯇꯃꯗꯥ/ꯃꯇꯝꯗꯥ": [
+    941,
+    54
+   ],
+   "ꯑꯃꯥ/ꯑꯃ": [
+    3283,
+    2262
+   ],
+   "ꯍꯥꯏꯅꯥ/ꯍꯥꯏꯅ": [
+    138,
+    1185
+   ],
+   "ꯂꯩꯕꯥ/ꯂꯩꯕ": [
+    1433,
+    891
+   ],
+   "ꯐꯥꯑꯣꯕꯥ/ꯐꯥꯎꯕꯥ": [
+    393,
+    24
+   ],
+   "ꯃꯈꯣꯌꯅꯥ/ꯃꯈꯣꯏꯅꯥ": [
+    472,
+    40
+   ]
+  },
+  "IndicCorp v2 (0.22M words)": {
+   "ꯃꯇꯃꯗꯥ/ꯃꯇꯝꯗꯥ": [
+    349,
+    7
+   ],
+   "ꯑꯃꯥ/ꯑꯃ": [
+    952,
+    235
+   ],
+   "ꯍꯥꯏꯅꯥ/ꯍꯥꯏꯅ": [
+    43,
+    101
+   ],
+   "ꯂꯩꯕꯥ/ꯂꯩꯕ": [
+    315,
+    755
+   ],
+   "ꯐꯥꯑꯣꯕꯥ/ꯐꯥꯎꯕꯥ": [
+    71,
+    9
+   ],
+   "ꯃꯈꯣꯌꯅꯥ/ꯃꯈꯣꯏꯅꯥ": [
+    302,
+    13
+   ]
+  }
+ },
+ "decision": "bpcc lex+lm. FLORES+ devtest is a transliteration that follows the Bengali spelling, so the bare rules match it best (CER 3.6); the three sources written directly in Mayek by professional translators (BPCC, SMOL, FLORES+ dev) share one convention, which the BPCC lexicon reproduces (SMOL round trip CER 0.6) while staying slightly better than the web-native lexicon on the FLORES+ gold (held-out CER 4.56 vs 4.65). Web Mayek is mixed and partly follows naive Bengali->Mayek conversion."
+}

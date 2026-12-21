@@ -1,0 +1,128 @@
+{
+ "lexicon_native_only": {
+  "v2": {
+   "flores_devtest_tune_half": {
+    "cer": 4.71,
+    "wer": 27.18,
+    "cer_norm": 4.08,
+    "wer_norm": 22.88,
+    "sentences": 506
+   },
+   "flores_devtest_heldout_half": {
+    "cer": 4.99,
+    "wer": 27.87,
+    "cer_norm": 4.23,
+    "wer_norm": 22.74,
+    "sentences": 506
+   },
+   "native_test_roundtrip_realistic": {
+    "cer": 2.07,
+    "wer": 11.62,
+    "cer_norm": 1.31,
+    "wer_norm": 7.22,
+    "docs": 577
+   },
+   "smol_roundtrip_realistic": {
+    "cer": 3.15,
+    "wer": 17.77,
+    "cer_norm": 1.87,
+    "wer_norm": 10.14,
+    "docs": 863
+   }
+  },
+  "v3": {
+   "flores_devtest_tune_half": {
+    "cer": 4.3,
+    "wer": 24.92,
+    "cer_norm": 3.64,
+    "wer_norm": 20.46,
+    "sentences": 506
+   },
+   "flores_devtest_heldout_half": {
+    "cer": 4.65,
+    "wer": 26.17,
+    "cer_norm": 3.84,
+    "wer_norm": 20.81,
+    "sentences": 506
+   },
+   "native_test_roundtrip_realistic": {
+    "cer": 2.13,
+    "wer": 12.03,
+    "cer_norm": 1.37,
+    "wer_norm": 7.57,
+    "docs": 577
+   },
+   "smol_roundtrip_realistic": {
+    "cer": 2.79,
+    "wer": 16.2,
+    "cer_norm": 1.49,
+    "wer_norm": 8.4,
+    "docs": 863
+   }
+  }
+ },
+ "lexicon_native_plus_bpcc": {
+  "v2": {
+   "flores_devtest_tune_half": {
+    "cer": 4.8,
+    "wer": 28.26,
+    "cer_norm": 3.71,
+    "wer_norm": 21.05,
+    "sentences": 506
+   },
+   "flores_devtest_heldout_half": {
+    "cer": 5.15,
+    "wer": 29.44,
+    "cer_norm": 3.93,
+    "wer_norm": 21.34,
+    "sentences": 506
+   },
+   "native_test_roundtrip_realistic": {
+    "cer": 2.1,
+    "wer": 11.81,
+    "cer_norm": 1.29,
+    "wer_norm": 7.27,
+    "docs": 577
+   },
+   "smol_roundtrip_realistic": {
+    "cer": 1.11,
+    "wer": 6.19,
+    "cer_norm": 0.9,
+    "wer_norm": 5.05,
+    "docs": 863
+   }
+  },
+  "v3": {
+   "flores_devtest_tune_half": {
+    "cer": 4.51,
+    "wer": 26.74,
+    "cer_norm": 3.38,
+    "wer_norm": 19.39,
+    "sentences": 506
+   },
+   "flores_devtest_heldout_half": {
+    "cer": 4.82,
+    "wer": 28.03,
+    "cer_norm": 3.58,
+    "wer_norm": 19.72,
+    "sentences": 506
+   },
+   "native_test_roundtrip_realistic": {
+    "cer": 2.3,
+    "wer": 12.78,
+    "cer_norm": 1.49,
+    "wer_norm": 8.21,
+    "docs": 577
+   },
+   "smol_roundtrip_realistic": {
+    "cer": 0.98,
+    "wer": 5.6,
+    "cer_norm": 0.78,
+    "wer_norm": 4.43,
+    "docs": 863
+   }
+  }
+ },
+ "note": "native lexicon = word counts from corpus native train; +bpcc adds BPCC train mni_Mtei sentences (decontaminated against FLORES+/bench)",
+ "decision": "v3 rules beat v2 rules under every lexicon. Mixing web-native and BPCC counts was worse than either alone; corpus v3 uses the BPCC lexicon alone, see results/translit_lexicon_source.json"
+}

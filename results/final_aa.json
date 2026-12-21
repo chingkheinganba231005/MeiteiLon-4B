@@ -1,0 +1,178 @@
+{
+ "transliterated pretraining text (corpus/test)": {
+  "ꯗ": {
+   "bare": 3339,
+   "with_aa": 16232,
+   "with_aa_pct": 82.9
+  },
+  "ꯕ": {
+   "bare": 1225,
+   "with_aa": 28603,
+   "with_aa_pct": 95.9
+  },
+  "ꯒ": {
+   "bare": 269,
+   "with_aa": 3737,
+   "with_aa_pct": 93.3
+  },
+  "ꯅ": {
+   "bare": 28605,
+   "with_aa": 919,
+   "with_aa_pct": 3.1
+  }
+ },
+ "BPCC train (professional)": {
+  "ꯗ": {
+   "bare": 108218,
+   "with_aa": 1924,
+   "with_aa_pct": 1.7
+  },
+  "ꯕ": {
+   "bare": 168998,
+   "with_aa": 1782,
+   "with_aa_pct": 1.0
+  },
+  "ꯒ": {
+   "bare": 20937,
+   "with_aa": 833,
+   "with_aa_pct": 3.8
+  },
+  "ꯅ": {
+   "bare": 154202,
+   "with_aa": 5001,
+   "with_aa_pct": 3.1
+  }
+ },
+ "IN22 Gen + Conv": {
+  "ꯗ": {
+   "bare": 2238,
+   "with_aa": 24,
+   "with_aa_pct": 1.1
+  },
+  "ꯕ": {
+   "bare": 4182,
+   "with_aa": 19,
+   "with_aa_pct": 0.5
+  },
+  "ꯒ": {
+   "bare": 569,
+   "with_aa": 14,
+   "with_aa_pct": 2.4
+  },
+  "ꯅ": {
+   "bare": 3459,
+   "with_aa": 66,
+   "with_aa_pct": 1.9
+  }
+ },
+ "SMOL": {
+  "ꯗ": {
+   "bare": 605,
+   "with_aa": 6,
+   "with_aa_pct": 1.0
+  },
+  "ꯕ": {
+   "bare": 1633,
+   "with_aa": 11,
+   "with_aa_pct": 0.7
+  },
+  "ꯒ": {
+   "bare": 214,
+   "with_aa": 4,
+   "with_aa_pct": 1.8
+  },
+  "ꯅ": {
+   "bare": 1241,
+   "with_aa": 31,
+   "with_aa_pct": 2.4
+  }
+ },
+ "FLORES+ dev (professional translation)": {
+  "ꯗ": {
+   "bare": 1519,
+   "with_aa": 1221,
+   "with_aa_pct": 44.6
+  },
+  "ꯕ": {
+   "bare": 2591,
+   "with_aa": 2437,
+   "with_aa_pct": 48.5
+  },
+  "ꯒ": {
+   "bare": 340,
+   "with_aa": 330,
+   "with_aa_pct": 49.3
+  },
+  "ꯅ": {
+   "bare": 4348,
+   "with_aa": 73,
+   "with_aa_pct": 1.7
+  }
+ },
+ "FLORES+ devtest (transliterated from mni_Beng)": {
+  "ꯗ": {
+   "bare": 462,
+   "with_aa": 2246,
+   "with_aa_pct": 82.9
+  },
+  "ꯕ": {
+   "bare": 437,
+   "with_aa": 4692,
+   "with_aa_pct": 91.5
+  },
+  "ꯒ": {
+   "bare": 38,
+   "with_aa": 596,
+   "with_aa_pct": 94.0
+  },
+  "ꯅ": {
+   "bare": 2924,
+   "with_aa": 1930,
+   "with_aa_pct": 39.8
+  }
+ },
+ "chat SFT data (IndicTrans2)": {
+  "ꯗ": {
+   "bare": 79349,
+   "with_aa": 646,
+   "with_aa_pct": 0.8
+  },
+  "ꯕ": {
+   "bare": 153987,
+   "with_aa": 453,
+   "with_aa_pct": 0.3
+  },
+  "ꯒ": {
+   "bare": 19658,
+   "with_aa": 350,
+   "with_aa_pct": 1.7
+  },
+  "ꯅ": {
+   "bare": 116951,
+   "with_aa": 2473,
+   "with_aa_pct": 2.1
+  }
+ },
+ "v4's MayekQA answers": {
+  "ꯗ": {
+   "bare": 141,
+   "with_aa": 6,
+   "with_aa_pct": 4.1
+  },
+  "ꯕ": {
+   "bare": 273,
+   "with_aa": 18,
+   "with_aa_pct": 6.2
+  },
+  "ꯒ": {
+   "bare": 19,
+   "with_aa": 0,
+   "with_aa_pct": 0.0
+  },
+  "ꯅ": {
+   "bare": 225,
+   "with_aa": 10,
+   "with_aa_pct": 4.3
+  }
+ }
+}

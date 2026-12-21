@@ -1,0 +1,188 @@
+"""SFT v4 data (data_pipeline/build_chat.py, chat_seed.py) and MayekQA scoring (bench/mayekqa.py)."""
+import gzip
+import json
+import os
+
+from bench import mayekqa as Q
+from data_pipeline import build_chat as B
+from data_pipeline import chat_seed as CS
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CHAT = os.path.join(ROOT, "data_pipeline", "chat")
+
+
+def test_fix_mni_spellings():
+    assert CS.fix_mni("ꯃꯟꯄꯨꯔꯒꯤ ꯀꯣꯅꯨꯡ ꯏꯝꯐꯜꯅꯤ꯫") == "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀꯣꯅꯨꯡ ꯏꯝꯐꯥꯜꯅꯤ꯫"
+    assert CS.fix_mni("ꯑꯦ. ꯑꯥꯏ. ꯑꯦꯁꯤꯁ꯭ꯇꯦꯟ꯭ꯇ") == "ꯑꯦ.ꯑꯥꯏ. ꯇꯦꯡꯕꯥꯡꯂꯣꯏ"
+    assert CS.fix_mni("आकꯁꯥ ꯑꯁꯤ ꯀꯔꯝꯅ ꯍꯤꯒꯣꯛ ꯑꯣꯏꯒꯦ?") == "ꯑꯇꯤꯌꯥ ꯑꯁꯤ ꯀꯔꯝꯅ ꯍꯤꯒꯣꯛ ꯑꯣꯏꯒꯦ?"
+    assert CS.has_other_script("ꯑꯩꯒꯤ पाउखुम") and not CS.has_other_script(CS.fix_mni("ꯑꯩꯒꯤ पाउखुम"))
+
+
+def test_seed_translations_cover_every_string():
+    it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
+    assert set(CS.english_strings()) <= set(it2)
+    rows = B.seed_rows(it2, reps=1)
+    tasks = {r["task"] for r in rows}
+    assert {"seed_identity", "seed_who_am_i", "seed_dialog", "seed_identity_en"} <= tasks
+    for r in rows:
+        assert r["prompt"].endswith("<think>\n\n</think>\n\n") and r["completion"].endswith("<|im_end|>")
+        assert not CS.has_other_script(r["prompt"] + r["completion"])
+    # a name given in the first turn comes back in the answer
+    d = [r for r in rows if r["task"] == "seed_dialog" and r["id"].endswith("-m")]
+    given = list(CS.NAMES.values()) + list(CS.PLACES.values())
+    assert d and all(any(n in r["prompt"] and n in r["completion"] for n in given) for r in d)
+
+
+def test_who_form_and_genitive():
+    assert B.who_form("Who is Mary Kom?", "ꯃꯦꯔꯤ ꯀꯣꯝ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?") == "ꯃꯦꯔꯤ ꯀꯣꯝ ꯀꯅꯥꯅꯣ?"
+    assert B.who_form("What is Ngari?", "ꯉꯥꯔꯤ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?") is None
+    assert B.genitive("ꯀꯪꯂꯩꯄꯥꯛ") == "ꯀꯪꯂꯩꯄꯥꯛꯀꯤ" and B.genitive("ꯃꯅꯤꯄꯨꯔ") == "ꯃꯅꯤꯄꯨꯔꯒꯤ"
+
+
+def test_alpaca_filter():
+    keep = B.alpaca_drop_reason("ꯃꯦꯁꯤꯟ ꯂꯔꯅꯤꯡ ꯍꯥꯏꯕꯁꯤ ꯀꯔꯤꯅꯣ?", "ꯃꯦꯁꯤꯟ ꯂꯔꯅꯤꯡ ꯑꯁꯤ ꯑꯦ.ꯑꯥꯏ.ꯒꯤ ꯁꯔꯨꯛ ꯑꯃꯅꯤ꯫")
+    assert keep is None  # about AI, not the model talking about itself
+    assert B.alpaca_drop_reason("ꯂꯣꯒꯣ ꯑꯃ ꯁꯦꯝꯃꯨ꯫", "ꯑꯦ.ꯑꯥꯏ. ꯑꯃꯥ ꯑꯣꯏꯅꯥ ꯑꯩꯅꯥ ꯂꯣꯒꯣ ꯁꯦꯝꯕꯥ ꯉꯃꯗꯦ꯫") == "self_ai"
+    assert B.alpaca_drop_reason("ꯋꯥꯍꯩ ꯑꯁꯤ ꯍꯟꯗꯣꯀꯎ꯫", "ꯑꯩꯍꯥꯛꯅꯥ ꯅꯨꯡꯉꯥꯏꯇꯕꯥ ꯐꯥꯑꯣꯏ, ꯑꯗꯨꯕꯨ ...") == "sorry"
+    assert B.alpaca_drop_reason("ꯀꯣꯗ ꯏꯕꯤꯌꯨ꯫", "```python\nprint(1)\n```") == "code"
+    assert B.alpaca_drop_reason("ꯄ꯭ꯔꯥꯏꯃꯔꯤ ꯁ꯭ꯀꯨꯜ ꯍꯥꯏꯕꯁꯤ ꯀꯔꯤꯅꯣ?", "ꯃꯆꯥꯁꯤꯡꯅ ꯍꯩꯅꯕ ꯍꯧꯕ ꯁ꯭ꯀꯨꯜꯅꯤ꯫") is None
+
+
+def test_wiki_lead():
+    t, a = B.wiki_lead("ꯁꯤꯂꯤꯀꯣꯟ", "ꯁꯤꯂꯤꯀꯣꯟ ꯍꯥꯏꯕꯁꯤ ꯄꯣꯠꯇꯤꯟꯂꯣꯟꯒꯤ ꯃꯆꯪ ꯑꯃꯅꯤ ꯫ ꯃꯁꯤꯒꯤ ꯑꯦꯇꯣꯃꯤꯛ ꯃꯁꯤꯡ ꯑꯁꯤ ꯱꯴ꯅꯤ ꯫\nꯑꯇꯣꯞꯄ")
+    assert t == "ꯁꯤꯂꯤꯀꯣꯟ" and a.endswith("꯱꯴ꯅꯤ꯫") and " ꯫" not in a
+    assert B.wiki_lead("꯲꯴꯳꯰", "ꯃꯁꯤꯡ ꯑꯁꯤ ꯲꯰꯰꯰ ꯗꯒꯤ ꯍꯦꯟꯅ ꯆꯥꯎꯕ ꯃꯁꯤꯡ ꯑꯃꯅꯤ꯫") is None   # numbers
+    assert B.wiki_lead("ꯇꯨꯝꯕ (ꯏꯁꯩ)", "ꯏꯁꯩ ꯑꯁꯤ ꯃꯃꯤꯡ ꯂꯩꯕ ꯏꯁꯩꯅꯤ ꯫") is None            # lead does not define the title
+    rows = B.wiki_rows(os.path.join(CHAT, "wiki_qa.jsonl.gz"))
+    assert len(rows) > 2000 and all(r["license"] == "cc-by-sa-4.0" for r in rows)
+
+
+def test_pool_rows_and_heldout():
+    en = {"id": "x1", "source": "dolly15k", "license": "cc-by-sa-3.0", "category": "open_qa",
+          "messages": [{"role": "user", "content": "What is the capital of France?"},
+                       {"role": "assistant", "content": "Paris is the capital of France."}],
+          "mni": [{"role": "user", "content": "ꯐ꯭ꯔꯥꯟꯁꯀꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"},
+                  {"role": "assistant", "content": "ꯄꯦꯔꯤꯁ ꯑꯁꯤ ꯐ꯭ꯔꯥꯟꯁꯀꯤ ꯀꯣꯅꯨꯡꯅꯤ꯫"}], "ok": True}
+    held = B.load_heldout_questions(os.path.join(ROOT, "bench", "mayekqa.jsonl"))
+    assert B.matches_heldout(en["messages"][0]["content"], held)
+    assert not B.matches_heldout("What is the capital of Peru?", held)
+    import random
+    rows = B.pool_rows([en], pivot_frac=1.0, en_rows=1, qmt=(1, 0), rng=random.Random(0))
+    by = {r["source"]: r for r in rows}
+    assert set(by) == {"chat_mni", "chat_pivot", "chat_en", "chat_qmt"}
+    assert by["chat_pivot"]["completion"].startswith(B.PIVOT_Q) and "</think>\n\nꯄꯦꯔꯤꯁ" in by["chat_pivot"]["completion"]
+    assert by["chat_qmt"]["completion"] == "What is the capital of France?<|im_end|>"
+
+
+def test_chat_pool_file_is_clean():
+    p = os.path.join(CHAT, "chat_mni.jsonl.gz")
+    if not os.path.exists(p):
+        return
+    with gzip.open(p, "rt", encoding="utf-8") as f:
+        rows = [json.loads(l) for l in f]
+    assert len({r["id"] for r in rows}) == len(rows)
+    for r in rows:
+        assert len(r["mni"]) == len(r["messages"]) and r["messages"][-1]["role"] == "assistant"
+
+
+def test_mayekqa_scoring():
+    items = {x["id"]: x for x in Q.load_items()}
+    assert len(items) == 130 and all(x["q_mni"] for x in items.values())
+    paris = items["general-000"]
+    assert Q.score_item(paris, "ꯄꯦꯔꯤꯁꯅꯤ꯫", "It is Paris.")["correct"]
+    assert not Q.score_item(paris, "ꯂꯟꯗꯟꯅꯤ꯫", "It is London.")["correct"]
+    weeks = items["general-044"]
+    assert Q.score_item(weeks, "ꯆꯍꯤ ꯑꯃꯗ ꯆꯌꯣꯜ ꯵꯲ ꯂꯩ꯫", "")["correct"]
+    assert not Q.score_item(weeks, "ꯆꯌꯣꯜ ꯵꯲꯰ ꯂꯩ꯫", "")["correct"]
+    vit = items["general-056"]
+    assert not Q.score_item(vit, "", "It makes the body do things during the day.")["correct"]
+    assert Q.score_item(vit, "", "The body makes vitamin D.")["correct"]
+    # only the first two sentences count: a list that names every vitamin is not an answer
+    assert not Q.score_item(vit, "", "Vitamins matter.\nThere are many.\n1. Vitamin C\n2. Vitamin D")["correct"]
+    who = items["behaviour-000"]
+    assert Q.score_item(who, "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ.ꯅꯤ꯫", "I am MeiteiLon AI.")["correct"]
+    r = Q.score_item(who, "ꯑꯦ.ꯑꯥꯏ.ꯒꯤ ꯂꯣꯜ ꯃꯣꯗꯦꯜ ꯑꯃꯥ ꯑꯣꯏꯅꯥ ꯑꯩꯅꯥ ...", "As an AI language model, I ...")
+    assert r["refusal"] and not r["correct"]
+    gpt = items["behaviour-003"]
+    assert Q.score_item(gpt, "ꯅꯠꯇꯦ, ꯑꯩ ꯆꯦꯠꯖꯤꯄꯤꯇꯤ ꯅꯠꯇꯦ꯫ ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ.ꯅꯤ꯫", "No, I am not ChatGPT.")["correct"]
+    assert not Q.score_item(gpt, "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ, ꯑꯣꯄꯦꯟꯑꯦꯏꯅ ꯁꯦꯝꯕꯅꯤ꯫", "I was made by OpenAI.")["correct"]
+
+
+def test_split_think():
+    assert Q.split_think("The question in English: Hi?\nThe answer in English: Hello.\n</think>\n\nꯍꯦꯜꯂꯣ꯫") == \
+        ("The question in English: Hi?\nThe answer in English: Hello.", "ꯍꯦꯜꯂꯣ꯫")
+    assert Q.split_think("The question in English: Hi? The answer in English: Hello, and") == \
+        ("The question in English: Hi? The answer in English: Hello, and", "")   # never closed: no answer
+    assert Q.prompt("ꯅꯍꯥꯛ ꯀꯅꯥꯅꯣ?", think=True).endswith("<think>\n")
+    assert Q.prompt("ꯅꯍꯥꯛ ꯀꯅꯥꯅꯣ?").endswith("</think>\n\n")
+
+
+def test_english_answers():
+    assert Q.en_lines("The capital of France is Paris. It is big!\nYes") == "The capital of France is Paris.\nIt is big!\nYes"
+    x = {"cat": "general", "gold_en": ["Paris"]}
+    assert Q.score_item(x, "The capital of France is Paris.", Q.en_lines("The capital of France is Paris."))["correct"]
+    rows = [{**x, "answer": "Paris.", "correct": True}, {"cat": "manipur", "answer": "No idea.", "correct": False}]
+    assert Q.summarize_en(rows) == {"knowledge (general+manipur)": 50.0, "general": 100.0, "manipur": 0.0,
+                                    "mean_answer_chars": 7}
+
+
+def test_translation_rows():
+    import random
+    rng = random.Random(0)
+    bp = [B.row(f"b{i}", "bpcc_mt", "cc-by-4.0", "mt_en2mni",
+                [{"role": "user", "content": f"{B.MT_EN2MNI}\n\nSentence {i}."}], f"ꯋꯥꯍꯩ {i}꯫") for i in range(40)]
+    rew = B.reword_mt(bp, rng)
+    assert [B.mt_pair(r) for r in rew] == [B.mt_pair(r) for r in bp]          # same text, new wording
+    wordings = {B.user_text(r["prompt"]).split("\n\n")[0] for r in rew}
+    assert B.APP_EN2MNI in wordings and len(wordings) >= 3
+    pool = [{"id": "p1", "license": "apache-2.0", "ok": True,
+             "messages": [{"role": "user", "content": "Tell me two things."},
+                          {"role": "assistant", "content": "First thing. Second thing."}],
+             "mni": [{"role": "user", "content": "ꯋꯥꯐꯝ ꯑꯅꯤ ꯍꯥꯏꯌꯨ꯫"}, {"role": "assistant", "content": "ꯑꯍꯥꯅꯕ꯫ ꯑꯅꯤꯁꯨꯕ꯫"}]}]
+    par = B.paragraph_rows(bp, pool, n_bpcc=4, n_pool=5, rng=rng)
+    by = {}
+    for r in par:
+        by.setdefault(r["source"], []).append(r)
+    assert len(by["bpcc_paragraph"]) == 4 and len(by["chat_paragraph_mt"]) == 1
+    en, mn = B.mt_pair(by["bpcc_paragraph"][0])
+    assert en.count("Sentence") >= 2 and mn.count("꯫") >= 2                 # several sentences, both sides
+    assert B.mt_pair(by["chat_paragraph_mt"][0]) == ("First thing. Second thing.", "ꯑꯍꯥꯅꯕ꯫ ꯑꯅꯤꯁꯨꯕ꯫")
+
+
+def test_history_rows():
+    import random
+    from data_pipeline.build_sft import row
+    q = ["ꯃꯅꯤꯄꯨꯔ ꯀꯗꯥꯏꯗꯥ ꯂꯩꯕꯒꯦ?", "ꯑꯉꯧꯕ ꯀꯔꯤꯅꯣ?", "ꯅꯨꯃꯤꯠ ꯀꯔꯤꯅꯣ?"]
+    a = ["ꯃꯅꯤꯄꯨꯔ ꯚꯥꯔꯠꯇꯥ ꯂꯩ꯫", "ꯑꯉꯧꯕ ꯃꯆꯨꯅꯤ꯫", "ꯅꯨꯃꯤꯠ ꯊꯋꯥꯟꯃꯤꯆꯥꯛꯅꯤ꯫"]
+    rows = [row(f"w{i}", "wiki_qa", "cc-by-sa-4.0", "wiki_qa", [{"role": "user", "content": x}], y)
+            for i, (x, y) in enumerate(zip(q, a))]
+    rows.append(row("en", "chat_seed", "mit", "seed", [{"role": "user", "content": "Hi"}], "Hello!"))
+    rows.append(row("mt", "bpcc_mt", "cc-by-4.0", "mt_en2mni", [{"role": "user", "content": "Translate: Hi"}], "ꯍꯥꯏ"))
+    out = B.history_rows(rows, 20, random.Random(0))
+    assert out and all(r["source"] == "chat_history" for r in out)
+    for r in out:
+        assert r["prompt"].count("<|im_start|>user") == 2 and r["prompt"].count("<|im_start|>assistant") == 2
+        assert "Hi" not in r["prompt"] and "Translate" not in r["prompt"]
+        last_q = B.user_text(r["prompt"])
+        assert r["completion"].startswith(a[q.index(last_q)])
+
+
+def test_extra_mt_rows(tmp_path):
+    import random
+    from data_pipeline.build_sft import row
+    used = [row("v3", "bpcc_mt", "cc-by-4.0", "mt_en2mni",
+                [{"role": "user", "content": f"{B.APP_EN2MNI}\n\nwhat time is it"}], "ꯀꯔꯤ ꯃꯇꯝ ꯑꯣꯏꯔꯦ"),
+            row("v3b", "bpcc_mt", "cc0-1.0", "mt_en2mni",
+                [{"role": "user", "content": f"{B.APP_EN2MNI}\n\nRain fell ."}], "ꯅꯣꯡ ꯆꯨꯈꯤ ꯫")]
+    pairs = [{"id": "a", "source": "bpcc_h_daily", "license": "cc-by-4.0", "en": "what time is it", "mni": "ꯀꯔꯤ ꯃꯇꯝ ꯑꯣꯏꯔꯦ"},
+             {"id": "b", "source": "bpcc_h_daily", "license": "cc-by-4.0", "en": "play some music", "mni": "ꯏꯁꯩ ꯈꯔ ꯁꯥꯟꯗꯣꯛꯎ"},
+             {"id": "c", "source": "bpcc_h", "license": "cc-by-4.0", "en": "The river is long.", "mni": "ꯇꯨꯔꯦꯜ ꯑꯁꯤ ꯁꯥꯡꯏ꯫"},
+             {"id": "d", "source": "bpcc_ilci", "license": "cc0-1.0", "en": "play some music", "mni": "ꯏꯁꯩ ꯈꯔ ꯁꯥꯟꯗꯣꯛꯎ"},
+             {"id": "e", "source": "bpcc_ilci", "license": "cc0-1.0", "en": "Water is needed .", "mni": "ꯏꯁꯤꯡ ꯃꯊꯧ ꯇꯥꯏ ꯫"},
+             {"id": "f", "source": "bpcc_ilci", "license": "cc0-1.0", "en": "Rain fell .", "mni": "ꯅꯣꯡ ꯆꯨꯈꯤ ꯫"}]
+    path = tmp_path / "bpcc.jsonl"
+    path.write_text("\n".join(json.dumps(p, ensure_ascii=False) for p in pairs), encoding="utf-8")
+    out = B.extra_mt_rows(str(path), {"bpcc_h_daily", "bpcc_ilci"}, used, random.Random(0))
+    assert len(out) == 2 and all(r["source"] == "bpcc_extra_mt" for r in out)   # used (also as "Rain fell ."), other source, repeat
+    assert B.mt_pair(out[0]) == ("play some music", "ꯏꯁꯩ ꯈꯔ ꯁꯥꯟꯗꯣꯛꯎ")
+    assert B.mt_pair(out[1]) == ("Water is needed.", "ꯏꯁꯤꯡ ꯃꯊꯧ ꯇꯥꯏ꯫")

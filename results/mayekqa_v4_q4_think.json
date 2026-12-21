@@ -1,0 +1,14 @@
+{
+ "meiteilon-2b-v4-q4-think": {
+  "knowledge (general+manipur)": 27.6,
+  "general": 31.0,
+  "manipur": 11.1,
+  "taught": 26.7,
+  "behaviour": 40.0,
+  "refusal_rate": 0.0,
+  "answers_in_mayek": 98.5,
+  "mean_answer_chars": 171,
+  "misspelt_per_1000_words": 0.5
+ },
+ "note": "thinking on, greedy, repeat penalty 1.1, at most 500 new tokens, no tokens blocked; en_correct in the .scored.jsonl rows: the English answer inside the thinking, scored the same way"
+}

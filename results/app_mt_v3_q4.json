@@ -1,0 +1,147 @@
+{
+ "model": "MeiteiLon-2B v3 Q4_K_M (deployed)",
+ "repeat_penalty": 1.1,
+ "seconds": 1635,
+ "scores": {
+  "sentence_en2mni": {
+   "chrf": 25.8,
+   "complete": 100.0,
+   "right_script": 100.0,
+   "n": 100
+  },
+  "sentence_mni2en": {
+   "chrf": 32.5,
+   "complete": 99.0,
+   "right_script": 100.0,
+   "n": 100
+  },
+  "smol_en2mni": {
+   "chrf": 23.6,
+   "complete": 100.0,
+   "right_script": 100.0,
+   "n": 100
+  },
+  "smol_mni2en": {
+   "chrf": 28.4,
+   "complete": 100.0,
+   "right_script": 100.0,
+   "n": 100
+  },
+  "paragraph_en2mni": {
+   "chrf": 27.8,
+   "complete": 100.0,
+   "right_script": 97.5,
+   "n": 40
+  },
+  "paragraph_mni2en": {
+   "chrf": 34.6,
+   "complete": 95.0,
+   "right_script": 100.0,
+   "n": 40
+  }
+ },
+ "samples": {
+  "sentence_en2mni": [
+   {
+    "src": "Despite leaving the show in 1993 he kept the title of executive producer, and continued to receive tens of millions of dollars every season in royalties.",
+    "out": "ꯏꯪ ꯱꯹꯹꯳ꯗ ꯊꯧꯔꯝ ꯑꯗꯨ ꯊꯥꯗꯣꯛꯂꯕ ꯃꯇꯨꯡꯗ ꯃꯍꯥꯛꯅ ꯗꯤꯔꯦꯛꯇꯔ ꯄꯨꯊꯣꯛꯄꯀꯤ ꯃꯤꯡꯊꯣꯜ ꯑꯗꯨ ꯃꯈꯥ ꯇꯥꯅ ꯊꯝꯈꯤ, ꯑꯃꯁꯨꯡ ꯃꯇꯝ ꯄꯨꯝꯅꯃꯛꯇ ꯁꯦꯟꯁꯔꯗꯒꯤ ꯗꯣꯂꯔ ꯃꯤꯂꯤꯌꯟ ꯀꯌꯥ ꯑꯃ ꯐꯪꯈꯤ꯫",
+    "ref": "1993ꯗꯥ ꯁꯣ ꯑꯁꯤ ꯊꯥꯗꯣꯛꯂꯕꯁꯨ ꯃꯍꯥꯛꯅ ꯑꯦꯒꯖꯤꯀ꯭ꯌꯨꯇꯤꯕ ꯗꯤꯔꯦꯛꯇꯔꯒꯤ ꯃꯤꯡꯊꯣꯂ ꯑꯁꯤ ꯑꯗꯨꯃꯛ ꯄꯥꯏꯈꯤ ꯑꯃꯁꯨꯡ ꯃꯈꯥ ꯇꯥꯅꯥ ꯔꯣꯌꯦꯂꯇꯤꯁꯤꯡꯗꯥ ꯁꯤꯖꯟ ꯈꯨꯗꯤꯡꯒꯤ ꯗꯣꯂꯔ ꯃꯤꯂꯤꯟ ꯇꯔꯥ ꯍꯦꯟꯅꯥ ꯐꯪꯈꯤ꯫"
+   },
+   {
+    "src": "MS is a disease that affects the central nervous system, which is made up of the brain, the spinal cord and the optic nerve.",
+    "out": "ꯑꯦꯝ.ꯑꯦꯁ. ꯑꯁꯤ ꯕ꯭ꯔꯥꯁ, ꯁ꯭ꯄꯦꯁꯀꯤ ꯁꯔꯨꯛ ꯑꯃꯁꯨꯡ ꯑꯣꯎꯜ ꯅꯤꯛ ꯑꯗꯨ ꯌꯥꯎꯕ ꯁꯦꯟꯇ꯭ꯔꯦꯜ ꯅꯔꯚꯁ ꯁꯤꯁꯇꯦꯝꯗ ꯑꯀꯥꯏꯕ ꯄꯤꯕ ꯂꯥꯏꯅꯥ ꯑꯃꯅꯤ꯫",
+    "ref": "ꯑꯦꯝ.ꯑꯦꯁ. ꯑꯁꯤ ꯕ꯭ꯔꯦꯏꯟ, ꯁ꯭ꯄꯥꯏꯅꯦꯂ ꯀꯣꯔ꯭ꯗ ꯑꯃꯁꯨꯡ ꯑꯣꯞꯇꯤꯛ ꯅꯔꯚꯁꯤꯡꯅꯥ ꯁꯦꯝꯕꯥ ꯁꯦꯟꯇꯔꯦꯜ ꯅꯔꯚꯁꯀꯤ ꯄꯊꯥꯞꯇꯥ ꯁꯣꯛꯍꯟꯕ ꯂꯥꯏꯅ ꯑꯃꯅꯤ꯫"
+   },
+   {
+    "src": "Four skiers in the women's sitting group failed to finish their runs, and 45 of the 117 total skiers in the Giant Slalom failed to rank in the race.",
+    "out": "ꯅꯨꯄꯤꯒꯤ ꯁꯣꯄꯤꯡ ꯀꯥꯡꯂꯨꯞ ꯑꯃꯗ ꯁꯥꯟꯅꯔꯣꯏ ꯃꯔꯤ ꯑꯁꯤ ꯃꯈꯣꯏꯒꯤ ꯈꯣꯡꯆꯠꯁꯤꯡ ꯑꯗꯨ ꯂꯣꯏꯁꯤꯟꯈꯤꯗꯦ, ꯑꯃꯁꯨꯡ ꯒ꯭ꯔꯦ ꯁ꯭ꯂꯣꯊꯗ ꯄꯨꯟꯅ ꯁꯥꯟꯅꯔꯣꯏ ꯱꯱꯷ꯀꯤ ꯃꯅꯨꯡꯗ ꯴꯵ꯗꯤ ꯂꯝꯖꯦꯜ ꯑꯗꯨꯗ ꯔꯦꯀꯣꯔꯗ ꯇꯧꯈꯤꯗꯕ ꯑꯣꯏꯈꯤ꯫",
+    "ref": "ꯅꯨꯄꯤꯒꯤ ꯁꯤꯠꯇꯤꯡ ꯒ꯭ꯔꯨꯄꯇꯥ ꯁ꯭ꯀꯤꯌꯔ ꯃꯔꯤꯅꯥ ꯃꯈꯣꯏꯒꯤ ꯔꯅꯁꯤꯡ ꯂꯣꯏꯁꯤꯟꯕꯥ ꯉꯝꯈꯤꯗꯦ, ꯑꯃꯁꯨꯡ ꯖꯥꯏꯟꯇ ꯁ꯭ꯂꯥꯂꯝꯗꯥ ꯌꯥꯎꯕꯥ ꯑꯄꯨꯟꯕꯥ ꯁ꯭ꯀꯤꯌꯔ 117ꯒꯤ ꯃꯅꯨꯡꯗꯥ 45ꯅꯥ ꯔꯦꯁ ꯑꯁꯤꯗ ꯔꯦꯡꯀ ꯆꯟꯕꯥ ꯉꯝꯈꯤꯗꯦ꯫"
+   }
+  ],
+  "sentence_mni2en": [
+   {
+    "src": "1993ꯗꯥ ꯁꯣ ꯑꯁꯤ ꯊꯥꯗꯣꯛꯂꯕꯁꯨ ꯃꯍꯥꯛꯅ ꯑꯦꯒꯖꯤꯀ꯭ꯌꯨꯇꯤꯕ ꯗꯤꯔꯦꯛꯇꯔꯒꯤ ꯃꯤꯡꯊꯣꯂ ꯑꯁꯤ ꯑꯗꯨꯃꯛ ꯄꯥꯏꯈꯤ ꯑꯃꯁꯨꯡ ꯃꯈꯥ ꯇꯥꯅꯥ ꯔꯣꯌꯦꯂꯇꯤꯁꯤꯡꯗꯥ ꯁꯤꯖꯟ ꯈꯨꯗꯤꯡꯒꯤ ꯗꯣꯂꯔ ꯃꯤꯂꯤꯟ ꯇꯔꯥ ꯍꯦꯟꯅꯥ ꯐꯪꯈꯤ꯫",
+    "out": "Despite his resignation in 1993, he retained the same executive directorial position and continued to earn more than ten million rupees a year on royalties.",
+    "ref": "Despite leaving the show in 1993 he kept the title of executive producer, and continued to receive tens of millions of dollars every season in royalties."
+   },
+   {
+    "src": "ꯑꯦꯝ.ꯑꯦꯁ. ꯑꯁꯤ ꯕ꯭ꯔꯦꯏꯟ, ꯁ꯭ꯄꯥꯏꯅꯦꯂ ꯀꯣꯔ꯭ꯗ ꯑꯃꯁꯨꯡ ꯑꯣꯞꯇꯤꯛ ꯅꯔꯚꯁꯤꯡꯅꯥ ꯁꯦꯝꯕꯥ ꯁꯦꯟꯇꯔꯦꯜ ꯅꯔꯚꯁꯀꯤ ꯄꯊꯥꯞꯇꯥ ꯁꯣꯛꯍꯟꯕ ꯂꯥꯏꯅ ꯑꯃꯅꯤ꯫",
+    "out": "MS is a syndrome that affects the structural integrity of the brain, created by blood vessels, arteries and veins.",
+    "ref": "MS is a disease that affects the central nervous system, which is made up of the brain, the spinal cord and the optic nerve."
+   },
+   {
+    "src": "ꯅꯨꯄꯤꯒꯤ ꯁꯤꯠꯇꯤꯡ ꯒ꯭ꯔꯨꯄꯇꯥ ꯁ꯭ꯀꯤꯌꯔ ꯃꯔꯤꯅꯥ ꯃꯈꯣꯏꯒꯤ ꯔꯅꯁꯤꯡ ꯂꯣꯏꯁꯤꯟꯕꯥ ꯉꯝꯈꯤꯗꯦ, ꯑꯃꯁꯨꯡ ꯖꯥꯏꯟꯇ ꯁ꯭ꯂꯥꯂꯝꯗꯥ ꯌꯥꯎꯕꯥ ꯑꯄꯨꯟꯕꯥ ꯁ꯭ꯀꯤꯌꯔ 117ꯒꯤ ꯃꯅꯨꯡꯗꯥ 45ꯅꯥ ꯔꯦꯁ ꯑꯁꯤꯗ ꯔꯦꯡꯀ ꯆꯟꯕꯥ ꯉꯝꯈꯤꯗꯦ꯫",
+    "out": "Three attempts by the women's diving team failed to clear their records, and only 45 of a combined 117 divers in the event were able to make it past the final.",
+    "ref": "Four skiers in the women's sitting group failed to finish their runs, and 45 of the 117 total skiers in the Giant Slalom failed to rank in the race."
+   }
+  ],
+  "smol_en2mni": [
+   {
+    "src": "It allows me to work by following my vibes and molding my teaching style to the learning style of the audience.",
+    "out": "ꯃꯁꯤꯅ ꯑꯩꯉꯣꯟꯗ ꯑꯩꯒꯤ ꯄꯨꯛꯅꯤꯡ-ꯋꯥꯈꯜ ꯑꯃꯁꯨꯡ ꯑꯩ ꯇꯥꯛꯄꯒꯤ ꯃꯑꯣꯡ ꯑꯗꯨ ꯑꯌꯦꯡꯕꯁꯤꯡꯕꯨ ꯇꯝꯅꯕꯒꯤ ꯃꯑꯣꯡ ꯑꯃꯒꯨꯝꯕꯗ ꯑꯣꯟꯊꯣꯛꯅꯕ ꯌꯥꯍꯜꯂꯤ꯫",
+    "ref": "ꯃꯁꯤꯅ ꯑꯩꯕꯨ ꯑꯩꯒꯤ ꯄꯨꯛꯅꯤꯡꯒꯤ ꯏꯍꯨꯜ ꯏꯟꯗꯨꯅ ꯊꯕꯛ ꯇꯧꯕ ꯑꯃꯗꯤ ꯑꯩꯒꯤ ꯇꯥꯛꯄꯤ ꯇꯝꯕꯤꯕꯒꯤ ꯃꯑꯣꯡꯕꯨ ꯑꯌꯦꯡꯕꯁꯤꯡꯒ ꯇꯝꯕꯒꯤ ꯃꯑꯣꯡꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅ ꯁꯦꯝꯕ ꯌꯥꯍꯜꯂꯤ꯫"
+   },
+   {
+    "src": "The unrelenting soul-force of those who would hold us accountable blows that all away.",
+    "out": "ꯑꯩꯈꯣꯏꯅ ꯆꯩꯔꯥꯛ ꯄꯤꯕ ꯉꯝꯕ ꯃꯤꯑꯣꯏ ꯑꯗꯨꯒꯤ ꯃꯈꯥ ꯇꯥꯅ-ꯇꯞꯅ ꯂꯩꯕ ꯋꯥꯈꯜ ꯑꯗꯨꯅ ꯄꯨꯝꯅꯃꯛ ꯑꯗꯨ ꯃꯥꯡꯍꯜꯂꯤ꯫",
+    "ref": "ꯑꯩꯈꯣꯏꯗ ꯇꯥꯏꯅꯒꯗꯕꯒꯤ ꯍꯣꯠꯅꯔꯤꯕ ꯃꯈꯣꯏꯒꯤ ꯍꯟꯕ ꯅꯥꯏꯗꯕ ꯊꯋꯥꯏ-ꯁꯥꯐꯨꯅ ꯄꯨꯝꯅꯃꯛ ꯑꯗꯨ ꯍꯨꯝꯗꯣꯛꯈ꯭ꯔꯦ꯫"
+   },
+   {
+    "src": "When taken regularly in therapeutic doses, ginger root can effectively cure nausea;",
+    "out": "ꯇꯨꯡꯒꯤ ꯑꯣꯏꯅ ꯂꯥꯏꯌꯦꯡꯕꯗ ꯆꯥꯡ ꯅꯥꯏꯅ ꯐꯪꯕ ꯒ꯭ꯌꯥꯟ ꯃꯆꯨꯅ ꯍꯥꯀꯆꯥꯡ ꯉꯥꯛꯊꯣꯛꯄꯗ ꯀꯥꯟꯅꯕ ꯑꯣꯏ ꯫",
+    "ref": "ꯂꯥꯌꯦꯡꯕꯒꯤ ꯆꯥꯡꯗ ꯆꯥꯡ ꯅꯥꯏꯅ ꯆꯥꯔꯕꯗꯤ, ꯁꯤꯡ ꯃꯔꯥꯅ ꯑꯣꯅꯤꯡ ꯑꯣꯅꯤꯡ ꯇꯧꯕ ꯅꯤꯡꯊꯤꯅ ꯐꯍꯟꯕ ꯉꯝꯃꯤ;"
+   }
+  ],
+  "smol_mni2en": [
+   {
+    "src": "ꯃꯁꯤꯅ ꯑꯩꯕꯨ ꯑꯩꯒꯤ ꯄꯨꯛꯅꯤꯡꯒꯤ ꯏꯍꯨꯜ ꯏꯟꯗꯨꯅ ꯊꯕꯛ ꯇꯧꯕ ꯑꯃꯗꯤ ꯑꯩꯒꯤ ꯇꯥꯛꯄꯤ ꯇꯝꯕꯤꯕꯒꯤ ꯃꯑꯣꯡꯕꯨ ꯑꯌꯦꯡꯕꯁꯤꯡꯒ ꯇꯝꯕꯒꯤ ꯃꯑꯣꯡꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅ ꯁꯦꯝꯕ ꯌꯥꯍꯜꯂꯤ꯫",
+    "out": "This makes me able to teach and practice my teaching style according to the needs of the students by keeping my emotions in check .",
+    "ref": "It allows me to work by following my vibes and molding my teaching style to the learning style of the audience."
+   },
+   {
+    "src": "ꯑꯩꯈꯣꯏꯗ ꯇꯥꯏꯅꯒꯗꯕꯒꯤ ꯍꯣꯠꯅꯔꯤꯕ ꯃꯈꯣꯏꯒꯤ ꯍꯟꯕ ꯅꯥꯏꯗꯕ ꯊꯋꯥꯏ-ꯁꯥꯐꯨꯅ ꯄꯨꯝꯅꯃꯛ ꯑꯗꯨ ꯍꯨꯝꯗꯣꯛꯈ꯭ꯔꯦ꯫",
+    "out": "Their hope of winning the match has been shattered by all these things.",
+    "ref": "The unrelenting soul-force of those who would hold us accountable blows that all away."
+   },
+   {
+    "src": "ꯂꯥꯌꯦꯡꯕꯒꯤ ꯆꯥꯡꯗ ꯆꯥꯡ ꯅꯥꯏꯅ ꯆꯥꯔꯕꯗꯤ, ꯁꯤꯡ ꯃꯔꯥꯅ ꯑꯣꯅꯤꯡ ꯑꯣꯅꯤꯡ ꯇꯧꯕ ꯅꯤꯡꯊꯤꯅ ꯐꯍꯟꯕ ꯉꯝꯃꯤ;",
+    "out": "If you eat enough regularly, you can easily improve your digestion by eating more beans.",
+    "ref": "When taken regularly in therapeutic doses, ginger root can effectively cure nausea;"
+   }
+  ],
+  "paragraph_en2mni": [
+   {
+    "src": "Singer Sanju Sharma started the evening, followed by Jai Shankar Choudhary. esented the chhappan bhog bhajan as well. Singer, Raju Khandelwal was accompanying him. For a comparison of population that surprises many: There are more African Americans living in the US than there are Canadian citizens. Since Montevideo is south of the Equator, it is summer there when it's winter in the Northern Hemisphere and vice versa.",
+    "out": "ꯏꯁꯩ-ꯅꯣꯡꯃꯥꯏ ꯇꯧꯕ ꯁꯟꯖꯨ ꯁꯤꯡꯍ ꯁꯥꯍꯨꯅ ꯅꯨꯃꯤꯠ ꯆꯨꯞꯄ ꯑꯗꯨ ꯍꯧꯈꯤ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯖꯌ ꯁꯥꯟꯆꯨꯔ ꯈꯕꯔꯅ ꯎꯠꯈꯤ꯫ ꯏꯁꯩ-ꯅꯣꯡꯃꯥꯏꯒꯤ ꯑꯣꯏꯕ, ꯔꯥꯖꯨ ꯈꯥꯟꯗ꯭ꯋꯔꯟꯕꯨ ꯃꯍꯥꯛꯀꯤ ꯁꯔꯨꯛ ꯌꯥꯃꯤꯟꯅꯕ ꯑꯣꯏꯈꯤ꯫ ꯃꯤꯁꯤꯡꯒ ꯃꯥꯟꯅꯕ ꯑꯃ ꯑꯣꯏꯅ ꯎꯕ ꯐꯪꯕ: ꯌꯨ.ꯑꯦꯁ.ꯇ ꯀꯦꯅꯤꯌꯥꯒꯤ ꯃꯤꯑꯣꯏꯁꯤꯡꯗꯒꯤ ꯍꯦꯟꯅ ꯑꯃꯦꯔꯤꯀꯥꯒꯤ ꯃꯤꯑꯣꯏ ꯂꯩ꯫ ꯃꯣꯟꯇꯤꯗꯤꯄꯤꯟ ꯑꯁꯤ ꯑꯦꯊꯦꯟꯁꯀꯤ ꯈꯥ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩ, ꯃꯔꯝ ꯑꯗꯨꯅꯥ ꯑꯋꯥꯡ ꯊꯪꯕ ꯃꯥꯏꯀꯩꯗꯗꯤ ꯅꯤꯡꯊꯝꯊꯥ ꯑꯣꯏ ꯑꯃꯁꯨꯡ ꯅꯣꯡꯄꯣꯛ ꯊꯪꯕ ꯃꯥꯏꯀꯩꯗꯗꯤ ꯅꯤꯡꯊꯝꯊꯥ ꯑꯣꯏ꯫",
+    "ref": "ꯅꯨꯃꯤꯗꯥꯡ ꯋꯥꯏꯔꯝ ꯑꯗꯨ ꯁꯩꯁꯛꯄꯥ ꯁꯟꯖꯨ ꯁꯔ꯭ꯃꯅꯥ ꯍꯧꯗꯣꯛꯈꯤ, ꯖꯌ ꯁꯪꯀꯔ ꯆꯧꯙꯔꯤꯅꯥ ꯃꯈꯥ ꯁꯝꯊꯈꯤ꯫ꯁꯞꯄꯟ ꯚꯣꯒ ꯚꯖꯟꯁꯨ ꯈꯨꯗꯣꯜ ꯇꯝꯈꯤ꯫ꯁꯩꯁꯛꯄꯥ ꯔꯥꯖꯨ ꯈꯟꯗꯦꯂꯋꯥꯂꯁꯨ ꯃꯍꯥꯛꯀꯥ ꯁꯛꯃꯤꯟꯅꯈꯤ꯫ ꯃꯤꯑꯣꯏ ꯀꯌꯥꯕꯨ ꯑꯉꯛꯄꯥ ꯄꯣꯛꯍꯟꯕꯥ ꯃꯤꯁꯤꯡ ꯆꯥꯡꯗꯝꯅꯕꯒꯤ ꯃꯑꯣꯡ ꯑꯃ: ꯀꯦꯅꯥꯗꯒꯤ ꯅꯥꯒ꯭ꯔꯤꯛ ꯃꯁꯤꯡꯗꯒꯤ ꯍꯦꯟꯅꯥ ꯑꯐ꯭ꯔꯤꯀꯥꯅ ꯑꯃꯦꯔꯤꯀꯥꯅꯁꯤꯡꯅꯥ US ꯇꯥ ꯂꯩ꯫ ꯃꯣꯟꯇꯦꯚꯤꯗꯤꯑꯣ ꯑꯁꯤ ꯏꯀ꯭ꯋꯦꯇꯔꯒꯤ ꯈꯥꯗꯥ ꯂꯩꯕꯅꯥ ꯃꯔꯝ ꯑꯣꯏꯔꯒꯥ ꯑꯋꯥꯡ ꯊꯪꯕꯥ ꯍꯦꯃꯤꯁꯐꯤꯌꯔꯗꯥ ꯅꯤꯡꯊꯝ ꯊꯥ ꯑꯣꯏꯕꯥ ꯃꯇꯝꯗ ꯃꯐꯝ ꯑꯗꯨꯗ ꯀꯥꯂꯦꯟ ꯑꯣꯏ ꯑꯃꯁꯨꯡ ꯑꯣꯟꯅ-ꯇꯩꯅꯕꯥ ꯑꯣꯏ꯫"
+   },
+   {
+    "src": "Naturalists and philosophers focused on classical texts and, in particular, on the Bible in Latin. It is still produced today, but more importantly its aspect ratio has been inherited by digital camera image sensor formats. Curtis Cooper, a mathematician and computer science professor at the University of Central Missouri, has discovered the largest known prime number to date on January 25.",
+    "out": "ꯅꯦꯆꯔꯦꯜ ꯍꯤꯁ꯭ꯇꯔꯤꯌꯟꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯐꯤꯖꯤꯁꯤꯁ꯭ꯠꯁꯤꯡꯅ ꯀ꯭ꯂꯥꯁꯤꯀꯦꯜ ꯂꯥꯏꯔꯤꯛꯁꯤꯡꯗ ꯃꯤꯠꯌꯦꯡ ꯊꯝꯈꯤ ꯑꯃꯁꯨꯡ ꯃꯔꯨꯑꯣꯏꯅ ꯏꯂꯤꯠ ꯗꯦꯜꯂꯤꯗ ꯃꯤꯠꯌꯦꯡ ꯊꯝꯈꯤ꯫ ꯃꯁꯤ ꯍꯧꯖꯤꯛ ꯐꯥꯎꯕ ꯄꯨꯊꯣꯛꯄ ꯉꯝꯂꯦ, ꯑꯗꯨꯕꯨ ꯍꯦꯟꯅ ꯃꯔꯨꯑꯣꯏꯕ ꯃꯔꯝꯗꯤ ꯃꯁꯤꯒꯤ ꯃꯑꯣꯡ-ꯃꯇꯧ ꯑꯁꯤ ꯗꯤ ꯔꯦꯗꯤꯌꯣ ꯀꯥꯔꯗꯀꯤ ꯏꯛꯌꯨꯏꯌꯔ ꯁ꯭ꯇꯦꯛ ꯁꯤꯁꯇꯦꯝꯁꯤꯡꯗ ꯂꯧꯗꯨꯅ ꯂꯥꯛꯂꯤ ꯫ ꯁꯥꯏꯟꯁ꯭ꯌꯦꯜ ꯑꯃꯁꯨꯡ ꯁꯦꯟꯇ꯭ꯔꯦꯜ ꯃꯣꯔꯤꯁꯁꯀꯤ ꯀꯣꯂꯦꯖ ꯑꯣꯐ ꯑꯃꯦꯔꯤꯀꯥꯒꯤ ꯀꯝꯄ꯭ꯌꯨꯇꯔ ꯁꯥꯏꯟꯁꯦꯁ ꯄ꯭ꯔꯣꯐꯦꯁꯔ ꯑꯃ ꯑꯣꯏꯔꯤꯕ ꯀꯦꯇꯔꯜ ꯀꯣꯔꯁꯅ ꯖꯅꯨꯋꯥꯔꯤ ꯲꯵ꯗ ꯍꯧꯖꯤꯛ ꯐꯥꯎꯕꯗ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯈꯪꯂꯕ ꯄꯔꯐ꯭ꯌꯨꯝ ꯅꯝꯕꯔ ꯑꯗꯨ ꯐꯪꯈꯤ꯫",
+    "ref": "ꯅꯦꯆꯔꯦꯂꯤꯁꯇꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯐꯤꯂꯣꯖꯐꯔꯁꯤꯡꯅꯥ ꯀꯂꯥꯁꯤꯀꯦꯜ ꯑꯣꯏꯕꯥ ꯂꯥꯏꯔꯤꯛꯁꯤꯡꯗꯥ ꯃꯥꯏ ꯑꯣꯟꯁꯤꯟꯈꯤ, ꯃꯔꯨꯑꯣꯏꯅꯥ ꯂꯦꯇꯤꯟꯗꯥ ꯏꯕꯥ ꯕꯥꯏꯕꯜꯗ꯫ ꯃꯁꯤ ꯍꯧꯖꯤꯛ ꯐꯥꯎꯕꯗ ꯁꯤꯖꯤꯟꯅꯔꯤ, ꯑꯗꯨꯝꯑꯣꯏꯅꯃꯛ ꯃꯥꯒꯤ ꯑꯦꯁ꯭ꯄꯦꯛꯇ ꯔꯦꯁꯤꯑꯣ ꯑꯁꯤ ꯗꯤꯖꯤꯇꯦꯜ ꯀꯦꯃꯔꯥ ꯏꯃꯦꯖ ꯁꯦꯟꯁꯔ ꯐꯣꯔꯃꯦꯠꯁꯤꯡꯗꯅꯥ ꯍꯦꯟꯅꯥ ꯃꯔꯨꯑꯣꯏꯅꯥ ꯁꯤꯖꯤꯟꯅꯔꯤ꯫ ꯃꯦꯊꯃꯦꯇꯤꯁꯤꯌꯟ ꯑꯃꯁꯨꯡ ꯌꯨꯅꯤꯚꯔꯁꯤꯇꯤ ꯑꯣꯐ ꯁꯦꯟꯇꯔꯦꯜ ꯃꯤꯁꯣꯔꯤꯗꯥ ꯀꯝꯄꯌꯨꯇꯔ ꯁꯥꯏꯟꯁꯀꯤ ꯄ꯭ꯔꯣꯐꯦꯁꯔ ꯑꯃ ꯑꯣꯏꯔꯤꯕꯥ ꯀꯔꯇꯤꯁ ꯀꯨꯄꯔꯅꯥ ꯖꯅꯨꯋꯥꯔꯤ ꯇꯥꯡ 25ꯗꯥ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯑꯣꯕꯥ ꯄ꯭ꯔꯥꯏꯃ ꯅꯝꯕꯔ ꯑꯗꯨ ꯄꯨꯊꯣꯛꯈꯤ꯫"
+   },
+   {
+    "src": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness. Its all-pervading power affected everyone from king to commoner. Pronunciation is relatively easy in Italian since most words are pronounced exactly how they are written",
+    "out": "ꯅꯣꯡꯃꯗꯥ ꯍꯦꯟꯅ ꯑꯋꯥꯡ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩꯕ ꯃꯐꯝ ꯑꯁꯤ ꯌꯥꯝꯅ ꯊꯨꯅ ꯃꯤꯁꯤꯡ ꯌꯥꯝꯗꯅ ꯂꯩ ꯑꯃꯁꯨꯡ ꯈꯔꯃꯈꯩ ꯌꯨꯝ ꯂꯩꯖꯗꯕ ꯂꯝ ꯑꯃꯅꯤ꯫ ꯃꯁꯤꯒꯤ ꯄꯥꯛ-ꯆꯥꯎꯔꯕ ꯁꯛꯇꯤ ꯑꯁꯤꯅ ꯅꯤꯡꯊꯧꯗꯒꯤ ꯍꯧꯔꯒ ꯑꯄꯤꯛꯄ ꯃꯤꯑꯣꯏ ꯐꯥꯎꯕ ꯄꯨꯝꯅꯃꯛ ꯏꯊꯤꯜ ꯄꯤꯈꯤ ꯫ ꯏꯪ ꯱꯹꯰꯳ꯒꯤ ꯇꯥꯡ ꯲꯷ꯇ, ꯃꯍꯥꯛ ꯃꯍꯥꯛꯀꯤ ꯏꯃꯨꯡ ꯃꯅꯨꯡꯒꯥ ꯂꯣꯌꯅꯅꯥ ꯅ꯭ꯌꯨ ꯌꯣꯔꯛ ꯁꯤꯇꯤꯗꯥ ꯆꯠꯈꯤ꯫",
+    "ref": "ꯑꯋꯥꯡꯗꯒꯤ ꯌꯥꯝꯅ ꯆꯪꯁꯤꯟꯕꯥ ꯆꯥꯎꯔꯕꯥ ꯃꯐꯝꯁꯤꯡ ꯑꯁꯤ ꯃꯤ ꯌꯥꯝꯅ ꯇꯥꯗꯦ ꯑꯃꯁꯨꯡ ꯃꯐꯝ ꯈꯔꯗꯤ ꯃꯤ ꯇꯥꯗꯕꯥ ꯂꯝꯂꯛꯅꯤ꯫ ꯑꯁꯤꯒꯨꯝꯕꯥ ꯍꯤꯔꯝ ꯈꯨꯗꯤꯡꯗꯥ ꯁꯛꯇꯤ ꯄꯥꯏꯕꯒꯤ ꯊꯧꯑꯣꯡꯅꯥ ꯅꯤꯡꯊꯧꯗꯒꯤ ꯃꯤꯆꯝ ꯄ꯭ꯔꯖꯥ ꯐꯥꯎꯕꯗ ꯆꯩꯊꯦꯡ ꯐꯪꯍꯟꯈꯤ꯫ ꯋꯥꯍꯩ ꯑꯌꯥꯝꯕꯅꯥ ꯍꯥꯏꯗꯣꯛꯄꯥ ꯃꯇꯝꯗ ꯏꯔꯤꯕꯥ ꯑꯗꯨꯒꯥ ꯆꯞ ꯆꯥꯟꯅꯅ ꯇꯥꯕꯥ ꯉꯝꯕꯅꯥ ꯏꯇꯂꯤꯌꯟꯗꯥ ꯈꯣꯟꯊꯣꯛ ꯄꯨꯊꯣꯛꯄꯥ ꯍꯥꯏꯕꯁꯤ ꯑꯇꯩꯒꯥ ꯌꯦꯡꯅꯕꯗꯥ ꯈꯔꯥ ꯂꯥꯏꯅꯥ ꯊꯣꯛꯏ꯫"
+   }
+  ],
+  "paragraph_mni2en": [
+   {
+    "src": "ꯅꯨꯃꯤꯗꯥꯡ ꯋꯥꯏꯔꯝ ꯑꯗꯨ ꯁꯩꯁꯛꯄꯥ ꯁꯟꯖꯨ ꯁꯔ꯭ꯃꯅꯥ ꯍꯧꯗꯣꯛꯈꯤ, ꯖꯌ ꯁꯪꯀꯔ ꯆꯧꯙꯔꯤꯅꯥ ꯃꯈꯥ ꯁꯝꯊꯈꯤ꯫ꯁꯞꯄꯟ ꯚꯣꯒ ꯚꯖꯟꯁꯨ ꯈꯨꯗꯣꯜ ꯇꯝꯈꯤ꯫ꯁꯩꯁꯛꯄꯥ ꯔꯥꯖꯨ ꯈꯟꯗꯦꯂꯋꯥꯂꯁꯨ ꯃꯍꯥꯛꯀꯥ ꯁꯛꯃꯤꯟꯅꯈꯤ꯫ ꯃꯤꯑꯣꯏ ꯀꯌꯥꯕꯨ ꯑꯉꯛꯄꯥ ꯄꯣꯛꯍꯟꯕꯥ ꯃꯤꯁꯤꯡ ꯆꯥꯡꯗꯝꯅꯕꯒꯤ ꯃꯑꯣꯡ ꯑꯃ: ꯀꯦꯅꯥꯗꯒꯤ ꯅꯥꯒ꯭ꯔꯤꯛ ꯃꯁꯤꯡꯗꯒꯤ ꯍꯦꯟꯅꯥ ꯑꯐ꯭ꯔꯤꯀꯥꯅ ꯑꯃꯦꯔꯤꯀꯥꯅꯁꯤꯡꯅꯥ US ꯇꯥ ꯂꯩ꯫ ꯃꯣꯟꯇꯦꯚꯤꯗꯤꯑꯣ ꯑꯁꯤ ꯏꯀ꯭ꯋꯦꯇꯔꯒꯤ ꯈꯥꯗꯥ ꯂꯩꯕꯅꯥ ꯃꯔꯝ ꯑꯣꯏꯔꯒꯥ ꯑꯋꯥꯡ ꯊꯪꯕꯥ ꯍꯦꯃꯤꯁꯐꯤꯌꯔꯗꯥ ꯅꯤꯡꯊꯝ ꯊꯥ ꯑꯣꯏꯕꯥ ꯃꯇꯝꯗ ꯃꯐꯝ ꯑꯗꯨꯗ ꯀꯥꯂꯦꯟ ꯑꯣꯏ ꯑꯃꯁꯨꯡ ꯑꯣꯟꯅ-ꯇꯩꯅꯕꯥ ꯑꯣꯏ꯫",
+    "out": "The evening started with singer Sushant Singh Rajput, followed by Javed Akhtar. Also, the film received a warm welcome from the audience. A popular way to measure popularity: more people in France than in Russia, more Americans than Canadians, and so on. The Sahara Desert is hot during the summer months due to its position at the equator while it is cold and dry in the northern hemisphere when it is winter there.",
+    "ref": "Singer Sanju Sharma started the evening, followed by Jai Shankar Choudhary. esented the chhappan bhog bhajan as well. Singer, Raju Khandelwal was accompanying him. For a comparison of population that surprises many: There are more African Americans living in the US than there are Canadian citizens. Since Montevideo is south of the Equator, it is summer there when it's winter in the Northern Hemisphere and vice versa."
+   },
+   {
+    "src": "ꯅꯦꯆꯔꯦꯂꯤꯁꯇꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯐꯤꯂꯣꯖꯐꯔꯁꯤꯡꯅꯥ ꯀꯂꯥꯁꯤꯀꯦꯜ ꯑꯣꯏꯕꯥ ꯂꯥꯏꯔꯤꯛꯁꯤꯡꯗꯥ ꯃꯥꯏ ꯑꯣꯟꯁꯤꯟꯈꯤ, ꯃꯔꯨꯑꯣꯏꯅꯥ ꯂꯦꯇꯤꯟꯗꯥ ꯏꯕꯥ ꯕꯥꯏꯕꯜꯗ꯫ ꯃꯁꯤ ꯍꯧꯖꯤꯛ ꯐꯥꯎꯕꯗ ꯁꯤꯖꯤꯟꯅꯔꯤ, ꯑꯗꯨꯝꯑꯣꯏꯅꯃꯛ ꯃꯥꯒꯤ ꯑꯦꯁ꯭ꯄꯦꯛꯇ ꯔꯦꯁꯤꯑꯣ ꯑꯁꯤ ꯗꯤꯖꯤꯇꯦꯜ ꯀꯦꯃꯔꯥ ꯏꯃꯦꯖ ꯁꯦꯟꯁꯔ ꯐꯣꯔꯃꯦꯠꯁꯤꯡꯗꯅꯥ ꯍꯦꯟꯅꯥ ꯃꯔꯨꯑꯣꯏꯅꯥ ꯁꯤꯖꯤꯟꯅꯔꯤ꯫ ꯃꯦꯊꯃꯦꯇꯤꯁꯤꯌꯟ ꯑꯃꯁꯨꯡ ꯌꯨꯅꯤꯚꯔꯁꯤꯇꯤ ꯑꯣꯐ ꯁꯦꯟꯇꯔꯦꯜ ꯃꯤꯁꯣꯔꯤꯗꯥ ꯀꯝꯄꯌꯨꯇꯔ ꯁꯥꯏꯟꯁꯀꯤ ꯄ꯭ꯔꯣꯐꯦꯁꯔ ꯑꯃ ꯑꯣꯏꯔꯤꯕꯥ ꯀꯔꯇꯤꯁ ꯀꯨꯄꯔꯅꯥ ꯖꯅꯨꯋꯥꯔꯤ ꯇꯥꯡ 25ꯗꯥ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯑꯣꯕꯥ ꯄ꯭ꯔꯥꯏꯃ ꯅꯝꯕꯔ ꯑꯗꯨ ꯄꯨꯊꯣꯛꯈꯤ꯫",
+    "out": "The mathematicians and physicists had made breakthroughs in the standard books, especially in the English language. This is still being used, although its complexity has become more particularly useful for digital video camera devices. Professor Kishore Kumar, a professor of computer science at the Indian Institute of Technology, released the highest power number on 25 January.",
+    "ref": "Naturalists and philosophers focused on classical texts and, in particular, on the Bible in Latin. It is still produced today, but more importantly its aspect ratio has been inherited by digital camera image sensor formats. Curtis Cooper, a mathematician and computer science professor at the University of Central Missouri, has discovered the largest known prime number to date on January 25."
+   },
+   {
+    "src": "ꯑꯋꯥꯡꯗꯒꯤ ꯌꯥꯝꯅ ꯆꯪꯁꯤꯟꯕꯥ ꯆꯥꯎꯔꯕꯥ ꯃꯐꯝꯁꯤꯡ ꯑꯁꯤ ꯃꯤ ꯌꯥꯝꯅ ꯇꯥꯗꯦ ꯑꯃꯁꯨꯡ ꯃꯐꯝ ꯈꯔꯗꯤ ꯃꯤ ꯇꯥꯗꯕꯥ ꯂꯝꯂꯛꯅꯤ꯫ ꯑꯁꯤꯒꯨꯝꯕꯥ ꯍꯤꯔꯝ ꯈꯨꯗꯤꯡꯗꯥ ꯁꯛꯇꯤ ꯄꯥꯏꯕꯒꯤ ꯊꯧꯑꯣꯡꯅꯥ ꯅꯤꯡꯊꯧꯗꯒꯤ ꯃꯤꯆꯝ ꯄ꯭ꯔꯖꯥ ꯐꯥꯎꯕꯗ ꯆꯩꯊꯦꯡ ꯐꯪꯍꯟꯈꯤ꯫ ꯋꯥꯍꯩ ꯑꯌꯥꯝꯕꯅꯥ ꯍꯥꯏꯗꯣꯛꯄꯥ ꯃꯇꯝꯗ ꯏꯔꯤꯕꯥ ꯑꯗꯨꯒꯥ ꯆꯞ ꯆꯥꯟꯅꯅ ꯇꯥꯕꯥ ꯉꯝꯕꯅꯥ ꯏꯇꯂꯤꯌꯟꯗꯥ ꯈꯣꯟꯊꯣꯛ ꯄꯨꯊꯣꯛꯄꯥ ꯍꯥꯏꯕꯁꯤ ꯑꯇꯩꯒꯥ ꯌꯦꯡꯅꯕꯗꯥ ꯈꯔꯥ ꯂꯥꯏꯅꯥ ꯊꯣꯛꯏ꯫",
+    "out": "The vast expanses of the northward expansion were sparsely populated and some areas were uninhabited. In every such field, the process of conquest brought down resistance from kings to common people. The ability to speak in a language that was understood even while being recited is relatively easy compared to other languages.",
+    "ref": "Large areas further north are quite sparsely populated and some is nearly uninhabited wilderness. Its all-pervading power affected everyone from king to commoner. Pronunciation is relatively easy in Italian since most words are pronounced exactly how they are written"
+   }
+  ]
+ }
+}

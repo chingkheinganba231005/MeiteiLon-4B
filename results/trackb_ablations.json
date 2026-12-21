@@ -1,0 +1,62 @@
+[
+ {
+  "run": "mix16k",
+  "setup": "native x4 + translit, 16K ext",
+  "vocab": 34688,
+  "params_M": 13.3,
+  "steps": 1500,
+  "train_MB": 141.6,
+  "native_test_bpb": 0.7045271032186579,
+  "smol_bpb": 0.9031874779699602,
+  "translit_test_bpb": 0.5806115788749756,
+  "hours": 0.89
+ },
+ {
+  "run": "native16k",
+  "setup": "native only, 16K ext",
+  "vocab": 34688,
+  "params_M": 13.3,
+  "steps": 1500,
+  "train_MB": 120.0,
+  "native_test_bpb": 0.6288118894018275,
+  "smol_bpb": 0.8985291492536986,
+  "translit_test_bpb": 0.9368047904480311,
+  "hours": 0.76
+ },
+ {
+  "run": "scarce-mix16k",
+  "setup": "0.5M native tokens x31 + translit",
+  "vocab": 34688,
+  "params_M": 13.3,
+  "steps": 1500,
+  "train_MB": 141.6,
+  "native_test_bpb": 0.7190021850169703,
+  "smol_bpb": 0.9247826784524544,
+  "translit_test_bpb": 0.5805507467493243,
+  "hours": 0.52
+ },
+ {
+  "run": "scarce-native16k",
+  "setup": "only 0.5M native tokens, no translit",
+  "vocab": 34688,
+  "params_M": 13.3,
+  "steps": 1500,
+  "train_MB": 120.0,
+  "native_test_bpb": 1.0839338357803687,
+  "smol_bpb": 1.5168523853834852,
+  "translit_test_bpb": 1.470797869138638,
+  "hours": 0.51
+ },
+ {
+  "run": "translit16k",
+  "setup": "translit only (no native), 16K ext",
+  "vocab": 34688,
+  "params_M": 13.3,
+  "steps": 1500,
+  "train_MB": 147.7,
+  "native_test_bpb": 1.0896814620452797,
+  "smol_bpb": 1.1980692881892816,
+  "translit_test_bpb": 0.5612172686096067,
+  "hours": 1.52
+ }
+]

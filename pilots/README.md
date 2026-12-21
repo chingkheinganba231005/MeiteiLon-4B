@@ -1,0 +1,38 @@
+# CPU pilots
+
+Small LoRA fine-tunes of MeiteiLon-2B v4 on a 4-core CPU, each testing one kind of chat-data row before it
+goes into the 4B's SFT mix. Every arm trains on the same 1,000 questions v4 was already trained on, plus its
+own extra rows, for one pass, then answers the tests through llama-server with the apps' settings.
+
+| arm | training rows | question it answers |
+|---|---|---|
+| v4 | none | the baseline |
+| A | 1,000 trained questions as written | the control: does one more pass alone change anything? |
+| B | the same, half of them reworded or mistyped | do rewordings in training make answers stable to rewording? |
+| C | A + 1,600 name translation rows (Manipuri Wikipedia titles) | does it read and write names better? |
+| D | A + 1,286 thinking rows (seed questions and chats) | does thinking mode read the question better? |
+| E | A + 2,000 Mayek → English rows (BPCC) | does more reading practice fix misread words? |
+
+Tests:
+
+| test | what it is |
+|---|---|
+| T1 | 200 other trained questions, as written, reworded and mistyped; chrF++ against the trained answer |
+| MayekQA | `bench/mayekqa.jsonl` |
+| MayekQA-para | `bench/mayekqa_para.jsonl`, the same questions reworded |
+| think | MayekQA with thinking on; `reading_score.py` scores the question it read against the English original |
+| names | 236 held-out names translated both ways, from `data/names_split.json` |
+
+## Running
+
+```
+pilots/setup.sh            # llama.cpp, v4 weights and app file, BPCC, v4's SFT rows (~10 GB)
+pilots/make_data.sh        # test_T1 and train_A..E into $PILOT_OUT (same seeds, same files every time)
+pilots/run_arm.sh v4
+pilots/run_arm.sh loraB "$PILOT_OUT/train_B.jsonl"
+python pilots/summarize.py
+```
+
+`run_all.sh` does all of it, about 15 hours on 4 cores. Paths are set in `env.sh` and can be overridden
+from the environment. MayekQA scoring back-translates answers with IndicTrans2: point `IT2PKGS` at its
+packages if they are not installed in the main environment.

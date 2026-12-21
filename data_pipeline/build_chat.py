@@ -1,0 +1,576 @@
+"""Build the SFT v4 mixture: the v3 mixture cleaned and rebalanced, plus everyday conversation data.
+
+Why v4: the v3 model answered general questions badly. Its instruction data (machine-translated Alpaca)
+taught it to refuse ("as an AI language model I cannot ..."), to call itself an OpenAI model and to
+expect long, task-style prompts, and it had no short questions of the kind people type into a chat box.
+v4 changes the data, not the recipe:
+
+  alpaca_meiteilon  filtered: no self-referential AI refusals, no OpenAI mentions, no code, no rhyme or
+                    haiku tasks, no rows that are mostly Latin script; then sampled (--alpaca-rows), and
+                    misspellings corrected: full consonants written for lonsum letters, ꯌ for ꯏ
+                    (data_pipeline/spelling.py; the v3 model copied them)
+  bpcc_mt           all of it, each row with an instruction drawn from several wordings, the apps' own
+                    wording first (v3 used one fixed sentence); gsm8k_translated kept as it is
+  bpcc_extra_mt     BPCC pairs v3 did not train on: the everyday set (short requests and questions)
+                    and ILCI (--extra-mt-sources), from $MM_DATA/parallel/bpcc_train.jsonl
+  bpcc_paragraph    2-4 BPCC pairs joined into one text, so the model translates whole paragraphs
+  chat_paragraph_mt whole answers from the conversation pool, translated in both directions (--par-rows)
+  chat_mni          Dolly, no_robots and OASST2 conversations (short everyday questions and chats),
+                    translated line by line with IndicTrans2 1B: data_pipeline/chat/chat_mni.jsonl.gz
+  chat_pivot        a share of those as "step by step" rows: the <think> block holds the question and
+                    answer in English, then the answer follows in Meetei Mayek (--pivot-frac); half
+                    carry the apps' \\boxed{} instruction, which the step-by-step button adds to any
+                    question, and are answered in plain text, as only maths answers go in a box
+  chat_en           some of the English originals, so the model keeps its English knowledge (--en-rows)
+  chat_qmt          questions translated mni->en and en->mni, so short Mayek questions map onto what
+                    the model knows in English (--qmt)
+  chat_seed         hand-written identity, small talk, limits, Manipur and everyday facts
+                    (data_pipeline/chat_seed.py), Mayek and English, repeated --seed-reps times
+  wiki_qa           "what is X / tell me about X" answered with the lead of the Manipuri Wikipedia
+                    article: data_pipeline/chat/wiki_qa.jsonl.gz
+  chat_history      a one-turn question from chat_mni, chat_seed or wiki_qa asked after an earlier,
+                    unrelated exchange, as the apps send the last exchange with every message
+
+Rows sharing a word 8-gram with an evaluation set are dropped, and so are chat rows whose question
+matches a MayekQA general or Manipur question (bench/mayekqa.jsonl).
+
+Usage:
+  python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $MM_DATA/sft/sft_v4.jsonl
+  python -m data_pipeline.build_chat wiki-qa --pages mniwiki_pages.jsonl   # rebuild data_pipeline/chat/wiki_qa.jsonl.gz
+"""
+from __future__ import annotations
+
+import argparse
+import collections
+import gzip
+import json
+import os
+import random
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from data_pipeline import chat_seed as CS  # noqa: E402
+from data_pipeline.build_math import BOXED_INSTR  # noqa: E402
+from data_pipeline.spelling import Speller, clean_counts  # noqa: E402
+from data_pipeline.build_corpus import eval_ngrams  # noqa: E402
+from data_pipeline.build_sft import MT_EN2MNI, MT_MNI2EN, row  # noqa: E402
+from mayek import script as S  # noqa: E402
+from training.chat_format import IM_END  # noqa: E402
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CHAT = os.path.join(REPO, "data_pipeline", "chat")
+SEED_LICENSE = "apache-2.0"
+
+# ----------------------------------------------------------------------------- Alpaca filter
+_AI = (r"ꯑꯦ\.? ?ꯑꯥꯏ|ꯑꯦꯌꯥꯏ|ꯑꯥꯔꯇꯤꯐꯤꯁꯤꯌꯦꯜ|ꯑꯥꯔꯇꯤꯐꯤꯁꯤꯑꯦꯜ|ꯂꯣꯟ ꯃꯣꯗꯦꯜ|ꯂꯣꯜ ꯃꯣꯗꯦꯜ|ꯂꯣꯂꯒꯤ ꯃꯣꯗꯦꯜ|ꯂꯦꯡꯒ꯭ꯋꯦꯖ ꯃꯣꯗꯦꯜ"
+       r"|ꯂꯣꯟꯒꯤ ꯃꯣꯗꯦꯜ|ꯑꯦꯁꯤꯁ꯭ꯇꯦꯟ꯭?ꯇ|ꯑꯦꯁ꯭ꯇꯦꯟ꯭?ꯇ")
+_B = r"(?<![\uABC0-\uABED])"   # word start: no Mayek letter, sign or virama before
+_I = re.compile(_B + r"ꯑꯩ(?:ꯍꯥꯛ|ꯉꯣꯟ|ꯈꯣꯌ|ꯅꯥ|ꯅ|ꯒꯤ|ꯍꯥꯛꯅꯥ|ꯍꯥꯛꯀꯤ|\s)")
+ALPACA_DROP = [
+    ("as_an_ai", re.compile(r"(?:" + _AI + r")\S*(?: \S+){0,2}? ꯑꯃꯥ? ꯑꯣꯏꯅꯥ?"      # "as an AI (language model) ..."
+                            r"|ꯃꯣꯗꯦꯜ ꯑꯃꯥ? ꯑꯣꯏꯅꯥ?,? ꯑꯩ")),
+    ("sorry", re.compile(r"^(?:ꯑꯩ\S* )?(?:ꯌꯥꯝꯅꯥ? )?ꯅꯨꯡꯉꯥꯏ(?:ꯇꯕ|ꯖꯩ)")),     # "I'm (very) sorry, but ..."
+    ("openai", re.compile(r"ꯑꯣꯄꯦꯟ ?ꯑꯦ|OpenAI|ChatGPT|GPT-?\d|ꯖꯤ\.? ?ꯄꯤ\.? ?ꯇꯤ")),
+    ("code", re.compile(r"```|\bdef |[{}]|</?\w+>|=\s*\[|ꯄꯥꯏꯊꯣꯟ|ꯖꯥꯚꯥꯁ꯭ꯀ꯭ꯔꯤꯞꯇ|ꯑꯦꯆ\.ꯇꯤ\.ꯑꯦꯝ\.ꯑꯦꯜ|ꯑꯦꯁ\.ꯀꯤꯎ\.ꯑꯦꯜ")),
+    ("rhyme", re.compile(_B + r"(?:ꯔꯥꯏ(?:ꯝ|ꯃ)|ꯍꯥꯏꯀꯨ)")),
+    ("url", re.compile(r"https?://|www\.")),
+]
+_AI_RE = re.compile(_AI)
+
+
+def user_text(prompt: str) -> str:
+    """The last user turn of a rendered prompt."""
+    return prompt.rsplit("<|im_start|>user\n", 1)[-1].split("<|im_end|>")[0]
+
+
+def ascii_share(text: str) -> float:
+    return sum(c.isascii() and c.isalpha() for c in text) / max(1, len(text))
+
+
+def speaks_as_ai(answer: str) -> bool:
+    """A sentence that mentions AI / a language model / an assistant and also says 'I'."""
+    return any(_AI_RE.search(s) and _I.search(s + " ") for s in re.split(r"[꯫!?;\n]", answer))
+
+
+def alpaca_drop_reason(user: str, answer: str) -> str | None:
+    """Why an Alpaca row should be dropped (None = keep)."""
+    if speaks_as_ai(answer) and not _AI_RE.search(user):
+        return "self_ai"
+    text = user + "\n" + answer
+    for name, pat in ALPACA_DROP:
+        if pat.search(answer if name in ("as_an_ai", "sorry") else text):
+            return name
+    if ascii_share(answer) > 0.2:
+        return "ascii"
+    return None
+
+
+def load_base(path, alpaca_rows, mt_rows, rng, stats):
+    alpaca, mt, other = [], [], []
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            r = json.loads(line)
+            if r["source"] == "alpaca_meiteilon":
+                why = alpaca_drop_reason(user_text(r["prompt"]), r["completion"].replace("<|im_end|>", ""))
+                if why:
+                    stats["alpaca_dropped_" + why] += 1
+                    continue
+                alpaca.append(r)
+            elif r["source"] == "bpcc_mt":
+                mt.append(r)
+            else:
+                other.append(r)
+    rng.shuffle(alpaca)
+    rng.shuffle(mt)
+    return alpaca[:alpaca_rows] + other, mt[:mt_rows]
+
+
+# ----------------------------------------------------------------------------- seed conversations
+def _uniq(xs):
+    return list(dict.fromkeys(x for x in xs if x))
+
+
+def seed_rows(it2: dict, reps: int = 3) -> list[dict]:
+    """Hand-written conversations (chat_seed.py) in Mayek (`reps` times) and English (once)."""
+    def mni(s):
+        return CS.OVERRIDES.get(s) or CS.fix_mni(it2[s])
+
+    out = []
+    msg = lambda t: [{"role": "user", "content": t}]  # noqa: E731
+    for name, groups in CS.SETS:
+        for gi, (qs, ans) in enumerate(groups):
+            mq = _uniq([mni(q) for q in qs] + [who_form(q, mni(q)) for q in qs] + CS.NATIVE_Q.get(qs[0], []))
+            ma = [mni(a) for a in ans]
+            for k in range(reps):
+                for qi, q in enumerate(mq):
+                    out.append(row(f"seed-{name}-{gi}-m{qi}-{k}", "chat_seed", SEED_LICENSE, f"seed_{name}",
+                                   msg(q), ma[(qi + k) % len(ma)]))
+            for qi, q in enumerate(qs):
+                out.append(row(f"seed-{name}-{gi}-e{qi}", "chat_seed", SEED_LICENSE, f"seed_{name}_en",
+                               msg(q), ans[qi % len(ans)]))
+    out.extend(dialog_rows(it2))
+    return [r for r in out if not CS.has_other_script(r["prompt"] + r["completion"])]
+
+
+def who_form(q_en: str, q_mni: str) -> str | None:
+    """'Who is X?' comes out of IndicTrans2 as 'X ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?' (which one); people say 'X ꯀꯅꯥꯅꯣ?'."""
+    if q_en.startswith(("Who is ", "Who was ")) and q_mni.endswith("ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?"):
+        return q_mni[: -len("ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?")] + "ꯀꯅꯥꯅꯣ?"
+    return None
+
+
+_NAME_FORMS = ("ꯇꯣꯝꯕꯥ", "ꯇꯣꯝꯕ")   # IndicTrans2 writes the template name both ways
+
+
+def _swap(text: str, name: str, place: str) -> str:
+    for form in _NAME_FORMS:
+        text = re.sub(form + r"(?![ꯤꯥ])", CS.NAMES[name], text)
+    return text.replace(CS.PLACES[CS.DIALOG_PLACE], CS.PLACES[place])
+
+
+def dialog_rows(it2: dict, n_names: int = 8) -> list[dict]:
+    """Two-turn chats where the user gives a name (or place) and asks for it back."""
+    rng = random.Random(5)
+    names, places = sorted(CS.NAMES), sorted(CS.PLACES)
+    out = []
+    for di, turns in enumerate(CS.DIALOGS):
+        en = [(u.replace("{NAME}", CS.DIALOG_NAME).replace("{PLACE}", CS.DIALOG_PLACE),
+               a.replace("{NAME}", CS.DIALOG_NAME).replace("{PLACE}", CS.DIALOG_PLACE)) for u, a in turns]
+        mni = [(CS.fix_mni(it2[u]), CS.fix_mni(it2[a])) for u, a in en]
+        uses_place = any("{PLACE}" in u + a for u, a in turns)
+        # the template must carry the name (and place) through translation, or swapping would be wrong
+        if not all(any(f in u for f in _NAME_FORMS) for u, _ in mni[:1]):
+            continue
+        if uses_place and CS.PLACES[CS.DIALOG_PLACE] not in mni[0][0]:
+            continue
+        for name in rng.sample(names, n_names):
+            place = rng.choice(places)
+            for lang, turns_l in (("m", mni), ("e", en)):
+                if lang == "m":
+                    t = [(_swap(u, name, place), _swap(a, name, place)) for u, a in turns_l]
+                else:
+                    t = [(u.replace(CS.DIALOG_NAME, name).replace(CS.DIALOG_PLACE, place),
+                          a.replace(CS.DIALOG_NAME, name).replace(CS.DIALOG_PLACE, place)) for u, a in turns_l]
+                (u1, a1), (u2, a2) = t
+                msgs = [{"role": "user", "content": u1}, {"role": "assistant", "content": a1},
+                        {"role": "user", "content": u2}]
+                out.append(row(f"seed-dialog-{di}-{name}-{lang}", "chat_seed", SEED_LICENSE, "seed_dialog", msgs, a2))
+    return out
+
+
+def fix_spelling(rows: list[dict], speller: Speller, sources: set[str], stats) -> None:
+    """Correct full consonants written for lonsum letters (and ꯌ for ꯏ) in rows of the given sources, in place."""
+    for r in rows:
+        if r["source"] in sources:
+            r["prompt"], a = speller.fix_text(r["prompt"])
+            r["completion"], b = speller.fix_text(r["completion"])
+            stats["spelling_fixed_" + r["source"]] += a + b
+
+
+def single_turn_pairs(rows: list[dict], sources: set[str]) -> list[tuple[str, str, str]]:
+    """(question, answer, licence) for one-turn, non-thinking Mayek rows of the given sources."""
+    out = []
+    for r in rows:
+        if r["source"] in sources and r["prompt"].count("<|im_start|>user") == 1 and r["prompt"].endswith("</think>\n\n"):
+            q, a = user_text(r["prompt"]), r["completion"][:-len(IM_END)]
+            if S.mayek_purity(q + " " + a) >= 0.9:
+                out.append((q, a, r["license"]))
+    return out
+
+
+def history_rows(rows: list[dict], n: int, rng, max_prev: int = 500) -> list[dict]:
+    """A question asked after an earlier, unrelated exchange: the app always sends the last exchange
+    as history, and the answer must be to the new question."""
+    pairs = single_turn_pairs(rows, {"chat_mni", "chat_seed", "wiki_qa"})
+    short = [p for p in pairs if len(p[0]) + len(p[1]) <= max_prev]
+    out = []
+    for i in range(min(n, len(pairs))):
+        (u0, a0, l0), (u1, a1, l1) = rng.choice(short), rng.choice(pairs)
+        if u0 == u1:
+            continue
+        lic = l1 if l0 == l1 else f"{l0}; {l1}"
+        msgs = [{"role": "user", "content": u0}, {"role": "assistant", "content": a0}, {"role": "user", "content": u1}]
+        out.append(row(f"hist-{i}", "chat_history", lic, "chat", msgs, a1))
+    return out
+
+
+# ----------------------------------------------------------------------------- translated conversations
+def _pool_messages(r):
+    return [{"role": m["role"], "content": CS.fix_mni(m["content"])} for m in r["mni"]]
+
+
+def pool_ok(r) -> bool:
+    return bool(r.get("ok")) and not any(CS.has_other_script(m["content"]) for m in r["mni"])
+
+
+PIVOT_Q, PIVOT_A = "The question in English:", "The answer in English:"
+
+
+def pivot_reasoning(en_q: str, en_a: str) -> str:
+    return f"{PIVOT_Q} {en_q.strip()}\n{PIVOT_A} {en_a.strip()}"
+
+
+def pool_rows(pool: list[dict], pivot_frac: float, en_rows: int, qmt: tuple[int, int], rng) -> list[dict]:
+    out = []
+    ok = [r for r in pool if pool_ok(r)]
+    for r in ok:
+        m = _pool_messages(r)
+        out.append(row(f"chat-{r['id']}", "chat_mni", r["license"], "chat", m[:-1], m[-1]["content"]))
+    single = [r for r in ok if len(r["messages"]) == 2]
+    for k, r in enumerate(rng.sample(single, int(len(single) * pivot_frac))):
+        m = _pool_messages(r)
+        why = pivot_reasoning(r["messages"][0]["content"], r["messages"][1]["content"])
+        if k % 2:   # the apps' "step by step" button adds the maths instruction to any question
+            m[0] = {"role": "user", "content": f"{m[0]['content']}\n\n{BOXED_INSTR}"}
+        out.append(row(f"pivot-{r['id']}", "chat_pivot", r["license"], "chat_think", m[:1], m[1]["content"], why))
+    for r in rng.sample(pool, min(en_rows, len(pool))):
+        m = r["messages"]
+        out.append(row(f"chat-en-{r['id']}", "chat_en", r["license"], "chat_en", m[:-1], m[-1]["content"]))
+    qs = [r for r in single if "\n" not in r["messages"][0]["content"] and len(r["messages"][0]["content"].split()) <= 40]
+    rng.shuffle(qs)
+    n_m2e, n_e2m = qmt
+    for i, r in enumerate(qs[:n_m2e + n_e2m]):   # a question to translate must be translated, not answered
+        en, mn = r["messages"][0]["content"], CS.fix_mni(r["mni"][0]["content"])
+        if i < n_m2e:
+            out.append(mt_row(f"qmt-m2e-{r['id']}", "chat_qmt", r["license"], "mt_mni2en", mn, en, rng))
+        else:
+            out.append(mt_row(f"qmt-e2m-{r['id']}", "chat_qmt", r["license"], "mt_en2mni", en, mn, rng))
+    return out
+
+
+# ----------------------------------------------------------------------------- translation
+# v3 learned translation from one fixed instruction and single sentences. The apps send their own wording
+# (deploy/web/app.js, apps/mobile/src/text.ts) and people paste whole paragraphs, so v4 trains on several
+# wordings, the apps' first, and on multi-sentence texts.
+APP_EN2MNI = "Translate the following English text into Manipuri (Meetei Mayek). Output only the translation."
+APP_MNI2EN = "Translate the following Manipuri (Meetei Mayek) text into English. Output only the translation."
+MT_WORDINGS = {
+    "mt_en2mni": [(APP_EN2MNI, 35), (MT_EN2MNI, 25), ("Translate into Manipuri (Meetei Mayek):", 10),
+                  ("Translate this into Meitei Mayek.", 10), ("Translate to Manipuri.", 10),
+                  ("English to Meitei Mayek:", 10)],
+    "mt_mni2en": [(APP_MNI2EN, 35), (MT_MNI2EN, 25), ("Translate into English:", 10),
+                  ("Translate this Meitei Mayek text into English.", 10), ("What does this mean in English?", 10),
+                  ("Meitei Mayek to English:", 10)],
+}
+
+
+def mt_instruction(task: str, rng) -> str:
+    texts, weights = zip(*MT_WORDINGS[task])
+    return rng.choices(texts, weights)[0]
+
+
+def mt_row(id_, source, lic, task, src, tgt, rng) -> dict:
+    return row(id_, source, lic, task, [{"role": "user", "content": f"{mt_instruction(task, rng)}\n\n{src}"}], tgt)
+
+
+def mt_pair(r: dict) -> tuple[str, str] | None:
+    """(English, Mayek) from a rendered translation row."""
+    parts = user_text(r["prompt"]).split("\n\n", 1)
+    if len(parts) < 2:
+        return None
+    src, tgt = parts[1].strip(), r["completion"].replace(IM_END, "").strip()
+    return (src, tgt) if r["task"] == "mt_en2mni" else (tgt, src)
+
+
+def reword_mt(rows: list[dict], rng) -> list[dict]:
+    """The same translation rows, each with an instruction drawn from MT_WORDINGS."""
+    out = []
+    for r in rows:
+        p = mt_pair(r) if r.get("task") in MT_WORDINGS else None
+        if p is None:
+            out.append(r)
+            continue
+        src, tgt = p if r["task"] == "mt_en2mni" else p[::-1]
+        out.append(mt_row(r["id"], r["source"], r["license"], r["task"], src, tgt, rng))
+    return out
+
+
+def _tidy(text: str) -> str:
+    """No space before punctuation (ILCI writes "word ." and "ꯋꯥꯍꯩ ꯫")."""
+    return re.sub(r"\s+([.,!?;:꯫])", r"\1", text).strip()
+
+
+def extra_mt_rows(path: str, subsets: set[str], used: list[dict], rng) -> list[dict]:
+    """BPCC train pairs of the given sources that v3 did not train on, one direction each.
+    The everyday set (bpcc_h_daily) is short requests and questions like the ones typed into the apps."""
+    seen = set()
+    for r in used:
+        p = mt_pair(r)
+        if p:
+            seen.add(_tidy(p[0]))
+    out = []
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            x = json.loads(line)
+            en, mni = _tidy(x["en"]), _tidy(x["mni"])
+            if x["source"] not in subsets or not en or not mni or en in seen:
+                continue
+            seen.add(en)
+            if rng.random() < 0.5:
+                out.append(mt_row(f"bpcc-extra-{x['id']}-e2m", "bpcc_extra_mt", x["license"], "mt_en2mni", en, mni, rng))
+            else:
+                out.append(mt_row(f"bpcc-extra-{x['id']}-m2e", "bpcc_extra_mt", x["license"], "mt_mni2en", mni, en, rng))
+    return out
+
+
+def _several_sentences(text: str) -> bool:
+    return "\n" in text.strip() or len(re.findall(r"[.!?](?:\s|$)", text)) >= 2
+
+
+def paragraph_rows(bpcc: list[dict], pool: list[dict], n_bpcc: int, n_pool: int, rng) -> list[dict]:
+    """Multi-sentence translation rows in both directions: 2-4 BPCC pairs joined (human translations), and
+    whole assistant answers from the conversation pool (lists and line breaks kept)."""
+    out = []
+    pairs = [p for p in map(mt_pair, bpcc) if p]
+    for i in range(min(n_bpcc, len(pairs) // 2)):
+        g = rng.sample(pairs, rng.randint(2, 4))
+        en, mn = " ".join(p[0] for p in g), " ".join(p[1] for p in g)
+        if i % 2:
+            out.append(mt_row(f"par-bpcc-{i}", "bpcc_paragraph", "cc-by-4.0", "mt_mni2en", mn, en, rng))
+        else:
+            out.append(mt_row(f"par-bpcc-{i}", "bpcc_paragraph", "cc-by-4.0", "mt_en2mni", en, mn, rng))
+    answers = []
+    for r in pool:
+        if not pool_ok(r):
+            continue
+        for k, (m, t) in enumerate(zip(r["messages"], r["mni"])):
+            if m["role"] == "assistant" and _several_sentences(m["content"]) and len(m["content"].split()) <= 150:
+                answers.append((f"{r['id']}-{k}", r["license"], m["content"], CS.fix_mni(t["content"])))
+    for i, (id_, lic, en, mn) in enumerate(rng.sample(answers, min(n_pool, len(answers)))):
+        if i % 2:
+            out.append(mt_row(f"par-{id_}", "chat_paragraph_mt", lic, "mt_mni2en", mn, en, rng))
+        else:
+            out.append(mt_row(f"par-{id_}", "chat_paragraph_mt", lic, "mt_en2mni", en, mn, rng))
+    return out
+
+
+# ----------------------------------------------------------------------------- Wikipedia lead QA
+_DIGIT = re.compile(r"[0-9\uABF0-\uABF9]")
+_PERSON = re.compile(r"ꯄꯣꯛꯈꯤ|ꯁꯤꯟꯂꯣꯏ|ꯁꯛꯇꯝ ꯂꯥꯡꯕ|ꯅꯤꯡꯊꯧ|ꯂꯩꯃꯔꯦꯜ|ꯏꯔꯣꯏꯕ|ꯁꯥꯟꯗꯣꯛꯂꯣꯏ|ꯏꯁꯩ ꯁꯛꯄ|ꯂꯥꯏꯔꯤꯛ ꯏꯕ|ꯑꯏꯕ ꯑꯃ"
+                     r"|ꯁꯩꯔꯦꯡꯕ|ꯂꯩꯃꯅꯤ|ꯃꯄꯥꯅꯤ|ꯃꯃꯥꯅꯤ|ꯃꯆꯥꯅꯨꯄꯥ|ꯃꯆꯥꯅꯨꯄꯤ|ꯑꯃꯥꯏꯕ|ꯑꯣꯖꯥ|ꯂꯥꯏꯂꯦꯝꯄꯤ")
+_REPEATED_SIGN = re.compile(r"([\uABE3-\uABEA])\1")
+_LONSUM_I = "\uABE2"
+_MARKUP = re.compile(r"^(?:(?:thumb|left|right|centre|center|upright|frameless|frame|\d*x?\d+px|alt=[^꯫]*)[꯫|.]\s*)+", re.I)
+
+
+def genitive(word: str) -> str:
+    """Manipuri genitive: -ꯀꯤ after a voiceless final (ꯛ ꯞ ꯠ), -ꯒꯤ otherwise."""
+    return word + ("ꯀꯤ" if word[-1:] in "ꯛꯞꯠ" else "ꯒꯤ")
+
+
+def wiki_lead(title: str, text: str, max_chars: int = 400) -> tuple[str, str] | None:
+    """(clean title, answer) from an article's first paragraph, or None if it is not a usable definition."""
+    t = re.sub(r"\s*\(.*?\)\s*", "", S.normalize(title)).strip()
+    if not t or _DIGIT.search(t) or re.search("[A-Za-z]", t):
+        return None
+    t = t.replace(_LONSUM_I, "ꯏ")
+    lead = None
+    for line in [l for l in text.strip().split("\n") if l.strip()][:6]:   # skip image captions and markup lines
+        line = _MARKUP.sub("", S.normalize(line))
+        line = re.sub(r"https?://\S+", "", line)
+        line = re.sub(r"\[[\d꯰-꯹]*\]?\s*", "", line)  # footnote markers such as [꯲]
+        line = re.sub(r"\([^()]*[A-Za-z][^()]*\)|\(\s*[,;]?\s*\)", "", line)
+        line = re.sub(r"\s+", " ", line).strip().replace(_LONSUM_I, "ꯏ")
+        line = re.sub(r" +([꯫,])", r"\1", line)   # Wikipedia often writes "ꯑꯃꯅꯤ ꯫"; published text has no space
+        if line.startswith(t):
+            lead = line
+            break
+    if lead is None:
+        return None
+    sents = [s.strip() for s in re.split(r"(?<=꯫)", lead) if s.strip()]
+    if not sents or not re.search(r"ꯅꯤ꯫$", sents[0]):
+        return None
+    ans = ""
+    for s in sents:
+        if len(ans) + len(s) > max_chars:
+            break
+        ans = (ans + " " + s).strip()
+    if len(ans) < 40 or re.search("[A-Za-z]", ans) or S.mayek_purity(ans) < 0.95 or _REPEATED_SIGN.search(ans):
+        return None
+    return t, ans
+
+
+def build_wiki_qa(pages_path: str, out_path: str, per_template: int = 3, seed: int = 0):
+    rng = random.Random(seed)
+    seen, n = collections.Counter(), 0
+    with open(pages_path, encoding="utf-8") as f, gzip.open(out_path, "wt", encoding="utf-8") as g:
+        for line in f:
+            p = json.loads(line)
+            x = wiki_lead(p["title"], p["text"])
+            if not x:
+                continue
+            t, ans = x
+            # bot-made stubs share one sentence pattern ("X is a film of ..."): keep a few of each
+            sig = " ".join(_DIGIT.sub("0", ans.replace(t, "T")).split()[:8])
+            seen[sig] += 1
+            if seen[sig] > per_template:
+                continue
+            if _PERSON.search(ans):
+                qs = [f"{t} ꯀꯅꯥꯅꯣ?", f"{genitive(t)} ꯃꯇꯥꯡꯗ ꯍꯥꯏꯌꯨ꯫"]
+            else:
+                qs = rng.sample([f"{t} ꯍꯥꯏꯕꯁꯤ ꯀꯔꯤꯅꯣ?", f"{t} ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", f"{genitive(t)} ꯃꯇꯥꯡꯗ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯌꯨ꯫"], 2)
+            for i, q in enumerate(qs):
+                g.write(json.dumps({"id": f"wiki-{n}-{i}", "title": t, "q": q, "a": ans}, ensure_ascii=False) + "\n")
+            n += 1
+    print(json.dumps({"articles": n, "out": out_path}))
+
+
+def wiki_rows(path: str) -> list[dict]:
+    out = []
+    with gzip.open(path, "rt", encoding="utf-8") as f:
+        for line in f:
+            x = json.loads(line)
+            out.append(row(x["id"], "wiki_qa", "cc-by-sa-4.0", "wiki_qa", [{"role": "user", "content": x["q"]}], x["a"]))
+    return out
+
+
+# ----------------------------------------------------------------------------- decontamination
+_STOP = set("a an the is are was were be of in on at to for by with and or what which who whom whose why how when "
+            "where do does did there it its this that these those from as called name tell me us you your i we our "
+            "about can could would should will many much one".split())
+
+
+def content_words(text: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]+", text.lower()) if w not in _STOP}
+
+
+def load_heldout_questions(path: str) -> list[tuple[set, str]]:
+    """English and Mayek questions of the MayekQA items that must stay unseen (general, Manipur)."""
+    out = []
+    if not os.path.exists(path):
+        return out
+    for line in open(path, encoding="utf-8"):
+        x = json.loads(line)
+        if x["cat"] in ("general", "manipur"):
+            out.append((content_words(x["q_en"]), S.normalize(x["q_mni"])))
+    return out
+
+
+def matches_heldout(en_question: str, heldout) -> bool:
+    w = content_words(en_question)
+    for q, _ in heldout:
+        if not q:
+            continue
+        if (len(q) >= 2 and q <= w) or len(q & w) / len(q | w) >= 0.6:
+            return True
+    return False
+
+
+# ----------------------------------------------------------------------------- main
+def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "wiki-qa":
+        ap = argparse.ArgumentParser()
+        ap.add_argument("cmd")
+        ap.add_argument("--pages", required=True, help="JSONL of {title, text} (sources._wiki_dump output)")
+        ap.add_argument("--out", default=os.path.join(CHAT, "wiki_qa.jsonl.gz"))
+        a = ap.parse_args()
+        build_wiki_qa(a.pages, a.out)
+        return
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--base", required=True, help="the v3 mixture (sft_v3_nollama.jsonl)")
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--chat", default=CHAT)
+    ap.add_argument("--mayekqa", default=os.path.join(REPO, "bench", "mayekqa.jsonl"))
+    ap.add_argument("--alpaca-rows", type=int, default=36000)
+    ap.add_argument("--mt-rows", type=int, default=30000, help="BPCC translation rows (v3 has 29,681: all of them)")
+    ap.add_argument("--bpcc", default=os.path.join(os.environ.get("MM_DATA", ""), "parallel", "bpcc_train.jsonl"),
+                    help="BPCC train pairs ($MM_DATA/parallel/bpcc_train.jsonl): extra translation rows and the spelling lexicon")
+    ap.add_argument("--extra-mt-sources", default="bpcc_h_daily,bpcc_ilci",
+                    help="BPCC sources whose pairs v3 did not use are added as translation rows ('' for none)")
+    ap.add_argument("--par-rows", default="4000,4000", help="multi-sentence translation rows: BPCC joined,conversation answers")
+    ap.add_argument("--pivot-frac", type=float, default=0.3)
+    ap.add_argument("--en-rows", type=int, default=6000)
+    ap.add_argument("--qmt", default="2000,1000", help="question translation rows: mni->en,en->mni")
+    ap.add_argument("--seed-reps", type=int, default=3)
+    ap.add_argument("--history-rows", type=int, default=3000, help="questions asked after an unrelated earlier exchange")
+    ap.add_argument("--val-frac", type=float, default=0.01)
+    args = ap.parse_args()
+    rng = random.Random(0)
+    stats = collections.Counter()
+
+    rows, bpcc = load_base(args.base, args.alpaca_rows, args.mt_rows, rng, stats)
+    speller = Speller(clean_counts(args.bpcc, os.path.join(args.chat, "chat_mni.jsonl.gz")))
+    fix_spelling(rows, speller, {"alpaca_meiteilon"}, stats)
+    rows += reword_mt(bpcc, rng)
+    if args.extra_mt_sources:
+        rows += extra_mt_rows(args.bpcc, set(args.extra_mt_sources.split(",")), bpcc, rng)
+    it2 = json.load(open(os.path.join(args.chat, "seed_it2.json"), encoding="utf-8"))
+    rows += seed_rows(it2, args.seed_reps)
+    with gzip.open(os.path.join(args.chat, "chat_mni.jsonl.gz"), "rt", encoding="utf-8") as f:
+        pool = [json.loads(l) for l in f]
+    heldout = load_heldout_questions(args.mayekqa)
+    keep_pool = [r for r in pool if not matches_heldout(r["messages"][0]["content"], heldout)]
+    stats["chat_dropped_mayekqa"] = len(pool) - len(keep_pool)
+    stats["chat_dropped_translation"] = sum(not pool_ok(r) for r in keep_pool)
+    rows += pool_rows(keep_pool, args.pivot_frac, args.en_rows, tuple(int(x) for x in args.qmt.split(",")), rng)
+    n_bp, n_pp = (int(x) for x in args.par_rows.split(","))
+    rows += paragraph_rows(bpcc, keep_pool, n_bp, n_pp, rng)
+    wiki = os.path.join(args.chat, "wiki_qa.jsonl.gz")
+    if os.path.exists(wiki):
+        rows += wiki_rows(wiki)
+        fix_spelling(rows, speller, {"wiki_qa"}, stats)
+    rows += history_rows(rows, args.history_rows, rng)
+
+    grams = eval_ngrams()
+    heldout_mni = {q for _, q in heldout}
+    kept, by_source = [], collections.Counter()
+    for r in rows:
+        w = S.mayek_words(r["prompt"] + " " + r["completion"])
+        if any(" ".join(w[i:i + 8]) in grams for i in range(len(w) - 7)) or user_text(r["prompt"]).strip() in heldout_mni:
+            stats["decontaminated"] += 1
+            continue
+        kept.append(r)
+        by_source[r["source"]] += 1
+    random.Random(0).shuffle(kept)
+    n_val = int(len(kept) * args.val_frac)
+    os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
+    for path, part in ((args.out, kept[n_val:]), (args.out.replace(".jsonl", ".val.jsonl"), kept[:n_val])):
+        with open(path, "w", encoding="utf-8") as f:
+            for r in part:
+                f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    print(json.dumps({"rows": len(kept), "val": n_val, "by_source": dict(by_source), "filtered": dict(stats)}, indent=1))
+
+
+if __name__ == "__main__":
+    main()
