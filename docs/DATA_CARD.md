@@ -71,7 +71,10 @@ Known issues:
   lexicon only chooses between -ꯅ/-ꯅꯥ and the other consonants that have a lonsum letter. After ꯗ, ꯕ and
   ꯒ the transliterator always keeps the -ꯥ of the Bengali spelling, so the transliterated text ends words
   in -ꯗꯥ, -ꯕꯥ, -ꯒꯥ 83-96% of the time (about 1 word in 6). BPCC, IN22, SMOL, the chat SFT data and v4's
-  own answers write -ꯗ, -ꯕ, -ꯒ about 99% of the time, and FLORES+ dev is split about half and half. So the
+  own answers write -ꯗ, -ꯕ, -ꯒ about 99% of the time, and FLORES+ dev is split about half and half. Web
+  text written in Mayek is split too: 52%, 56% and 60% with ꯥ after ꯗ, ꯕ and ꯒ, and 64% after ꯅ (native
+  sources other than Wiktionary; much of the web text looks converted from Bengali letter by letter, see
+  §1.1). So the transliterator follows the professional sources for -ꯅ but not for -ꯗ, -ꯕ, -ꯒ, and the
   training mix spells these endings two ways. Waiting for the native speaker's ruling
   (`sheets/manipuri_spelling_check.xlsx`) before re-transliterating for the 4B.
 

@@ -1,23 +1,23 @@
 {
  "transliterated pretraining text (corpus/test)": {
   "ꯗ": {
-   "bare": 3339,
-   "with_aa": 16232,
-   "with_aa_pct": 82.9
+   "bare": 3469,
+   "with_aa": 17323,
+   "with_aa_pct": 83.3
   },
   "ꯕ": {
-   "bare": 1225,
-   "with_aa": 28603,
-   "with_aa_pct": 95.9
+   "bare": 1269,
+   "with_aa": 30476,
+   "with_aa_pct": 96.0
   },
   "ꯒ": {
-   "bare": 269,
-   "with_aa": 3737,
-   "with_aa_pct": 93.3
+   "bare": 298,
+   "with_aa": 3941,
+   "with_aa_pct": 93.0
   },
   "ꯅ": {
-   "bare": 28605,
-   "with_aa": 919,
+   "bare": 30425,
+   "with_aa": 960,
    "with_aa_pct": 3.1
   }
  },
@@ -173,6 +173,160 @@
    "bare": 225,
    "with_aa": 10,
    "with_aa_pct": 4.3
+  }
+ },
+ "native web text: fineweb2_mni_mtei": {
+  "ꯗ": {
+   "bare": 955,
+   "with_aa": 1662,
+   "with_aa_pct": 63.5
+  },
+  "ꯕ": {
+   "bare": 1137,
+   "with_aa": 3481,
+   "with_aa_pct": 75.4
+  },
+  "ꯒ": {
+   "bare": 173,
+   "with_aa": 623,
+   "with_aa_pct": 78.3
+  },
+  "ꯅ": {
+   "bare": 850,
+   "with_aa": 2982,
+   "with_aa_pct": 77.8
+  }
+ },
+ "native web text: fineweb2_mni_mtei_removed": {
+  "ꯗ": {
+   "bare": 8881,
+   "with_aa": 4273,
+   "with_aa_pct": 32.5
+  },
+  "ꯕ": {
+   "bare": 20706,
+   "with_aa": 7507,
+   "with_aa_pct": 26.6
+  },
+  "ꯒ": {
+   "bare": 1749,
+   "with_aa": 1454,
+   "with_aa_pct": 45.4
+  },
+  "ꯅ": {
+   "bare": 8169,
+   "with_aa": 7176,
+   "with_aa_pct": 46.8
+  }
+ },
+ "native web text: indiccorp_v2": {
+  "ꯗ": {
+   "bare": 4339,
+   "with_aa": 4775,
+   "with_aa_pct": 52.4
+  },
+  "ꯕ": {
+   "bare": 12374,
+   "with_aa": 7074,
+   "with_aa_pct": 36.4
+  },
+  "ꯒ": {
+   "bare": 1581,
+   "with_aa": 1188,
+   "with_aa_pct": 42.9
+  },
+  "ꯅ": {
+   "bare": 10035,
+   "with_aa": 10692,
+   "with_aa_pct": 51.6
+  }
+ },
+ "native web text: manipurigpt_v10_mtei": {
+  "ꯗ": {
+   "bare": 222,
+   "with_aa": 1019,
+   "with_aa_pct": 82.1
+  },
+  "ꯕ": {
+   "bare": 161,
+   "with_aa": 2226,
+   "with_aa_pct": 93.3
+  },
+  "ꯒ": {
+   "bare": 52,
+   "with_aa": 312,
+   "with_aa_pct": 85.7
+  },
+  "ꯅ": {
+   "bare": 91,
+   "with_aa": 2194,
+   "with_aa_pct": 96.0
+  }
+ },
+ "native web text: manipurigpt_v11_mtei": {
+  "ꯗ": {
+   "bare": 32433,
+   "with_aa": 42116,
+   "with_aa_pct": 56.5
+  },
+  "ꯕ": {
+   "bare": 45202,
+   "with_aa": 87196,
+   "with_aa_pct": 65.9
+  },
+  "ꯒ": {
+   "bare": 5793,
+   "with_aa": 11777,
+   "with_aa_pct": 67.0
+  },
+  "ꯅ": {
+   "bare": 39706,
+   "with_aa": 90187,
+   "with_aa_pct": 69.4
+  }
+ },
+ "native web text: mniwiki_2026_12": {
+  "ꯗ": {
+   "bare": 14042,
+   "with_aa": 12913,
+   "with_aa_pct": 47.9
+  },
+  "ꯕ": {
+   "bare": 26582,
+   "with_aa": 26155,
+   "with_aa_pct": 49.6
+  },
+  "ꯒ": {
+   "bare": 3006,
+   "with_aa": 3378,
+   "with_aa_pct": 52.9
+  },
+  "ꯅ": {
+   "bare": 20235,
+   "with_aa": 25638,
+   "with_aa_pct": 55.9
+  }
+ },
+ "native web text: mniwiktionary_2026_12": {
+  "ꯗ": {
+   "bare": 1887,
+   "with_aa": 3,
+   "with_aa_pct": 0.2
+  },
+  "ꯕ": {
+   "bare": 4152,
+   "with_aa": 9,
+   "with_aa_pct": 0.2
+  },
+  "ꯒ": {
+   "bare": 305,
+   "with_aa": 0,
+   "with_aa_pct": 0.0
+  },
+  "ꯅ": {
+   "bare": 615,
+   "with_aa": 68,
+   "with_aa_pct": 10.0
   }
  }
 }

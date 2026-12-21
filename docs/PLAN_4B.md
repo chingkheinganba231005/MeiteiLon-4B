@@ -98,8 +98,10 @@ decided (`SFT_V5_ARGS`). What it does:
 
    Running now. Results go to `results/pilots/`.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
-   writes these endings with ꯥ 83-96% of the time, while the chat data and v4's answers write them without
-   ꯥ about 99% of the time (`results/final_aa.json`). If the native speaker's ruling in
+   writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
+   professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of
+   the time; web text written in Mayek is split about half and half for all four
+   (`results/final_aa.json`). If the native speaker's ruling in
    `sheets/manipuri_spelling_check.xlsx` confirms the shorter form, the transliterator picks per word for
    these consonants too, and the text is rebuilt and re-tokenized before the GPU run.
 3. **Quality of the machine-translated chats and of the transliteration.** Native-speaker check sheets

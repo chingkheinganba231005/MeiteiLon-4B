@@ -1,11 +1,12 @@
 """How each source spells the word endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ and -ꯅ/-ꯅꯥ (locative, nominaliser,
 comitative, agentive): counts of words that end in the bare consonant vs the consonant + ꯥ.
 
-  python -m bench.final_aa TRANSLIT_DIR [--out results/final_aa.json]
+  python -m bench.final_aa TRANSLIT_DIR [--native-dir NATIVE_DIR] [--out results/final_aa.json]
 
 TRANSLIT_DIR holds the corpus/test translit-*.parquet files of the mayek-llm-data dataset (the transliterated
-part of the pretraining text). Professional Mayek (BPCC, IN22, SMOL, FLORES+ dev) is read from $MM_DATA, the
-chat SFT data and v4's MayekQA answers from this repository."""
+part of the pretraining text), NATIVE_DIR its corpus/train native-*.parquet files (text written directly in
+Mayek, from the web). Professional Mayek (BPCC, IN22, SMOL, FLORES+ dev) is read from $MM_DATA, the chat SFT
+data and v4's MayekQA answers from this repository."""
 import argparse
 import collections
 import glob
@@ -43,6 +44,7 @@ def lines(path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("translit_dir")
+    ap.add_argument("--native-dir", default=None)
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
     ev = os.path.join(MM, "eval_sets")
@@ -58,6 +60,9 @@ def main():
                                                                        encoding="utf-8") for m in json.loads(l)["mni"]),
         "v4's MayekQA answers": (json.loads(l)["answer"] for l in lines(os.path.join(ROOT, "results", "mayekqa_v4_q4.scored.jsonl"))),
     }
+    if a.native_dir:
+        for f in sorted(glob.glob(os.path.join(a.native_dir, "native-*.parquet"))):
+            src[f"native web text: {os.path.basename(f)[7:-8]}"] = pd.read_parquet(f).text
     res = {name: count(texts) for name, texts in src.items()}
     print("| source | " + " | ".join(f"{e} : {e}ꯥ" for e in ENDS) + " |")
     print("|---|" + "---:|" * len(ENDS))
