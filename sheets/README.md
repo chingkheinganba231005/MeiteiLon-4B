@@ -14,4 +14,5 @@ Fill-in sheets for the 4B model's data. Partly filled sheets are fine.
 `sheet_key.json`, `check_key.json` and `seed_key.json` record where each row came from, so the filled sheets can be read back into the data.
 
 Scripts: `make_sheet.py` builds the sentence sheet, `make_check_sheets.py TRANSLIT_DIR` the two check sheets
-(same rows every time), `make_seed_sheet.py` the seed check, and `ingest_ways.py FILLED.xlsx OUT.json` reads a filled sentence sheet back.
+(same rows every time), `make_seed_sheet.py` the seed check, `ingest_ways.py FILLED.xlsx OUT.json` reads a filled sentence sheet back, and
+`ingest_checks.py OUT.json --seed FILE --chat FILE --spelling FILE` reads the three check sheets back (seed rows to replace, chat ratings by pool id, and the final-ꯥ answers summed into a ruling).
