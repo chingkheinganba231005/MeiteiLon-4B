@@ -152,8 +152,9 @@ decided (`SFT_V5_ARGS`). What it does:
    of 8; asked who made it, it introduces itself and names its maker in none of 8; asked whether it is
    ChatGPT, it says yes. 68 of its Mayek seed rows answer with its name, 24 ask about the user and 24 who
    made it. K adds the seed's who-am-I and who-made-you questions twice more and 96 two-turn chats that ask
-   two of the three (`build_chat --contrast 96`), and is tested on 87 such questions, 59 of them new to v4
-   (`pilots/eval_contrast.py`).
+   two of the three (`build_chat --contrast 96`). It is tested on 87 such questions, 59 of them new to v4,
+   and on 56 chats where the user has given a name first, so "who am I?" has an answer that K's rows must
+   not teach it to forget (`pilots/eval_contrast.py`).
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of
@@ -165,7 +166,10 @@ decided (`SFT_V5_ARGS`). What it does:
    test files that leaves 9%, 8% and 22% of these endings with ꯥ, mostly in words BPCC does not have.
 3. **Quality of the machine-translated chats and of the transliteration.** Native-speaker check sheets
    (`sheets/`). The ratings decide how much of each source the 4B trains on; rewritten rows become training
-   and test data.
+   and test data. One systematic error is fixed already: IndicTrans2 writes the "No," that opens an answer
+   as ꯅꯠꯇ꯭ꯔꯒ ("or") or ꯂꯩꯇꯦ ("there is not"), in 82 of 83 chat answers and in four of the seed's five, so
+   v4 was taught to say "no" as "or". v5 writes ꯅꯠꯇꯦ there (`chat_seed.fix_no`) unless the native speaker
+   gave another version.
 4. **Many ways of asking.** The sentence-structure sheet: native ways of saying each sentence, casual and
    formal. Its T rows stay test-only.
 5. **More native Meitei Mayek text.** Only about 14M characters are written directly in Mayek, against about

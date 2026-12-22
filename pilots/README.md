@@ -33,7 +33,7 @@ Tests:
 | glossary | 300 glossary words H trained on and 300 it did not, each translated alone into Mayek |
 | dose | I's 415 words, each alone and inside a held-out BPCC sentence (`bpcc_val`); chrF++ of the sentences |
 | seed | the 282 Mayek seed questions v4 trained on, as written and reworded (`eval_seed.py`); chrF++ against the taught answer, and whether identity answers give the assistant's name |
-| contrast | 87 questions: 39 ask the assistant's name, 24 the user's and 24 who made the assistant; 59 of them are new to v4 (`eval_contrast.py`) |
+| contrast | 143 questions: 39 ask the assistant's name, 24 the user's and 24 who made the assistant, and 56 ask for the name (or place) the user gave earlier in the chat; 83 of them are new to v4 (`eval_contrast.py`) |
 
 ## Running
 

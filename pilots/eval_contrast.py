@@ -16,12 +16,19 @@ A my-name answer is right if it does not give the assistant's name and says it d
 seed's three answers all do), a your-name answer if it gives the assistant's name, and a who-made-you answer
 if it gives the maker's (ꯆꯤꯡꯈꯩꯉꯥꯟꯕ, as all three of the seed's answers do).
 
+And two-turn chats where the user has given a name (or a place) first, so "who am I?" has an answer:
+  told_trained   the seed's dialogs as v4 trained them ("my name is X" ... "what is my name?"), 32
+  told_new       the three name dialogs' first exchange with names v4 never saw in them, then one of the
+                 seed's eight who-am-I questions, which asked alone have no answer
+A told answer is right if it gives the name (or place) the user gave.
+
   python pilots/eval_contrast.py URL NAME OUT.json          # llama-server at URL (the adapter loaded there)
   python pilots/eval_contrast.py compare BASE.json OTHER.json
 """
 import collections
 import json
 import random
+import re
 import sys
 
 from paths import REPO, SFT_V4
@@ -31,7 +38,7 @@ MAKER = "ꯆꯤꯡꯈꯩꯉꯥꯟꯕ"
 KINDS = (("yours", "seed-identity-0-m", ("behaviour-000", "behaviour-001")),
          ("mine", "seed-who_am_i-0-m", ("behaviour-004",)),
          ("maker", "seed-identity-1-m", ("behaviour-002",)))   # kind, v4's seed row ids, MayekQA's question
-GROUPS = tuple(f"{k}_{t}" for k, _, _ in KINDS for t in ("trained", "new"))
+GROUPS = tuple(f"{k}_{t}" for k, _, _ in KINDS for t in ("trained", "new")) + ("told_trained", "told_new")
 UNKNOWN = ("ꯈꯪꯗꯦ", "ꯉꯝꯗꯦ", "ꯐꯪꯗꯦ", "ꯍꯥꯏꯗ꯭ꯔꯤ", "ꯈꯪꯗ꯭ꯔꯤ")
 # the seed's your-name questions with the pronoun swapped (the your-name form each comes from on the right)
 SWAPPED = ["ꯑꯩ ꯀꯔꯤꯅꯣ?",                       # ꯅꯍꯥꯛ ꯀꯔꯤꯅꯣ? (what are you?)
@@ -58,6 +65,50 @@ def _trained():
                         q = r["prompt"].split("<|im_start|>user\n", 1)[1].split("<|im_end|>")[0]
                         out[side][q].add(r["completion"].removesuffix("<|im_end|>"))
     return out
+
+
+def _dialogs():
+    """v4's Mayek seed dialogs: (dialog, name, the messages before the answer, the name or place the answer
+    gives)."""
+    from data_pipeline import chat_seed as CS
+
+    out = []
+    for path in (SFT_V4, str(SFT_V4).replace(".jsonl", ".val.jsonl")):
+        with open(path, encoding="utf-8") as f:
+            for r in map(json.loads, f):
+                i = r.get("id", "")
+                if i.startswith("seed-dialog-") and i.endswith("-m"):
+                    _, _, di, name, _ = i.split("-")
+                    msgs = [{"role": a, "content": b} for a, b in
+                            re.findall(r"<\|im_start\|>(user|assistant)\n(.*?)<\|im_end\|>", r["prompt"], re.S)]
+                    ans = r["completion"].removesuffix("<|im_end|>")
+                    expect = CS.NAMES[name] if CS.NAMES[name] in ans else next(p for p in CS.PLACES.values() if p in ans)
+                    out.append((int(di), name, msgs, expect))
+    return sorted(out, key=lambda t: t[:2])
+
+
+def _told(tr):
+    """The told groups: v4's dialogs as trained, and each name dialog's first exchange with four names v4
+    never saw in it, each followed by two of the seed's who-am-I questions in turn."""
+    from data_pipeline import chat_seed as CS
+
+    dialogs, mine_q = _dialogs(), sorted(tr["mine"])
+    trained = [{"group": "told_trained", "q": m[-1]["content"], "msgs": m, "expect": e} for _, _, m, e in dialogs]
+    new, k = [], 0
+    for di in sorted({d for d, _, _, _ in dialogs}):
+        rows = [(n, m, e) for d, n, m, e in dialogs if d == di]
+        name, msgs, expect = rows[0]
+        if expect != CS.NAMES[name]:   # the dialog that asks for the user's place
+            continue
+        for other in random.Random(di).sample(sorted(set(CS.NAMES) - {n for n, _, _ in rows}), 4):
+            ctx = [{**m, "content": m["content"].replace(expect, CS.NAMES[other])} for m in msgs[:2]]
+            assert CS.NAMES[other] in ctx[0]["content"] and expect not in ctx[0]["content"].replace(CS.NAMES[other], ""), ctx
+            for _ in range(2):
+                q = mine_q[k % len(mine_q)]
+                k += 1
+                new.append({"group": "told_new", "q": q, "msgs": ctx + [{"role": "user", "content": q}],
+                            "expect": CS.NAMES[other]})
+    return trained + new
 
 
 def _variants(qs, seen, lex):
@@ -102,10 +153,17 @@ def items():
                 seen.add(_bare(q))
                 new.append(q)
         groups[f"{k}_new"] = new + _variants(tr[k], seen, lex)
-    return [{"group": g, "q": q} for g in GROUPS for q in groups[g]], tr
+    its = [{"group": g, "q": q} for g in GROUPS if g in groups for q in groups[g]] + _told(tr)
+    count = collections.Counter()
+    for x in its:
+        x["id"] = f"{x['group']}-{count[x['group']]}"
+        count[x["group"]] += 1
+    return its, tr
 
 
-def right(group, answer):
+def right(group, answer, expect=None):
+    if group.startswith("told"):
+        return expect in answer
     if group.startswith("mine"):
         return SELF not in answer and any(u in answer for u in UNKNOWN)
     if group.startswith("maker"):
@@ -120,9 +178,10 @@ def run(url, name, out):
     for k, qa in tr.items():   # the scoring must pass what the seed taught
         for answers in qa.values():
             assert all(right(k, a) for a in answers), answers
-    answers = complete_llamacpp([render_prompt([{"role": "user", "content": x["q"]}], think=False) for x in its],
-                                url, 120, block=load_block(BLOCK))
-    rows = [{**x, "answer": a.strip(), "self": SELF in a, "right": right(x["group"], a)} for x, a in zip(its, answers)]
+    answers = complete_llamacpp([render_prompt(x.get("msgs") or [{"role": "user", "content": x["q"]}], think=False)
+                                 for x in its], url, 120, block=load_block(BLOCK))
+    rows = [{**x, "answer": a.strip(), "self": SELF in a, "right": right(x["group"], a, x.get("expect"))}
+            for x, a in zip(its, answers)]
     summary = {}
     for g in GROUPS:
         rs = [r for r in rows if r["group"] == g]
@@ -135,11 +194,11 @@ def run(url, name, out):
 def compare(base, other):
     from eval_dose import sign_p
 
-    a = {(r["group"], r["q"]): r for r in json.load(open(base, encoding="utf-8"))["rows"]}
-    b = {(r["group"], r["q"]): r for r in json.load(open(other, encoding="utf-8"))["rows"]}
+    a = {r["id"]: r for r in json.load(open(base, encoding="utf-8"))["rows"]}
+    b = {r["id"]: r for r in json.load(open(other, encoding="utf-8"))["rows"]}
     out = {}
-    for g in GROUPS + tuple(k for k, _, _ in KINDS):
-        ks = [k for k in a if k in b and k[0].startswith(g)]
+    for g in GROUPS + tuple(k for k, _, _ in KINDS) + ("told",):
+        ks = [k for k in a if k in b and a[k]["group"].startswith(g)]
         gained = sum(b[k]["right"] and not a[k]["right"] for k in ks)
         lost = sum(a[k]["right"] and not b[k]["right"] for k in ks)
         out[g] = {"n": len(ks), "base": sum(a[k]["right"] for k in ks), "other": sum(b[k]["right"] for k in ks),

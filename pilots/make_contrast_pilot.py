@@ -27,7 +27,8 @@ new = [{"prompt": r["prompt"], "completion": r["completion"], "source": "contras
 rows = new + [json.loads(line) for line in open(OUT / "train_A.jsonl", encoding="utf-8")]
 
 its, _ = items()
-held = {x["q"] for x in its if x["group"].endswith("_new")}
+held = {x["q"] for x in its if x["group"].endswith("_new") and x["group"] != "told_new"}
+held |= {x["msgs"][0]["content"] for x in its if x["group"] == "told_new"}   # there the name is what is new
 asked = {t.split("<|im_end|>")[0] for r in rows for t in r["prompt"].split("<|im_start|>user\n")[1:]}
 assert not held & asked, held & asked
 assert all(user_text(r["prompt"]) in {x["q"] for x in its if x["group"].endswith("_trained")} for r in new)
