@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to F finished on 2026-12-22. G is running.
+Arms A to G finished on 2026-12-22.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -12,6 +12,7 @@ Arms A to F finished on 2026-12-22. G is running.
 | D | | | | | | 12.4 | 90.0 | 9.8 | 88.2 |
 | E | | | | | | 11.4 | 70.0 | 12.2 | 70.6 |
 | F | | | | | | 9.5 | 70.0 | | |
+| G | | | | | | 7.6 | 80.0 | | |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -21,6 +22,7 @@ Arms A to F finished on 2026-12-22. G is running.
 | D | 28.6 | 60.0 | **45.7** | | | | |
 | E | **30.5** | 40.0 | 41.9 | | | | |
 | F | 22.9 | 50.0 | 38.1 | 4.7 | 25.4 | **9.7** | **30.6** |
+| G | 24.8 | 50.0 | 38.1 | **5.9** | **28.8** | 4.7 | 22.8 |
 
 T1 columns are chrF++: the first three against the answer v4 was trained on, the "same" columns against the
 arm's own answer to the question as written. MayekQA and names columns are percentages
@@ -159,14 +161,43 @@ Mayek. Counting the knowledge questions whose English answer already holds the r
 | D | 51 | 29 (57%) | 30 |
 | E | 55 | 30 (55%) | 32 |
 | F | 48 | 23 (48%) | 24 |
+| G | 44 | 25 (57%) | 26 |
 
 Every arm loses about half of the answers it already has in English. D and E gain by getting more right in
 English, not by writing them better. Reading D's 22 lost answers, nearly all write a name or a term wrong:
 Canberra becomes ꯀꯦꯅꯥꯗꯥ ("Canada"), Shakespeare "Skiley", Einstein "Albert Ignin", the Moon ꯃꯣꯡꯁ
 ("mongoose"), the lotus ꯂꯐꯣꯏ ("banana"). A few are not real losses: the gold word appears in a wrong
 English answer. Writing the answer in Mayek is the largest single loss in thinking mode, and no arm so far
-has changed it. Arm G trains C's rows plus F's 2,000 texts the other way, from the Latin sound spelling to
-Mayek, to see whether writing by sound helps.
+has changed it.
+
+The lost answers are of two kinds, in about equal numbers. Reading E's 25: some are near misses in sound
+(Canberra as ꯀꯦꯔꯥꯅꯥꯟ "keraanaan", nitrogen as ꯅꯦꯇꯟ "netan", stethoscope "hitastot"), and the others
+write a different word or place altogether (Paris as ꯔꯤꯆꯥꯔ "richaar", the Moon as ꯁꯃꯨꯗ꯭ꯔ "ocean",
+Antarctica as "Amazon", Diwali as ꯗꯤꯂꯤ "Delhi", Rajasthan as ꯔꯥꯖꯅꯤꯇꯤ "politics"). One, Vyasa written
+ꯚꯥꯌꯁ, is right but scored wrong. Arm G tests the first kind.
+
+## G: writing by sound
+
+G trains on C's rows plus F's 2,000 texts the other way: the Latin sound spelling as the question and the
+Mayek text as the answer (`make_sound_pilot.py --write`).
+
+* **G learns the task.** Given the 236 test names spelled by sound, G writes 30 of them exactly in Mayek
+  (12.7%, chrF++ 38.1): `raaja kapura` comes out ꯔꯥꯖ ꯀꯄꯨꯔ, `montaanaa` ꯃꯣꯟꯇꯥꯅꯥ. v4 writes none (chrF++
+  10.6) and C 2 (15.7); F, trained the other way, answers in Latin letters (0.1).
+* **It does not carry over to English spellings.** Translating the English names into Mayek, G gets 14 of
+  236 exactly, C 12 and F 11 (G against C 9 to 7, p = 0.80), with chrF++ 28.8 against C's 25.5. Into
+  English it reads 11 (C 9, F 23).
+* **Thinking mode does not change.** G gets 26 of the 105 knowledge questions right (C 22, 7 to 3, p = 0.34;
+  v4 28). Of the 44 it has right in English, 25 stay right in Mayek (57%), as for D and E. Some lost names
+  come out closer in sound than before, Paris as ꯄꯔꯤꯜ "paril" and Einstein as "Albart Iganora", but they
+  are still wrong. 7 knowledge answers are empty, as with F.
+* **Without thinking it loses answers, as F did.** 8 of 105, against A's 16 (A 8 to 0, p = 0.008) and C's
+  11 (4 to 1). Like F's, its pilot rows are mostly one-line answers.
+
+The model learns to write a sound spelling in Mayek, but an English name is not a sound spelling, and
+nothing in G teaches it to get from one to the other. **Writing-by-sound rows do not go into SFT v5
+either.** Neither kind of sound row changes the writing step; the half of the losses that are a wrong word
+need something else. See `write_<arm>.json` (`pilots/eval_sound.py --write`) and `names_loraG.json`.
 
 ## Files
 
@@ -175,5 +206,6 @@ Mayek, to see whether writing by sound helps.
 `mayekqa_scores_<arm>.json` and `mayekqa_para_scores_<arm>.json` (totals), `think_<arm>.scored.jsonl` and
 `think_scores_<arm>.json` (MayekQA with thinking on), `reading_<arm>.json` (how well it read the questions),
 `names_<arm>.json` (every name both ways), `sound_<arm>.json` (names written in Latin letters by sound),
-`writing_step.json`, `paired_*.json` (question-by-question comparisons:
-`paired_para.json` is the reworded MayekQA, as `paired_A_B.json` with D and E added).
+`write_<arm>.json` (names written in Mayek from their sound spelling), `writing_step.json`, `paired_*.json`
+(question-by-question comparisons: `paired_para.json` is the reworded MayekQA, as `paired_A_B.json` with D
+and E added).

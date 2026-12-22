@@ -118,8 +118,10 @@ decided (`SFT_V5_ARGS`). What it does:
    The pilots also show where thinking mode loses answers: every arm gets about 46-55 of the 105
    knowledge questions right in English inside the thinking, and only about half of those stay right
    once the answer is written in Mayek. Nearly all the lost ones write a name or a term wrong (Canberra
-   as "Canada", the Moon as "mongoose"). G tests whether writing by sound helps; this step is also the
-   first thing to measure on the 4B.
+   as "Canada", the Moon as "mongoose"). About half are near misses in sound and half a different word
+   altogether. G learned to write a sound spelling in Mayek (30 of 236 names exact, C 2) but not to write
+   English names (14 against C's 12), and its thinking mode kept the same share (57%), so writing-by-sound
+   rows stay out of v5 as well. This step is the first thing to measure on the 4B.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

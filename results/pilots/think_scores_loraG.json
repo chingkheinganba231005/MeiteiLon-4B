@@ -1,0 +1,13 @@
+{
+ "loraG-think": {
+  "knowledge (general+manipur)": 24.8,
+  "general": 28.7,
+  "manipur": 5.6,
+  "taught": 26.7,
+  "behaviour": 50.0,
+  "refusal_rate": 0.0,
+  "answers_in_mayek": 90.8,
+  "mean_answer_chars": 126,
+  "misspelt_per_1000_words": 0.0
+ }
+}
