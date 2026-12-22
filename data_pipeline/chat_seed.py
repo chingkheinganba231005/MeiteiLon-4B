@@ -414,6 +414,18 @@ def fix_mni(text: str) -> str:
     return text.strip()
 
 
+# IndicTrans2 writes the "No" that opens an answer as ꯅꯠꯇ꯭ꯔꯒ ("or") or ꯂꯩꯇꯦ ("there is not"): 82 of the 83
+# chat_mni answers that open with "No," and four of the seed's five. ꯅꯠꯇꯦ is "no".
+_NO_EN = re.compile(r"No[,.!](\s|$)")
+_NO_MNI = re.compile(r"(ꯅꯠꯇ꯭ꯔꯒ|ꯂꯩꯇꯦ)(?=[,꯫!\s]|$)")
+
+
+def fix_no(en: str, mni: str) -> str:
+    """The Mayek of a turn whose English opens with "No," (or "No." or "No!"), opening with ꯅꯠꯇꯦ (no)."""
+    m = _NO_MNI.match(mni) if _NO_EN.match(en.strip()) else None
+    return "ꯅꯠꯇꯦ" + mni[m.end():] if m else mni
+
+
 def has_other_script(text: str) -> bool:
     """Devanagari or Bengali letters left in a Mayek translation (IndicTrans2 sometimes leaks them)."""
     return bool(_OTHER_INDIC.search(text))

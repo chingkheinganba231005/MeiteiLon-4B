@@ -16,7 +16,9 @@ v4 changes the data, not the recipe:
   bpcc_paragraph    2-4 BPCC pairs joined into one text, so the model translates whole paragraphs
   chat_paragraph_mt whole answers from the conversation pool, translated in both directions (--par-rows)
   chat_mni          Dolly, no_robots and OASST2 conversations (short everyday questions and chats),
-                    translated line by line with IndicTrans2 1B: data_pipeline/chat/chat_mni.jsonl.gz
+                    translated line by line with IndicTrans2 1B: data_pipeline/chat/chat_mni.jsonl.gz.
+                    From v5, a turn that opens with "No," opens with ꯅꯠꯇꯦ (no), not IndicTrans2's
+                    ꯅꯠꯇ꯭ꯔꯒ (or) or ꯂꯩꯇꯦ (there is not), and so do the seed's answers
   chat_pivot        a share of those as "step by step" rows: the <think> block holds the question and
                     answer in English, then the answer follows in Meetei Mayek (--pivot-frac); half
                     carry the apps' \\boxed{} instruction, which the step-by-step button adds to any
@@ -184,7 +186,7 @@ def seed_rows(it2: dict, reps: int = 3, native: dict | None = None, think: bool 
 
     def mni(s):
         m = CS.OVERRIDES.get(s) or CS.fix_mni(it2[s])
-        return replace.get(m, m)
+        return replace[m] if m in replace else CS.fix_no(s, m)
 
     out = []
     msg = lambda t: [{"role": "user", "content": t}]  # noqa: E731
@@ -239,7 +241,7 @@ def dialog_rows(it2: dict, n_names: int = 8, replace: dict | None = None) -> lis
 
     def mni(s):
         m = CS.OVERRIDES.get(s) or CS.fix_mni(it2[s])
-        return replace.get(m, m)
+        return replace[m] if m in replace else CS.fix_no(s, m)
 
     rng = random.Random(5)
     names, places = sorted(CS.NAMES), sorted(CS.PLACES)
@@ -376,6 +378,18 @@ def _pool_messages(r):
 
 
 BAD = {"wrong meaning", "broken"}
+
+
+def fix_no_turns(pool: list[dict]) -> int:
+    """chat_mni turns whose English opens with "No," given ꯅꯠꯇꯦ (no) for the machine's ꯅꯠꯇ꯭ꯔꯒ (or) or ꯂꯩꯇꯦ
+    (chat_seed.fix_no), in place, before the native speaker's versions go in. Returns how many."""
+    n = 0
+    for r in pool:
+        for e, m in zip(r["messages"], r["mni"]):
+            new = CS.fix_no(e["content"], m["content"])
+            n += new != m["content"]
+            m["content"] = new
+    return n
 
 
 def apply_chat_checks(pool: list[dict], checks: dict, stats) -> list[dict]:
@@ -724,7 +738,9 @@ def main():
     if args.contrast:
         rows += contrast_rows(rows, args.contrast, random.Random(3))
     with gzip.open(os.path.join(args.chat, "chat_mni.jsonl.gz"), "rt", encoding="utf-8") as f:
-        pool = apply_chat_checks([json.loads(l) for l in f], native["chat"], stats)
+        pool = [json.loads(l) for l in f]
+    stats["chat_fixed_no"] = fix_no_turns(pool)
+    pool = apply_chat_checks(pool, native["chat"], stats)
     heldout = load_heldout_questions(args.mayekqa)
     keep_pool = [r for r in pool if not matches_heldout(r["messages"][0]["content"], heldout)]
     stats["chat_dropped_mayekqa"] = len(pool) - len(keep_pool)

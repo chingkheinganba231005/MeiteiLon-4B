@@ -78,6 +78,29 @@ def test_contrast_rows():
     assert out == B.contrast_rows(seed, 12, random.Random(3)) and B.contrast_rows([], 12, random.Random(3)) == []
 
 
+def test_fix_no():
+    """An opening "No" that IndicTrans2 wrote as ꯅꯠꯇ꯭ꯔꯒ (or) or ꯂꯩꯇꯦ becomes ꯅꯠꯇꯦ, in the seed and the chat pool,
+    and a native speaker's version of the same answer still wins."""
+    assert CS.fix_no("No, I am not a human.", "ꯅꯠꯇ꯭ꯔꯒ, ꯑꯩ ꯃꯤꯑꯣꯏꯕ ꯑꯃ ꯅꯠꯇꯦ꯫") == "ꯅꯠꯇꯦ, ꯑꯩ ꯃꯤꯑꯣꯏꯕ ꯑꯃ ꯅꯠꯇꯦ꯫"
+    assert CS.fix_no(" No. It did not.", "ꯂꯩꯇꯦ꯫ ꯃꯗꯨ ꯇꯧꯈꯤꯗꯦ꯫") == "ꯅꯠꯇꯦ꯫ ꯃꯗꯨ ꯇꯧꯈꯤꯗꯦ꯫"
+    for en, mni in (("No one knows.", "ꯅꯠꯇ꯭ꯔꯒ, ꯀꯅꯥꯒꯨꯝꯕ"), ("Tea or coffee?", "ꯅꯠꯇ꯭ꯔꯒ ꯀꯣꯐꯤ?"),
+                    ("No, never.", "ꯅꯠꯇ꯭ꯔꯒꯗꯤ ꯀꯩꯗꯧꯉꯩꯗꯁꯨ"), ("Yes, it is.", "ꯍꯣꯏ, ꯃꯁꯤ ꯑꯣꯏ꯫")):
+        assert CS.fix_no(en, mni) == mni
+
+    it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
+    seed = B.seed_rows(it2, reps=1)
+    assert not [r for r in seed if r["completion"].startswith(("ꯅꯠꯇ꯭ꯔꯒ", "ꯂꯩꯇꯦ"))]
+    en = "No, I am not ChatGPT or Gemini. I am MeiteiLon AI, made by Chingkheinganba."
+    old = CS.fix_mni(it2[en])
+    assert old.startswith("ꯂꯩꯇꯦ,") and any(r["completion"].startswith("ꯅꯠꯇꯦ" + old[len("ꯂꯩꯇꯦ"):]) for r in seed)
+    native = {"replace": {old: "ꯅꯠꯇꯦ, ꯑꯩ ꯆꯦꯠ ꯖꯤ. ꯄꯤ. ꯇꯤ. ꯅꯠꯇꯦ꯫"}, "extra": {}, "chat": {}}
+    assert [r for r in B.seed_rows(it2, reps=1, native=native) if r["completion"].startswith("ꯅꯠꯇꯦ, ꯑꯩ ꯆꯦꯠ ꯖꯤ. ꯄꯤ. ꯇꯤ. ꯅꯠꯇꯦ꯫")]
+
+    pool = [{"messages": [{"role": "user", "content": "Is it true?"}, {"role": "assistant", "content": "No, it is false."}],
+             "mni": [{"role": "user", "content": "ꯃꯁꯤ ꯑꯆꯨꯝꯕꯔꯥ?"}, {"role": "assistant", "content": "ꯅꯠꯇ꯭ꯔꯒ, ꯃꯁꯤ ꯑꯔꯥꯟꯕꯅꯤ꯫"}]}]
+    assert B.fix_no_turns(pool) == 1 and pool[0]["mni"][1]["content"] == "ꯅꯠꯇꯦ, ꯃꯁꯤ ꯑꯔꯥꯟꯕꯅꯤ꯫"
+
+
 def test_native_fixes(tmp_path):
     """The filled check sheets (sheets/ingest_checks.py) replace, drop and add seed rows and fix chat rows."""
     it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
