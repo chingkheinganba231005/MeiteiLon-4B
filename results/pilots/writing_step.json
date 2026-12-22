@@ -1,0 +1,56 @@
+{
+ "v4": {
+  "n": 105,
+  "right": 28,
+  "english_right": 46,
+  "mayek_right_of_those": 25,
+  "kept_pct": 54.3,
+  "empty_answers": 0,
+  "empty_of_english_right": 0
+ },
+ "loraA": {
+  "n": 105,
+  "right": 20,
+  "english_right": 46,
+  "mayek_right_of_those": 19,
+  "kept_pct": 41.3,
+  "empty_answers": 0,
+  "empty_of_english_right": 0
+ },
+ "loraC": {
+  "n": 105,
+  "right": 22,
+  "english_right": 47,
+  "mayek_right_of_those": 21,
+  "kept_pct": 44.7,
+  "empty_answers": 0,
+  "empty_of_english_right": 0
+ },
+ "loraD": {
+  "n": 105,
+  "right": 30,
+  "english_right": 51,
+  "mayek_right_of_those": 29,
+  "kept_pct": 56.9,
+  "empty_answers": 0,
+  "empty_of_english_right": 0
+ },
+ "loraE": {
+  "n": 105,
+  "right": 32,
+  "english_right": 55,
+  "mayek_right_of_those": 30,
+  "kept_pct": 54.5,
+  "empty_answers": 0,
+  "empty_of_english_right": 0
+ },
+ "loraF": {
+  "n": 105,
+  "right": 24,
+  "english_right": 48,
+  "mayek_right_of_those": 23,
+  "kept_pct": 47.9,
+  "empty_answers": 12,
+  "empty_of_english_right": 3
+ }
+}

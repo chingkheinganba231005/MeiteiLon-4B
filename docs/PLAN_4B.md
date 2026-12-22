@@ -96,6 +96,7 @@ decided (`SFT_V5_ARGS`). What it does:
    | D | 1,286 thinking rows |
    | E | 2,000 Mayek → English reading rows |
    | F | C + 2,000 rows writing Mayek in Latin letters by sound |
+   | G | C + the same 2,000 the other way, Latin sound spelling to Mayek |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA
@@ -110,8 +111,15 @@ decided (`SFT_V5_ARGS`). What it does:
    questions read near-verbatim, against 37% for A and 40% for v4). SFT v5 adds them: `--seed-think`
    and `--pivot-frac 0.4`. E, a second pass at Mayek-to-English reading with no thinking rows, kept
    thinking mode just as well (E 32 of 105 with thinking on, A 20, D 30), so either kind of row keeps it.
-   v5 keeps all its reading rows, and any later short pass on top of it should mix in both kinds. F is
-   running.
+   v5 keeps all its reading rows, and any later short pass on top of it should mix in both kinds. F's
+   sound rows taught reading names into English (23 of 236 exact against C's 9) but not writing them in
+   Mayek, and they cost F 12 empty answers in thinking mode, so they stay out of v5 for now.
+
+   The pilots also show where thinking mode loses answers: every arm gets about 46-55 of the 105
+   knowledge questions right in English inside the thinking, and only about half of those stay right
+   once the answer is written in Mayek. Nearly all the lost ones write a name or a term wrong (Canberra
+   as "Canada", the Moon as "mongoose"). G tests whether writing by sound helps; this step is also the
+   first thing to measure on the 4B.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

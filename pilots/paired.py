@@ -3,14 +3,17 @@
 --set para (default), reworded MayekQA: for each arm, how many reworded questions it gets right, and how
 often a question it answers right as written stays right when reworded. --set qa and --set think: MayekQA
 as written, without and with thinking. --set read: the questions an arm read near-verbatim in its thinking
-(chrF++ >= 70 against the English original, as reading_score.py counts them). For each pair of arms: the
+(chrF++ >= 70 against the English original, as reading_score.py counts them). --set names: the names test's
+236 names, exact both ways (as eval_names.py counts them). For each pair of arms: the
 questions only one of them gets right, with a two-sided sign test on those. Totals of 10-15% on 105-255
 questions move by a few answers, so the pairs say more than the totals.
 
     python pilots/paired.py v4 loraA loraB
     python pilots/paired.py --set think v4 loraA loraD
+    python pilots/paired.py --set names v4 loraC loraF
 """
 import json
+import re
 import sys
 from itertools import combinations
 from math import comb
@@ -53,6 +56,20 @@ def compare(arms, which):
     print(json.dumps(out, indent=1, ensure_ascii=False))
 
 
+def names(arms):
+    nm = lambda s: " ".join(re.sub(r"[꯫.,!?\"'()\-]", " ", s.replace("ꯢ", "ꯏ")).split())  # noqa: E731
+    ne = lambda s: " ".join(re.sub(r"[^a-z ]", " ", s.lower().replace("-", " ")).split())  # noqa: E731
+    rows = {a: json.load(open(OUT / f"names_{a}.json", encoding="utf-8"))["rows"] for a in arms}
+    out = {"set": "names", "n": len(rows[arms[0]])}
+    for d, ref, hyp, f in (("en2mni", "mni", "to_mni", nm), ("mni2en", "en", "to_en", ne)):
+        ok = {a: {i for i, r in enumerate(rows[a]) if f(r[hyp]) == f(r[ref])} for a in arms}
+        out[d] = {"arms": {a: {"right": len(ok[a])} for a in arms}, "pairs": {}}
+        for x, y in combinations(arms, 2):
+            b, c = len(ok[x] - ok[y]), len(ok[y] - ok[x])
+            out[d]["pairs"][f"{x} vs {y}"] = {f"only {x}": b, f"only {y}": c, "sign_test_p": round(sign_test(b, c), 3)}
+    print(json.dumps(out, indent=1, ensure_ascii=False))
+
+
 def main(arms):
     para = {a: load(OUT / f"mayekqa_para_{a}.scored.jsonl") for a in arms}
     orig = {a: load(OUT / f"mayekqa_{a}.scored.jsonl") for a in arms}
@@ -77,4 +94,4 @@ if __name__ == "__main__":
     if args[:1] == ["--set"]:
         which, args = args[1], args[2:]
     arms = args or ["v4", "loraA", "loraB"]
-    main(arms) if which == "para" else compare(arms, which)
+    main(arms) if which == "para" else names(arms) if which == "names" else compare(arms, which)

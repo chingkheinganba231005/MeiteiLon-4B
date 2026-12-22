@@ -13,6 +13,7 @@ own extra rows, for one pass, then answers the tests through llama-server with t
 | D | A + 1,286 thinking rows (seed questions and chats) | does thinking mode read the question better? |
 | E | A + 2,000 Mayek → English rows (BPCC) | does more reading practice fix misread words? |
 | F | C + 2,000 rows writing Mayek in Latin letters by sound (`mayek/romanize.py`) | does knowing the sound of each letter help read unseen names? |
+| G | C + the same 2,000 the other way, Latin sound spelling to Mayek (`--write`) | does writing by sound help write names in Mayek? |
 
 Tests:
 
@@ -24,20 +25,22 @@ Tests:
 | think | MayekQA with thinking on; `reading_score.py` scores the question it read against the English original |
 | names | 236 held-out names translated both ways, from `data/names_split.json` |
 | sound | the same 236 Mayek names written in Latin letters by sound, against `mayek/romanize.py` |
+| write | the other way: each name's sound spelling written in Mayek, against the name |
 
 ## Running
 
 ```
 pilots/setup.sh            # llama.cpp, v4 weights and app file, BPCC, v4's SFT rows (~10 GB)
-pilots/make_data.sh        # test_T1 and train_A..E into $PILOT_OUT (same seeds, same files every time)
+pilots/make_data.sh        # test_T1 and train_A..G into $PILOT_OUT (same seeds, same files every time)
 pilots/run_arm.sh v4
 pilots/run_arm.sh loraB "$PILOT_OUT/train_B.jsonl"
 python pilots/summarize.py
 python pilots/paired.py v4 loraA loraB   # reworded MayekQA question by question, with a sign test
-python pilots/paired.py --set think v4 loraA loraD   # also --set qa, --set read
+python pilots/paired.py --set think v4 loraA loraD   # also --set qa, --set read, --set names
+python pilots/writing_step.py v4 loraA loraD          # answers right in English but lost in Mayek
 ```
 
-`run_all.sh` does all of it, about 15 hours on 4 cores. Paths are set in `env.sh` and can be overridden
+`run_all.sh` does all of it, every test on every arm, in about a day on 4 cores. Paths are set in `env.sh` and can be overridden
 from the environment. MayekQA scoring back-translates answers with IndicTrans2: point `IT2PKGS` at its
 packages if they are not installed in the main environment.
 

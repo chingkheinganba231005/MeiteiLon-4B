@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to E finished on 2026-12-22. F is still running.
+Arms A to F finished on 2026-12-22. G is running.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -11,6 +11,7 @@ Arms A to E finished on 2026-12-22. F is still running.
 | C | | | | | | 10.5 | 70.0 | 9.0 | 64.7 |
 | D | | | | | | 12.4 | 90.0 | 9.8 | 88.2 |
 | E | | | | | | 11.4 | 70.0 | 12.2 | 70.6 |
+| F | | | | | | 9.5 | 70.0 | | |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -19,6 +20,7 @@ Arms A to E finished on 2026-12-22. F is still running.
 | C | 21.0 | 50.0 | 34.3 | 5.1 | 25.5 | 3.8 | 21.9 |
 | D | 28.6 | 60.0 | **45.7** | | | | |
 | E | **30.5** | 40.0 | 41.9 | | | | |
+| F | 22.9 | 50.0 | 38.1 | 4.7 | 25.4 | **9.7** | **30.6** |
 
 T1 columns are chrF++: the first three against the answer v4 was trained on, the "same" columns against the
 arm's own answer to the question as written. MayekQA and names columns are percentages
@@ -119,11 +121,59 @@ bpcc_paragraph, chat_qmt). Any later short pass on top of v5, for example on row
 speaker, should mix in thinking rows and reading rows. See `paired_think.json`, `paired_read.json`,
 `paired_qa.json` and `paired_para.json`.
 
+## F: letter sounds
+
+F trains on C's rows plus 2,000 rows that write Mayek in Latin letters by its sound (`mayek/romanize.py`):
+1,000 Wikipedia titles and 1,000 short BPCC phrases, none with a test name in it.
+
+* **F learns the task; v4 and C cannot do it at all.** Asked to write the 236 test names in Latin letters by
+  sound, v4 and C answer in Mayek (chrF++ 0.0 and 0.1). F gets chrF++ 30.4 but only 2.1% exact:
+  ꯑꯃꯦꯔꯤꯀꯥꯟ ꯑꯃꯨꯕ ꯉꯥꯅꯨ comes out "amerikaan amuba naanu", ꯍꯦꯕ꯭ꯔꯣꯟ "hremon".
+* **Reading names into English improves.** F reads 23 of the 236 names exactly, C 9 and v4 2. Name by
+  name, F is right on 17 that C gets wrong and C on 3 (p = 0.003); chrF++ rises from 21.9 to 30.6. Its
+  wrong readings sound closer: Navin Nischol is "Nevin Socol" (C: "Nevada Shasta"), Lingam is right (C:
+  "Lalmani").
+* **Writing English names in Mayek does not.** 11 of 236, against C's 12 (5 to 4).
+* **Side effects.** With thinking on, 12 of F's knowledge answers are empty: the turn ends right after the
+  English answer in the thinking, before any Mayek. The other arms have none. Without thinking, answers
+  are shorter (79 characters on average, A 112, v4 127) and F gets 10 of 105 right, against A's 16 (A 6 to
+  0, p = 0.03). In this pilot 3,600 of F's 4,600 rows have a one-line answer; in SFT v5 the same rows would
+  be under 3%.
+
+With thinking on F gets 24 of 105 right (C 22, v4 28) and reads 40 questions near-verbatim (C 36); neither
+difference is clear. **Sound rows do not go into SFT v5 for now.** They teach reading names, the step that
+was already working better; the step that fails is writing them (next section). See `paired_names.json`
+(`pilots/paired.py --set names`), `sound_<arm>.json` and `names_loraF.json`.
+
+## Where thinking mode loses answers
+
+With thinking on, the model first writes the question and its answer in English, then the answer in
+Mayek. Counting the knowledge questions whose English answer already holds the right answer
+(`pilots/writing_step.py`, `writing_step.json`):
+
+| arm | right in English | of those, right in Mayek | right overall |
+|---|---:|---:|---:|
+| v4 | 46 | 25 (54%) | 28 |
+| A | 46 | 19 (41%) | 20 |
+| C | 47 | 21 (45%) | 22 |
+| D | 51 | 29 (57%) | 30 |
+| E | 55 | 30 (55%) | 32 |
+| F | 48 | 23 (48%) | 24 |
+
+Every arm loses about half of the answers it already has in English. D and E gain by getting more right in
+English, not by writing them better. Reading D's 22 lost answers, nearly all write a name or a term wrong:
+Canberra becomes ꯀꯦꯅꯥꯗꯥ ("Canada"), Shakespeare "Skiley", Einstein "Albert Ignin", the Moon ꯃꯣꯡꯁ
+("mongoose"), the lotus ꯂꯐꯣꯏ ("banana"). A few are not real losses: the gold word appears in a wrong
+English answer. Writing the answer in Mayek is the largest single loss in thinking mode, and no arm so far
+has changed it. Arm G trains C's rows plus F's 2,000 texts the other way, from the Latin sound spelling to
+Mayek, to see whether writing by sound helps.
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
 `mayekqa_para_<arm>.scored.jsonl` (each answer, its back-translation and score),
 `mayekqa_scores_<arm>.json` and `mayekqa_para_scores_<arm>.json` (totals), `think_<arm>.scored.jsonl` and
 `think_scores_<arm>.json` (MayekQA with thinking on), `reading_<arm>.json` (how well it read the questions),
-`names_<arm>.json` (every name both ways), `paired_*.json` (question-by-question comparisons:
+`names_<arm>.json` (every name both ways), `sound_<arm>.json` (names written in Latin letters by sound),
+`writing_step.json`, `paired_*.json` (question-by-question comparisons:
 `paired_para.json` is the reworded MayekQA, as `paired_A_B.json` with D and E added).
