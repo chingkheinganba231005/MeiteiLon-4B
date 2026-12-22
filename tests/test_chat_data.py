@@ -2,6 +2,7 @@
 import collections
 import gzip
 import json
+import re
 import os
 
 from bench import mayekqa as Q
@@ -32,6 +33,20 @@ def test_seed_translations_cover_every_string():
     d = [r for r in rows if r["task"] == "seed_dialog" and r["id"].endswith("-m")]
     given = list(CS.NAMES.values()) + list(CS.PLACES.values())
     assert d and all(any(n in r["prompt"] and n in r["completion"] for n in given) for r in d)
+
+
+def test_seed_think_rows():
+    """--seed-think: each Mayek seed question once more with thinking on (pilot arm D); the other rows stay."""
+    it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
+    plain, both = B.seed_rows(it2, reps=1), B.seed_rows(it2, reps=1, think=True)
+    think = [r for r in both if r["source"] == "seed_pivot"]
+    assert [r for r in both if r["source"] != "seed_pivot"] == plain
+    mayek_q = [r for r in plain if re.search(r"-m\d+-0$", r["id"])]
+    assert len(think) == len(mayek_q) > 200
+    assert {B.user_text(r["prompt"]) for r in think} == {B.user_text(r["prompt"]) for r in mayek_q}
+    for r in think:
+        assert r["prompt"].endswith("<think>\n") and r["completion"].startswith("The question in English: ")
+        assert "\nThe answer in English: " in r["completion"] and r["completion"].endswith("<|im_end|>")
 
 
 def test_native_fixes(tmp_path):

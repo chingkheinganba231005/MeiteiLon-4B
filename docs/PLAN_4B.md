@@ -103,7 +103,12 @@ decided (`SFT_V5_ARGS`). What it does:
    stayed closer to the answers to the original. SFT v5 rewords, as B does: `build_chat --reword 0.5`
    retypes 7,630 of v4's short Mayek chat questions, half by rule and half with typing slips. C showed
    that v4 cannot sound out unseen names (3% right into Mayek, under 1% back into English) and that name
-   pairs help only a little; F tests teaching the sound of each letter. D, E and F are running.
+   pairs help only a little; F tests teaching the sound of each letter. D showed that an extra pass without
+   thinking rows weakens thinking mode (A right on 2 knowledge questions with thinking on that v4 got wrong,
+   v4 on 10 that A got wrong), and that with the seed questions and 1,000 more chats as thinking rows it
+   does not (D 30 of 105, v4 28) and the question is read correctly more often (46% of the knowledge
+   questions read near-verbatim, against 37% for A and 40% for v4). SFT v5 adds them: `--seed-think`
+   and `--pivot-frac 0.4`. E and F are running.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

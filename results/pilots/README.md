@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A, B and C finished on 2026-12-22. D, E and F are still running.
+Arms A to D finished on 2026-12-22. E and F are still running.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -9,16 +9,19 @@ Arms A, B and C finished on 2026-12-22. D, E and F are still running.
 | A | 19.29 | 18.31 | 17.13 | 41.29 | 33.56 | 15.2 | 70.0 | 10.2 | 70.6 |
 | B | 18.76 | 18.57 | 17.83 | **45.0** | **37.51** | 14.3 | 70.0 | **12.5** | 64.7 |
 | C | | | | | | 10.5 | 70.0 | 9.0 | 64.7 |
+| D | | | | | | 12.4 | 90.0 | 9.8 | 88.2 |
 
-| arm | think know. | think behav. | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
-|---|---:|---:|---:|---:|---:|---:|
-| v4 | 26.7 | 40.0 | 3.0 | 18.7 | 0.8 | 12.4 |
-| A | 19.0 | 50.0 | 2.5 | 19.0 | 0.0 | 12.1 |
-| C | 21.0 | 50.0 | 5.1 | 25.5 | 3.8 | 21.9 |
+| arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| v4 | 26.7 | 40.0 | 40.0 | 3.0 | 18.7 | 0.8 | 12.4 |
+| A | 19.0 | 50.0 | 37.1 | 2.5 | 19.0 | 0.0 | 12.1 |
+| C | 21.0 | 50.0 | 34.3 | 5.1 | 25.5 | 3.8 | 21.9 |
+| D | **28.6** | 60.0 | **45.7** | | | | |
 
 T1 columns are chrF++: the first three against the answer v4 was trained on, the "same" columns against the
 arm's own answer to the question as written. MayekQA and names columns are percentages
-(`pilots/summarize.py`). "think" is MayekQA with thinking on.
+(`pilots/summarize.py`). "think" is MayekQA with thinking on; "read ok" is the share of its knowledge
+questions whose English reading in the thinking is near-verbatim (chrF++ >= 70, `pilots/reading_score.py`).
 
 ## A and B: does rewording the training questions help?
 
@@ -61,11 +64,36 @@ more.
 
 With thinking on, v4 is right on 10 knowledge questions that A gets wrong, and A on 2 that v4 gets wrong
 (sign test p = 0.04). One more pass on answers without thinking weakens thinking mode. C is in between
-(10 to 4). D trains on thinking rows and tests whether they keep it.
+(10 to 4).
+
+## D: thinking rows
+
+D trains on A's 1,000 rows plus 1,286 thinking rows: every hand-written seed question, and 1,000
+translated chats v4 had not trained with thinking on. Each has the English question and answer inside
+the thinking, then the Mayek answer.
+
+* **Thinking mode holds.** D gets 30 of the 105 knowledge questions right with thinking on, v4 28. Question
+  by question, D is right on 12 that A gets wrong and A on 2 (p = 0.01), and 10 to 2 against C (p = 0.04).
+  Against v4 it is 8 to 6.
+* **D reads the question better.** It reads 48 of the 105 knowledge questions near-verbatim into English,
+  against 42 for v4 and 39 for A (D against A 12 to 3, p = 0.04; against v4 8 to 2, p = 0.11). None of these
+  questions is in its training rows.
+* **Without thinking, nothing changes.** MayekQA knowledge is 13 of 105 against A's 16 (A 4 to 1, p = 0.38).
+* The behaviour columns rise (9 of 10, 15 of 17 reworded), but the ten behaviour questions are seed
+  questions, which D trains on again. That is not a general gain.
+
+Reading the question is not the last step that fails. D reads "What is the capital of France?" and
+answers "Paris" in its thinking, then writes ꯄꯥꯔꯁꯤꯌꯥꯟ ("Persian") in the Mayek answer. Writing a name in
+Mayek is the step C and F work on.
+
+**SFT v5 adds the seed questions as thinking rows and about 1,000 more thinking chats** (`build_chat
+--seed-think --pivot-frac 0.4`). See `paired_think.json` and `paired_read.json` (`pilots/paired.py --set
+think`, `--set read`).
 
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
 `mayekqa_para_<arm>.scored.jsonl` (each answer, its back-translation and score),
 `mayekqa_scores_<arm>.json` and `mayekqa_para_scores_<arm>.json` (totals), `think_<arm>.scored.jsonl` and
-`think_scores_<arm>.json` (MayekQA with thinking on), `names_<arm>.json` (every name both ways).
+`think_scores_<arm>.json` (MayekQA with thinking on), `reading_<arm>.json` (how well it read the questions),
+`names_<arm>.json` (every name both ways), `paired_*.json` (question-by-question comparisons).

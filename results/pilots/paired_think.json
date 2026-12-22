@@ -1,0 +1,50 @@
+{
+ "set": "think",
+ "n": 105,
+ "arms": {
+  "v4": {
+   "right": 28
+  },
+  "loraA": {
+   "right": 20
+  },
+  "loraC": {
+   "right": 22
+  },
+  "loraD": {
+   "right": 30
+  }
+ },
+ "pairs": {
+  "v4 vs loraA": {
+   "only v4": 10,
+   "only loraA": 2,
+   "sign_test_p": 0.039
+  },
+  "v4 vs loraC": {
+   "only v4": 10,
+   "only loraC": 4,
+   "sign_test_p": 0.18
+  },
+  "v4 vs loraD": {
+   "only v4": 6,
+   "only loraD": 8,
+   "sign_test_p": 0.791
+  },
+  "loraA vs loraC": {
+   "only loraA": 5,
+   "only loraC": 7,
+   "sign_test_p": 0.774
+  },
+  "loraA vs loraD": {
+   "only loraA": 2,
+   "only loraD": 12,
+   "sign_test_p": 0.013
+  },
+  "loraC vs loraD": {
+   "only loraC": 2,
+   "only loraD": 10,
+   "sign_test_p": 0.039
+  }
+ }
+}

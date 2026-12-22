@@ -30,11 +30,16 @@ v4 changes the data, not the recipe:
                     article: data_pipeline/chat/wiki_qa.jsonl.gz
   chat_history      a one-turn question from chat_mni, chat_seed or wiki_qa asked after an earlier,
                     unrelated exchange, as the apps send the last exchange with every message
+  seed_pivot        (v5, --seed-think) every Mayek seed question once more with thinking on, as chat_pivot
 
 --reword FRAC (v5; off for v4) retypes that share of the short Mayek questions in chat_seed, chat_mni,
 wiki_qa and chat_history: by turns, a native-speaker-confirmed rewording or a typing slip
 (data_pipeline/paraphrase.py). The answer stays as written. The CPU pilot's arm B did this to half of its
 questions, and its answers held up better to reworded questions (results/pilots/README.md).
+
+--seed-think (v5) adds the seed_pivot rows. With them and 1,000 more chat_pivot rows, pilot arm D kept
+thinking mode as good as v4's after an extra pass and read more questions correctly; the arms trained
+without them lost it. v5 raises --pivot-frac from 0.3 to 0.4, about the same 1,000 more rows.
 
 Rows sharing a word 8-gram with an evaluation set are dropped, and so are chat rows whose question
 matches a MayekQA general or Manipur question (bench/mayekqa.jsonl).
@@ -43,7 +48,7 @@ Usage:
   python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $MM_DATA/sft/sft_v4.jsonl
   python sheets/ingest_checks.py native.json --seed SEED.xlsx --chat CHAT.xlsx   # the filled check sheets, then
   python -m data_pipeline.build_chat --base ... --out ... --native native.json     # the native speaker's fixes in
-  python -m data_pipeline.build_chat --base ... --out ... --reword 0.5            # v5: retype half the questions
+  python -m data_pipeline.build_chat --base ... --out ... --reword 0.5 --seed-think --pivot-frac 0.4   # v5
   python -m data_pipeline.build_chat wiki-qa --pages mniwiki_pages.jsonl   # rebuild data_pipeline/chat/wiki_qa.jsonl.gz
 """
 from __future__ import annotations
@@ -153,9 +158,11 @@ def load_native(path: str | None) -> dict:
             "chat": {x["pool_id"]: x for x in d.get("chat", {}).get("rows", [])}}
 
 
-def seed_rows(it2: dict, reps: int = 3, native: dict | None = None) -> list[dict]:
+def seed_rows(it2: dict, reps: int = 3, native: dict | None = None, think: bool = False) -> list[dict]:
     """Hand-written conversations (chat_seed.py) in Mayek (`reps` times) and English (once), with the
-    native speaker's versions in place of the machine translations they corrected."""
+    native speaker's versions in place of the machine translations they corrected. With `think`, each Mayek
+    question is also asked once with thinking on: the English question and answer in the <think> block,
+    then the Mayek answer (source seed_pivot, as pilot arm D trained them)."""
     native = native or load_native(None)
     replace, extra = native["replace"], native["extra"]
 
@@ -167,17 +174,26 @@ def seed_rows(it2: dict, reps: int = 3, native: dict | None = None) -> list[dict
     msg = lambda t: [{"role": "user", "content": t}]  # noqa: E731
     for name, groups in CS.SETS:
         for gi, (qs, ans) in enumerate(groups):
-            mq = _uniq([mni(q) for q in qs] + [who_form(q, mni(q)) for q in qs]
-                       + [replace.get(n, n) for n in CS.NATIVE_Q.get(qs[0], [])]
-                       + [e for q in qs for e in extra.get(q, [])])
-            ma = [m for m in (mni(a) for a in ans) if m is not None]
-            ma += [e for a in ans for e in extra.get(a, []) if e not in ma]
+            en_of = {}   # each Mayek question -> the English question it says
+            for m, q in ([(mni(q), q) for q in qs] + [(who_form(q, mni(q)), q) for q in qs]
+                         + [(replace.get(n, n), qs[0]) for n in CS.NATIVE_Q.get(qs[0], [])]
+                         + [(e, q) for q in qs for e in extra.get(q, [])]):
+                if m:
+                    en_of.setdefault(m, q)
+            mq = list(en_of)
+            pa = [(m, a) for m, a in ((mni(a), a) for a in ans) if m is not None]
+            pa += [(e, a) for a in ans for e in extra.get(a, []) if e not in {m for m, _ in pa}]
+            ma = [m for m, _ in pa]
             if not ma:
                 mq = []
             for k in range(reps):
                 for qi, q in enumerate(mq):
                     out.append(row(f"seed-{name}-{gi}-m{qi}-{k}", "chat_seed", SEED_LICENSE, f"seed_{name}",
                                    msg(q), ma[(qi + k) % len(ma)]))
+            for qi, q in enumerate(mq if think else []):
+                a_mni, a_en = pa[qi % len(pa)]
+                out.append(row(f"seed-{name}-{gi}-t{qi}", "seed_pivot", SEED_LICENSE, f"seed_{name}_think",
+                               msg(q), a_mni, pivot_reasoning(en_of[q], a_en)))
             for qi, q in enumerate(qs):
                 out.append(row(f"seed-{name}-{gi}-e{qi}", "chat_seed", SEED_LICENSE, f"seed_{name}_en",
                                msg(q), ans[qi % len(ans)]))
@@ -621,6 +637,7 @@ def main():
     ap.add_argument("--val-frac", type=float, default=0.01)
     ap.add_argument("--native", help="the filled check sheets, read by sheets/ingest_checks.py (JSON)")
     ap.add_argument("--reword", type=float, default=0.0, help="share of short Mayek chat questions to retype (v5: 0.5)")
+    ap.add_argument("--seed-think", action="store_true", help="every Mayek seed question once more as a thinking row (v5)")
     args = ap.parse_args()
     native = load_native(args.native)
     rng = random.Random(0)
@@ -633,7 +650,7 @@ def main():
     if args.extra_mt_sources:
         rows += extra_mt_rows(args.bpcc, set(args.extra_mt_sources.split(",")), bpcc, rng)
     it2 = json.load(open(os.path.join(args.chat, "seed_it2.json"), encoding="utf-8"))
-    rows += seed_rows(it2, args.seed_reps, native)
+    rows += seed_rows(it2, args.seed_reps, native, think=args.seed_think)
     with gzip.open(os.path.join(args.chat, "chat_mni.jsonl.gz"), "rt", encoding="utf-8") as f:
         pool = apply_chat_checks([json.loads(l) for l in f], native["chat"], stats)
     heldout = load_heldout_questions(args.mayekqa)

@@ -1,11 +1,14 @@
-"""Question-by-question comparison of the arms on reworded MayekQA (knowledge questions only).
+"""Question-by-question comparison of the arms on MayekQA's knowledge questions.
 
-For each arm: how many reworded questions it gets right, and how often a question it answers right as
-written stays right when reworded. For each pair of arms: the questions only one of them gets right, with a
-two-sided sign test on those. Totals of 10-15% on 255 questions move by a few answers, so the pairs say
-more than the totals.
+--set para (default), reworded MayekQA: for each arm, how many reworded questions it gets right, and how
+often a question it answers right as written stays right when reworded. --set qa and --set think: MayekQA
+as written, without and with thinking. --set read: the questions an arm read near-verbatim in its thinking
+(chrF++ >= 70 against the English original, as reading_score.py counts them). For each pair of arms: the
+questions only one of them gets right, with a two-sided sign test on those. Totals of 10-15% on 105-255
+questions move by a few answers, so the pairs say more than the totals.
 
     python pilots/paired.py v4 loraA loraB
+    python pilots/paired.py --set think v4 loraA loraD
 """
 import json
 import sys
@@ -27,6 +30,29 @@ def sign_test(b, c):
     return min(1.0, 2 * sum(comb(n, i) for i in range(k + 1)) / 2 ** n) if n else 1.0
 
 
+def read_ok(r, chrf):
+    t = r.get("reasoning", "")
+    q = t.split("The question in English:", 1)[1].split("The answer in English:")[0].strip() if "The question in English:" in t else ""
+    return chrf.sentence_score(q, [r["q_en"]]).score >= 70
+
+
+def compare(arms, which):
+    files = {"qa": "mayekqa_{}.scored.jsonl", "think": "think_{}.scored.jsonl", "read": "think_{}.scored.jsonl"}
+    rows = {a: load(OUT / files[which].format(a)) for a in arms}
+    ids = sorted(i for i, r in rows[arms[0]].items() if r["cat"] in KNOW)
+    if which == "read":
+        from sacrebleu.metrics import CHRF
+        chrf = CHRF(word_order=2)
+        ok = {a: {i for i in ids if read_ok(rows[a][i], chrf)} for a in arms}
+    else:
+        ok = {a: {i for i in ids if rows[a][i]["correct"]} for a in arms}
+    out = {"set": which, "n": len(ids), "arms": {a: {"right": len(ok[a])} for a in arms}, "pairs": {}}
+    for x, y in combinations(arms, 2):
+        b, c = len(ok[x] - ok[y]), len(ok[y] - ok[x])
+        out["pairs"][f"{x} vs {y}"] = {f"only {x}": b, f"only {y}": c, "sign_test_p": round(sign_test(b, c), 3)}
+    print(json.dumps(out, indent=1, ensure_ascii=False))
+
+
 def main(arms):
     para = {a: load(OUT / f"mayekqa_para_{a}.scored.jsonl") for a in arms}
     orig = {a: load(OUT / f"mayekqa_{a}.scored.jsonl") for a in arms}
@@ -46,4 +72,9 @@ def main(arms):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:] or ["v4", "loraA", "loraB"])
+    args = sys.argv[1:]
+    which = "para"
+    if args[:1] == ["--set"]:
+        which, args = args[1], args[2:]
+    arms = args or ["v4", "loraA", "loraB"]
+    main(arms) if which == "para" else compare(arms, which)

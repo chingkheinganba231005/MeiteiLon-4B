@@ -34,6 +34,7 @@ pilots/run_arm.sh v4
 pilots/run_arm.sh loraB "$PILOT_OUT/train_B.jsonl"
 python pilots/summarize.py
 python pilots/paired.py v4 loraA loraB   # reworded MayekQA question by question, with a sign test
+python pilots/paired.py --set think v4 loraA loraD   # also --set qa, --set read
 ```
 
 `run_all.sh` does all of it, about 15 hours on 4 cores. Paths are set in `env.sh` and can be overridden
