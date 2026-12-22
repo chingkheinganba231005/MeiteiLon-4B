@@ -7,7 +7,15 @@ sentences overlap most with the English word's sentences (Dice coefficient), cou
 starts with the stem, so ꯄꯦꯔꯤꯁꯇ and ꯄꯦꯔꯤꯁꯀꯤ count for ꯄꯦꯔꯤꯁ. A stem must occur on its own, or be what is
 left of two different words after their case endings are cut, so that every entry is a word as written.
 Words with an apostrophe (Shah's) are skipped. Each entry keeps the English word's most common spelling.
-  python -m data_pipeline.glossary $MM_DATA/parallel/bpcc_train.jsonl OUT.jsonl
+
+With sound=True, names are also checked by how they sound. A name that BPCC always writes next to another
+one can take its neighbour's spelling (Rica as ꯀꯣꯁꯇꯥ, Costa; Santos as ꯔꯣꯕꯤꯟꯍꯣ, Robinho), because the two
+come with the same sentences. For a name (capitalized away from the start of a sentence), among the
+candidates whose overlap is close to the best one's, the one that sounds most like the English word is taken
+if it sounds like it at all (sounds_like() >= 0.6), and a case ending may be cut from it when that sounds
+closer (ꯀꯚꯔꯗꯦꯜꯅ -> ꯀꯚꯔꯗꯦꯜ, Coverdale). Where two words that come together still share one Mayek word
+(Lok, Sabha), only the one that sounds like it keeps it.
+  python -m data_pipeline.glossary $MM_DATA/parallel/bpcc_train.jsonl OUT.jsonl [--sound]
 """
 from __future__ import annotations
 
@@ -34,17 +42,57 @@ def strip(w: str) -> list[str]:
     return [w[:-len(x)] for x in SUFFIXES if w.endswith(x) and len(w) > len(x)]
 
 
-def mine(pairs: list[dict], min_count: int = 5, min_dice: float = 0.5) -> list[dict]:
+# Spellings that sound the same, as consonants only: English first, then Mayek read aloud (mayek/romanize.py).
+_EN_SOUND = [("tion", "sn"), ("sion", "sn"), ("ph", "p"), ("ck", "k"), ("ch", "9"), ("sh", "s"), ("th", "t"),
+             ("dh", "d"), ("kh", "k"), ("gh", "g"), ("bh", "b"), ("jh", "j"), ("qu", "kw"), ("x", "ks"), ("q", "k"),
+             ("f", "p"), ("v", "b"), ("z", "j"), ("w", "b"), ("y", "i")]
+_MNI_SOUND = [("ph", "p"), ("ch", "c"), ("th", "t"), ("dh", "d"), ("kh", "k"), ("gh", "g"), ("bh", "b"), ("jh", "j"),
+              ("w", "b"), ("y", "i")]
+
+
+def _consonants(s: str, rules, english: bool) -> str:
+    s = s.lower()
+    for a, b in rules:
+        s = s.replace(a, b)
+    if english:   # soft c and g; "ch" waits as 9 so that it is not taken for a c
+        s = re.sub(r"g(?=[ei])", "j", re.sub(r"c(?=[eiy])", "s", s)).replace("c", "k")
+    s = re.sub(r"[^a-z]", "", re.sub(r"[aeiou]+", "", s.replace("9", "c")))
+    return re.sub(r"(.)\1+", r"\1", s).replace("ng", "n")
+
+
+def _edit(a: str, b: str) -> int:
+    prev = list(range(len(b) + 1))
+    for i, x in enumerate(a, 1):
+        cur = [i]
+        for j, y in enumerate(b, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (x != y)))
+        prev = cur
+    return prev[-1]
+
+
+def sounds_like(en: str, mni: str) -> float:
+    """1 when the Mayek word's consonants are the English word's (Paris, ꯄꯦꯔꯤꯁ), 0 when none match."""
+    from mayek.romanize import romanize
+    a, b = _consonants(en, _EN_SOUND, True), _consonants(romanize(mni), _MNI_SOUND, False)
+    return 1 - _edit(a, b) / max(len(a), len(b)) if a and b else 0.0
+
+
+def mine(pairs: list[dict], min_count: int = 5, min_dice: float = 0.5, sound: bool = False,
+         margin: float = 0.25) -> list[dict]:
     en_sents = collections.defaultdict(set)    # lowercase English word -> sentence ids
     spelling = collections.defaultdict(collections.Counter)   # lowercase -> spellings as written
+    inner = collections.defaultdict(lambda: [0, 0])   # lowercase -> [capitalized, all] away from the start
     mni_sents = collections.defaultdict(set)   # Mayek word -> sentence ids
     mni_sets = []
     for i, p in enumerate(pairs):
-        for w in EN_WORD.findall(p["en"]):
+        for k, w in enumerate(EN_WORD.findall(p["en"])):
             lw = w.lower()
             if lw not in STOP and "'" not in w:
                 en_sents[lw].add(i)
                 spelling[lw][w] += 1
+                if k:
+                    inner[lw][0] += w[0].isupper()
+                    inner[lw][1] += 1
         ws = set(MNI_WORD.findall(p["mni"]))
         mni_sets.append(ws)
         for w in ws:
@@ -74,29 +122,69 @@ def mine(pairs: list[dict], min_count: int = 5, min_dice: float = 0.5) -> list[d
                 break
             cands.add(w)
             cands.update(strip(w))
-        best = None
+        en = spelling[e].most_common(1)[0][0]
+        name = sound and inner[e][1] >= 3 and inner[e][0] >= 0.9 * inner[e][1]
+        best, scored = None, []
         for s in cands:
             alone = len(mni_sents.get(s, ()))
-            if alone < 2 and cut[s] < 2:
+            word = alone >= 2 or cut[s] >= 2
+            if not word and not name:
                 continue
             S = stem_sents(s)
             both = len(E & S)
             dice = 2 * both / (len(E) + len(S))
+            scored.append((s, both, dice, word))
+            if not word:
+                continue
             # equal overlap: a stem written on its own (ꯗꯔꯚꯪꯒ) before one only ever seen with an ending cut
             # off (ꯗꯔꯚꯪ), then the shorter
             key = (round(dice, 2), alone > 0, -len(s))
             if best is None or key > best[0]:
                 best = (key, s, both, dice)
+        if best and name:
+            near = [c for c in scored if c[2] >= max(min_dice, best[3] - margin)
+                    and (c[3] or any(w.startswith(c[0]) and w[len(c[0]):] in SUFFIXES for w in co))]
+            heard = max(near, key=lambda c: (round(sounds_like(en, c[0]), 2), c[2]), default=None)
+            if heard and sounds_like(en, heard[0]) >= 0.6 and sounds_like(en, heard[0]) > sounds_like(en, best[1]):
+                best = (None, heard[0], heard[1], heard[2])
         if best and best[3] >= min_dice:
-            entries.append({"en": spelling[e].most_common(1)[0][0], "mni": best[1], "dice": round(best[3], 3),
-                            "en_sents": len(E), "both": best[2]})
+            entries.append({"en": en, "mni": best[1], "dice": round(best[3], 3), "en_sents": len(E), "both": best[2]})
+    if sound:
+        entries = _one_owner(entries, en_sents)
     entries.sort(key=lambda x: -x["en_sents"])
     return entries
 
 
+def _one_owner(entries: list[dict], en_sents: dict) -> list[dict]:
+    """Words that come together (Lok Sabha) and still share a Mayek word: only the one that sounds like it keeps
+    it. If it sounds like none of them, it is a translation, which a name does not have, so a common word keeps
+    it (submitted, not NSP). Forms of one word (clinic, clinics) keep theirs."""
+    by_mni = collections.defaultdict(list)
+    for x in entries:
+        by_mni[x["mni"]].append(x)
+    drop = set()
+    for group in by_mni.values():
+        if len(group) < 2:
+            continue
+        heard = lambda x: round(sounds_like(x["en"], x["mni"]), 2)
+        group = sorted(group, key=lambda x: (heard(x), x["dice"]), reverse=True)
+        if heard(group[0]) < 0.6:
+            group.sort(key=lambda x: (not x["en"][0].isupper(), x["dice"]), reverse=True)
+        keep = group[0]
+        k = keep["en"].lower()
+        for x in group[1:]:
+            o = x["en"].lower()
+            if o.startswith(k[:max(3, len(k) - 2)]) or k.startswith(o[:max(3, len(o) - 2)]):
+                continue
+            A, B = en_sents[k], en_sents[o]
+            if len(A & B) >= 0.5 * min(len(A), len(B)):
+                drop.add(id(x))
+    return [x for x in entries if id(x) not in drop]
+
+
 if __name__ == "__main__":
     pairs = [json.loads(l) for l in open(sys.argv[1], encoding="utf-8")]
-    out = mine(pairs)
+    out = mine(pairs, sound="--sound" in sys.argv)
     with open(sys.argv[2], "w", encoding="utf-8") as f:
         for x in out:
             f.write(json.dumps(x, ensure_ascii=False) + "\n")

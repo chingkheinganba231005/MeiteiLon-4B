@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to H finished on 2026-12-22.
+Arms A to I finished on 2026-12-22.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -232,15 +232,16 @@ tries, in 10-99 sentences 39%, in 100 or more 48%: rarer words fare worse, but c
 H trains on A's 1,000 rows plus 908 rows that give English words with their Mayek spelling, eight to a row.
 The words come from BPCC (`data_pipeline/glossary.py`): for each English word in at least 6 of its
 sentences, the Mayek word that comes with it most consistently. 3,631 words, each in two rows. MayekQA's
-knowledge questions whose answer words are in the glossary were split at random: the words of 19 questions
+knowledge questions whose answer words are in the glossary were split at random: the words of 18 questions
 were drilled and those of the other 20 kept out (`glossary_split.json`), so that drilling a word can be told
-apart from drilling the test.
+apart from drilling the test. A 19th question fell in the drilled half, but its word, Einstein, is in the
+names test, which no arm trains on; every model gets it wrong, and it is left out below.
 
 * **Two drills do not teach a word.** Asked to translate 300 of the drilled words on their own, H gets 33
   right (11.0%), A 27 and v4 26. Of 300 words kept out, H gets 21, A 18 and v4 15. Word by word, H is right
   on 13 drilled words that A gets wrong and A on 7 (p = 0.26). Drilled Siliguri still comes out ꯁꯤꯜꯀꯤꯅꯤ,
   California ꯂꯤꯀꯥꯁꯦ.
-* **The drilled questions do not improve.** With thinking on, H gets 2 of the 19 drilled questions right
+* **The drilled questions do not improve.** With thinking on, H gets 2 of the 18 drilled questions right
   and 3 of the 20 held out; A gets 1 and 3, v4 4 and 5. H writes a drilled word in a Mayek answer once
   (Paris as ꯄꯦꯔꯤꯁ, as A does). Asked to translate its own English answer, it writes Paris as ꯔꯤꯆꯥꯔ.
 * **Without thinking nothing is lost, unlike F and G.** H gets 17 of the 105 knowledge questions right, A 16
@@ -257,6 +258,48 @@ Two drills are too few for one LoRA pass to learn a word, so H cannot say whethe
 into the answers. Arm I asks how many it takes. See `glossary_<arm>.json` (`pilots/eval_glossary.py`) and
 `glossary_test.json`.
 
+## I: how many drills does a word need?
+
+I trains on 312 drill rows like H's and 300 of A's rows. Its 415 test words are glossary words that BPCC's
+held-out sentences (`bpcc_val`) use: the English word is in the sentence and the reference translation
+writes the glossary's Mayek word. They were dealt at random into four groups, balanced by how many BPCC
+sentences use them, and drilled 0, 2, 6 or 16 times, eight words to a row. Each word is translated alone and
+inside its sentence, with the apps' settings, and counts as right if the glossary's Mayek word is in the
+answer, bare or with a case ending (`pilots/eval_dose.py`). A was run on the same test as a control.
+
+| drills | words | alone: v4 | A | I | in its sentence: v4 | A | I | I against A in sentences |
+|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 0 | 104 | 13 | 13 | 29 | 40 | 41 | 38 | 4 gained, 7 lost (p = 0.55) |
+| 2 | 104 | 9 | 11 | 33 | 33 | 33 | 37 | 12 gained, 8 lost (p = 0.50) |
+| 6 | 103 | 18 | 15 | 42 | 32 | 31 | **54** | 24 gained, 1 lost (p < 0.001) |
+| 16 | 104 | 16 | 16 | **57** | 41 | 44 | **62** | 22 gained, 4 lost (p = 0.001) |
+
+* **Six drills carry a word into sentences the model has never seen; two do not.** Drilled six times, a
+  word turns up in I's translation of its sentence 54 times in 103, against 31 for A. Sixteen drills do no
+  better in sentences, two do nothing, as in H, and the words not drilled do not change. A scores like v4
+  throughout, so the gains come from the drill rows. Measured against the undrilled words, word by word
+  from v4, six drills add 23 points and sixteen 22 (permutation test, p = 0.0001 and 0.0002), two 6
+  (p = 0.34).
+* **The words that gain are the ones v4 gets wrong.** These words are not new to v4: its pretraining read
+  BPCC two to three times over, and the median word here is in 71 of its sentences. Drilled six or sixteen
+  times, words in fewer than 36 BPCC sentences went from 6 of 66 right in sentences to 22, words in 36 to
+  147 from 19 of 72 to 41, and words in 148 or more, which v4 mostly knew, from 48 of 69 to 53.
+  Capitalized words gained more than the rest (37 to 63 of 107, against 36 to 53 of 100).
+* **Alone, every group gains, drilled or not.** I writes 29 of the 104 undrilled words right alone,
+  against A's 13: its drill rows taught it to answer a lone English word with its Mayek spelling, where v4
+  writes another word (map as ꯃꯥꯎꯟꯠ, "mount"). Beyond that, only sixteen drills help a word alone (57,
+  24 points more than the undrilled, p = 0.001). I also copies the rows' layout: 153 of its 415 lone answers
+  contain Latin letters, as in "map: ꯃꯦꯞ"; v4's and A's contain none.
+* **It costs a little translation quality.** chrF++ of the 415 sentence translations is 40.7 for I, 42.0
+  for A and 41.9 for v4. Counting each of the 273 distinct sentences once, I is 1.0 below A (95% bootstrap
+  interval -2.2 to +0.1). It scores below A on 216 of the 415 translations and above on 178. Four of its
+  273 distinct translations leave English words in Latin letters ("paymentꯒꯤ"), where A's and v4's leave
+  none, and one falls into a loop.
+
+About six drills, then, and a word is used in new sentences. Arm J drills the whole glossary eight times,
+with answers in Mayek only so that the rows' layout has nothing to leak, and asks whether the drilled words
+reach MayekQA's answers and what the drills cost when they are most of the training.
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
@@ -267,6 +310,8 @@ into the answers. Arm I asks how many it takes. See `glossary_<arm>.json` (`pilo
 `write_<arm>.json` (names written in Mayek from their sound spelling), `writing_step.json`,
 `translate_step.json` and `translate_<arm>.scored.jsonl` (the English answers translated),
 `glossary_<arm>.json` (glossary words translated alone), `glossary_split.json` and `glossary_test.json`
-(what H drilled and what it kept out), `paired_*.json`
+(what H drilled and what it kept out), `dose_test.json` (I's words, their groups and sentences),
+`dose_<arm>.json` (each word alone and in its sentence), `dose_compare*.json` (word by word: v4 against I,
+v4 against A, A against I), `paired_*.json`
 (question-by-question comparisons: `paired_para.json` is the reworded MayekQA, as `paired_A_B.json` with D
 and E added).

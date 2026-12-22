@@ -16,6 +16,7 @@ own extra rows, for one pass, then answers the tests through llama-server with t
 | G | C + the same 2,000 the other way, Latin sound spelling to Mayek (`--write`) | does writing by sound help write names in Mayek? |
 | H | A + 908 rows of English words with their Mayek spelling, mined from BPCC (`data_pipeline/glossary.py`), each word twice | does drilling words make the model write them in its answers? |
 | I | 312 such rows for 415 test words seen 0, 2, 6 or 16 times, + 300 of A's rows | how many times must a word be seen before it sticks? |
+| J | A + the whole glossary, 3,539 words, each drilled 8 times, with answers in Mayek only (`make_drill_pilot.py`) | does drilling as often as I says it takes reach the answers, and what does it cost? |
 
 Tests:
 
@@ -35,7 +36,7 @@ Tests:
 
 ```
 pilots/setup.sh            # llama.cpp, v4 weights and app file, BPCC, v4's SFT rows (~10 GB)
-pilots/make_data.sh        # test_T1 and train_A..I into $PILOT_OUT (same seeds, same files every time)
+pilots/make_data.sh        # test_T1 and train_A..J into $PILOT_OUT (same seeds, same files every time)
 pilots/run_arm.sh v4
 pilots/run_arm.sh loraB "$PILOT_OUT/train_B.jsonl"
 python pilots/summarize.py
@@ -47,10 +48,13 @@ python pilots/translate_step.py generate http://127.0.0.1:8090 loraD
 python -m bench.mayekqa score "$PILOT_OUT/translate_loraD.jsonl"
 python pilots/translate_step.py compare v4 loraD      # thinking against translating, question by question
 python pilots/eval_dose.py compare $PILOT_OUT/dose_v4.json $PILOT_OUT/dose_loraI.json   # word by word, per dose
+# v4 on the dose test's words under other decoding: llama.cpp settings on and off (server up), then bf16 greedy and beams
+python pilots/eval_decoding.py server http://127.0.0.1:8090 $PILOT_OUT/decoding_server_v4.json
+python pilots/eval_decoding.py hf $PILOT_OUT/decoding_hf_v4.json
 ```
 
-`run_all.sh` does all of it, every test on every arm, in about a day and a half on 4 cores. Paths are set in `env.sh` and can be overridden
-from the environment. MayekQA scoring back-translates answers with IndicTrans2: point `IT2PKGS` at its
-packages if they are not installed in the main environment.
+`run_all.sh` does all of it, every test on every arm, in about two days on 4 cores. Paths are set in
+`env.sh` and can be overridden from the environment. MayekQA scoring back-translates answers with
+IndicTrans2: point `IT2PKGS` at its packages if they are not installed in the main environment.
 
 Results so far are in `results/pilots/`.

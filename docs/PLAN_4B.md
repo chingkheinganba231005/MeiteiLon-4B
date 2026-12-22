@@ -99,6 +99,7 @@ decided (`SFT_V5_ARGS`). What it does:
    | G | C + the same 2,000 the other way, Latin sound spelling to Mayek |
    | H | 908 rows of English words with their Mayek spelling from BPCC, each word twice |
    | I | the same kind of rows for 415 words seen 0, 2, 6 or 16 times, with 300 of the questions (a dose test) |
+   | J | the whole glossary, 3,539 words, each eight times, answers in Mayek only |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA
@@ -130,7 +131,12 @@ decided (`SFT_V5_ARGS`). What it does:
    H drilled 3,631 words mined from BPCC (`data_pipeline/glossary.py`), each twice: drilled words came out
    right alone 11% of the time against A's 9% (p = 0.26), and the MayekQA questions whose answer words were
    drilled did no better than those held out, so two drills are too few. H lost nothing elsewhere. I
-   measures how many it takes.
+   found the number: drilled six times, a word turned up in the model's translation of a held-out sentence
+   54 times in 103, against 31 for A, and sixteen drills did no better in sentences. The gain is in the
+   words v4 gets wrong, rare and middling ones, though its pretraining read the median word in 71 BPCC
+   sentence pairs two to three times over. I's drill rows cost about one chrF++ point on those sentences,
+   and their "word: Mayek" layout leaked into answers to lone words. J drills the whole glossary eight
+   times, with Mayek-only answers.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of
