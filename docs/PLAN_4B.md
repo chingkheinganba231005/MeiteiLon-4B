@@ -106,6 +106,7 @@ decided (`SFT_V5_ARGS`). What it does:
    | H | 908 rows of English words with their Mayek spelling from BPCC, each word twice |
    | I | the same kind of rows for 415 words seen 0, 2, 6 or 16 times, with 300 of the questions (a dose test) |
    | J | the whole glossary, 3,539 words, each eight times, answers in Mayek only |
+   | K | 96 rows that ask the user's name against the assistant's, made from the seed's own rows |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA
@@ -145,6 +146,13 @@ decided (`SFT_V5_ARGS`). What it does:
    times, with Mayek-only answers. `build_chat --drill 8` adds the same kind of rows to the v5 data:
    3,934 words, with MayekQA's answer words and two misspelt entries left out, in 3,936 rows, about 3% of
    the mixture. It goes into `SFT_V5_ARGS` only if J's gain holds without costing more elsewhere.
+   K comes from what v4 was taught. Asked the 282 Mayek seed questions as it trained on them, v4 gives
+   few of the taught answers back closely (10 at chrF++ 70 or more), and some misses are about itself:
+   asked ꯑꯩ ꯀꯅꯥꯅꯣ? (who am I?) or ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ? (what is my name?), it says it is MeiteiLon AI in 5
+   of 8, and asked whether it is ChatGPT, it says yes. 68 of its Mayek seed rows answer with its name and
+   24 ask about the user. K adds the seed's who-am-I questions twice more and 48 two-turn chats that ask
+   both names (`build_chat --contrast 48`), and is tested on 63 such questions, 43 of them new to v4
+   (`pilots/eval_contrast.py`).
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

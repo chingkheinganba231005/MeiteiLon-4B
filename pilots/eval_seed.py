@@ -6,7 +6,7 @@ the assistant (ꯃꯤꯇꯩꯂꯣꯟ), the answer must name it too.
 
 This measures how much of the training a file keeps, not how well a model answers new questions: these
 are training questions, so it is for telling apart files of the same model (GGUF types, importance
-matrices), not models. With --reworded each question is asked once in another form, as MayekQA-para
+matrices) and the pilot's arms trained on top of it, not models trained apart. With --reworded each question is asked once in another form, as MayekQA-para
 makes them (data_pipeline/paraphrase.py): a native-confirmed rewrite where a rule applies, else a typing
 slip. Questions with neither are left out.
   python pilots/eval_seed.py URL NAME OUT.json [--reworded]

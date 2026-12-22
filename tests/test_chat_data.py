@@ -49,6 +49,30 @@ def test_seed_think_rows():
         assert "\nThe answer in English: " in r["completion"] and r["completion"].endswith("<|im_end|>")
 
 
+def test_contrast_rows():
+    """--contrast: the who-am-I questions with their own answers twice more, and two-turn chats that ask the
+    assistant's name and the user's, in turn, each answered as the seed answers it alone."""
+    import random
+
+    it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
+    seed = B.seed_rows(it2, reps=1)
+    qa = {(B.user_text(r["prompt"]), r["completion"]) for r in seed}
+    mine_qa = {(B.user_text(r["prompt"]), r["completion"]) for r in seed if r["id"].startswith("seed-who_am_i-0-m")}
+    mine = {q for q, _ in mine_qa}
+    yours = {B.user_text(r["prompt"]) for r in seed if r["id"].startswith("seed-identity-0-m")}
+    assert "ꯑꯩ ꯀꯅꯥꯅꯣ?" in mine and "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?" in yours
+    out = B.contrast_rows(seed, 10, random.Random(3))
+    single = [r for r in out if r["task"] == "contrast_mine"]
+    pairs = [r for r in out if r["task"] == "contrast_pair"]
+    assert len(single) == 2 * len(mine_qa) and len(pairs) == 10
+    assert {(B.user_text(r["prompt"]), r["completion"]) for r in single} == mine_qa
+    for i, r in enumerate(pairs):
+        turns = re.findall(r"<\|im_start\|>user\n(.*?)<\|im_end\|>", r["prompt"], re.S)
+        assert len(turns) == 2 and (B.user_text(r["prompt"]), r["completion"]) in qa
+        assert (turns[0] in yours and turns[1] in mine) if i % 2 == 0 else (turns[0] in mine and turns[1] in yours)
+    assert out == B.contrast_rows(seed, 10, random.Random(3)) and B.contrast_rows([], 10, random.Random(3)) == []
+
+
 def test_native_fixes(tmp_path):
     """The filled check sheets (sheets/ingest_checks.py) replace, drop and add seed rows and fix chat rows."""
     it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))

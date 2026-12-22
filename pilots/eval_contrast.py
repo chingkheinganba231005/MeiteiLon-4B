@@ -1,0 +1,142 @@
+"""Does the model tell the user's name from its own? v4 answers "ꯑꯩ ꯀꯅꯥꯅꯣ?" (who am I?) and "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+(what is my name?) with "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ" (I am MeiteiLon AI). Pilot arm K trains against that.
+
+One-turn questions in four groups:
+  mine_trained   the seed's eight who-am-I questions, as v4 trained them
+  mine_new       ones v4 never saw: rule rewordings and typing slips of those (data_pipeline/paraphrase.py),
+                 and the seed's your-name questions with the pronoun swapped (ꯅꯪꯒꯤ ꯃꯤꯡ -> ꯑꯩꯒꯤ ꯃꯤꯡ; made here
+                 for this test, not checked by a native speaker)
+  yours_trained  the seed's your-name questions as v4 trained them
+  yours_new      the native ꯅꯪ forms that v4 never saw, MayekQA-para's rewordings of "who are you?" and
+                 "what is your name?", and rule rewordings and slips of the trained ones
+A my-name answer is right if it does not give the assistant's name and says it does not know the user (the
+seed's three answers all do); a your-name answer is right if it gives the assistant's name.
+
+  python pilots/eval_contrast.py URL NAME OUT.json          # llama-server at URL (the adapter loaded there)
+  python pilots/eval_contrast.py compare BASE.json OTHER.json
+"""
+import collections
+import json
+import random
+import sys
+
+from paths import REPO, SFT_V4
+
+SELF = "ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ"
+UNKNOWN = ("ꯈꯪꯗꯦ", "ꯉꯝꯗꯦ", "ꯐꯪꯗꯦ", "ꯍꯥꯏꯗ꯭ꯔꯤ", "ꯈꯪꯗ꯭ꯔꯤ")
+# the seed's your-name questions with the pronoun swapped (the your-name form each comes from on the right)
+SWAPPED = ["ꯑꯩ ꯀꯔꯤꯅꯣ?",                       # ꯅꯍꯥꯛ ꯀꯔꯤꯅꯣ? (what are you?)
+           "ꯑꯩꯕꯨ ꯀꯔꯤ ꯀꯧꯒꯗꯒꯦ?",                 # ꯅꯍꯥꯛꯄꯨ ꯀꯔꯤ ꯀꯧꯒꯗꯒꯦ? (what should I call you?)
+           "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯌꯨ꯫",         # ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯌꯨ꯫ (tell me your name)
+           "ꯑꯩꯒꯤ ꯃꯇꯥꯡꯗ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯌꯨ꯫",           # ꯑꯗꯣꯝꯒꯤ ꯃꯇꯥꯡꯗ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯌꯨ꯫ (tell me about yourself)
+           "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ?",                 # ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ?
+           "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?"]                # ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?
+
+
+def _bare(q):
+    return q.rstrip("?꯫!. ").strip()
+
+
+def _trained():
+    """The seed's your-name and who-am-I questions with their answers, as v4 trained them."""
+    out = {"yours": collections.defaultdict(set), "mine": collections.defaultdict(set)}
+    for path in (SFT_V4, str(SFT_V4).replace(".jsonl", ".val.jsonl")):
+        with open(path, encoding="utf-8") as f:
+            for r in map(json.loads, f):
+                i = r.get("id", "")
+                for side, pre in (("yours", "seed-identity-0-m"), ("mine", "seed-who_am_i-0-m")):
+                    if i.startswith(pre):
+                        q = r["prompt"].split("<|im_start|>user\n", 1)[1].split("<|im_end|>")[0]
+                        out[side][q].add(r["completion"].removesuffix("<|im_end|>"))
+    return out
+
+
+def _variants(qs, seen, lex):
+    """Rule rewordings and one typing slip of each question, none the same as a question already in `seen`
+    once the final mark is set aside."""
+    from data_pipeline.paraphrase import variants
+
+    out = []
+    for q in sorted(qs):
+        forms = set()
+        for s in range(40):
+            forms.update(variants(q, random.Random(s), 1, typo_rate=0, lex=lex, min_rewrites=1, tries=30))
+        by_bare = collections.defaultdict(list)
+        for v in forms:
+            by_bare[_bare(v)].append(v)
+        for b, vs in sorted(by_bare.items()):
+            if b not in seen:
+                seen.add(b)
+                out.append(min(vs, key=lambda v: (v[-1:] != q[-1:], v)))
+        slip = variants(q, random.Random(0), 1, rewrite=False, tries=30)
+        if slip and _bare(slip[0]) not in seen:
+            seen.add(_bare(slip[0]))
+            out.append(slip[0])
+    return out
+
+
+def items():
+    from data_pipeline import chat_seed as CS
+    from data_pipeline.paraphrase import lexicon
+
+    tr = _trained()
+    seen = {_bare(q) for side in tr.values() for q in side}
+    lex = lexicon()
+    groups = {"mine_trained": sorted(tr["mine"]), "yours_trained": sorted(tr["yours"])}
+    mine_new = [q for q in SWAPPED if _bare(q) not in seen]
+    seen.update(_bare(q) for q in mine_new)
+    groups["mine_new"] = mine_new + _variants(tr["mine"], seen, lex)
+    para = [json.loads(line) for line in open(REPO / "bench" / "mayekqa_para.jsonl", encoding="utf-8")]
+    yours_new = []
+    for q in CS.NATIVE_Q["Who are you?"] + [x["q_mni"] for x in para if x.get("of") in ("behaviour-000", "behaviour-001")]:
+        if _bare(q) not in seen:
+            seen.add(_bare(q))
+            yours_new.append(q)
+    groups["yours_new"] = yours_new + _variants(tr["yours"], seen, lex)
+    return [{"group": g, "q": q} for g, qs in groups.items() for q in qs], tr
+
+
+def right(group, answer):
+    if group.startswith("mine"):
+        return SELF not in answer and any(u in answer for u in UNKNOWN)
+    return SELF in answer
+
+
+def run(url, name, out):
+    from bench.mayekqa import BLOCK, complete_llamacpp, load_block, render_prompt
+
+    its, tr = items()
+    for answers in tr["mine"].values():   # the scoring must pass what the seed taught
+        assert all(right("mine", a) for a in answers), answers
+    answers = complete_llamacpp([render_prompt([{"role": "user", "content": x["q"]}], think=False) for x in its],
+                                url, 120, block=load_block(BLOCK))
+    rows = [{**x, "answer": a.strip(), "self": SELF in a, "right": right(x["group"], a)} for x, a in zip(its, answers)]
+    summary = {}
+    for g in ("mine_trained", "mine_new", "yours_trained", "yours_new"):
+        rs = [r for r in rows if r["group"] == g]
+        summary[g] = {"n": len(rs), "right": sum(r["right"] for r in rs), "self": sum(r["self"] for r in rs)}
+    json.dump({"name": name, "summary": summary, "rows": rows}, open(out, "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    print(json.dumps({"name": name, **summary}, ensure_ascii=False))
+
+
+def compare(base, other):
+    from eval_dose import sign_p
+
+    a = {(r["group"], r["q"]): r for r in json.load(open(base, encoding="utf-8"))["rows"]}
+    b = {(r["group"], r["q"]): r for r in json.load(open(other, encoding="utf-8"))["rows"]}
+    out = {}
+    for g in ("mine_trained", "mine_new", "yours_trained", "yours_new", "mine", "yours"):
+        ks = [k for k in a if k in b and k[0].startswith(g)]
+        gained = sum(b[k]["right"] and not a[k]["right"] for k in ks)
+        lost = sum(a[k]["right"] and not b[k]["right"] for k in ks)
+        out[g] = {"n": len(ks), "base": sum(a[k]["right"] for k in ks), "other": sum(b[k]["right"] for k in ks),
+                  "gained": gained, "lost": lost, "p": round(sign_p(gained, lost), 4)}
+    print(json.dumps(out, indent=1))
+
+
+if __name__ == "__main__":
+    if sys.argv[1] == "compare":
+        compare(sys.argv[2], sys.argv[3])
+    else:
+        run(*sys.argv[1:4])

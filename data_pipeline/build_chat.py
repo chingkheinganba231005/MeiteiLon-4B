@@ -31,6 +31,8 @@ v4 changes the data, not the recipe:
   chat_history      a one-turn question from chat_mni, chat_seed or wiki_qa asked after an earlier,
                     unrelated exchange, as the apps send the last exchange with every message
   seed_pivot        (v5, --seed-think) every Mayek seed question once more with thinking on, as chat_pivot
+  chat_contrast     (--contrast N) the user's name against the assistant's: the seed's Mayek who-am-I
+                    questions twice more, and N two-turn chats that ask both
 
 --reword FRAC (v5; off for v4) retypes that share of the short Mayek questions in chat_seed, chat_mni,
 wiki_qa and chat_history: by turns, a native-speaker-confirmed rewording or a typing slip
@@ -47,6 +49,11 @@ a Dice score of 0.6 or more, less a few misspelt ones and MayekQA's answer words
 and the answer in Mayek only. Pilot arm I found that six drills make a word turn up in translations of
 sentences the model has never seen, and two do not; arm J drills the whole glossary eight times.
 
+--contrast N (a v5 candidate, off unless given) adds the chat_contrast rows. v4 answers "ꯑꯩ ꯀꯅꯥꯅꯣ?" (who am
+I?) and "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" (what is my name?) with its own name: 68 of its Mayek seed rows answer with
+"ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ.", and 24 ask about the user. The rows reuse the seed's own questions and answers; pilot
+arm K tests them.
+
 Rows sharing a word 8-gram with an evaluation set are dropped, and so are chat rows whose question
 matches a MayekQA general or Manipur question (bench/mayekqa.jsonl).
 
@@ -56,6 +63,7 @@ Usage:
   python -m data_pipeline.build_chat --base ... --out ... --native native.json     # the native speaker's fixes in
   python -m data_pipeline.build_chat --base ... --out ... --reword 0.5 --seed-think --pivot-frac 0.4   # v5
   python -m data_pipeline.build_chat --base ... --out ... --drill 8               # with the glossary drills
+  python -m data_pipeline.build_chat --base ... --out ... --contrast 48           # with the name contrast
   python -m data_pipeline.build_chat wiki-qa --pages mniwiki_pages.jsonl   # rebuild data_pipeline/chat/wiki_qa.jsonl.gz
 """
 from __future__ import annotations
@@ -261,6 +269,27 @@ def dialog_rows(it2: dict, n_names: int = 8, replace: dict | None = None) -> lis
                 msgs = [{"role": "user", "content": u1}, {"role": "assistant", "content": a1},
                         {"role": "user", "content": u2}]
                 out.append(row(f"seed-dialog-{di}-{name}-{lang}", "chat_seed", SEED_LICENSE, "seed_dialog", msgs, a2))
+    return out
+
+
+def contrast_rows(rows: list[dict], n: int, rng, mine_reps: int = 2) -> list[dict]:
+    """The user's name against the assistant's, from the seed rows already built (their ids say which group
+    a row is from): each Mayek who-am-I question with each of its answers `mine_reps` times more, and `n`
+    two-turn chats that ask the assistant's name and then the user's, or the other way round."""
+    def pairs(prefix):
+        return sorted({(user_text(r["prompt"]), r["completion"][:-len(IM_END)]) for r in rows
+                       if r.get("id", "").startswith(prefix) and r["prompt"].count("<|im_start|>user") == 1})
+
+    yours, mine = pairs("seed-identity-0-m"), pairs("seed-who_am_i-0-m")
+    if not yours or not mine:
+        return []
+    out = [row(f"contrast-mine-{i}-{k}", "chat_contrast", SEED_LICENSE, "contrast_mine",
+               [{"role": "user", "content": q}], a) for k in range(mine_reps) for i, (q, a) in enumerate(mine)]
+    for i in range(n):
+        y, m = rng.choice(yours), rng.choice(mine)
+        (q1, a1), (q2, a2) = (y, m) if i % 2 == 0 else (m, y)
+        msgs = [{"role": "user", "content": q1}, {"role": "assistant", "content": a1}, {"role": "user", "content": q2}]
+        out.append(row(f"contrast-pair-{i}", "chat_contrast", SEED_LICENSE, "contrast_pair", msgs, a2))
     return out
 
 
@@ -667,6 +696,7 @@ def main():
     ap.add_argument("--reword", type=float, default=0.0, help="share of short Mayek chat questions to retype (v5: 0.5)")
     ap.add_argument("--seed-think", action="store_true", help="every Mayek seed question once more as a thinking row (v5)")
     ap.add_argument("--drill", type=int, default=0, help="each BPCC glossary word drilled this many times (0: none)")
+    ap.add_argument("--contrast", type=int, default=0, help="two-turn chats asking the assistant's and the user's name (0: none)")
     args = ap.parse_args()
     native = load_native(args.native)
     rng = random.Random(0)
@@ -680,6 +710,8 @@ def main():
         rows += extra_mt_rows(args.bpcc, set(args.extra_mt_sources.split(",")), bpcc, rng)
     it2 = json.load(open(os.path.join(args.chat, "seed_it2.json"), encoding="utf-8"))
     rows += seed_rows(it2, args.seed_reps, native, think=args.seed_think)
+    if args.contrast:
+        rows += contrast_rows(rows, args.contrast, random.Random(3))
     with gzip.open(os.path.join(args.chat, "chat_mni.jsonl.gz"), "rt", encoding="utf-8") as f:
         pool = apply_chat_checks([json.loads(l) for l in f], native["chat"], stats)
     heldout = load_heldout_questions(args.mayekqa)

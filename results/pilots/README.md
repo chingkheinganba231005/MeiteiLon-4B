@@ -359,9 +359,42 @@ the dose test.
 For the apps this means: the server app's 8-bit file is the safe one, never more than one answer behind
 the others on any test, and the best translator. The web and phone
 apps need a small file, and the calibrated 4-bit one writes the words but answers reworded identity
-questions worse, so they keep their file for now. Its calibration text holds few of the seed's conversations
+questions worse, so they keep their file for now. A 5-bit file with the same matrix, 10% larger, keeps
+the words (76) and what v4 was taught (see the next section); it is being tested on reworded questions. Its calibration text holds few of the seed's conversations
 (about 1% of v4's held-out rows), which may be why; a matrix that also reads them is next. The 4B notebook
 makes an 8-bit and a calibrated 4-bit file and tests both against v4's two app files.
+
+## What v4 kept of its seed
+
+The seed (`data_pipeline/chat_seed.py`) holds 282 Mayek questions, each in v4's training data three times with
+its answers. `pilots/eval_seed.py` asks them as written and scores each answer by chrF++ against the closest
+taught answer; "close" is 70 or more. For the 28 questions whose every taught answer says ꯃꯤꯇꯩꯂꯣꯟ, it also
+counts the answers that do.
+
+| file | close (of 282) | mean chrF++ | say ꯃꯤꯇꯩꯂꯣꯟ (of 28) | "who am I?" answered with its own name (of 8) |
+|---|---:|---:|---:|---:|
+| apps' Q4_K_M | 10 | 27.2 | 19 | 5 |
+| Q8_0 | 18 | 31.1 | 20 | 7 |
+| Q4_K_M, importance matrix | 12 | 29.1 | 20 | 6 |
+| Q5_K_M, importance matrix | 17 | 30.0 | 21 | 7 |
+
+The 8-bit file is closest to what v4 was taught: 3.8 chrF++ above the apps' file (95% bootstrap interval 2.3 to
+5.3), with 8 answers close that were not and none the other way (p = 0.008). The calibrated 4-bit file is
+halfway: 1.9 above the apps' file (0.4 to 3.3) and 1.9 below the 8-bit one (-3.5 to -0.5). The 5-bit file
+with the same matrix, 10% larger than the apps' file, is close to the 8-bit one: 2.8 above the apps' file (1.2
+to 4.2), 8 answers gained and 1 lost (p = 0.04).
+
+The totals are low partly because a right answer can use other words. But some misses are v4's own, the same
+in every file, on questions it trained on:
+* Asked ꯑꯩ ꯀꯅꯥꯅꯣ? (who am I?) or ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ? (what is my name?), it says it is MeiteiLon AI. The
+  seed's taught answer is that it does not know the user's name yet. 68 of the seed's Mayek rows answer with
+  the assistant's name and 24 ask about the user. MayekQA's "who am I?" goes the same way in all three files.
+* Asked ꯃꯁꯤ ꯆꯦꯠ ꯖꯤ. ꯄꯤ. ꯇꯤ. ꯑꯣꯏꯕ꯭ꯔꯥ? (is this ChatGPT?), it says yes.
+* Asked to introduce itself (ꯅꯁꯥꯕꯨ ꯃꯁꯛ ꯇꯥꯛꯄꯤꯔꯛꯎ꯫), it talks about ancient Egyptian religion.
+* In the apps' file, Manipur's official language comes out as Hindi.
+
+Arm K tests a fix for the first: the seed's own who-am-I rows twice more and 48 two-turn chats that ask both
+names (`build_chat --contrast 48`).
 
 ## Files
 
@@ -382,4 +415,5 @@ each decoding setting), `probe_v4.json`, `quant_<type>.json` (the 415 words on e
 the importance matrix `v4-imatrix.gguf`), `quant_speed.json`, `dose_v4q8.json` and `dose_v4q4im.json` (the
 8-bit and the calibrated 4-bit file on the dose test) with `dose_compare_*` and `dose_totals_*` against the
 apps' file, `mayekqa*_v4q8*` and `mayekqa*_v4q4im*` (MayekQA and its reworded set), and `paired_quant_*.json`
-(question by question; `_taught` is the behaviour and taught questions).
+(question by question; `_taught` is the behaviour and taught questions). `seed_<file>.json` is the seed test on
+each file and `seed_compare_<file>.json` compares it with the apps' file, question by question.

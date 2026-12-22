@@ -17,6 +17,7 @@ own extra rows, for one pass, then answers the tests through llama-server with t
 | H | A + 908 rows of English words with their Mayek spelling, mined from BPCC (`data_pipeline/glossary.py`), each word twice | does drilling words make the model write them in its answers? |
 | I | 312 such rows for 415 test words seen 0, 2, 6 or 16 times, + 300 of A's rows | how many times must a word be seen before it sticks? |
 | J | A + the whole glossary, 3,539 words, each drilled 8 times, with answers in Mayek only (`make_drill_pilot.py`) | does drilling as often as I says it takes reach the answers, and what does it cost? |
+| K | A + 96 rows from the seed's own: its who-am-I questions twice more, and 48 two-turn chats asking the assistant's name and the user's (`make_contrast_pilot.py`, `build_chat --contrast`) | does it stop answering "who am I?" with its own name? |
 
 Tests:
 
@@ -31,12 +32,14 @@ Tests:
 | write | the other way: each name's sound spelling written in Mayek, against the name |
 | glossary | 300 glossary words H trained on and 300 it did not, each translated alone into Mayek |
 | dose | I's 415 words, each alone and inside a held-out BPCC sentence (`bpcc_val`); chrF++ of the sentences |
+| seed | the 282 Mayek seed questions v4 trained on, as written and reworded (`eval_seed.py`); chrF++ against the taught answer, and whether identity answers give the assistant's name |
+| contrast | 32 questions about the assistant's name and 31 about the user's, 43 of them new to v4 (`eval_contrast.py`) |
 
 ## Running
 
 ```
 pilots/setup.sh            # llama.cpp, v4 weights and app file, BPCC, v4's SFT rows (~10 GB)
-pilots/make_data.sh        # test_T1 and train_A..J into $PILOT_OUT (same seeds, same files every time)
+pilots/make_data.sh        # test_T1 and train_A..K into $PILOT_OUT (same seeds, same files every time)
 pilots/run_arm.sh v4
 pilots/run_arm.sh loraB "$PILOT_OUT/train_B.jsonl"
 python pilots/summarize.py
@@ -69,6 +72,10 @@ python pilots/paired.py --cats behaviour,taught v4 v4q8 v4q4im   # MayekQA-para'
 python pilots/eval_seed.py http://127.0.0.1:8090 v4q8 $PILOT_OUT/seed_v4q8.json
 python pilots/eval_seed.py http://127.0.0.1:8090 v4q8 $PILOT_OUT/seedrw_v4q8.json --reworded
 python pilots/eval_seed.py compare $PILOT_OUT/seed_v4.json $PILOT_OUT/seed_v4q8.json
+# arm K: the user's name against the assistant's (train_K.jsonl), and its test (server up, any adapter)
+python pilots/make_contrast_pilot.py
+python pilots/eval_contrast.py http://127.0.0.1:8090 loraK $PILOT_OUT/contrast_loraK.json
+python pilots/eval_contrast.py compare $PILOT_OUT/contrast_loraA.json $PILOT_OUT/contrast_loraK.json
 # an importance matrix that also reads the seed's conversations
 python pilots/calib_text.py ${SFT_V4%.jsonl}.val.jsonl calib2.txt --seed-rows $SFT_V4
 ```
