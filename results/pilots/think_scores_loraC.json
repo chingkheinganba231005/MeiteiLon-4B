@@ -1,0 +1,13 @@
+{
+ "loraC-think": {
+  "knowledge (general+manipur)": 21.0,
+  "general": 24.1,
+  "manipur": 5.6,
+  "taught": 20.0,
+  "behaviour": 50.0,
+  "refusal_rate": 0.0,
+  "answers_in_mayek": 99.2,
+  "mean_answer_chars": 161,
+  "misspelt_per_1000_words": 0.0
+ }
+}

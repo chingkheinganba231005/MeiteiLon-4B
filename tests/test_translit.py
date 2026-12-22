@@ -86,3 +86,13 @@ def test_short_endings():
     assert sh("ꯑꯁꯤꯗꯥ꯫") == "ꯑꯁꯤꯗ꯫"                     # before the full stop too
     assert sh("ꯑꯁꯤꯗꯥꯛ") == "ꯑꯁꯤꯗꯥꯛ"                   # not an ending
     assert sh.stats["shortened"] == 2 and sh.stats["kept"] == 2
+
+
+def test_romanize():
+    from mayek.romanize import romanize
+    assert romanize("ꯑꯜꯕꯔ꯭ꯠ ꯑꯥꯢꯟꯁ꯭ꯇꯥꯢꯟ") == "albart aainstaain"
+    assert romanize("ꯍꯦꯕ꯭ꯔꯣꯟ") == "hebron"
+    assert romanize("ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ?") == "nanggi ming kei kouge?"
+    assert romanize("ꯏꯕꯨꯡꯉꯣ") == "ibungo"                      # ꯡꯉ written once
+    assert romanize("ꯑꯃꯨꯕ ꯉꯥꯅꯨ꯫ ꯱꯲") == "amuba ngaanu. 12"      # final full consonant keeps its "a"
+    assert romanize("Wikipedia ꯑꯁꯤ") == "Wikipedia asi"

@@ -3,7 +3,7 @@
 # (greedy, repeat penalty 1.1, misspelt tokens blocked), then scoring.
 #   pilots/run_arm.sh v4                                  # v4 itself
 #   pilots/run_arm.sh loraA "$PILOT_OUT/train_A.jsonl"     # LoRA on train_A, then the tests
-# TESTS chooses the tests (default: t1 qa para think names). MAX_ROWS=16 trains on 16 rows (smoke test).
+# TESTS chooses the tests (default: t1 qa para think names; also: sound). MAX_ROWS=16 trains on 16 rows (smoke test).
 set -eu
 . "$(dirname "$0")/env.sh"
 NAME=$1; TRAIN=${2:-}
@@ -35,6 +35,7 @@ for t in $TESTS; do
     think) $PY -m bench.mayekqa generate --backend llamacpp --url "$URL" --name "$NAME-think" --block --think \
           --max-new 500 --out "$OUT/think_$NAME.jsonl" ;;
     names) $PY pilots/eval_names.py "$URL" "$NAME" "$OUT/names_$NAME.json" ;;
+    sound) $PY pilots/eval_sound.py "$URL" "$NAME" "$OUT/sound_$NAME.json" ;;
     *) echo "unknown test $t"; exit 1 ;;
   esac
 done

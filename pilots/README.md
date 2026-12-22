@@ -12,6 +12,7 @@ own extra rows, for one pass, then answers the tests through llama-server with t
 | C | A + 1,600 name translation rows (Manipuri Wikipedia titles) | does it read and write names better? |
 | D | A + 1,286 thinking rows (seed questions and chats) | does thinking mode read the question better? |
 | E | A + 2,000 Mayek → English rows (BPCC) | does more reading practice fix misread words? |
+| F | C + 2,000 rows writing Mayek in Latin letters by sound (`mayek/romanize.py`) | does knowing the sound of each letter help read unseen names? |
 
 Tests:
 
@@ -22,6 +23,7 @@ Tests:
 | MayekQA-para | `bench/mayekqa_para.jsonl`, the same questions reworded |
 | think | MayekQA with thinking on; `reading_score.py` scores the question it read against the English original |
 | names | 236 held-out names translated both ways, from `data/names_split.json` |
+| sound | the same 236 Mayek names written in Latin letters by sound, against `mayek/romanize.py` |
 
 ## Running
 

@@ -95,13 +95,15 @@ decided (`SFT_V5_ARGS`). What it does:
    | C | 1,600 name translation rows |
    | D | 1,286 thinking rows |
    | E | 2,000 Mayek → English reading rows |
+   | F | C + 2,000 rows writing Mayek in Latin letters by sound |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA
    questions (B right on 7 that A got wrong, A on 1 that B got wrong) and answers to reworded questions
    stayed closer to the answers to the original. SFT v5 rewords, as B does: `build_chat --reword 0.5`
-   retypes 7,630 of v4's short Mayek chat questions, half by rule and half with typing slips. C, D and E
-   are running.
+   retypes 7,630 of v4's short Mayek chat questions, half by rule and half with typing slips. C showed
+   that v4 cannot sound out unseen names (3% right into Mayek, under 1% back into English) and that name
+   pairs help only a little; F tests teaching the sound of each letter. D, E and F are running.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of
