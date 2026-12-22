@@ -17,7 +17,7 @@ Tests:
 
 | test | what it is |
 |---|---|
-| T1 | 200 other trained questions, as written, reworded and mistyped; chrF++ against the trained answer |
+| T1 | 200 other trained questions, as written, reworded and mistyped; chrF++ against the trained answer, and against the arm's answer to the question as written ("same") |
 | MayekQA | `bench/mayekqa.jsonl` |
 | MayekQA-para | `bench/mayekqa_para.jsonl`, the same questions reworded |
 | think | MayekQA with thinking on; `reading_score.py` scores the question it read against the English original |
@@ -31,8 +31,11 @@ pilots/make_data.sh        # test_T1 and train_A..E into $PILOT_OUT (same seeds,
 pilots/run_arm.sh v4
 pilots/run_arm.sh loraB "$PILOT_OUT/train_B.jsonl"
 python pilots/summarize.py
+python pilots/paired.py v4 loraA loraB   # reworded MayekQA question by question, with a sign test
 ```
 
 `run_all.sh` does all of it, about 15 hours on 4 cores. Paths are set in `env.sh` and can be overridden
 from the environment. MayekQA scoring back-translates answers with IndicTrans2: point `IT2PKGS` at its
 packages if they are not installed in the main environment.
+
+Results so far are in `results/pilots/`.

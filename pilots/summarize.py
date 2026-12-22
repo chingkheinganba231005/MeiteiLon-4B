@@ -4,7 +4,7 @@ import json
 from paths import OUT
 
 K = "knowledge (general+manipur)"
-COLS = ["T1 as written", "T1 reworded", "T1 mistyped", "MayekQA know.", "MayekQA behav.", "para know.", "para behav.",
+COLS = ["T1 as written", "T1 reworded", "T1 mistyped", "T1 same, reworded", "T1 same, mistyped", "MayekQA know.", "MayekQA behav.", "para know.", "para behav.",
         "think know.", "think behav.", "read ok %", "names en→mni", "names mni→en"]
 
 
@@ -25,7 +25,8 @@ for a in arms:
     p = load(f"mayekqa_para_scores_{a}.json").get(a, {})
     t = load(f"think_scores_{a}.json").get(f"{a}-think", {})
     rd = load(f"reading_{a}.json")
-    vals = [t1.get("chrf_ref_q"), t1.get("chrf_ref_rewrite"), t1.get("chrf_ref_slip"), q.get(K), q.get("behaviour"),
+    vals = [t1.get("chrf_ref_q"), t1.get("chrf_ref_rewrite"), t1.get("chrf_ref_slip"), t1.get("same_as_q_rewrite"),
+            t1.get("same_as_q_slip"), q.get(K), q.get("behaviour"),
             p.get(K), p.get("behaviour"), t.get(K), t.get("behaviour"), rd.get("read_ok_pct"),
             nm.get("en2mni_exact"), nm.get("mni2en_exact")]
     print(f"| {a} | " + " | ".join("" if v is None else str(v) for v in vals) + " |")
