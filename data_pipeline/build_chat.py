@@ -31,6 +31,11 @@ v4 changes the data, not the recipe:
   chat_history      a one-turn question from chat_mni, chat_seed or wiki_qa asked after an earlier,
                     unrelated exchange, as the apps send the last exchange with every message
 
+--reword FRAC (v5; off for v4) retypes that share of the short Mayek questions in chat_seed, chat_mni,
+wiki_qa and chat_history: by turns, a native-speaker-confirmed rewording or a typing slip
+(data_pipeline/paraphrase.py). The answer stays as written. The CPU pilot's arm B did this to half of its
+questions, and its answers held up better to reworded questions (results/pilots/README.md).
+
 Rows sharing a word 8-gram with an evaluation set are dropped, and so are chat rows whose question
 matches a MayekQA general or Manipur question (bench/mayekqa.jsonl).
 
@@ -38,6 +43,7 @@ Usage:
   python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $MM_DATA/sft/sft_v4.jsonl
   python sheets/ingest_checks.py native.json --seed SEED.xlsx --chat CHAT.xlsx   # the filled check sheets, then
   python -m data_pipeline.build_chat --base ... --out ... --native native.json     # the native speaker's fixes in
+  python -m data_pipeline.build_chat --base ... --out ... --reword 0.5            # v5: retype half the questions
   python -m data_pipeline.build_chat wiki-qa --pages mniwiki_pages.jsonl   # rebuild data_pipeline/chat/wiki_qa.jsonl.gz
 """
 from __future__ import annotations
@@ -253,6 +259,36 @@ def single_turn_pairs(rows: list[dict], sources: set[str]) -> list[tuple[str, st
             if S.mayek_purity(q + " " + a) >= 0.9:
                 out.append((q, a, r["license"]))
     return out
+
+
+REWORD_SOURCES = {"chat_seed", "chat_mni", "wiki_qa", "chat_history"}
+
+
+def reword_questions(rows: list[dict], frac: float, lex: dict, rng, stats) -> None:
+    """Retype the last question of a share of the chat rows in place, as the pilot's arm B did: short Mayek
+    questions only (no Latin words, at most 120 characters), alternating a rule rewording and a typing slip,
+    falling back to the other when one gives nothing. Answers are never changed."""
+    from data_pipeline.paraphrase import variants
+    k = 0
+    for r in rows:
+        if r["source"] not in REWORD_SOURCES or rng.random() >= frac:
+            continue
+        p = r["prompt"]
+        if "<|im_start|>user\n" not in p:
+            continue
+        i = p.rfind("<|im_start|>user\n") + len("<|im_start|>user\n")
+        j = p.find("<|im_end|>", i)
+        q = p[i:j]
+        if not (re.search("[\uabc0-\uabff]", q) and len(q) <= 120 and "\n" not in q and not re.search("[A-Za-z]{3}", q)):
+            continue
+        for kind in (("rewrite", "slip") if k % 2 == 0 else ("slip", "rewrite")):
+            kw = dict(typo_rate=0, lex=lex, min_rewrites=1) if kind == "rewrite" else dict(rewrite=False)
+            v = variants(q, rng, 1, tries=30, **kw)
+            if v:
+                r["prompt"] = p[:i] + v[0] + p[j:]
+                stats["reworded_" + kind] += 1
+                k += 1
+                break
 
 
 def history_rows(rows: list[dict], n: int, rng, max_prev: int = 500) -> list[dict]:
@@ -584,6 +620,7 @@ def main():
     ap.add_argument("--history-rows", type=int, default=3000, help="questions asked after an unrelated earlier exchange")
     ap.add_argument("--val-frac", type=float, default=0.01)
     ap.add_argument("--native", help="the filled check sheets, read by sheets/ingest_checks.py (JSON)")
+    ap.add_argument("--reword", type=float, default=0.0, help="share of short Mayek chat questions to retype (v5: 0.5)")
     args = ap.parse_args()
     native = load_native(args.native)
     rng = random.Random(0)
@@ -611,6 +648,9 @@ def main():
         rows += wiki_rows(wiki)
         fix_spelling(rows, speller, {"wiki_qa"}, stats)
     rows += history_rows(rows, args.history_rows, rng)
+    if args.reword:
+        from data_pipeline.paraphrase import lexicon
+        reword_questions(rows, args.reword, lexicon(args.bpcc), random.Random(1), stats)
 
     grams = eval_ngrams()
     heldout_mni = {q for _, q in heldout}

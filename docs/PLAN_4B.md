@@ -99,7 +99,9 @@ decided (`SFT_V5_ARGS`). What it does:
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA
    questions (B right on 7 that A got wrong, A on 1 that B got wrong) and answers to reworded questions
-   stayed closer to the answers to the original. SFT v5 rewords, as B does. C, D and E are running.
+   stayed closer to the answers to the original. SFT v5 rewords, as B does: `build_chat --reword 0.5`
+   retypes 7,630 of v4's short Mayek chat questions, half by rule and half with typing slips. C, D and E
+   are running.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

@@ -219,3 +219,27 @@ def test_extra_mt_rows(tmp_path):
     assert len(out) == 2 and all(r["source"] == "bpcc_extra_mt" for r in out)   # used (also as "Rain fell ."), other source, repeat
     assert B.mt_pair(out[0]) == ("play some music", "ꯏꯁꯩ ꯈꯔ ꯁꯥꯟꯗꯣꯛꯎ")
     assert B.mt_pair(out[1]) == ("Water is needed.", "ꯏꯁꯤꯡ ꯃꯊꯧ ꯇꯥꯏ꯫")
+
+
+def test_reword_questions():
+    import random
+    from data_pipeline.build_sft import row
+    qs = ["ꯅꯍꯥꯛꯀꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?", "ꯐ꯭ꯔꯥꯟꯁꯀꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?", "ꯅꯪ ꯀꯗꯥꯏꯗ ꯂꯩꯔꯤꯕꯅꯣ?", "ꯅꯍꯥꯛ ꯐꯖꯔꯦ ꯍꯥꯏ?"]
+    rows = [row(f"r{i}", "chat_seed", "x", "chat", [{"role": "user", "content": q}], "ꯑꯃꯅꯤ꯫") for i, q in enumerate(qs)]
+    rows += [row("hist", "chat_history", "x", "chat", [{"role": "user", "content": qs[0]},
+                                                         {"role": "assistant", "content": "ꯑꯃꯅꯤ꯫"},
+                                                         {"role": "user", "content": qs[1]}], "ꯑꯃꯅꯤ꯫"),
+             row("mt", "bpcc_mt", "x", "mt", [{"role": "user", "content": qs[2]}], "ꯑꯃꯅꯤ꯫"),
+             row("en", "chat_seed", "x", "chat", [{"role": "user", "content": "What is your name?"}], "ꯑꯃꯅꯤ꯫")]
+    before = [dict(r) for r in rows]
+    stats = collections.Counter()
+    B.reword_questions(rows, 0.0, {}, random.Random(0), stats)
+    assert rows == before and not stats
+    B.reword_questions(rows, 1.0, {}, random.Random(0), stats)
+    changed = [b["id"] for a, b in zip(rows, before) if a["prompt"] != b["prompt"]]
+    assert set(changed) == {"r0", "r1", "r2", "r3", "hist"}          # not the MT row, not the English question
+    assert all(a["completion"] == b["completion"] for a, b in zip(rows, before))
+    h0, h1 = before[4]["prompt"], rows[4]["prompt"]
+    assert B.user_text(h1) != qs[1] and h1.split(B.user_text(h1))[0] == h0.split(qs[1])[0]  # only the last turn
+    assert stats["reworded_rewrite"] >= 1 and stats["reworded_slip"] >= 1
+    assert sum(stats.values()) == 5

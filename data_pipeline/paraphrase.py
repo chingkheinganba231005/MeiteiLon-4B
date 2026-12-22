@@ -187,12 +187,12 @@ def variants(question: str, rng: random.Random, n: int = 3, typo_rate: float = 0
     return out
 
 
-def lexicon() -> dict:
-    """Word counts of the human-translated BPCC text ($MM_DATA/parallel/bpcc_train.jsonl)."""
+def lexicon(path: str | None = None) -> dict:
+    """Word counts of the human-translated BPCC text (default $MM_DATA/parallel/bpcc_train.jsonl)."""
     import os
     from collections import Counter
     c = Counter()
-    path = os.path.join(os.environ.get("MM_DATA", ""), "parallel", "bpcc_train.jsonl")
+    path = path or os.path.join(os.environ.get("MM_DATA", ""), "parallel", "bpcc_train.jsonl")
     for line in open(path, encoding="utf-8"):
         c.update(w.strip(PUNCT) for w in json.loads(line)["mni"].split())
     return c
