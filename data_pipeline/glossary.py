@@ -22,6 +22,7 @@ from __future__ import annotations
 import bisect
 import collections
 import json
+import random
 import re
 import sys
 
@@ -180,6 +181,37 @@ def _one_owner(entries: list[dict], en_sents: dict) -> list[dict]:
             if len(A & B) >= 0.5 * min(len(A), len(B)):
                 drop.add(id(x))
     return [x for x in entries if id(x) not in drop]
+
+
+_LONSUM_THEN_VOWEL = re.compile("[\uabdb-\uabe2][\uabe3-\uabea]")
+
+
+def well_formed(mni: str) -> bool:
+    """False for a word with a vowel sign on a lonsum (final) letter, which has no vowel: BPCC has a few
+    (ꯃꯥꯜꯦꯝ for ꯃꯥꯂꯦꯝ, ꯗꯤꯐꯦꯟꯦꯁꯃꯦꯟ for defenseman). The apun after a lonsum letter is left alone: BPCC
+    writes final clusters that way (ꯐꯤꯜ꯭ꯝ, film, 111 times)."""
+    return not _LONSUM_THEN_VOWEL.search(mni)
+
+
+DRILL_ASK = ["Write these words in Manipuri (Meetei Mayek):", "Give the Meetei Mayek for each of these words:",
+             "How are these written in Meitei Mayek?", "Translate these words into Manipuri (Meetei Mayek), one per line:"]
+
+
+def drill(entries: list[dict], dose: int, per_row: int = 8, seed: int = 0) -> list[tuple[str, str]]:
+    """Every entry `dose` times, `per_row` to a question, in a new order each round: the English words
+    numbered, and the answer only the Mayek, under the same numbers. This is how pilot arm J drilled them:
+    arm I found six drills enough for a word to turn up in translations of new sentences, and its
+    "word: Mayek" answers leaked into other answers. Returns (question, answer) pairs."""
+    rng, out = random.Random(seed), []
+    for rep in range(dose):
+        order = entries[:]
+        random.Random(seed + rep + 1).shuffle(order)
+        for i in range(0, len(order), per_row):
+            chunk = order[i:i + per_row]
+            q = "\n".join(f"{n}. {x['en']}" for n, x in enumerate(chunk, 1))
+            a = "\n".join(f"{n}. {x['mni']}" for n, x in enumerate(chunk, 1))
+            out.append((f"{rng.choice(DRILL_ASK)}\n\n{q}", a))
+    return out
 
 
 if __name__ == "__main__":

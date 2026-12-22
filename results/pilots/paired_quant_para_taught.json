@@ -1,0 +1,37 @@
+{
+ "n": 50,
+ "arms": {
+  "v4": {
+   "reworded_right": 17,
+   "right_as_written": 22,
+   "kept_when_reworded": 0.77
+  },
+  "v4q8": {
+   "reworded_right": 18,
+   "right_as_written": 23,
+   "kept_when_reworded": 0.78
+  },
+  "v4q4im": {
+   "reworded_right": 12,
+   "right_as_written": 22,
+   "kept_when_reworded": 0.55
+  }
+ },
+ "pairs": {
+  "v4 vs v4q8": {
+   "only v4": 2,
+   "only v4q8": 3,
+   "sign_test_p": 1.0
+  },
+  "v4 vs v4q4im": {
+   "only v4": 6,
+   "only v4q4im": 1,
+   "sign_test_p": 0.125
+  },
+  "v4q8 vs v4q4im": {
+   "only v4q8": 6,
+   "only v4q4im": 0,
+   "sign_test_p": 0.031
+  }
+ }
+}

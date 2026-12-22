@@ -51,6 +51,26 @@ python pilots/eval_dose.py compare $PILOT_OUT/dose_v4.json $PILOT_OUT/dose_loraI
 # v4 on the dose test's words under other decoding: llama.cpp settings on and off (server up), then bf16 greedy and beams
 python pilots/eval_decoding.py server http://127.0.0.1:8090 $PILOT_OUT/decoding_server_v4.json
 python pilots/eval_decoding.py hf $PILOT_OUT/decoding_hf_v4.json
+# how likely v4's full weights find the right word, against the word the apps' file wrote
+python pilots/probe.py $PILOT_OUT/dose_v4.json alone $PILOT_OUT/probe_v4.json
+# other GGUF files of v4 (served one at a time): the apps' settings only, then speed, then word by word
+python pilots/eval_decoding.py server http://127.0.0.1:8090 $PILOT_OUT/quant_Q8_0.json --only app
+python pilots/eval_decoding.py speed http://127.0.0.1:8090 v4-Q8_0 $PILOT_OUT/quant_speed.json
+python pilots/eval_decoding.py compare $PILOT_OUT/decoding_server_v4.json:app $PILOT_OUT/quant_Q8_0.json
+# a Q4_K_M with an importance matrix from v4's held-out chat rows ($LLAMA/build/bin, targets llama-imatrix
+# and llama-quantize; the matrix used is results/pilots/v4-imatrix.gguf)
+python pilots/calib_text.py ${SFT_V4%.jsonl}.val.jsonl calib.txt
+llama-imatrix -m v4-Q8_0.gguf -f calib.txt -o v4-imatrix.gguf -c 512 -b 512 --chunks 100 --no-ppl --parse-special
+llama-quantize --imatrix v4-imatrix.gguf v4-bf16.gguf v4-Q4_K_M-imatrix.gguf Q4_K_M
+# a file's dose test (eval_dose.py URL v4q8 ...) against the apps' file: all doses, and chrF++ with a bootstrap
+python pilots/eval_dose.py totals $PILOT_OUT/dose_v4.json $PILOT_OUT/dose_v4q8.json
+python pilots/paired.py --cats behaviour,taught v4 v4q8 v4q4im   # MayekQA-para's identity and taught questions
+# what a file keeps of v4's training: the 282 Mayek seed questions as trained, then reworded (server up)
+python pilots/eval_seed.py http://127.0.0.1:8090 v4q8 $PILOT_OUT/seed_v4q8.json
+python pilots/eval_seed.py http://127.0.0.1:8090 v4q8 $PILOT_OUT/seedrw_v4q8.json --reworded
+python pilots/eval_seed.py compare $PILOT_OUT/seed_v4.json $PILOT_OUT/seed_v4q8.json
+# an importance matrix that also reads the seed's conversations
+python pilots/calib_text.py ${SFT_V4%.jsonl}.val.jsonl calib2.txt --seed-rows $SFT_V4
 ```
 
 `run_all.sh` does all of it, every test on every arm, in about two days on 4 cores. Paths are set in

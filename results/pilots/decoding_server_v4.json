@@ -1,0 +1,3346 @@
+{
+ "summary": {
+  "app": {
+   "right": 56,
+   "first": 54,
+   "n": 415
+  },
+  "no_block": {
+   "right": 56,
+   "first": 54,
+   "n": 415
+  },
+  "no_penalty": {
+   "right": 57,
+   "first": 55,
+   "n": 415
+  },
+  "neither": {
+   "right": 57,
+   "first": 55,
+   "n": 415
+  }
+ },
+ "rows": [
+  {
+   "en": "detention",
+   "mni": "ꯗꯤꯇꯦꯟꯁꯟ",
+   "app": "ꯗꯦꯇꯥ ꯊꯝꯖꯤꯟꯕꯅꯤ꯫",
+   "no_block": "ꯗꯦꯇꯥ ꯊꯝꯖꯤꯟꯕꯅꯤ꯫",
+   "no_penalty": "ꯗꯦꯇꯥ ꯊꯝꯖꯤꯟꯕꯅꯤ",
+   "neither": "ꯗꯦꯇꯥ ꯊꯝꯖꯤꯟꯕꯅꯤ"
+  },
+  {
+   "en": "expire",
+   "mni": "ꯑꯣꯏꯗꯣꯏꯅꯣ",
+   "app": "ꯇꯥꯏꯇꯜ ꯇꯧ",
+   "no_block": "ꯇꯥꯏꯇꯜ ꯇꯧ",
+   "no_penalty": "ꯇꯥꯏꯇꯜ ꯇꯧ",
+   "neither": "ꯇꯥꯏꯇꯜ ꯇꯧ"
+  },
+  {
+   "en": "Herzegovina",
+   "mni": "ꯕꯣꯁꯅꯤꯌꯥ",
+   "app": "ꯍꯔꯨꯖꯤꯟꯅꯤ꯫",
+   "no_block": "ꯍꯔꯨꯖꯤꯟꯅꯤ꯫",
+   "no_penalty": "ꯍꯔꯨꯖꯤꯟ",
+   "neither": "ꯍꯔꯨꯖꯤꯟ"
+  },
+  {
+   "en": "Juventus",
+   "mni": "ꯖꯨꯕꯦꯟꯇꯁ",
+   "app": "ꯖꯦꯀꯁꯇꯔꯤꯁ",
+   "no_block": "ꯖꯦꯀꯁꯇꯔꯤꯁ",
+   "no_penalty": "ꯖꯦꯀꯁꯇꯔ",
+   "neither": "ꯖꯦꯀꯁꯇꯔ"
+  },
+  {
+   "en": "Kalika",
+   "mni": "ꯀꯥꯂꯤꯀꯥ",
+   "app": "ꯀꯥꯂꯤꯅꯣ",
+   "no_block": "ꯀꯥꯂꯤꯅꯣ",
+   "no_penalty": "ꯀꯥꯂꯤꯅꯣ",
+   "neither": "ꯀꯥꯂꯤꯅꯣ"
+  },
+  {
+   "en": "Mellon",
+   "mni": "ꯃꯦꯂꯟ",
+   "app": "ꯃꯦꯁꯤꯟ",
+   "no_block": "ꯃꯦꯁꯤꯟ",
+   "no_penalty": "ꯃꯦꯁꯤꯟ",
+   "neither": "ꯃꯦꯁꯤꯟ"
+  },
+  {
+   "en": "Patrika",
+   "mni": "ꯄꯇ꯭ꯔꯤꯀꯥ",
+   "app": "ꯄꯦꯇꯤꯀꯠ꯫",
+   "no_block": "ꯄꯦꯇꯤꯀꯠ꯫",
+   "no_penalty": "ꯄꯦꯇꯤꯀꯠ",
+   "neither": "ꯄꯦꯇꯤꯀꯠ"
+  },
+  {
+   "en": "Treasurer",
+   "mni": "ꯇ꯭ꯔꯦꯖꯔꯔ",
+   "app": "ꯇ꯭ꯔꯦꯁꯇꯔ",
+   "no_block": "ꯇ꯭ꯔꯦꯁꯇꯔ",
+   "no_penalty": "ꯇ꯭ꯔꯦꯁꯇꯔ",
+   "neither": "ꯇ꯭ꯔꯦꯁꯇꯔ"
+  },
+  {
+   "en": "Alan",
+   "mni": "ꯑꯦꯂꯟ",
+   "app": "ꯑꯦꯟ",
+   "no_block": "ꯑꯦꯂꯦꯟ",
+   "no_penalty": "ꯑꯦꯟ",
+   "neither": "ꯑꯦꯂꯦꯟ"
+  },
+  {
+   "en": "Hotstar",
+   "mni": "ꯍꯣꯠꯁ꯭ꯇꯥꯔ",
+   "app": "ꯍꯣꯔꯁ꯭ꯇꯦꯟ",
+   "no_block": "ꯍꯣꯔꯁ꯭ꯇꯦꯟ",
+   "no_penalty": "ꯍꯣꯔꯁ꯭ꯇꯦꯟ",
+   "neither": "ꯍꯣꯔꯁ꯭ꯇꯦꯟ"
+  },
+  {
+   "en": "Laos",
+   "mni": "ꯂꯥꯎꯁ",
+   "app": "ꯂꯣꯁ",
+   "no_block": "ꯂꯣꯁ",
+   "no_penalty": "ꯂꯣꯁ",
+   "neither": "ꯂꯣꯁ"
+  },
+  {
+   "en": "Malgudi",
+   "mni": "ꯃꯥꯜꯒꯨꯗꯤ",
+   "app": "ꯃꯥꯒꯨꯗꯣ",
+   "no_block": "ꯃꯥꯒꯨꯗꯣ",
+   "no_penalty": "ꯃꯥꯒꯨꯗꯣ",
+   "neither": "ꯃꯥꯒꯨꯗꯣ"
+  },
+  {
+   "en": "Panchkula",
+   "mni": "ꯄꯟꯆꯀꯨꯂꯥ",
+   "app": "ꯄꯥꯟꯀꯂꯥ",
+   "no_block": "ꯄꯥꯟꯀꯂꯥ",
+   "no_penalty": "ꯄꯥꯟꯀꯂꯥ",
+   "neither": "ꯄꯥꯟꯀꯂꯥ"
+  },
+  {
+   "en": "Patrese",
+   "mni": "ꯄꯦꯇ꯭ꯔꯤꯁ",
+   "app": "ꯄꯦꯇꯔꯁꯦ",
+   "no_block": "ꯄꯦꯇꯔꯁꯦ",
+   "no_penalty": "ꯄꯦꯇꯔꯁꯦ",
+   "neither": "ꯄꯦꯇꯔꯁꯦ"
+  },
+  {
+   "en": "pyre",
+   "mni": "ꯁꯤꯡꯂꯣꯟ",
+   "app": "ꯄꯤꯌꯔ",
+   "no_block": "ꯄꯤꯌꯔ",
+   "no_penalty": "ꯄꯤꯌꯔ",
+   "neither": "ꯄꯤꯌꯔ"
+  },
+  {
+   "en": "therapeutic",
+   "mni": "ꯊꯦꯔꯥꯄ꯭ꯌꯨꯇꯤꯛ",
+   "app": "ꯇ꯭ꯔꯦꯗꯤꯁ꯭ꯅꯦꯜ ꯑꯣꯏꯕ",
+   "no_block": "ꯇ꯭ꯔꯦꯗꯤꯁ꯭ꯅꯦꯜ ꯑꯣꯏꯕ",
+   "no_penalty": "ꯇ꯭ꯔꯦꯗꯤꯁ꯭ꯅꯦꯜ",
+   "neither": "ꯇ꯭ꯔꯦꯗꯤꯁ꯭ꯅꯦꯜ"
+  },
+  {
+   "en": "wavelengths",
+   "mni": "ꯋꯦꯕꯂꯦꯡꯊ",
+   "app": "ꯋꯤꯜꯌꯥꯟꯗꯤꯡꯁꯤꯡ",
+   "no_block": "ꯋꯤꯜꯌꯥꯟꯗꯤꯡꯁꯤꯡ",
+   "no_penalty": "ꯋꯤꯜꯌꯥꯟꯗꯤꯡꯁꯤꯡ",
+   "neither": "ꯋꯤꯜꯌꯥꯟꯗꯤꯡꯁꯤꯡ"
+  },
+  {
+   "en": "blunt",
+   "mni": "ꯕ꯭ꯂꯟꯠ",
+   "app": "ꯕ꯭ꯂꯤꯡ ꯇꯧꯕ",
+   "no_block": "ꯕ꯭ꯂꯤꯡ ꯇꯧꯕ",
+   "no_penalty": "ꯕ꯭ꯂꯤꯡ",
+   "neither": "ꯕ꯭ꯂꯤꯡ"
+  },
+  {
+   "en": "Davidson",
+   "mni": "ꯗꯦꯕꯤꯗꯁꯟ",
+   "app": "ꯗꯦꯇꯥ",
+   "no_block": "ꯗꯦꯇꯥ",
+   "no_penalty": "ꯗꯦꯇꯥ",
+   "neither": "ꯗꯦꯇꯥ"
+  },
+  {
+   "en": "heavyweight",
+   "mni": "ꯍꯦꯕꯤꯋꯦꯠ",
+   "app": "ꯍꯞꯔꯦꯌꯔ꯫",
+   "no_block": "ꯍꯞꯔꯦꯌꯔ꯫",
+   "no_penalty": "ꯍꯞꯔꯦꯌꯔ",
+   "neither": "ꯍꯞꯔꯦꯌꯔ"
+  },
+  {
+   "en": "Kurash",
+   "mni": "ꯀꯨꯔꯥꯁ",
+   "app": "ꯀꯨꯔꯥꯁ꯫",
+   "no_block": "ꯀꯨꯔꯥꯁ꯫",
+   "no_penalty": "ꯀꯨꯔꯥꯁ",
+   "neither": "ꯀꯨꯔꯥꯁ"
+  },
+  {
+   "en": "paragraph",
+   "mni": "ꯄꯦꯔꯒ꯭ꯔꯥꯐ",
+   "app": "ꯄꯦꯇꯥꯔꯦꯜ",
+   "no_block": "ꯄꯦꯇꯥꯔꯦꯜ",
+   "no_penalty": "ꯄꯦꯇꯥꯔꯦꯜ",
+   "neither": "ꯄꯦꯇꯥꯔꯦꯜ"
+  },
+  {
+   "en": "readings",
+   "mni": "ꯔꯤꯗꯤꯡꯁꯤꯡ",
+   "app": "ꯂꯥꯏꯌꯦꯡꯁꯤꯡ",
+   "no_block": "ꯂꯥꯏꯌꯦꯡꯁꯤꯡ",
+   "no_penalty": "ꯂꯥꯏꯌꯦꯡꯁꯤꯡ",
+   "neither": "ꯂꯥꯏꯌꯦꯡꯁꯤꯡ"
+  },
+  {
+   "en": "recharge",
+   "mni": "ꯔꯤꯆꯥꯔꯆ",
+   "app": "ꯔꯦꯟꯖ ꯇꯧ",
+   "no_block": "ꯔꯦꯟꯖ ꯇꯧ",
+   "no_penalty": "ꯔꯦꯟꯖ",
+   "neither": "ꯔꯦꯟꯖ"
+  },
+  {
+   "en": "ants",
+   "mni": "ꯀꯛꯆꯦꯡ",
+   "app": "ꯅꯥꯎꯁꯤꯡ",
+   "no_block": "ꯅꯥꯎꯁꯤꯡ",
+   "no_penalty": "ꯅꯥꯎꯁꯤꯡ",
+   "neither": "ꯅꯥꯎꯁꯤꯡ"
+  },
+  {
+   "en": "Bosnia",
+   "mni": "ꯕꯣꯁꯅꯤꯌꯥ",
+   "app": "ꯕꯣꯁꯦꯟꯅꯣ",
+   "no_block": "ꯕꯣꯁꯦꯟꯅꯣ",
+   "no_penalty": "ꯕꯣꯁꯦꯟꯅꯣ",
+   "neither": "ꯕꯣꯁꯦꯟꯅꯣ"
+  },
+  {
+   "en": "circus",
+   "mni": "ꯁꯔꯀꯁ",
+   "app": "ꯀꯤꯆꯔꯁ",
+   "no_block": "ꯀꯤꯆꯔꯁ",
+   "no_penalty": "ꯀꯤꯆꯔꯁ",
+   "neither": "ꯀꯤꯆꯔꯁ"
+  },
+  {
+   "en": "dhoti",
+   "mni": "ꯐꯩꯖꯣꯝ",
+   "app": "ꯈꯔꯅꯨ",
+   "no_block": "ꯈꯔꯅꯨ",
+   "no_penalty": "ꯈꯔꯅꯨ",
+   "neither": "ꯈꯔꯅꯨ"
+  },
+  {
+   "en": "homocysteine",
+   "mni": "ꯍꯣꯃꯣꯁꯤꯁꯇꯤꯟ",
+   "app": "ꯍꯣꯃꯤꯇꯁꯥꯏꯟ꯫",
+   "no_block": "ꯍꯣꯃꯤꯇꯁꯥꯏꯟ꯫",
+   "no_penalty": "ꯍꯣꯃꯤꯇꯁꯥꯏꯟ",
+   "neither": "ꯍꯣꯃꯤꯇꯁꯥꯏꯟ"
+  },
+  {
+   "en": "Ilaiah",
+   "mni": "ꯏꯂꯥꯏꯌꯥ",
+   "app": "ꯏꯂꯥ",
+   "no_block": "ꯏꯂꯥ",
+   "no_penalty": "ꯏꯂꯥ",
+   "neither": "ꯏꯂꯥ"
+  },
+  {
+   "en": "scanned",
+   "mni": "ꯔꯤꯃꯥꯔꯛ",
+   "app": "ꯁꯦꯟꯗꯥꯎꯔ",
+   "no_block": "ꯁꯦꯟꯗꯥꯎꯔ",
+   "no_penalty": "ꯁꯦꯟꯗꯥꯎ",
+   "neither": "ꯁꯦꯟꯗꯥꯎ"
+  },
+  {
+   "en": "Alia",
+   "mni": "ꯑꯥꯂꯤꯌꯥ",
+   "app": "ꯑꯥꯏꯔꯥ",
+   "no_block": "ꯑꯂꯤ",
+   "no_penalty": "ꯑꯥꯏꯔꯥ",
+   "neither": "ꯑꯂꯤ"
+  },
+  {
+   "en": "Butler",
+   "mni": "ꯕꯠꯂꯔ",
+   "app": "ꯕꯨꯂꯣꯏ",
+   "no_block": "ꯕꯨꯂꯣꯏ",
+   "no_penalty": "ꯕꯨꯂꯣꯏ",
+   "neither": "ꯕꯨꯂꯣꯏ"
+  },
+  {
+   "en": "Ceylon",
+   "mni": "ꯁꯤꯂꯣꯟ",
+   "app": "ꯀꯤꯌꯨꯟ",
+   "no_block": "ꯀꯤꯌꯨꯟ",
+   "no_penalty": "ꯀꯤꯌꯨꯟ",
+   "neither": "ꯀꯤꯌꯨꯟ"
+  },
+  {
+   "en": "Dominican",
+   "mni": "ꯗꯣꯃꯤꯅꯤꯀꯟ",
+   "app": "ꯗꯣꯅꯤꯀꯣꯗꯤꯟ",
+   "no_block": "ꯗꯣꯅꯤꯀꯣꯗꯤꯟ",
+   "no_penalty": "ꯗꯣꯅꯤꯀꯣꯗꯤꯟ",
+   "neither": "ꯗꯣꯅꯤꯀꯣꯗꯤꯟ"
+  },
+  {
+   "en": "Helpage",
+   "mni": "ꯍꯦꯜꯞꯑꯦꯖ",
+   "app": "ꯍꯦꯂꯣ",
+   "no_block": "ꯍꯦꯂꯣ",
+   "no_penalty": "ꯍꯦꯂꯣ",
+   "neither": "ꯍꯦꯂꯣ"
+  },
+  {
+   "en": "Khusrau",
+   "mni": "ꯈꯨꯁꯔꯥꯎ",
+   "app": "ꯈꯔꯁꯔꯦ",
+   "no_block": "ꯈꯔꯁꯔꯦ",
+   "no_penalty": "ꯈꯔꯁꯔ",
+   "neither": "ꯈꯔꯁꯔ"
+  },
+  {
+   "en": "Mansell",
+   "mni": "ꯃꯦꯟꯁꯦꯜ",
+   "app": "ꯃꯦꯟꯁꯦꯟ",
+   "no_block": "ꯃꯦꯟꯁꯦꯟ",
+   "no_penalty": "ꯃꯦꯟꯁꯦꯟ",
+   "neither": "ꯃꯦꯟꯁꯦꯟ"
+  },
+  {
+   "en": "Tilak",
+   "mni": "ꯇꯤꯂꯛ",
+   "app": "ꯇꯤꯂ꯭ꯔꯥ",
+   "no_block": "ꯇꯤꯂ꯭ꯔꯥ",
+   "no_penalty": "ꯇꯤꯂ꯭ꯔꯥ",
+   "neither": "ꯇꯤꯂ꯭ꯔꯥ"
+  },
+  {
+   "en": "Vrinda",
+   "mni": "ꯕ꯭ꯔꯤꯟꯗꯥ",
+   "app": "ꯚꯤꯔꯤ",
+   "no_block": "ꯚꯤꯔꯤ",
+   "no_penalty": "ꯚꯤꯔꯤ",
+   "neither": "ꯚꯤꯔꯤ"
+  },
+  {
+   "en": "Chanda",
+   "mni": "ꯆꯟꯗꯥ",
+   "app": "ꯆꯥꯟꯅꯦ",
+   "no_block": "ꯆꯥꯟꯅꯦ",
+   "no_penalty": "ꯆꯥꯟꯅ",
+   "neither": "ꯆꯥꯟꯅ"
+  },
+  {
+   "en": "disable",
+   "mni": "ꯗꯤꯁꯑꯦꯕꯜ",
+   "app": "ꯗꯦꯇꯥ ꯑꯗꯨ ꯂꯧꯊꯣꯛꯎ꯫",
+   "no_block": "ꯗꯦꯇꯥ ꯑꯗꯨ ꯂꯧꯊꯣꯛꯎ꯫",
+   "no_penalty": "ꯗꯦꯇꯥ ꯑꯗꯨ ꯂꯧꯊꯣꯛꯎ",
+   "neither": "ꯗꯦꯇꯥ ꯑꯗꯨ ꯂꯧꯊꯣꯛꯎ"
+  },
+  {
+   "en": "hostel",
+   "mni": "ꯍꯣꯁꯇꯦꯜ",
+   "app": "ꯍꯣꯁꯇꯦꯜ",
+   "no_block": "ꯍꯣꯁꯇꯦꯜ",
+   "no_penalty": "ꯍꯣꯁꯇꯦꯜ",
+   "neither": "ꯍꯣꯁꯇꯦꯜ"
+  },
+  {
+   "en": "Shaolin",
+   "mni": "ꯁꯥꯎꯂꯤꯟ",
+   "app": "ꯁꯥꯂꯤꯝ",
+   "no_block": "ꯁꯥꯂꯤꯝ",
+   "no_penalty": "ꯁꯥꯂꯤꯝ",
+   "neither": "ꯁꯥꯂꯤꯝ"
+  },
+  {
+   "en": "trilogy",
+   "mni": "ꯇ꯭ꯔꯤꯂꯣꯖꯤ",
+   "app": "ꯇ꯭ꯔꯤꯐꯤꯂꯦꯠ",
+   "no_block": "ꯇ꯭ꯔꯤꯐꯤꯂꯦꯠ",
+   "no_penalty": "ꯇ꯭ꯔꯤꯐꯤꯂꯦꯠ",
+   "neither": "ꯇ꯭ꯔꯤꯐꯤꯂꯦꯠ"
+  },
+  {
+   "en": "Hellenistic",
+   "mni": "ꯍꯦꯂꯦꯅꯤꯁꯇꯤꯛ",
+   "app": "ꯍꯤꯂꯦꯇꯜ꯫",
+   "no_block": "ꯍꯤꯂꯦꯇꯜ꯫",
+   "no_penalty": "ꯍꯤꯂꯦꯇꯜ",
+   "neither": "ꯍꯤꯂꯦꯇꯜ"
+  },
+  {
+   "en": "Hola",
+   "mni": "ꯍꯣꯂꯥ",
+   "app": "ꯍꯣꯂꯦ",
+   "no_block": "ꯍꯣꯂꯦ",
+   "no_penalty": "ꯍꯣꯂꯦ",
+   "neither": "ꯍꯣꯂꯦ"
+  },
+  {
+   "en": "hyphema",
+   "mni": "ꯍꯥꯏꯐꯦꯃꯥ",
+   "app": "ꯍꯤꯐꯦ",
+   "no_block": "ꯍꯤꯐꯦ",
+   "no_penalty": "ꯍꯤꯐꯦ",
+   "neither": "ꯍꯤꯐꯦ"
+  },
+  {
+   "en": "plasma",
+   "mni": "ꯄ꯭ꯂꯥꯁꯃꯥ",
+   "app": "ꯄꯦꯁꯤꯐꯤꯛꯀꯤ ꯑꯣꯏꯕ",
+   "no_block": "ꯄꯦꯁꯤꯐꯤꯛꯀꯤ ꯑꯣꯏꯕ",
+   "no_penalty": "ꯄꯦꯁꯤꯐꯤꯛꯀꯤ",
+   "neither": "ꯄꯦꯁꯤꯐꯤꯛꯀꯤ"
+  },
+  {
+   "en": "Prabu",
+   "mni": "ꯄ꯭ꯔꯕꯨ",
+   "app": "ꯄ꯭ꯔꯕꯇꯤ",
+   "no_block": "ꯄ꯭ꯔꯕꯇꯤ",
+   "no_penalty": "ꯄ꯭ꯔꯕ",
+   "neither": "ꯄ꯭ꯔꯕ"
+  },
+  {
+   "en": "Princeton",
+   "mni": "ꯄ꯭ꯔꯤꯟꯁꯇꯟ",
+   "app": "ꯄꯤꯞꯁ꯭ꯇꯟ꯭ꯁ",
+   "no_block": "ꯄꯤꯞꯁ꯭ꯇꯟ꯭ꯁ",
+   "no_penalty": "ꯄꯤꯞꯁ꯭ꯇꯟ꯭ꯁ",
+   "neither": "ꯄꯤꯞꯁ꯭ꯇꯟ꯭ꯁ"
+  },
+  {
+   "en": "broadcaster",
+   "mni": "ꯕ꯭ꯔꯣꯗꯀꯥꯁꯇꯔ",
+   "app": "ꯕ꯭ꯔꯥꯖꯤꯜ ꯇꯧꯕ ꯃꯤꯑꯣꯏ",
+   "no_block": "ꯕ꯭ꯔꯥꯖꯤꯜ ꯇꯧꯕ ꯃꯤꯑꯣꯏ",
+   "no_penalty": "ꯕ꯭ꯔꯥꯖꯤꯜ ꯇꯧꯕ",
+   "neither": "ꯕ꯭ꯔꯥꯖꯤꯜ ꯇꯧꯕ"
+  },
+  {
+   "en": "Gangtok",
+   "mni": "ꯒꯦꯡꯇꯣꯛ",
+   "app": "ꯒꯪꯒꯨꯇꯥꯟ",
+   "no_block": "ꯒꯪꯒꯨꯇꯥꯟ",
+   "no_penalty": "ꯒꯪꯒꯨꯇꯥꯟ",
+   "neither": "ꯒꯪꯒꯨꯇꯥꯟ"
+  },
+  {
+   "en": "Hirani",
+   "mni": "ꯍꯤꯔꯥꯅꯤ",
+   "app": "ꯍꯤꯔꯥꯅꯤ",
+   "no_block": "ꯍꯤꯔꯥꯅꯤ",
+   "no_penalty": "ꯍꯤꯔꯥꯅꯤ",
+   "neither": "ꯍꯤꯔꯥꯅꯤ"
+  },
+  {
+   "en": "Hungama",
+   "mni": "ꯍꯪꯒꯥꯃꯥ",
+   "app": "ꯍꯨꯟꯒꯥꯝ",
+   "no_block": "ꯍꯨꯟꯒꯥꯝ",
+   "no_penalty": "ꯍꯨꯟꯒꯥꯝ",
+   "neither": "ꯍꯨꯟꯒꯥꯝ"
+  },
+  {
+   "en": "Tarabai",
+   "mni": "ꯇꯔꯥꯕꯥꯏ",
+   "app": "ꯇꯔꯕꯥꯕ",
+   "no_block": "ꯇꯔꯕꯥꯕ",
+   "no_penalty": "ꯇꯔꯕꯥꯕ",
+   "neither": "ꯇꯔꯕꯥꯕ"
+  },
+  {
+   "en": "Taran",
+   "mni": "ꯑꯥꯗꯔꯁꯅ",
+   "app": "ꯇꯦꯟꯇꯔ",
+   "no_block": "ꯇꯦꯟꯇꯔ",
+   "no_penalty": "ꯇꯦꯟꯇꯔ",
+   "neither": "ꯇꯦꯟꯇꯔ"
+  },
+  {
+   "en": "Venice",
+   "mni": "ꯚꯦꯅꯤꯁ",
+   "app": "ꯚꯤꯅꯤꯁ",
+   "no_block": "ꯚꯤꯅꯤꯁ",
+   "no_penalty": "ꯚꯤꯅꯤꯁ",
+   "neither": "ꯚꯤꯅꯤꯁ"
+  },
+  {
+   "en": "Nana",
+   "mni": "ꯅꯥꯅꯥ",
+   "app": "ꯅꯥꯅꯤ",
+   "no_block": "ꯅꯥꯅꯤ",
+   "no_penalty": "ꯅꯥꯅꯤ",
+   "neither": "ꯅꯥꯅꯤ"
+  },
+  {
+   "en": "supermodel",
+   "mni": "ꯁꯨꯄꯔꯃꯣꯗꯦꯜ",
+   "app": "ꯁꯣꯐꯠꯃꯦꯟ꯭ꯇ",
+   "no_block": "ꯁꯣꯐꯠꯃꯦꯟ꯭ꯇ",
+   "no_penalty": "ꯁꯣꯐꯠꯃꯦꯟ꯭ꯇ",
+   "neither": "ꯁꯣꯐꯠꯃꯦꯟ꯭ꯇ"
+  },
+  {
+   "en": "Adarsh",
+   "mni": "ꯑꯥꯗꯔꯁ",
+   "app": "ꯑꯥꯗꯤꯁ꯫",
+   "no_block": "ꯑꯥꯗꯤꯁ꯫",
+   "no_penalty": "ꯑꯥꯗꯤꯁ꯫",
+   "neither": "ꯑꯥꯗꯤꯁ꯫"
+  },
+  {
+   "en": "Arun",
+   "mni": "ꯑꯔꯨꯟ",
+   "app": "ꯑꯥꯎꯇꯔ",
+   "no_block": "ꯑꯥꯎꯇꯔ",
+   "no_penalty": "ꯑꯥꯎꯇꯔ",
+   "neither": "ꯑꯥꯎꯇꯔ"
+  },
+  {
+   "en": "Barbara",
+   "mni": "ꯕꯥꯔꯕꯔꯥ",
+   "app": "ꯕꯔꯥꯍꯥ",
+   "no_block": "ꯕꯔꯥꯍꯥ",
+   "no_penalty": "ꯕꯔꯥꯍꯥ",
+   "neither": "ꯕꯔꯥꯍꯥ"
+  },
+  {
+   "en": "Brooklyn",
+   "mni": "ꯕ꯭ꯔꯨꯛꯂꯤꯟ",
+   "app": "ꯕ꯭ꯔꯥꯟꯗꯣ",
+   "no_block": "ꯕ꯭ꯔꯥꯟꯗꯣ",
+   "no_penalty": "ꯕ꯭ꯔꯥꯟꯗꯣ",
+   "neither": "ꯕ꯭ꯔꯥꯟꯗꯣ"
+  },
+  {
+   "en": "Ganguly",
+   "mni": "ꯒꯪꯒꯨꯂꯤ",
+   "app": "ꯒꯥꯟꯅꯨꯜ",
+   "no_block": "ꯒꯥꯟꯅꯨꯜ",
+   "no_penalty": "ꯒꯥꯟꯅꯨꯜ",
+   "neither": "ꯒꯥꯟꯅꯨꯜ"
+  },
+  {
+   "en": "mast",
+   "mni": "ꯃꯥꯁꯠ",
+   "app": "ꯁꯥꯃ",
+   "no_block": "ꯁꯥꯃ",
+   "no_penalty": "ꯁꯥꯃ",
+   "neither": "ꯁꯥꯃ"
+  },
+  {
+   "en": "Rathore",
+   "mni": "ꯔꯥꯊꯣꯔ",
+   "app": "ꯔꯇꯔꯔꯥ",
+   "no_block": "ꯔꯇꯔꯔꯥ",
+   "no_penalty": "ꯔꯇꯔꯔꯥ",
+   "neither": "ꯔꯇꯔꯔꯥ"
+  },
+  {
+   "en": "rust",
+   "mni": "ꯀꯣꯜꯍꯤꯡ",
+   "app": "ꯔꯨꯁꯠ",
+   "no_block": "ꯔꯨꯁꯠ",
+   "no_penalty": "ꯔꯨꯁ",
+   "neither": "ꯔꯨꯁ"
+  },
+  {
+   "en": "Subarnarekha",
+   "mni": "ꯁꯨꯕꯔꯅꯔꯦꯈꯥ",
+   "app": "ꯚꯔꯁꯥꯔꯦ꯫",
+   "no_block": "ꯚꯔꯁꯥꯔꯦ꯫",
+   "no_penalty": "ꯚꯔꯁꯥꯔꯦ",
+   "neither": "ꯚꯔꯁꯥꯔꯦ"
+  },
+  {
+   "en": "supplements",
+   "mni": "ꯁꯄ꯭ꯂꯤꯃꯦꯟꯠꯁꯤꯡ",
+   "app": "ꯁꯦꯟꯠꯇꯔꯤꯁꯤꯡ",
+   "no_block": "ꯁꯦꯟꯠꯇꯔꯤꯁꯤꯡ",
+   "no_penalty": "ꯁꯦꯟꯠꯇꯔꯤꯁꯤꯡ",
+   "neither": "ꯁꯦꯟꯠꯇꯔꯤꯁꯤꯡ"
+  },
+  {
+   "en": "Upanayana",
+   "mni": "ꯎꯄꯅꯌꯅ",
+   "app": "ꯎꯟꯅꯌꯥꯅꯤ",
+   "no_block": "ꯎꯟꯅꯌꯥꯅꯤ",
+   "no_penalty": "ꯎꯟꯅꯌꯥꯅꯤ",
+   "neither": "ꯎꯟꯅꯌꯥꯅꯤ"
+  },
+  {
+   "en": "aspirin",
+   "mni": "ꯑꯦꯁꯄꯤꯔꯤꯟ",
+   "app": "ꯑꯦꯁꯇ꯭ꯔꯤꯟ",
+   "no_block": "ꯑꯦꯁꯇ꯭ꯔꯤꯟ",
+   "no_penalty": "ꯑꯦꯁꯇ꯭ꯔꯤꯟ",
+   "neither": "ꯑꯦꯁꯇ꯭ꯔꯤꯟ"
+  },
+  {
+   "en": "Duke",
+   "mni": "ꯗ꯭ꯌꯨꯛ",
+   "app": "ꯗꯨꯑꯥ",
+   "no_block": "ꯗꯨꯑꯥ",
+   "no_penalty": "ꯗꯨꯑꯥ",
+   "neither": "ꯗꯨꯑꯥ"
+  },
+  {
+   "en": "lawyers",
+   "mni": "ꯎꯀꯤꯜꯁꯤꯡ",
+   "app": "ꯂꯧꯕꯨꯛꯁꯤꯡ",
+   "no_block": "ꯂꯧꯕꯨꯛꯁꯤꯡ",
+   "no_penalty": "ꯂꯧꯕꯨꯛꯁꯤꯡ",
+   "neither": "ꯂꯧꯕꯨꯛꯁꯤꯡ"
+  },
+  {
+   "en": "Amartya",
+   "mni": "ꯑꯃꯔꯇ꯭ꯌ",
+   "app": "ꯑꯃꯔ꯭ꯒꯅꯣ",
+   "no_block": "ꯑꯃꯔ꯭ꯒꯅꯣ",
+   "no_penalty": "ꯑꯃꯔ꯭ꯒꯅ",
+   "neither": "ꯑꯃꯔ꯭ꯒꯅ"
+  },
+  {
+   "en": "authentication",
+   "mni": "ꯑꯣꯊꯦꯟꯇꯤꯀꯦꯁꯟ",
+   "app": "ꯑꯌꯨꯛꯀꯤ-ꯑꯞ ꯇꯧꯕ",
+   "no_block": "ꯑꯌꯨꯛꯀꯤ-ꯑꯞ ꯇꯧꯕ",
+   "no_penalty": "ꯑꯌꯨꯛꯀꯤ-ꯑꯞ ꯇꯧꯕ",
+   "neither": "ꯑꯌꯨꯛꯀꯤ-ꯑꯞ ꯇꯧꯕ"
+  },
+  {
+   "en": "surgeon",
+   "mni": "ꯁꯔꯖꯟ",
+   "app": "ꯁꯥꯃꯨ",
+   "no_block": "ꯁꯥꯃꯨ",
+   "no_penalty": "ꯁꯥꯃꯨ",
+   "neither": "ꯁꯥꯃꯨ"
+  },
+  {
+   "en": "toxicity",
+   "mni": "ꯇꯣꯛꯁꯤꯁꯤꯇꯤ",
+   "app": "ꯇꯥꯏꯇꯥꯅꯤꯛ",
+   "no_block": "ꯇꯥꯏꯇꯥꯅꯤꯛ",
+   "no_penalty": "ꯇꯥꯏꯇꯥꯅꯤꯛ",
+   "neither": "ꯇꯥꯏꯇꯥꯅꯤꯛ"
+  },
+  {
+   "en": "bonfire",
+   "mni": "ꯃꯩꯖꯥꯎ",
+   "app": "ꯕꯣꯟꯐ꯭ꯔꯤꯟ",
+   "no_block": "ꯕꯣꯟꯐ꯭ꯔꯤꯟ",
+   "no_penalty": "ꯕꯣꯟꯐ꯭ꯔꯤꯟ",
+   "neither": "ꯕꯣꯟꯐ꯭ꯔꯤꯟ"
+  },
+  {
+   "en": "Excel",
+   "mni": "ꯑꯦꯛꯁꯦꯜ",
+   "app": "ꯁꯦꯐꯠ",
+   "no_block": "ꯁꯦꯐꯠ",
+   "no_penalty": "ꯁꯦꯐꯠ",
+   "neither": "ꯁꯦꯐꯠ"
+  },
+  {
+   "en": "Oman",
+   "mni": "ꯑꯣꯃꯥꯟ",
+   "app": "ꯎꯟ",
+   "no_block": "ꯎꯟ",
+   "no_penalty": "ꯎꯟ",
+   "neither": "ꯎꯟ"
+  },
+  {
+   "en": "Shahu",
+   "mni": "ꯁꯥꯍꯨ",
+   "app": "ꯍꯥꯖ",
+   "no_block": "ꯍꯥꯖ",
+   "no_penalty": "ꯍꯥꯖ",
+   "neither": "ꯍꯥꯖ"
+  },
+  {
+   "en": "jet",
+   "mni": "ꯖꯦꯠ",
+   "app": "ꯖꯦꯔ",
+   "no_block": "ꯖꯦꯔ",
+   "no_penalty": "ꯖꯦꯔ",
+   "neither": "ꯖꯦꯔ"
+  },
+  {
+   "en": "waist",
+   "mni": "ꯈ꯭ꯋꯥꯡ",
+   "app": "ꯋꯥꯁꯤꯡꯇꯟ",
+   "no_block": "ꯋꯥꯁꯤꯡꯇꯟ",
+   "no_penalty": "ꯋꯥꯁꯤꯡꯇꯟ",
+   "neither": "ꯋꯥꯁꯤꯡꯇꯟ"
+  },
+  {
+   "en": "Ayesha",
+   "mni": "ꯑꯌꯦꯁꯥ",
+   "app": "ꯑꯥꯁꯥ",
+   "no_block": "ꯑꯥꯁꯥ",
+   "no_penalty": "ꯑꯥꯁꯥ",
+   "neither": "ꯑꯥꯁꯥ"
+  },
+  {
+   "en": "Charter",
+   "mni": "ꯆꯥꯔꯇꯔ",
+   "app": "ꯆꯇꯔꯠ",
+   "no_block": "ꯆꯇꯔꯠ",
+   "no_penalty": "ꯆꯇꯔꯠ",
+   "neither": "ꯆꯇꯔꯠ"
+  },
+  {
+   "en": "Chittagong",
+   "mni": "ꯆꯤꯠꯇꯥꯒꯣꯡ",
+   "app": "ꯆꯤꯇꯥꯒ�",
+   "no_block": "ꯆꯤꯇꯥꯒ�",
+   "no_penalty": "ꯆꯤꯇꯥꯒ�",
+   "neither": "ꯆꯤꯇꯥꯒ�"
+  },
+  {
+   "en": "Francis",
+   "mni": "ꯐ꯭ꯔꯥꯟꯁꯤꯁ",
+   "app": "ꯐ꯭ꯔꯥꯟꯁꯦ",
+   "no_block": "ꯐ꯭ꯔꯥꯟꯁꯦ",
+   "no_penalty": "ꯐ꯭ꯔꯥꯟꯁ",
+   "neither": "ꯐ꯭ꯔꯥꯟꯁ"
+  },
+  {
+   "en": "Wikimedia",
+   "mni": "ꯋꯤꯀꯤꯃꯤꯗꯤꯌꯥ",
+   "app": "ꯋꯤꯂꯤꯌꯥꯃꯤ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?",
+   "no_block": "ꯋꯤꯂꯤꯌꯥꯃꯤ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?",
+   "no_penalty": "ꯋꯤꯂꯤꯌꯥꯃꯤ",
+   "neither": "ꯋꯤꯂꯤꯌꯥꯃꯤ"
+  },
+  {
+   "en": "Agartala",
+   "mni": "ꯑꯒꯔꯇꯂꯥ",
+   "app": "ꯑꯥꯒꯔꯇꯂꯥ",
+   "no_block": "ꯑꯥꯒꯔꯇꯂꯥ",
+   "no_penalty": "ꯑꯥꯒꯔꯇꯂꯥ",
+   "neither": "ꯑꯥꯒꯔꯇꯂꯥ"
+  },
+  {
+   "en": "conductor",
+   "mni": "ꯀꯟꯗꯛꯇꯔ",
+   "app": "ꯏꯟꯗꯣꯔꯔꯣꯟ",
+   "no_block": "ꯏꯟꯗꯣꯔꯔꯣꯟ",
+   "no_penalty": "ꯏꯟꯗꯣꯔꯔ",
+   "neither": "ꯏꯟꯗꯣꯔꯔ"
+  },
+  {
+   "en": "Kushans",
+   "mni": "ꯀꯨꯁꯥꯟꯁꯤꯡ",
+   "app": "ꯀꯨꯁꯥꯟꯁꯤꯡ",
+   "no_block": "ꯀꯨꯁꯥꯟꯁꯤꯡ",
+   "no_penalty": "ꯀꯨꯁꯥꯟꯁꯤꯡ",
+   "neither": "ꯀꯨꯁꯥꯟꯁꯤꯡ"
+  },
+  {
+   "en": "reptiles",
+   "mni": "ꯔꯦꯞꯇꯥꯏꯜ",
+   "app": "ꯔꯦꯁ꯭ꯇ꯭ꯔꯤꯁꯤꯡ",
+   "no_block": "ꯔꯦꯁ꯭ꯇ꯭ꯔꯤꯁꯤꯡ",
+   "no_penalty": "ꯔꯦꯁ꯭ꯇ꯭ꯔꯤꯁꯤꯡ",
+   "neither": "ꯔꯦꯁ꯭ꯇ꯭ꯔꯤꯁꯤꯡ"
+  },
+  {
+   "en": "Stockholm",
+   "mni": "ꯁ꯭ꯇꯣꯛꯍꯣꯝ",
+   "app": "ꯁ꯭ꯇꯣꯛ꯭ꯁꯣ",
+   "no_block": "ꯁ꯭ꯇꯣꯛ꯭ꯁꯣ",
+   "no_penalty": "ꯁ꯭ꯇꯣꯛ꯭ꯁꯣ",
+   "neither": "ꯁ꯭ꯇꯣꯛ꯭ꯁꯣ"
+  },
+  {
+   "en": "climbers",
+   "mni": "ꯀꯥꯔꯤꯕ",
+   "app": "ꯏꯝꯄ꯭ꯔꯥꯏꯁꯁꯤꯡ",
+   "no_block": "ꯏꯝꯄ꯭ꯔꯥꯏꯁꯁꯤꯡ",
+   "no_penalty": "ꯏꯝꯄ꯭ꯔꯥꯏꯁꯁꯤꯡ",
+   "neither": "ꯏꯝꯄ꯭ꯔꯥꯏꯁꯁꯤꯡ"
+  },
+  {
+   "en": "cysticercosis",
+   "mni": "ꯁꯤꯁꯇꯤꯁꯔꯀꯣꯁꯤꯁ",
+   "app": "ꯁꯥꯏꯇꯤꯀꯜꯔꯤꯀꯣꯁꯤꯁ",
+   "no_block": "ꯁꯥꯏꯇꯤꯀꯜꯔꯤꯀꯣꯁꯤꯁ",
+   "no_penalty": "ꯁꯥꯏꯇꯤꯀꯜꯔꯤꯀꯣꯁꯤꯁ",
+   "neither": "ꯁꯥꯏꯇꯤꯀꯜꯔꯤꯀꯣꯁꯤꯁ"
+  },
+  {
+   "en": "Denver",
+   "mni": "ꯗꯦꯟꯚꯔ",
+   "app": "ꯗꯦꯟꯗ꯭ꯔꯦꯟ",
+   "no_block": "ꯗꯦꯟꯗ꯭ꯔꯦꯟ",
+   "no_penalty": "ꯗꯦꯟꯗ꯭ꯔꯦꯟ",
+   "neither": "ꯗꯦꯟꯗ꯭ꯔꯦꯟ"
+  },
+  {
+   "en": "Guinea",
+   "mni": "ꯒꯤꯅꯤ",
+   "app": "ꯒꯤꯅꯤꯅꯤ",
+   "no_block": "ꯒꯤꯅꯤꯅꯤ",
+   "no_penalty": "ꯒꯤꯅꯤꯅꯤ",
+   "neither": "ꯒꯤꯅꯤꯅꯤ"
+  },
+  {
+   "en": "bottle",
+   "mni": "ꯕꯣꯇꯜ",
+   "app": "ꯕꯣꯜꯠ",
+   "no_block": "ꯕꯣꯜꯠ",
+   "no_penalty": "ꯕꯣꯜ",
+   "neither": "ꯕꯣꯜ"
+  },
+  {
+   "en": "Mahanadi",
+   "mni": "ꯃꯍꯥꯅꯗꯤ",
+   "app": "ꯃꯍꯥꯅꯗꯤ",
+   "no_block": "ꯃꯍꯥꯅꯗꯤ",
+   "no_penalty": "ꯃꯍꯥꯅꯗꯤ",
+   "neither": "ꯃꯍꯥꯅꯗꯤ"
+  },
+  {
+   "en": "Narendra",
+   "mni": "ꯅꯔꯦꯟꯗ꯭ꯔ",
+   "app": "ꯅꯦꯄꯥꯜ",
+   "no_block": "ꯅꯦꯄꯥꯜ",
+   "no_penalty": "ꯅꯦꯄꯥꯜ",
+   "neither": "ꯅꯦꯄꯥꯜ"
+  },
+  {
+   "en": "Pandey",
+   "mni": "ꯄꯥꯟꯗꯦ",
+   "app": "ꯄꯟꯗꯦ",
+   "no_block": "ꯄꯟꯗꯦ",
+   "no_penalty": "ꯄꯟꯗꯦ",
+   "neither": "ꯄꯟꯗꯦ"
+  },
+  {
+   "en": "Anderson",
+   "mni": "ꯑꯦꯟꯗꯔꯁꯟ",
+   "app": "ꯑꯟꯗꯔꯂꯦꯟꯗ",
+   "no_block": "ꯑꯦꯅꯟꯗꯔꯦꯟ",
+   "no_penalty": "ꯑꯟꯗꯔꯂꯦꯟꯗ",
+   "neither": "ꯑꯦꯅꯟꯗꯔꯦꯟ"
+  },
+  {
+   "en": "Maria",
+   "mni": "ꯃꯥꯔꯤꯌꯥ",
+   "app": "ꯃꯥꯔꯥ",
+   "no_block": "ꯔꯣꯃꯥꯟ",
+   "no_penalty": "ꯃꯥꯔꯥ",
+   "neither": "ꯔꯣꯃꯥꯟ"
+  },
+  {
+   "en": "Begum",
+   "mni": "ꯕꯦꯒꯝ",
+   "app": "ꯕꯪꯒꯨꯅꯨ",
+   "no_block": "ꯕꯪꯒꯨꯅꯨ",
+   "no_penalty": "ꯕꯪꯒꯨꯅꯨ",
+   "neither": "ꯕꯪꯒꯨꯅꯨ"
+  },
+  {
+   "en": "Diploma",
+   "mni": "ꯗꯤꯄ꯭ꯂꯣꯃꯥ",
+   "app": "ꯗꯤꯂꯤꯌꯣ",
+   "no_block": "ꯗꯤꯂꯤꯌꯣ",
+   "no_penalty": "ꯗꯤꯂꯤꯌꯣ",
+   "neither": "ꯗꯤꯂꯤꯌꯣ"
+  },
+  {
+   "en": "Modi",
+   "mni": "ꯃꯣꯗꯤ",
+   "app": "ꯗꯣꯆꯤ",
+   "no_block": "ꯗꯣꯆꯤ",
+   "no_penalty": "ꯗꯣꯆꯤ",
+   "neither": "ꯗꯣꯆꯤ"
+  },
+  {
+   "en": "Mukherjee",
+   "mni": "ꯃꯨꯈꯔꯖꯤ",
+   "app": "ꯃꯥꯙ꯭ꯋꯖꯤꯛ",
+   "no_block": "ꯃꯥꯙ꯭ꯋꯖꯤꯛ",
+   "no_penalty": "ꯃꯥꯙ꯭ꯋꯖ",
+   "neither": "ꯃꯥꯙ꯭ꯋꯖ"
+  },
+  {
+   "en": "Autopay",
+   "mni": "ꯑꯣꯇꯣꯄꯦ",
+   "app": "ꯑꯣꯀꯔꯄꯦ",
+   "no_block": "ꯑꯣꯀꯔꯄꯦ",
+   "no_penalty": "ꯑꯣꯀꯔꯄꯦ",
+   "neither": "ꯑꯣꯀꯔꯄꯦ"
+  },
+  {
+   "en": "degeneration",
+   "mni": "ꯗꯤꯖꯦꯅꯔꯦꯁꯟ",
+   "app": "ꯗꯦꯟꯇꯅꯤꯡꯖꯩꯟ",
+   "no_block": "ꯗꯦꯟꯇꯅꯤꯡꯖꯩꯟ",
+   "no_penalty": "ꯗꯦꯟꯇꯅꯤꯡꯖꯩꯟ",
+   "neither": "ꯗꯦꯟꯇꯅꯤꯡꯖꯩꯟ"
+  },
+  {
+   "en": "peach",
+   "mni": "ꯆꯨꯝꯕ꯭ꯔꯩ",
+   "app": "ꯄꯤꯆ",
+   "no_block": "ꯄꯤꯆ",
+   "no_penalty": "ꯄꯤꯆ",
+   "neither": "ꯄꯤꯆ"
+  },
+  {
+   "en": "physics",
+   "mni": "ꯐꯤꯖꯤꯛꯁ",
+   "app": "ꯐꯤꯁꯥꯏꯇꯁ",
+   "no_block": "ꯐꯤꯁꯥꯏꯇꯁ",
+   "no_penalty": "ꯐꯤꯁꯥꯏꯇꯁ",
+   "neither": "ꯐꯤꯁꯥꯏꯇꯁ"
+  },
+  {
+   "en": "Renewal",
+   "mni": "ꯔꯤꯅ꯭ꯌꯨꯋꯦꯜ",
+   "app": "ꯔꯦꯟꯖꯤꯡ",
+   "no_block": "ꯔꯦꯟꯖꯤꯡ",
+   "no_penalty": "ꯔꯦꯟꯖ",
+   "neither": "ꯔꯦꯟꯖ"
+  },
+  {
+   "en": "Speedway",
+   "mni": "ꯁ꯭ꯄꯤꯗꯋꯦ",
+   "app": "ꯁꯦꯐꯠꯋꯦ",
+   "no_block": "ꯁꯦꯐꯠꯋꯦ",
+   "no_penalty": "ꯁꯦꯐꯠꯋꯦ",
+   "neither": "ꯁꯦꯐꯠꯋꯦ"
+  },
+  {
+   "en": "Yamuna",
+   "mni": "ꯌꯃꯨ",
+   "app": "ꯌꯨꯃꯤꯅꯤ",
+   "no_block": "ꯌꯨꯃꯤꯅꯤ",
+   "no_penalty": "ꯌꯨꯃꯤꯅꯤ",
+   "neither": "ꯌꯨꯃꯤꯅꯤ"
+  },
+  {
+   "en": "courier",
+   "mni": "ꯀꯨꯔꯤꯌꯔ",
+   "app": "ꯀꯣꯐꯤ",
+   "no_block": "ꯀꯣꯐꯤ",
+   "no_penalty": "ꯀꯣꯐꯤ",
+   "neither": "ꯀꯣꯐꯤ"
+  },
+  {
+   "en": "NSP",
+   "mni": "ꯊꯥꯖꯤꯟꯈ꯭ꯔꯕ",
+   "app": "ꯑꯦꯟ.ꯑꯦꯁ.ꯄꯤ.",
+   "no_block": "ꯑꯦꯟ.ꯑꯦꯁ.ꯄꯤ.",
+   "no_penalty": "ꯑꯦꯟ.ꯑꯦꯁ.ꯄꯤ.",
+   "neither": "ꯑꯦꯟ.ꯑꯦꯁ.ꯄꯤ."
+  },
+  {
+   "en": "Salman",
+   "mni": "ꯁꯜꯃꯥꯟ",
+   "app": "ꯁꯃꯟꯇꯦ",
+   "no_block": "ꯁꯃꯟꯇꯦ",
+   "no_penalty": "ꯁꯃꯟ",
+   "neither": "ꯁꯃꯟ"
+  },
+  {
+   "en": "toxic",
+   "mni": "ꯇꯣꯛꯁꯤꯛ",
+   "app": "ꯇꯥꯏꯕꯪ ꯃꯍꯩ",
+   "no_block": "ꯇꯥꯏꯕꯪ ꯃꯍꯩ",
+   "no_penalty": "ꯇꯥꯏꯕꯪ ꯃꯍꯩ",
+   "neither": "ꯇꯥꯏꯕꯪ ꯃꯍꯩ"
+  },
+  {
+   "en": "documentary",
+   "mni": "ꯗꯣꯀꯨꯃꯦꯟꯇꯔꯤ",
+   "app": "ꯗꯣꯅꯦꯠꯔꯤ",
+   "no_block": "ꯗꯣꯅꯦꯠꯔꯤ",
+   "no_penalty": "ꯗꯣꯅꯦꯠꯔꯤ",
+   "neither": "ꯗꯣꯅꯦꯠꯔꯤ"
+  },
+  {
+   "en": "pneumonia",
+   "mni": "ꯅ꯭ꯌꯨꯃꯣꯅꯤꯌꯥ",
+   "app": "ꯅꯣꯄ꯭ꯂꯥꯏꯗ",
+   "no_block": "ꯅꯣꯄ꯭ꯂꯥꯏꯗ",
+   "no_penalty": "ꯅꯣꯄ꯭ꯂꯥꯏꯗ",
+   "neither": "ꯅꯣꯄ꯭ꯂꯥꯏꯗ"
+  },
+  {
+   "en": "Wushu",
+   "mni": "ꯋꯨꯁꯨ",
+   "app": "ꯋꯨꯁꯨ",
+   "no_block": "ꯋꯨꯁꯨ",
+   "no_penalty": "ꯋꯨꯁꯨ",
+   "neither": "ꯋꯨꯁꯨ"
+  },
+  {
+   "en": "booking",
+   "mni": "ꯕꯨꯀꯤꯡ",
+   "app": "ꯕꯤꯎꯠ ꯇꯧꯕ",
+   "no_block": "ꯕꯤꯎꯠ ꯇꯧꯕ",
+   "no_penalty": "ꯕꯤꯎꯠ ꯇꯧꯕ",
+   "neither": "ꯕꯤꯎꯠ ꯇꯧꯕ"
+  },
+  {
+   "en": "CORBEVAX",
+   "mni": "ꯀꯣꯔꯕꯤꯚꯦꯛꯁ",
+   "app": "ꯀꯣꯔꯕꯦꯛ",
+   "no_block": "ꯀꯣꯔꯕꯦꯛ",
+   "no_penalty": "ꯀꯣꯔꯕꯦꯛ",
+   "neither": "ꯀꯣꯔꯕꯦꯛ"
+  },
+  {
+   "en": "furniture",
+   "mni": "ꯐꯔꯅꯤꯆꯔ",
+   "app": "ꯐꯦꯛꯇꯔꯤꯁꯤꯡ",
+   "no_block": "ꯐꯦꯛꯇꯔꯤꯁꯤꯡ",
+   "no_penalty": "ꯐꯦꯛꯇꯔꯤꯁꯤꯡ",
+   "neither": "ꯐꯦꯛꯇꯔꯤꯁꯤꯡ"
+  },
+  {
+   "en": "Prem",
+   "mni": "ꯄ꯭ꯔꯦꯝ",
+   "app": "ꯄ꯭ꯔꯥꯟ",
+   "no_block": "ꯄ꯭ꯔꯥꯟ",
+   "no_penalty": "ꯄ꯭ꯔꯥꯟ",
+   "neither": "ꯄ꯭ꯔꯥꯟ"
+  },
+  {
+   "en": "Desai",
+   "mni": "ꯗꯦꯁꯥꯏ",
+   "app": "ꯗꯤꯁꯦ",
+   "no_block": "ꯗꯤꯁꯦ",
+   "no_penalty": "ꯗꯤꯁ",
+   "neither": "ꯗꯤꯁ"
+  },
+  {
+   "en": "Gramin",
+   "mni": "ꯒ꯭ꯔꯥꯃꯤꯟ",
+   "app": "ꯒ꯭ꯔꯦꯇꯔꯤ",
+   "no_block": "ꯒ꯭ꯔꯦꯇꯔꯤ",
+   "no_penalty": "ꯒ꯭ꯔꯦꯇꯔꯤ",
+   "neither": "ꯒ꯭ꯔꯦꯇꯔꯤ"
+  },
+  {
+   "en": "Badami",
+   "mni": "ꯕꯥꯗꯥꯃꯤ",
+   "app": "ꯕꯥꯗꯤꯝ",
+   "no_block": "ꯕꯥꯗꯤꯝ",
+   "no_penalty": "ꯕꯥꯗꯤꯝ",
+   "neither": "ꯕꯥꯗꯤꯝ"
+  },
+  {
+   "en": "photography",
+   "mni": "ꯐꯣꯇꯣꯒ꯭ꯔꯥꯐꯤ",
+   "app": "ꯐꯦꯛꯇꯔꯔꯤ꯫",
+   "no_block": "ꯐꯦꯛꯇꯔꯔꯤ꯫",
+   "no_penalty": "ꯐꯦꯛꯇꯔꯔꯤ",
+   "neither": "ꯐꯦꯛꯇꯔꯔꯤ"
+  },
+  {
+   "en": "Fox",
+   "mni": "ꯐꯣꯛꯁ",
+   "app": "ꯐꯣꯛꯁ",
+   "no_block": "ꯐꯣꯛꯁ",
+   "no_penalty": "ꯐꯣꯛꯁ",
+   "neither": "ꯐꯣꯛꯁ"
+  },
+  {
+   "en": "soccer",
+   "mni": "ꯁꯣꯀꯔ",
+   "app": "ꯁꯣꯀꯔ",
+   "no_block": "ꯁꯣꯀꯔ",
+   "no_penalty": "ꯁꯣꯀꯔ",
+   "neither": "ꯁꯣꯀꯔ"
+  },
+  {
+   "en": "cyclone",
+   "mni": "ꯁꯥꯏꯀ꯭ꯂꯣꯟ",
+   "app": "ꯀꯣꯐꯣꯅꯦ",
+   "no_block": "ꯀꯣꯐꯣꯅꯦ",
+   "no_penalty": "ꯀꯣꯐꯣꯅꯦ",
+   "neither": "ꯀꯣꯐꯣꯅꯦ"
+  },
+  {
+   "en": "factory",
+   "mni": "ꯐꯦꯛꯇꯔꯤ",
+   "app": "ꯐꯦꯛꯇꯔ",
+   "no_block": "ꯐꯦꯛꯇꯔ",
+   "no_penalty": "ꯐꯦꯛꯇꯔ",
+   "neither": "ꯐꯦꯛꯇꯔ"
+  },
+  {
+   "en": "golf",
+   "mni": "ꯒꯣꯜꯐ",
+   "app": "ꯒꯣꯜꯐ",
+   "no_block": "ꯒꯣꯜꯐ",
+   "no_penalty": "ꯒꯣꯜꯐ",
+   "neither": "ꯒꯣꯜꯐ"
+  },
+  {
+   "en": "Kathakali",
+   "mni": "ꯀꯊꯀꯂꯤ",
+   "app": "ꯀꯥꯊꯤꯀꯥꯂꯤꯛ",
+   "no_block": "ꯀꯥꯊꯤꯀꯥꯂꯤꯛ",
+   "no_penalty": "ꯀꯥꯊꯀꯥꯂꯤ",
+   "neither": "ꯀꯥꯊꯀꯥꯂꯤ"
+  },
+  {
+   "en": "midnight",
+   "mni": "ꯅꯣꯡꯌꯥꯏ",
+   "app": "ꯅꯨꯡꯊꯤꯜꯒꯤ ꯄꯨꯡ ꯱꯲",
+   "no_block": "ꯅꯨꯡꯊꯤꯜꯒꯤ ꯄꯨꯡ ꯱꯲",
+   "no_penalty": "ꯅꯨꯡꯊꯤꯜꯒꯤ ꯄꯨꯡ ꯱꯲",
+   "neither": "ꯅꯨꯡꯊꯤꯜꯒꯤ ꯄꯨꯡ ꯱꯲"
+  },
+  {
+   "en": "Swaminathan",
+   "mni": "ꯁ꯭ꯋꯥꯃꯤꯅꯥꯊꯟ",
+   "app": "ꯁ꯭ꯋꯥꯃꯤꯅꯥꯊꯟꯅ",
+   "no_block": "ꯁ꯭ꯋꯥꯃꯤꯅꯥꯊꯟꯅ",
+   "no_penalty": "ꯁ꯭ꯋꯥꯃꯤꯅꯥꯊꯟꯅ",
+   "neither": "ꯁ꯭ꯋꯥꯃꯤꯅꯥꯊꯟꯅ"
+  },
+  {
+   "en": "trauma",
+   "mni": "ꯇ꯭ꯔꯣꯃꯥ",
+   "app": "ꯇ꯭ꯔꯦꯗꯤꯡ",
+   "no_block": "ꯇ꯭ꯔꯦꯗꯤꯡ",
+   "no_penalty": "ꯇ꯭ꯔꯦꯗꯤꯡ",
+   "neither": "ꯇ꯭ꯔꯦꯗꯤꯡ"
+  },
+  {
+   "en": "Irish",
+   "mni": "ꯑꯥꯏꯔꯤꯁ",
+   "app": "ꯏꯔꯤꯁ",
+   "no_block": "ꯏꯔꯤꯁ",
+   "no_penalty": "ꯏꯔꯤꯁ",
+   "neither": "ꯏꯔꯤꯁ"
+  },
+  {
+   "en": "Jahangir",
+   "mni": "ꯖꯍꯥꯡꯒꯤꯔ",
+   "app": "ꯖꯥꯍꯥꯟꯒꯔ",
+   "no_block": "ꯖꯥꯍꯥꯟꯒꯔ",
+   "no_penalty": "ꯖꯥꯍꯥꯟꯒꯔ",
+   "neither": "ꯖꯥꯍꯥꯟꯒꯔ"
+  },
+  {
+   "en": "Puducherry",
+   "mni": "ꯄꯨꯗꯨꯆꯦꯔꯤ",
+   "app": "ꯄꯨꯈ꯭ꯔꯤ",
+   "no_block": "ꯄꯨꯈ꯭ꯔꯤ",
+   "no_penalty": "ꯄꯨꯈ꯭ꯔꯤ",
+   "neither": "ꯄꯨꯈ꯭ꯔꯤ"
+  },
+  {
+   "en": "Kuchipudi",
+   "mni": "ꯀꯨꯆꯤꯄꯨꯗꯤ",
+   "app": "ꯀꯨꯍꯤꯄꯤꯗꯤ",
+   "no_block": "ꯀꯨꯍꯤꯄꯤꯗꯤ",
+   "no_penalty": "ꯀꯨꯍꯤꯄꯤꯗꯤ",
+   "neither": "ꯀꯨꯍꯤꯄꯤꯗꯤ"
+  },
+  {
+   "en": "Parvati",
+   "mni": "ꯄꯥꯔꯕꯇꯤ",
+   "app": "ꯄꯥꯔꯇꯤ",
+   "no_block": "ꯄꯥꯔꯇꯤ",
+   "no_penalty": "ꯄꯥꯔꯇꯤ",
+   "neither": "ꯄꯥꯔꯇꯤ"
+  },
+  {
+   "en": "Chamber",
+   "mni": "ꯆꯦꯝꯕꯔ",
+   "app": "ꯆꯦꯝꯞ꯫",
+   "no_block": "ꯆꯦꯝꯞ꯫",
+   "no_penalty": "ꯆꯦꯝꯞ",
+   "neither": "ꯆꯦꯝꯞ"
+  },
+  {
+   "en": "corporate",
+   "mni": "ꯀꯣꯔꯄꯣꯔꯦꯠ",
+   "app": "ꯀꯣꯂꯝꯕꯤꯌꯥ",
+   "no_block": "ꯀꯣꯂꯝꯕꯤꯌꯥ",
+   "no_penalty": "ꯀꯣꯂꯝꯕꯤꯌꯥ",
+   "neither": "ꯀꯣꯂꯝꯕꯤꯌꯥ"
+  },
+  {
+   "en": "khyal",
+   "mni": "ꯈ꯭ꯌꯥꯜ",
+   "app": "ꯈ꯭ꯌꯥꯜ",
+   "no_block": "ꯈ꯭ꯌꯥꯜ",
+   "no_penalty": "ꯈ꯭ꯌꯥꯜ",
+   "neither": "ꯈ꯭ꯌꯥꯜ"
+  },
+  {
+   "en": "Nigeria",
+   "mni": "ꯅꯥꯏꯖꯦꯔꯤꯌꯥ",
+   "app": "ꯅꯤꯌꯥꯖꯤꯗ꯫",
+   "no_block": "ꯅꯤꯌꯥꯖꯤꯗ꯫",
+   "no_penalty": "ꯅꯤꯌꯥꯖꯤꯌꯥꯅꯤ",
+   "neither": "ꯅꯤꯌꯥꯖꯤꯌꯥꯅꯤ"
+  },
+  {
+   "en": "truck",
+   "mni": "ꯇ꯭ꯔꯛ",
+   "app": "ꯇ꯭ꯔꯦꯛ",
+   "no_block": "ꯇ꯭ꯔꯦꯛ",
+   "no_penalty": "ꯇ꯭ꯔꯦꯛ",
+   "neither": "ꯇ꯭ꯔꯦꯛ"
+  },
+  {
+   "en": "conservative",
+   "mni": "ꯀꯟꯖꯔꯕꯦꯇꯤꯕ",
+   "app": "ꯁꯦꯟꯠꯔꯦꯕꯜ",
+   "no_block": "ꯁꯦꯟꯠꯔꯦꯕꯜ",
+   "no_penalty": "ꯁꯦꯟꯠꯔꯦꯕꯜ",
+   "neither": "ꯁꯦꯟꯠꯔꯦꯕꯜ"
+  },
+  {
+   "en": "mall",
+   "mni": "ꯃꯣꯜ",
+   "app": "ꯃꯥꯎꯟꯠ",
+   "no_block": "ꯃꯥꯎꯟꯠ",
+   "no_penalty": "ꯃꯥꯎꯟꯠ",
+   "neither": "ꯃꯥꯎꯟꯠ"
+  },
+  {
+   "en": "Orchestra",
+   "mni": "ꯑꯣꯔꯀꯦꯁꯇ꯭ꯔꯥ",
+   "app": "ꯑꯣꯔꯦꯟꯖ",
+   "no_block": "ꯑꯣꯔꯦꯟꯖ",
+   "no_penalty": "ꯑꯣꯔꯦꯟꯖ",
+   "neither": "ꯑꯣꯔꯦꯟꯖ"
+  },
+  {
+   "en": "twin",
+   "mni": "ꯐꯥꯏꯕꯣꯛ",
+   "app": "ꯇꯨꯃꯤꯠ",
+   "no_block": "ꯇꯨꯃꯤꯠ",
+   "no_penalty": "ꯇꯨꯃꯤꯠ",
+   "neither": "ꯇꯨꯃꯤꯠ"
+  },
+  {
+   "en": "fiction",
+   "mni": "ꯐꯤꯛꯁꯟ",
+   "app": "ꯐꯤꯖꯤꯁ꯭ꯛ",
+   "no_block": "ꯐꯤꯖꯤꯁ꯭ꯛ",
+   "no_penalty": "ꯐꯤꯖꯤꯖ",
+   "neither": "ꯐꯤꯖꯤꯖ"
+  },
+  {
+   "en": "filter",
+   "mni": "ꯐꯤꯜꯇꯔ",
+   "app": "ꯐ꯭ꯂꯣꯔꯤꯡ",
+   "no_block": "ꯐ꯭ꯂꯣꯔꯤꯡ",
+   "no_penalty": "ꯐ꯭ꯂꯣꯔꯤꯡ",
+   "neither": "ꯐ꯭ꯂꯣꯔꯤꯡ"
+  },
+  {
+   "en": "dams",
+   "mni": "ꯗꯥꯝꯁꯤꯡ",
+   "app": "ꯗꯥꯝꯁꯤꯡ",
+   "no_block": "ꯗꯥꯝꯁꯤꯡ",
+   "no_penalty": "ꯗꯥꯝ",
+   "neither": "ꯗꯥꯝ"
+  },
+  {
+   "en": "frog",
+   "mni": "ꯍꯉꯣꯏ",
+   "app": "ꯐ꯭ꯔꯪ",
+   "no_block": "ꯐ꯭ꯔꯪ",
+   "no_penalty": "ꯐ꯭ꯔꯪ",
+   "neither": "ꯐ꯭ꯔꯪ"
+  },
+  {
+   "en": "Metropolitan",
+   "mni": "ꯃꯦꯇ꯭ꯔꯣꯄꯣꯂꯤꯇꯥꯟ",
+   "app": "ꯃꯦꯇ꯭ꯔꯣꯄꯣꯂꯤꯇꯥꯟ꯫",
+   "no_block": "ꯃꯦꯇ꯭ꯔꯣꯄꯣꯂꯤꯇꯥꯟ꯫",
+   "no_penalty": "ꯃꯦꯇ꯭ꯔꯣꯄꯣꯂꯤꯇꯥꯟ",
+   "neither": "ꯃꯦꯇ꯭ꯔꯣꯄꯣꯂꯤꯇꯥꯟ"
+  },
+  {
+   "en": "Mirza",
+   "mni": "ꯃꯤꯔꯖꯥ",
+   "app": "ꯃꯤꯔꯖꯥ",
+   "no_block": "ꯃꯤꯔꯖꯥ",
+   "no_penalty": "ꯃꯤꯔꯖ",
+   "neither": "ꯃꯤꯔꯖ"
+  },
+  {
+   "en": "kites",
+   "mni": "ꯇꯦꯂꯪꯒꯥꯁꯤꯡ",
+   "app": "ꯀꯤꯇꯔꯁꯤꯡ",
+   "no_block": "ꯀꯤꯇꯔꯁꯤꯡ",
+   "no_penalty": "ꯀꯤꯇꯔꯁꯤꯡ",
+   "neither": "ꯀꯤꯇꯔꯁꯤꯡ"
+  },
+  {
+   "en": "Zika",
+   "mni": "ꯖꯤꯀꯥ",
+   "app": "ꯖꯤꯀꯥ",
+   "no_block": "ꯖꯤꯀꯥ",
+   "no_penalty": "ꯖꯤꯀꯥ",
+   "neither": "ꯖꯤꯀꯥ"
+  },
+  {
+   "en": "coal",
+   "mni": "ꯀꯣꯏꯂꯥ",
+   "app": "ꯀꯣꯐꯤ",
+   "no_block": "ꯀꯣꯐꯤ",
+   "no_penalty": "ꯀꯣꯐꯤ",
+   "neither": "ꯀꯣꯐꯤ"
+  },
+  {
+   "en": "Ganesh",
+   "mni": "ꯒꯅꯦꯁ",
+   "app": "ꯒꯥꯅꯤꯁ꯫",
+   "no_block": "ꯒꯥꯅꯤꯁ꯫",
+   "no_penalty": "ꯒꯥꯅꯤꯁ",
+   "neither": "ꯒꯥꯅꯤꯁ"
+  },
+  {
+   "en": "Pittsburgh",
+   "mni": "ꯄꯤꯠꯁꯕꯔꯒ",
+   "app": "ꯄꯤꯠꯁꯦꯐꯇꯤ",
+   "no_block": "ꯄꯤꯠꯁꯦꯐꯇꯤ",
+   "no_penalty": "ꯄꯤꯠꯁꯦꯐꯇꯤ",
+   "neither": "ꯄꯤꯠꯁꯦꯐꯇꯤ"
+  },
+  {
+   "en": "library",
+   "mni": "ꯂꯥꯏꯕ꯭ꯔꯦꯔꯤ",
+   "app": "ꯂꯥꯏꯌꯦꯡꯁꯪ",
+   "no_block": "ꯂꯥꯏꯌꯦꯡꯁꯪ",
+   "no_penalty": "ꯂꯥꯏꯌꯦꯡꯁꯪ",
+   "neither": "ꯂꯥꯏꯌꯦꯡꯁꯪ"
+  },
+  {
+   "en": "Manchester",
+   "mni": "ꯃꯦꯟꯆꯦꯁꯇꯔ",
+   "app": "ꯃꯦꯟꯍꯥꯔꯗꯟ",
+   "no_block": "ꯃꯦꯟꯍꯥꯔꯗꯟ",
+   "no_penalty": "ꯃꯦꯟꯍꯥꯔꯗ",
+   "neither": "ꯃꯦꯟꯍꯥꯔꯗ"
+  },
+  {
+   "en": "Richard",
+   "mni": "ꯔꯤꯆꯥꯔꯗ",
+   "app": "ꯔꯤꯆꯥꯔꯗꯤꯟ",
+   "no_block": "ꯔꯤꯆꯥꯔꯗꯤꯟ",
+   "no_penalty": "ꯔꯤꯆꯥꯔꯗ",
+   "neither": "ꯔꯤꯆꯥꯔꯗ"
+  },
+  {
+   "en": "Chalukya",
+   "mni": "ꯆꯥꯂꯨꯀ꯭ꯌ",
+   "app": "ꯆꯂꯨꯛ",
+   "no_block": "ꯆꯂꯨꯛ",
+   "no_penalty": "ꯆꯂꯨꯛ",
+   "neither": "ꯆꯂꯨꯛ"
+  },
+  {
+   "en": "derby",
+   "mni": "ꯗꯔꯕꯤ",
+   "app": "ꯗꯦꯗꯔꯤ",
+   "no_block": "ꯗꯦꯗꯔꯤ",
+   "no_penalty": "ꯗꯦꯗꯔꯤ",
+   "neither": "ꯗꯦꯗꯔꯤ"
+  },
+  {
+   "en": "Tulasi",
+   "mni": "ꯇꯨꯂꯁꯤ",
+   "app": "ꯇꯂꯨꯛ",
+   "no_block": "ꯇꯂꯨꯛ",
+   "no_penalty": "ꯇꯂꯨꯛ",
+   "neither": "ꯇꯂꯨꯛ"
+  },
+  {
+   "en": "Peter",
+   "mni": "ꯄꯤꯇꯔ",
+   "app": "ꯄꯦꯇꯔ",
+   "no_block": "ꯄꯦꯇꯔ",
+   "no_penalty": "ꯄꯦꯇꯔ",
+   "neither": "ꯄꯦꯇꯔ"
+  },
+  {
+   "en": "Henry",
+   "mni": "ꯍꯦꯟꯔꯤ",
+   "app": "ꯍꯦꯅꯟ",
+   "no_block": "ꯍꯦꯅꯟ",
+   "no_penalty": "ꯍꯦꯅꯟ",
+   "neither": "ꯍꯦꯅꯟ"
+  },
+  {
+   "en": "Pongal",
+   "mni": "ꯄꯣꯡꯒꯜ",
+   "app": "ꯄꯣꯟꯒꯜ",
+   "no_block": "ꯄꯣꯟꯒꯜ",
+   "no_penalty": "ꯄꯣꯟꯒꯜ",
+   "neither": "ꯄꯣꯟꯒꯜ"
+  },
+  {
+   "en": "ships",
+   "mni": "ꯖꯍꯥꯖꯁꯤꯡ",
+   "app": "ꯍꯤꯝꯁꯁꯤꯡ",
+   "no_block": "ꯍꯤꯝꯁꯁꯤꯡ",
+   "no_penalty": "ꯍꯤꯝꯁ",
+   "neither": "ꯍꯤꯝꯁ"
+  },
+  {
+   "en": "thriller",
+   "mni": "ꯊ꯭ꯔꯤꯂꯔ",
+   "app": "ꯇ꯭ꯔꯥꯏꯐꯦꯟ",
+   "no_block": "ꯇ꯭ꯔꯥꯏꯐꯦꯟ",
+   "no_penalty": "ꯇ꯭ꯔꯥꯏꯐꯦꯟ",
+   "neither": "ꯇ꯭ꯔꯥꯏꯐꯦꯟ"
+  },
+  {
+   "en": "Speaker",
+   "mni": "ꯁ꯭ꯄꯤꯀꯔ",
+   "app": "ꯄꯥꯎ ꯐꯥꯎꯔꯛꯄ ꯃꯤꯑꯣꯏ",
+   "no_block": "ꯄꯥꯎ ꯐꯥꯎꯔꯛꯄ ꯃꯤꯑꯣꯏ",
+   "no_penalty": "ꯄꯥꯎ ꯐꯥꯎꯔꯛꯄ",
+   "neither": "ꯄꯥꯎ ꯐꯥꯎꯔꯛꯄ"
+  },
+  {
+   "en": "classic",
+   "mni": "ꯀ꯭ꯂꯥꯁꯤꯛ",
+   "app": "ꯀ꯭ꯂꯥꯁ꯭ꯠ",
+   "no_block": "ꯀ꯭ꯂꯥꯁ꯭ꯠ",
+   "no_penalty": "ꯀ꯭ꯂꯥꯁ꯭ꯠ",
+   "neither": "ꯀ꯭ꯂꯥꯁ꯭ꯠ"
+  },
+  {
+   "en": "innings",
+   "mni": "ꯏꯅꯤꯡꯁ",
+   "app": "ꯏꯟꯠꯔꯁ꯭ꯠꯁꯤꯡ",
+   "no_block": "ꯏꯟꯠꯔꯁ꯭ꯠꯁꯤꯡ",
+   "no_penalty": "ꯏꯟꯠꯔꯁ꯭ꯠ",
+   "neither": "ꯏꯟꯠꯔꯁ꯭ꯠ"
+  },
+  {
+   "en": "Sydney",
+   "mni": "ꯁꯤꯗꯅꯤ",
+   "app": "ꯁꯤꯟꯗꯦꯟ",
+   "no_block": "ꯁꯤꯟꯗꯦꯟ",
+   "no_penalty": "ꯁꯤꯟꯗꯦꯟ",
+   "neither": "ꯁꯤꯟꯗꯦꯟ"
+  },
+  {
+   "en": "cable",
+   "mni": "ꯀꯦꯕꯜ",
+   "app": "ꯕꯦꯠ",
+   "no_block": "ꯕꯦꯠ",
+   "no_penalty": "ꯕꯦꯠ",
+   "neither": "ꯕꯦꯠ"
+  },
+  {
+   "en": "plane",
+   "mni": "ꯄ꯭ꯂꯦꯟ",
+   "app": "ꯄꯦꯟ",
+   "no_block": "ꯄꯦꯟ",
+   "no_penalty": "ꯄꯦꯟ",
+   "neither": "ꯄꯦꯟ"
+  },
+  {
+   "en": "Israel",
+   "mni": "ꯏꯖꯔꯦꯜ",
+   "app": "ꯑꯥꯏꯁꯤꯌꯟ",
+   "no_block": "ꯑꯥꯏꯁꯤꯌꯟ",
+   "no_penalty": "ꯑꯥꯏꯁꯤꯌꯟ",
+   "neither": "ꯑꯥꯏꯁꯤꯌꯟ"
+  },
+  {
+   "en": "Kathak",
+   "mni": "ꯀꯊꯛ",
+   "app": "ꯀꯥꯊꯤ",
+   "no_block": "ꯀꯥꯊꯤ",
+   "no_penalty": "ꯀꯥꯊꯤ",
+   "neither": "ꯀꯥꯊꯤ"
+  },
+  {
+   "en": "map",
+   "mni": "ꯃꯦꯞ",
+   "app": "ꯃꯥꯎꯟꯠ",
+   "no_block": "ꯃꯥꯎꯟꯠ",
+   "no_penalty": "ꯃꯥꯎꯟꯠ",
+   "neither": "ꯃꯥꯎꯟꯠ"
+  },
+  {
+   "en": "boxing",
+   "mni": "ꯕꯣꯛꯁꯤꯡ",
+   "app": "ꯕꯣꯁꯐ",
+   "no_block": "ꯕꯣꯁꯐ",
+   "no_penalty": "ꯕꯣꯁꯐ",
+   "neither": "ꯕꯣꯁꯐ"
+  },
+  {
+   "en": "ulcerative",
+   "mni": "ꯑꯜꯁꯔꯦꯇꯤꯕ",
+   "app": "ꯌꯨꯖꯔꯕꯦꯇꯔꯤ",
+   "no_block": "ꯑꯦꯂꯥꯔꯖꯤꯛ",
+   "no_penalty": "ꯌꯨꯖꯔꯕꯦꯇꯔꯤ",
+   "neither": "ꯑꯦꯂꯥꯔꯖꯤꯛ"
+  },
+  {
+   "en": "garlic",
+   "mni": "ꯆꯅꯝ",
+   "app": "ꯂꯧꯕꯨꯛꯇ ꯊꯥꯕ",
+   "no_block": "ꯂꯧꯕꯨꯛꯇ ꯊꯥꯕ",
+   "no_penalty": "ꯂꯧꯕꯨꯛꯇ ꯊꯥꯕ",
+   "neither": "ꯂꯧꯕꯨꯛꯇ ꯊꯥꯕ"
+  },
+  {
+   "en": "Abhishek",
+   "mni": "ꯑꯚꯤꯁꯦꯛ",
+   "app": "ꯑꯥꯍꯤꯁꯦ",
+   "no_block": "ꯑꯥꯍꯤꯁꯦ",
+   "no_penalty": "ꯑꯥꯍꯤꯁꯦ",
+   "neither": "ꯑꯥꯍꯤꯁꯦ"
+  },
+  {
+   "en": "dances",
+   "mni": "ꯖꯒꯣꯏꯁꯤꯡ",
+   "app": "ꯏꯁꯩ-ꯅꯣꯡꯃꯥꯏ ꯇꯧꯕ",
+   "no_block": "ꯏꯁꯩ-ꯅꯣꯡꯃꯥꯏ ꯇꯧꯕ",
+   "no_penalty": "ꯏꯁꯩ-ꯅꯣꯡꯃꯥꯏ ꯇꯧꯕ",
+   "neither": "ꯏꯁꯩ-ꯅꯣꯡꯃꯥꯏ ꯇꯧꯕ"
+  },
+  {
+   "en": "Co-WIN",
+   "mni": "ꯄꯣꯔꯇꯦꯜꯗ",
+   "app": "ꯀ-ꯗꯤ.ꯑꯥꯏ.ꯚꯤ",
+   "no_block": "ꯀ-ꯗꯤ.ꯑꯥꯏ.ꯚꯤ",
+   "no_penalty": "ꯀ-ꯗꯤ-ꯏꯟ",
+   "neither": "ꯀ-ꯗꯤ-ꯏꯟ"
+  },
+  {
+   "en": "lakes",
+   "mni": "ꯄꯥꯠꯁꯤꯡ",
+   "app": "ꯏꯁꯤꯡ_ꯏꯡꯕꯁꯤꯡ",
+   "no_block": "ꯏꯁꯤꯡ_ꯏꯡꯕꯁꯤꯡ",
+   "no_penalty": "ꯏꯁꯤꯡ_ꯏꯁꯤꯡ",
+   "neither": "ꯏꯁꯤꯡ_ꯏꯁꯤꯡ"
+  },
+  {
+   "en": "muscles",
+   "mni": "ꯃꯁꯜꯁꯤꯡ",
+   "app": "ꯁꯥꯃꯨꯁꯤꯡ",
+   "no_block": "ꯁꯥꯃꯨꯁꯤꯡ",
+   "no_penalty": "ꯁꯥꯃꯨꯁꯤꯡ",
+   "neither": "ꯁꯥꯃꯨꯁꯤꯡ"
+  },
+  {
+   "en": "Oklahoma",
+   "mni": "ꯑꯣꯀ꯭ꯂꯥꯍꯣꯃꯥ",
+   "app": "ꯑꯣꯀꯦꯁꯣ",
+   "no_block": "ꯑꯣꯀꯦꯁꯣ",
+   "no_penalty": "ꯑꯣꯀꯦꯁꯣ",
+   "neither": "ꯑꯣꯀꯦꯁꯣ"
+  },
+  {
+   "en": "oxygen",
+   "mni": "ꯑꯣꯛꯁꯤꯖꯦꯟ",
+   "app": "ꯑꯣꯁ꯭ꯇꯣꯔꯣꯟ",
+   "no_block": "ꯑꯣꯁ꯭ꯇꯣꯔꯣꯟ",
+   "no_penalty": "ꯑꯣꯁ꯭ꯇꯣꯔꯣꯟ",
+   "neither": "ꯑꯣꯁ꯭ꯇꯣꯔꯣꯟ"
+  },
+  {
+   "en": "Rani",
+   "mni": "ꯔꯥꯅꯤ",
+   "app": "ꯅꯤ꯫",
+   "no_block": "ꯅꯤ꯫",
+   "no_penalty": "ꯅꯤ",
+   "neither": "ꯅꯤ"
+  },
+  {
+   "en": "Vijay",
+   "mni": "ꯕꯤꯖꯦ",
+   "app": "ꯚꯤꯖꯤꯌꯥ",
+   "no_block": "ꯚꯤꯖꯤꯌꯥ",
+   "no_penalty": "ꯚꯤꯖꯤꯌꯥ",
+   "neither": "ꯚꯤꯖꯤꯌꯥ"
+  },
+  {
+   "en": "Chopra",
+   "mni": "ꯆꯣꯄ꯭ꯔꯥ",
+   "app": "ꯆꯣꯀꯣꯔ",
+   "no_block": "ꯆꯣꯀꯣꯔ",
+   "no_penalty": "ꯆꯣꯀꯣꯔ",
+   "neither": "ꯆꯣꯀꯣꯔ"
+  },
+  {
+   "en": "Commonwealth",
+   "mni": "ꯀꯃꯟꯋꯦꯜꯊ",
+   "app": "ꯀꯟꯚꯦꯟꯁꯟ",
+   "no_block": "ꯀꯟꯚꯦꯟꯁꯟ",
+   "no_penalty": "ꯀꯟꯚꯦꯟꯁꯟ",
+   "neither": "ꯀꯟꯚꯦꯟꯁꯟ"
+  },
+  {
+   "en": "colitis",
+   "mni": "ꯀꯣꯂꯥꯏꯇꯤꯁ",
+   "app": "ꯀ꯭ꯂꯥꯏꯃꯦꯠ",
+   "no_block": "ꯀ꯭ꯂꯥꯏꯃꯦꯠ",
+   "no_penalty": "ꯀ꯭ꯂꯥꯏꯃꯦꯠ",
+   "neither": "ꯀ꯭ꯂꯥꯏꯃꯦꯠ"
+  },
+  {
+   "en": "Kumbh",
+   "mni": "ꯀꯨꯝꯚ",
+   "app": "ꯋꯨꯝꯍꯨꯟ",
+   "no_block": "ꯋꯨꯝꯍꯨꯟ",
+   "no_penalty": "ꯋꯨꯝꯍ",
+   "neither": "ꯋꯨꯝꯍ"
+  },
+  {
+   "en": "Charles",
+   "mni": "ꯆꯥꯔꯜꯁ",
+   "app": "ꯆꯦꯔꯁ",
+   "no_block": "ꯆꯦꯔꯁ",
+   "no_penalty": "ꯆꯦꯔꯁ",
+   "neither": "ꯆꯦꯔꯁ"
+  },
+  {
+   "en": "pigs",
+   "mni": "ꯑꯣꯛꯁꯤꯡ",
+   "app": "ꯐꯥꯎꯕ",
+   "no_block": "ꯐꯥꯎꯕ",
+   "no_penalty": "ꯐꯥꯎꯕ",
+   "neither": "ꯐꯥꯎꯕ"
+  },
+  {
+   "en": "clinical",
+   "mni": "ꯀ꯭ꯂꯤꯅꯤꯀꯦꯜ",
+   "app": "ꯀ꯭ꯂꯥꯏꯃꯦꯠꯁ",
+   "no_block": "ꯀ꯭ꯂꯥꯏꯃꯦꯠꯁ",
+   "no_penalty": "ꯀ꯭ꯂꯥꯏꯃꯦꯠ",
+   "neither": "ꯀ꯭ꯂꯥꯏꯃꯦꯠ"
+  },
+  {
+   "en": "electronic",
+   "mni": "ꯏꯂꯦꯛꯇ꯭ꯔꯣꯅꯤꯛ",
+   "app": "ꯏꯀꯨꯏ ꯀꯨꯏꯗꯅ ꯍꯧꯖꯤꯛ ꯐꯥꯎꯕ ꯀꯔꯤ ꯊꯣꯛꯂꯤꯕꯒꯦ ꯍꯥꯏꯕꯗꯨ ꯈꯪꯗꯣꯛꯎ꯫",
+   "no_block": "ꯏꯀꯨꯏ ꯀꯨꯏꯗꯅ ꯍꯧꯖꯤꯛ ꯐꯥꯎꯕ ꯀꯔꯤ ꯊꯣꯛꯂꯤꯕꯒꯦ ꯍꯥꯏꯕꯗꯨ ꯈꯪꯗꯣꯛꯎ꯫",
+   "no_penalty": "ꯏꯀꯨꯏ ꯀꯨꯏꯗꯅ",
+   "neither": "ꯏꯀꯨꯏ ꯀꯨꯏꯗꯅ"
+  },
+  {
+   "en": "taxi",
+   "mni": "ꯇꯦꯛꯁꯤ",
+   "app": "ꯇꯦꯁ꯭ꯠ",
+   "no_block": "ꯇꯦꯁ꯭ꯠ",
+   "no_penalty": "ꯇꯦꯁ꯭ꯠ",
+   "neither": "ꯇꯦꯁ꯭ꯠ"
+  },
+  {
+   "en": "Indonesia",
+   "mni": "ꯏꯟꯗꯣꯅꯦꯁꯤꯌꯥ",
+   "app": "ꯏꯟꯗꯣꯅꯦꯁꯤꯌꯥ",
+   "no_block": "ꯏꯟꯗꯣꯅꯦꯁꯤꯌꯥ",
+   "no_penalty": "ꯏꯟꯗꯣꯅꯦꯁꯤꯌꯥ",
+   "neither": "ꯏꯟꯗꯣꯅꯦꯁꯤꯌꯥ"
+  },
+  {
+   "en": "Thailand",
+   "mni": "ꯊꯥꯏꯂꯦꯟ",
+   "app": "ꯊꯥꯀ꯭ꯌꯨ",
+   "no_block": "ꯊꯥꯀ꯭ꯌꯨ",
+   "no_penalty": "ꯊꯥꯀ꯭ꯌꯨ",
+   "neither": "ꯊꯥꯀ꯭ꯌꯨ"
+  },
+  {
+   "en": "Tipu",
+   "mni": "ꯇꯤꯄꯨ",
+   "app": "ꯇꯤꯄꯨ",
+   "no_block": "ꯇꯤꯄꯨ",
+   "no_penalty": "ꯇꯤꯄꯨ",
+   "neither": "ꯇꯤꯄꯨ"
+  },
+  {
+   "en": "Kabaddi",
+   "mni": "ꯀꯕꯥꯗꯤ",
+   "app": "ꯀꯟꯕꯤꯗꯤ",
+   "no_block": "ꯀꯟꯕꯤꯗꯤ",
+   "no_penalty": "ꯀꯟꯕꯤꯗꯤ",
+   "neither": "ꯀꯟꯕꯤꯗꯤ"
+  },
+  {
+   "en": "submitted",
+   "mni": "ꯊꯥꯖꯤꯟꯈ꯭ꯔꯕ",
+   "app": "ꯇꯥꯏꯕꯪ ꯋꯥ ꯉꯥꯡꯏ",
+   "no_block": "ꯇꯥꯏꯕꯪ ꯋꯥ ꯉꯥꯡꯏ",
+   "no_penalty": "ꯇꯥꯏꯕꯪ ꯋꯥ ꯉꯥꯡꯏ",
+   "neither": "ꯇꯥꯏꯕꯪ ꯋꯥ ꯉꯥꯡꯏ"
+  },
+  {
+   "en": "Patel",
+   "mni": "ꯄꯇꯦꯜ",
+   "app": "ꯄꯦꯇꯜ",
+   "no_block": "ꯄꯦꯇꯜ",
+   "no_penalty": "ꯄꯦꯇꯜ",
+   "neither": "ꯄꯦꯇꯜ"
+  },
+  {
+   "en": "cars",
+   "mni": "ꯀꯥꯔꯁꯤꯡ",
+   "app": "ꯀꯥꯔꯁꯤꯡ",
+   "no_block": "ꯀꯥꯔꯁꯤꯡ",
+   "no_penalty": "ꯀꯥꯔꯁꯤꯡ",
+   "neither": "ꯀꯥꯔꯁꯤꯡ"
+  },
+  {
+   "en": "Catholic",
+   "mni": "ꯀꯦꯊꯣꯂꯤꯛ",
+   "app": "ꯀꯥꯇꯦꯔꯤꯌꯝ",
+   "no_block": "ꯀꯥꯇꯦꯔꯤꯌꯝ",
+   "no_penalty": "ꯀꯥꯇꯦꯔꯤꯌꯝ",
+   "neither": "ꯀꯥꯇꯦꯔꯤꯌꯝ"
+  },
+  {
+   "en": "fodder",
+   "mni": "ꯁꯖꯤꯛ",
+   "app": "ꯐꯟꯗ",
+   "no_block": "ꯐꯟꯗ",
+   "no_penalty": "ꯐꯟꯗ",
+   "neither": "ꯐꯟꯗ"
+  },
+  {
+   "en": "Mount",
+   "mni": "ꯃꯥꯎꯟꯠ",
+   "app": "ꯃꯩꯁꯥ",
+   "no_block": "ꯃꯩꯁꯥ",
+   "no_penalty": "ꯃꯩꯁꯥ",
+   "neither": "ꯃꯩꯁꯥ"
+  },
+  {
+   "en": "Shivaji",
+   "mni": "ꯁꯤꯕꯥꯖꯤ",
+   "app": "ꯁꯤꯕꯥꯖꯤ",
+   "no_block": "ꯁꯤꯕꯥꯖꯤ",
+   "no_penalty": "ꯁꯤꯕꯥꯖꯤ",
+   "neither": "ꯁꯤꯕꯥꯖꯤ"
+  },
+  {
+   "en": "Justice",
+   "mni": "ꯖꯁꯇꯤꯁ",
+   "app": "ꯖꯁꯇꯤꯟ꯫",
+   "no_block": "ꯖꯁꯇꯤꯟ꯫",
+   "no_penalty": "ꯖꯁꯇꯤꯟ",
+   "neither": "ꯖꯁꯇꯤꯟ"
+  },
+  {
+   "en": "doctors",
+   "mni": "ꯗꯣꯛꯇꯔꯁꯤꯡ",
+   "app": "ꯂꯥꯏꯑꯣꯡꯁꯤꯡ",
+   "no_block": "ꯂꯥꯏꯑꯣꯡꯁꯤꯡ",
+   "no_penalty": "ꯂꯥꯏꯑꯣꯡꯁꯤꯡ",
+   "neither": "ꯂꯥꯏꯑꯣꯡꯁꯤꯡ"
+  },
+  {
+   "en": "scholarship",
+   "mni": "ꯁ꯭ꯀꯣꯂꯔꯁꯤꯞ",
+   "app": "ꯁꯦꯐ꯭ꯇꯤꯡ",
+   "no_block": "ꯁꯦꯐ꯭ꯇꯤꯡ",
+   "no_penalty": "ꯁꯦꯐ꯭ꯇꯤꯡ",
+   "neither": "ꯁꯦꯐ꯭ꯇꯤꯡ"
+  },
+  {
+   "en": "William",
+   "mni": "ꯋꯤꯂꯤꯌꯝ",
+   "app": "ꯋꯤꯂꯤꯌꯝ",
+   "no_block": "ꯋꯤꯂꯤꯌꯝ",
+   "no_penalty": "ꯋꯤꯂꯤꯌꯝ",
+   "neither": "ꯋꯤꯂꯤꯌꯝ"
+  },
+  {
+   "en": "acid",
+   "mni": "ꯑꯦꯁꯤꯗ",
+   "app": "ꯑꯥꯏꯔꯟ",
+   "no_block": "ꯑꯥꯏꯔꯟ",
+   "no_penalty": "ꯑꯥꯏꯔꯟ",
+   "neither": "ꯑꯥꯏꯔꯟ"
+  },
+  {
+   "en": "technical",
+   "mni": "ꯇꯦꯛꯅꯤꯀꯦꯜ",
+   "app": "ꯇꯦꯛꯅꯤꯀꯦꯜ ꯑꯣꯏꯕ",
+   "no_block": "ꯇꯦꯛꯅꯤꯀꯦꯜ ꯑꯣꯏꯕ",
+   "no_penalty": "ꯇꯦꯛꯅꯤꯀꯦꯜ",
+   "neither": "ꯇꯦꯛꯅꯤꯀꯦꯜ"
+  },
+  {
+   "en": "George",
+   "mni": "ꯖꯣꯔꯖ",
+   "app": "ꯖꯣꯔꯖꯣ",
+   "no_block": "ꯖꯣꯔꯖꯣ",
+   "no_penalty": "ꯖꯣꯔꯖ",
+   "neither": "ꯖꯣꯔꯖ"
+  },
+  {
+   "en": "theatre",
+   "mni": "ꯊꯤꯌꯦꯇꯔ",
+   "app": "ꯏꯁꯩ-ꯅꯣꯡꯃꯥꯏ ꯇꯧꯕ",
+   "no_block": "ꯏꯁꯩ-ꯅꯣꯡꯃꯥꯏ ꯇꯧꯕ",
+   "no_penalty": "ꯏꯁꯩ",
+   "neither": "ꯏꯁꯩ"
+  },
+  {
+   "en": "tuberculosis",
+   "mni": "ꯇ꯭ꯌꯨꯕꯔꯀ꯭ꯌꯨꯂꯣꯁꯤꯁ",
+   "app": "ꯇꯥꯏꯕꯪꯃꯩ",
+   "no_block": "ꯇꯥꯏꯕꯪꯃꯩ",
+   "no_penalty": "ꯇꯥꯏꯕꯪꯃꯩ",
+   "neither": "ꯇꯥꯏꯕꯪꯃꯩ"
+  },
+  {
+   "en": "muscle",
+   "mni": "ꯃꯁꯜ",
+   "app": "ꯁꯨꯃꯤ",
+   "no_block": "ꯁꯨꯃꯤ",
+   "no_penalty": "ꯁꯨꯃꯤ",
+   "neither": "ꯁꯨꯃꯤ"
+  },
+  {
+   "en": "secondary",
+   "mni": "ꯁꯦꯀꯦꯟꯗꯔꯤ",
+   "app": "ꯁꯦꯟꯠꯔꯦꯕꯜ",
+   "no_block": "ꯁꯦꯟꯠꯔꯦꯕꯜ",
+   "no_penalty": "ꯁꯦꯟꯠꯔꯦꯕꯜ",
+   "neither": "ꯁꯦꯟꯠꯔꯦꯕꯜ"
+  },
+  {
+   "en": "Spanish",
+   "mni": "ꯁ꯭ꯄꯦꯅꯤꯁ",
+   "app": "ꯂꯦꯇꯤꯟꯁ",
+   "no_block": "ꯂꯦꯇꯤꯟꯁ",
+   "no_penalty": "ꯂꯦꯇꯤꯟ",
+   "neither": "ꯂꯦꯇꯤꯟ"
+  },
+  {
+   "en": "silk",
+   "mni": "ꯃꯨꯒꯥ",
+   "app": "ꯁꯥꯌꯝ",
+   "no_block": "ꯁꯥꯌꯝ",
+   "no_penalty": "ꯁꯥꯌꯝ",
+   "neither": "ꯁꯥꯌꯝ"
+  },
+  {
+   "en": "Turner",
+   "mni": "ꯇꯔꯅꯔ",
+   "app": "ꯇ꯭ꯔꯦꯟ꯭ꯠ",
+   "no_block": "ꯇ꯭ꯔꯦꯟ꯭ꯠ",
+   "no_penalty": "ꯇ꯭ꯔꯦꯟ꯭ꯠ",
+   "neither": "ꯇ꯭ꯔꯦꯟ꯭ꯠ"
+  },
+  {
+   "en": "Legislative",
+   "mni": "ꯂꯦꯖꯤꯁꯂꯦꯇꯤꯕ",
+   "app": "ꯂꯤꯚꯦꯜꯁ꯭ꯌꯦꯜ꯫",
+   "no_block": "ꯂꯤꯚꯦꯜꯁ꯭ꯌꯦꯜ꯫",
+   "no_penalty": "ꯂꯤꯚꯦꯜꯁ꯭ꯌꯦꯜ",
+   "neither": "ꯂꯤꯚꯦꯜꯁ꯭ꯌꯦꯜ"
+  },
+  {
+   "en": "sixth",
+   "mni": "ꯇꯔꯨꯛꯁꯨꯕ",
+   "app": "ꯆꯤꯖꯔ",
+   "no_block": "ꯆꯤꯖꯔ",
+   "no_penalty": "ꯆꯤꯖꯔ",
+   "neither": "ꯆꯤꯖꯔ"
+  },
+  {
+   "en": "engineering",
+   "mni": "ꯏꯟꯖꯤꯅꯤꯌꯔꯤꯡ",
+   "app": "ꯏꯟꯁꯇꯤꯇ꯭ꯌꯨꯠ ꯑꯣꯐ ꯁꯥꯏꯟꯁ꯫",
+   "no_block": "ꯏꯟꯁꯇꯤꯇ꯭ꯌꯨꯠ ꯑꯣꯐ ꯁꯥꯏꯟꯁ꯫",
+   "no_penalty": "ꯏꯟꯁꯇꯤꯇ꯭ꯌꯨꯠ ꯑꯣꯐ ꯁꯥꯏꯟꯁ",
+   "neither": "ꯏꯟꯁꯇꯤꯇ꯭ꯌꯨꯠ ꯑꯣꯐ ꯁꯥꯏꯟꯁ"
+  },
+  {
+   "en": "tissue",
+   "mni": "ꯇꯤꯁꯨ",
+   "app": "ꯇꯥꯏꯇꯜ",
+   "no_block": "ꯇꯥꯏꯇꯜ",
+   "no_penalty": "ꯇꯥꯏꯇꯜ",
+   "neither": "ꯇꯥꯏꯇꯜ"
+  },
+  {
+   "en": "digital",
+   "mni": "ꯗꯤꯖꯤꯇꯦꯜ",
+   "app": "ꯗꯤꯇꯤꯃꯤꯛ",
+   "no_block": "ꯗꯤꯇꯤꯃꯤꯛ",
+   "no_penalty": "ꯗꯤꯇꯤꯃꯤꯛ",
+   "neither": "ꯗꯤꯇꯤꯃꯤꯛ"
+  },
+  {
+   "en": "Angeles",
+   "mni": "ꯂꯣꯁ",
+   "app": "ꯑꯦꯃꯦꯂꯦꯟ",
+   "no_block": "ꯑꯦꯅꯦꯂꯦꯁ",
+   "no_penalty": "ꯑꯦꯃꯦꯂꯦꯟ",
+   "neither": "ꯑꯦꯅꯦꯂꯦꯁ"
+  },
+  {
+   "en": "conference",
+   "mni": "ꯀꯟꯐꯔꯦꯟꯁ",
+   "app": "ꯀꯣꯔꯠ ꯑꯣꯐ ꯍꯥꯏꯔ ꯁꯦꯀꯦꯟꯗꯔꯤ ꯁ꯭ꯀꯨꯜ꯫",
+   "no_block": "ꯀꯣꯔꯠ ꯑꯣꯐ ꯍꯥꯏꯔ ꯁꯦꯀꯦꯟꯗꯔꯤ ꯁ꯭ꯀꯨꯜ꯫",
+   "no_penalty": "ꯀꯣꯔꯠ ꯑꯣꯐ",
+   "neither": "ꯀꯣꯔꯠ ꯑꯣꯐ"
+  },
+  {
+   "en": "applications",
+   "mni": "ꯁ꯭ꯀꯣꯂꯔꯁꯤꯞꯀꯤ",
+   "app": "ꯑꯦꯄ꯭ꯂꯤꯀꯦꯁꯟꯁꯤꯡ",
+   "no_block": "ꯑꯦꯄ꯭ꯂꯤꯀꯦꯁꯟꯁꯤꯡ",
+   "no_penalty": "ꯑꯦꯄ꯭ꯂꯤꯀꯦꯁꯟꯁꯤꯡ",
+   "neither": "ꯑꯦꯄ꯭ꯂꯤꯀꯦꯁꯟꯁꯤꯡ"
+  },
+  {
+   "en": "Senate",
+   "mni": "ꯁꯦꯅꯦꯠ",
+   "app": "ꯁꯦꯟꯅꯦꯗ",
+   "no_block": "ꯁꯦꯟꯅꯦꯗ",
+   "no_penalty": "ꯁꯦꯟꯅꯦꯗ",
+   "neither": "ꯁꯦꯟꯅꯦꯗ"
+  },
+  {
+   "en": "Goa",
+   "mni": "ꯒꯣꯋꯥ",
+   "app": "ꯒꯣ",
+   "no_block": "ꯒꯣ",
+   "no_penalty": "ꯒꯣ",
+   "neither": "ꯒꯣ"
+  },
+  {
+   "en": "portal",
+   "mni": "ꯄꯣꯔꯇꯦꯜ",
+   "app": "ꯇꯣꯄꯥꯎ",
+   "no_block": "ꯇꯣꯄꯥꯎ",
+   "no_penalty": "ꯇꯣꯄꯥꯎ",
+   "neither": "ꯇꯣꯄꯥꯎ"
+  },
+  {
+   "en": "Professor",
+   "mni": "ꯄ꯭ꯔꯣꯐꯦꯁꯔ",
+   "app": "ꯄ꯭ꯔꯣꯁꯦꯁꯇꯔ",
+   "no_block": "ꯄ꯭ꯔꯣꯁꯦꯁꯇꯔ",
+   "no_penalty": "ꯄ꯭ꯔꯣꯁꯦꯁ",
+   "neither": "ꯄ꯭ꯔꯣꯁꯦꯁ"
+  },
+  {
+   "en": "Iowa",
+   "mni": "ꯑꯥꯏꯑꯣꯋꯥ",
+   "app": "ꯏꯌꯣ",
+   "no_block": "ꯏꯌꯣ",
+   "no_penalty": "ꯏꯌꯣ",
+   "neither": "ꯏꯌꯣ"
+  },
+  {
+   "en": "Raja",
+   "mni": "ꯔꯥꯖꯥ",
+   "app": "ꯔꯥꯖꯥ",
+   "no_block": "ꯔꯥꯖꯥ",
+   "no_penalty": "ꯔꯥꯖꯥ",
+   "neither": "ꯔꯥꯖꯥ"
+  },
+  {
+   "en": "Spain",
+   "mni": "ꯁ꯭ꯄꯦꯟ",
+   "app": "ꯁꯥꯟꯐ",
+   "no_block": "ꯁꯥꯟꯐ",
+   "no_penalty": "ꯁꯥꯟꯐ",
+   "neither": "ꯁꯥꯟꯐ"
+  },
+  {
+   "en": "express",
+   "mni": "ꯑꯦꯛꯁꯄ꯭ꯔꯦꯁ",
+   "app": "ꯏꯠꯔ-ꯏꯟꯠꯔ",
+   "no_block": "ꯏꯠꯔ-ꯏꯟꯠꯔ",
+   "no_penalty": "ꯏꯠꯔ-ꯏꯟꯠꯔ",
+   "neither": "ꯏꯠꯔ-ꯏꯟꯠꯔ"
+  },
+  {
+   "en": "transaction",
+   "mni": "ꯇ꯭ꯔꯥꯟꯖꯦꯛꯁꯟ",
+   "app": "ꯇ꯭ꯔꯥꯏꯃꯦꯠ",
+   "no_block": "ꯇ꯭ꯔꯥꯏꯃꯦꯠ",
+   "no_penalty": "ꯇ꯭ꯔꯥꯏꯃꯦꯠ",
+   "neither": "ꯇ꯭ꯔꯥꯏꯃꯦꯠ"
+  },
+  {
+   "en": "Dutch",
+   "mni": "ꯗꯠꯆ",
+   "app": "ꯗꯦꯇꯥ",
+   "no_block": "ꯗꯦꯇꯥ",
+   "no_penalty": "ꯗꯦꯇꯥ",
+   "neither": "ꯗꯦꯇꯥ"
+  },
+  {
+   "en": "Golden",
+   "mni": "ꯒꯣꯜꯗꯟ",
+   "app": "ꯑꯣꯟꯂꯥꯏꯟ",
+   "no_block": "ꯑꯣꯟꯂꯥꯏꯟ",
+   "no_penalty": "ꯑꯣꯟꯂꯥꯏꯟ",
+   "neither": "ꯑꯣꯟꯂꯥꯏꯟ"
+  },
+  {
+   "en": "Los",
+   "mni": "ꯂꯣꯁ",
+   "app": "ꯂꯣꯐ",
+   "no_block": "ꯂꯣꯐ",
+   "no_penalty": "ꯂꯣꯐ",
+   "neither": "ꯂꯣꯐ"
+  },
+  {
+   "en": "Republican",
+   "mni": "ꯔꯤꯄꯕ꯭ꯂꯤꯀꯟ",
+   "app": "ꯍ꯭ꯌꯨꯃꯦꯟ ꯔꯤꯁꯣꯔꯁ꯫",
+   "no_block": "ꯍ꯭ꯌꯨꯃꯦꯟ ꯔꯥꯏꯇꯁ",
+   "no_penalty": "ꯍ꯭ꯌꯨꯃꯦꯟ ꯔꯤꯁꯣꯔꯁ",
+   "neither": "ꯍ꯭ꯌꯨꯃꯦꯟ ꯔꯥꯏꯇꯁ"
+  },
+  {
+   "en": "units",
+   "mni": "ꯌꯨꯅꯤꯠ",
+   "app": "ꯏꯠꯁꯤꯡ",
+   "no_block": "ꯏꯠꯁꯤꯡ",
+   "no_penalty": "ꯏꯠꯁꯤꯡ",
+   "neither": "ꯏꯠꯁꯤꯡ"
+  },
+  {
+   "en": "Deccan",
+   "mni": "ꯗꯦꯛꯀꯥꯟ",
+   "app": "ꯗꯤꯀꯟ꯫",
+   "no_block": "ꯗꯤꯀꯟ꯫",
+   "no_penalty": "ꯗꯤꯀꯟ",
+   "neither": "ꯗꯤꯀꯟ"
+  },
+  {
+   "en": "federal",
+   "mni": "ꯐꯦꯗꯔꯦꯜ",
+   "app": "ꯐ꯭ꯔꯦꯟꯆ",
+   "no_block": "ꯐ꯭ꯔꯦꯟꯆ",
+   "no_penalty": "ꯐ꯭ꯔꯦꯟꯆ",
+   "neither": "ꯐ꯭ꯔꯦꯟꯆ"
+  },
+  {
+   "en": "traditions",
+   "mni": "ꯆꯠꯅꯕꯤꯁꯤꯡ",
+   "app": "ꯇꯨꯡꯒꯤ ꯑꯣꯏꯕ ꯋꯥꯔꯤꯁꯤꯡ",
+   "no_block": "ꯇꯨꯡꯒꯤ ꯑꯣꯏꯕ ꯋꯥꯔꯤꯁꯤꯡ",
+   "no_penalty": "ꯇꯨꯡꯒꯤ ꯑꯣꯏꯕ ꯋꯥꯔꯤꯁꯤꯡ",
+   "neither": "ꯇꯨꯡꯒꯤ ꯑꯣꯏꯕ ꯋꯥꯔꯤꯁꯤꯡ"
+  },
+  {
+   "en": "coconut",
+   "mni": "ꯌꯨꯕꯤ",
+   "app": "ꯀꯣꯐꯤ",
+   "no_block": "ꯀꯣꯐꯤ",
+   "no_penalty": "ꯀꯣꯐꯤ",
+   "neither": "ꯀꯣꯐꯤ"
+  },
+  {
+   "en": "application",
+   "mni": "ꯑꯦꯄ꯭ꯂꯤꯀꯦꯁꯟ",
+   "app": "ꯑꯦꯄꯜꯃꯦꯟꯠ",
+   "no_block": "ꯑꯦꯄꯜꯃꯦꯟꯠ",
+   "no_penalty": "ꯑꯦꯄꯜꯃꯦꯟꯠ",
+   "neither": "ꯑꯦꯄꯜꯃꯦꯟꯠ"
+  },
+  {
+   "en": "Texas",
+   "mni": "ꯇꯦꯛꯁꯁ",
+   "app": "ꯇꯦꯁꯛ",
+   "no_block": "ꯇꯦꯁꯛ",
+   "no_penalty": "ꯇꯦꯁꯛ",
+   "neither": "ꯇꯦꯁꯛ"
+  },
+  {
+   "en": "Bollywood",
+   "mni": "ꯕꯣꯂꯤꯋꯨꯗ",
+   "app": "ꯕꯣꯚꯤꯝꯁ",
+   "no_block": "ꯕꯣꯚꯤꯝꯁ",
+   "no_penalty": "ꯕꯣꯚꯤꯝꯁ",
+   "neither": "ꯕꯣꯚꯤꯝꯁ"
+  },
+  {
+   "en": "dam",
+   "mni": "ꯗꯥꯝ",
+   "app": "ꯗꯦꯟ",
+   "no_block": "ꯗꯦꯟ",
+   "no_penalty": "ꯗꯦꯟ",
+   "neither": "ꯗꯦꯟ"
+  },
+  {
+   "en": "Sikkim",
+   "mni": "ꯁꯤꯛꯀꯤꯝ",
+   "app": "ꯁꯤꯛꯀꯤꯝ",
+   "no_block": "ꯁꯤꯛꯀꯤꯝ",
+   "no_penalty": "ꯁꯤꯛꯀꯤꯝ",
+   "neither": "ꯁꯤꯛꯀꯤꯝ"
+  },
+  {
+   "en": "Sunday",
+   "mni": "ꯅꯣꯡꯃꯥꯏꯖꯤꯡ",
+   "app": "ꯉꯔꯥꯡꯒꯤ ꯅꯨꯃꯤꯠ",
+   "no_block": "ꯉꯔꯥꯡꯒꯤ ꯅꯨꯃꯤꯠ",
+   "no_penalty": "ꯉꯔꯥꯡꯒꯤ ꯅꯨꯃꯤꯠ",
+   "neither": "ꯉꯔꯥꯡꯒꯤ ꯅꯨꯃꯤꯠ"
+  },
+  {
+   "en": "Holi",
+   "mni": "ꯍꯣꯂꯤ",
+   "app": "ꯍꯣꯂꯦ",
+   "no_block": "ꯍꯣꯂꯦ",
+   "no_penalty": "ꯍꯣꯂꯦ",
+   "neither": "ꯍꯣꯂꯦ"
+  },
+  {
+   "en": "Highway",
+   "mni": "ꯍꯥꯏꯋꯦ",
+   "app": "ꯍꯤꯝꯐꯥꯏ",
+   "no_block": "ꯍꯤꯝꯐꯥꯏ",
+   "no_penalty": "ꯍꯤꯝꯐ",
+   "neither": "ꯍꯤꯝꯐ"
+  },
+  {
+   "en": "tomorrow",
+   "mni": "ꯍꯌꯦꯡ",
+   "app": "ꯅꯨꯡꯊꯤꯜꯗꯨ",
+   "no_block": "ꯅꯨꯡꯊꯤꯜꯗꯨ",
+   "no_penalty": "ꯅꯨꯡꯊꯤꯜꯗꯨ",
+   "neither": "ꯅꯨꯡꯊꯤꯜꯗꯨ"
+  },
+  {
+   "en": "AICTE",
+   "mni": "ꯑꯦꯄ꯭ꯔꯨꯞ",
+   "app": "ꯑꯦ.ꯑꯥꯏ.ꯁꯤ.ꯇꯤ.ꯏ.",
+   "no_block": "ꯑꯦ.ꯑꯥꯏ.ꯁꯤ.ꯇꯤ.ꯏ.",
+   "no_penalty": "ꯑꯦ.ꯑꯥꯏ.ꯁꯤ.ꯇꯤ.ꯁꯤ.",
+   "neither": "ꯑꯦ.ꯑꯥꯏ.ꯁꯤ.ꯇꯤ.ꯁꯤ."
+  },
+  {
+   "en": "twice",
+   "mni": "ꯑꯅꯤꯔꯛ",
+   "app": "ꯃꯉꯥ ꯑꯃ꯫",
+   "no_block": "ꯃꯉꯥ ꯑꯃ꯫",
+   "no_penalty": "ꯃꯉꯥ",
+   "neither": "ꯃꯉꯥ"
+  },
+  {
+   "en": "Jammu",
+   "mni": "ꯖꯝꯃꯨ",
+   "app": "ꯖꯥꯝꯃꯨ",
+   "no_block": "ꯖꯥꯝꯃꯨ",
+   "no_penalty": "ꯖꯥꯝꯃꯨ",
+   "neither": "ꯖꯥꯝꯃꯨ"
+  },
+  {
+   "en": "Greek",
+   "mni": "ꯒ꯭ꯔꯤꯛ",
+   "app": "ꯒ꯭ꯔꯤꯛ꯫",
+   "no_block": "ꯒ꯭ꯔꯤꯛ꯫",
+   "no_penalty": "ꯒ꯭ꯔꯤꯛ",
+   "neither": "ꯒ꯭ꯔꯤꯛ"
+  },
+  {
+   "en": "Haryana",
+   "mni": "ꯍꯔꯤꯌꯥ",
+   "app": "ꯍꯤꯔꯥꯟ",
+   "no_block": "ꯍꯤꯔꯥꯟ",
+   "no_penalty": "ꯍꯤꯔꯥꯟ",
+   "neither": "ꯍꯤꯔꯥꯟ"
+  },
+  {
+   "en": "yoga",
+   "mni": "ꯌꯣꯒ",
+   "app": "ꯌꯥꯒꯤꯅꯤ",
+   "no_block": "ꯌꯥꯒꯤꯅꯤ",
+   "no_penalty": "ꯌꯥꯒꯤꯅꯤ",
+   "neither": "ꯌꯥꯒꯤꯅꯤ"
+  },
+  {
+   "en": "architecture",
+   "mni": "ꯌꯨꯝꯁꯥ",
+   "app": "ꯑꯔꯣꯏꯕꯤꯖꯝ",
+   "no_block": "ꯑꯔꯣꯏꯕꯤꯖꯝ",
+   "no_penalty": "ꯑꯔꯣꯏꯕꯤꯖꯝ",
+   "neither": "ꯑꯔꯣꯏꯕꯤꯖꯝ"
+  },
+  {
+   "en": "Manipur",
+   "mni": "ꯃꯅꯤꯄꯨꯔ",
+   "app": "ꯃꯥꯏꯅꯤꯄꯥꯟ",
+   "no_block": "ꯃꯥꯏꯅꯤꯄꯥꯟ",
+   "no_penalty": "ꯃꯥꯏꯅꯤꯄꯥꯟ",
+   "neither": "ꯃꯥꯏꯅꯤꯄꯥꯟ"
+  },
+  {
+   "en": "Maratha",
+   "mni": "ꯃꯔꯥꯊꯥ",
+   "app": "ꯃꯥꯔꯥꯊꯟ",
+   "no_block": "ꯃꯥꯔꯥꯊꯟ",
+   "no_penalty": "ꯃꯥꯔꯥꯊꯟ",
+   "neither": "ꯃꯥꯔꯥꯊꯟ"
+  },
+  {
+   "en": "Academy",
+   "mni": "ꯑꯦꯀꯥꯗꯦꯃꯤ",
+   "app": "ꯑꯦꯛꯁꯤꯁꯥ",
+   "no_block": "ꯑꯦꯛꯁꯤꯁꯥ",
+   "no_penalty": "ꯑꯦꯛꯁꯤꯁꯥ",
+   "neither": "ꯑꯦꯛꯁꯤꯁꯥ"
+  },
+  {
+   "en": "bandy",
+   "mni": "ꯕꯦꯟꯗꯤ",
+   "app": "ꯕ�ꯗꯤ",
+   "no_block": "ꯕ�ꯗꯤ",
+   "no_penalty": "ꯕ�ꯗꯤ",
+   "neither": "ꯕ�ꯗꯤ"
+  },
+  {
+   "en": "debt",
+   "mni": "ꯁꯦꯟꯗꯣꯟ",
+   "app": "ꯁꯦꯟꯊꯥꯔꯤꯕ",
+   "no_block": "ꯁꯦꯟꯊꯥꯔꯤꯕ",
+   "no_penalty": "ꯁꯦꯟꯊꯥꯔ",
+   "neither": "ꯁꯦꯟꯊꯥꯔ"
+  },
+  {
+   "en": "Chennai",
+   "mni": "ꯆꯦꯟꯅꯥꯏ",
+   "app": "ꯆꯅꯤꯝ",
+   "no_block": "ꯆꯅꯤꯝ",
+   "no_penalty": "ꯆꯅꯤꯝ",
+   "neither": "ꯆꯅꯤꯝ"
+  },
+  {
+   "en": "academic",
+   "mni": "ꯑꯦꯀꯥꯗꯃꯤꯛ",
+   "app": "ꯑꯦꯗꯚꯦꯟꯆꯔ",
+   "no_block": "ꯑꯦꯗꯚꯦꯟꯆꯔ",
+   "no_penalty": "ꯑꯦꯗꯚꯦꯟꯆꯔ",
+   "neither": "ꯑꯦꯗꯚꯦꯟꯆꯔ"
+  },
+  {
+   "en": "cave",
+   "mni": "ꯁꯨꯔꯨꯡ",
+   "app": "ꯀꯩꯁ",
+   "no_block": "ꯀꯩꯁ",
+   "no_penalty": "ꯀꯩ",
+   "neither": "ꯀꯩ"
+  },
+  {
+   "en": "chemical",
+   "mni": "ꯀꯦꯃꯤꯀꯦꯜ",
+   "app": "ꯀꯦꯃꯤꯀꯦꯜ",
+   "no_block": "ꯀꯦꯃꯤꯀꯦꯜ",
+   "no_penalty": "ꯀꯦꯃꯤꯀꯦꯜ",
+   "neither": "ꯀꯦꯃꯤꯀꯦꯜ"
+  },
+  {
+   "en": "birds",
+   "mni": "ꯎꯆꯦꯛꯁꯤꯡ",
+   "app": "ꯉꯥ",
+   "no_block": "ꯉꯥ",
+   "no_penalty": "ꯉꯥ",
+   "neither": "ꯉꯥ"
+  },
+  {
+   "en": "couple",
+   "mni": "ꯃꯇꯩ",
+   "app": "ꯂꯨꯞ",
+   "no_block": "ꯂꯨꯞ",
+   "no_penalty": "ꯂꯨꯞ",
+   "neither": "ꯂꯨꯞ"
+  },
+  {
+   "en": "emergency",
+   "mni": "ꯏꯃꯔꯖꯦꯟꯁꯤ",
+   "app": "ꯏꯟꯚꯦꯁ꯭ꯇꯃꯦꯟꯠ",
+   "no_block": "ꯏꯟꯚꯦꯁ꯭ꯇꯃꯦꯟꯠ",
+   "no_penalty": "ꯏꯟꯚꯦꯁ꯭ꯇꯃꯦꯟꯠ",
+   "neither": "ꯏꯟꯚꯦꯁ꯭ꯇꯃꯦꯟꯠ"
+  },
+  {
+   "en": "Republic",
+   "mni": "ꯔꯤꯄꯕ꯭ꯂꯤꯛ",
+   "app": "ꯌꯨꯅꯤꯐꯔ",
+   "no_block": "ꯌꯨꯅꯤꯐꯔ",
+   "no_penalty": "ꯌꯨꯅꯤꯐꯔ",
+   "neither": "ꯌꯨꯅꯤꯐꯔ"
+  },
+  {
+   "en": "Federation",
+   "mni": "ꯐꯦꯗꯔꯦꯁꯟ",
+   "app": "ꯐ꯭ꯔꯦꯟꯗꯂꯤ",
+   "no_block": "ꯐ꯭ꯔꯦꯟꯗꯂꯤ",
+   "no_penalty": "ꯐ꯭ꯔꯦꯟꯗꯂꯤ",
+   "neither": "ꯐ꯭ꯔꯦꯟꯗꯂꯤ"
+  },
+  {
+   "en": "pressure",
+   "mni": "ꯄ꯭ꯔꯦꯁꯔ",
+   "app": "ꯄꯦꯇꯤꯁꯟ",
+   "no_block": "ꯄꯦꯇꯤꯁꯟ",
+   "no_penalty": "ꯄꯦꯇꯤꯁꯟ",
+   "neither": "ꯄꯦꯇꯤꯁꯟ"
+  },
+  {
+   "en": "Parliament",
+   "mni": "ꯄꯥꯔꯂꯤꯌꯥꯃꯦꯟꯠ",
+   "app": "ꯄꯥꯔꯂꯤꯌꯥꯃꯦꯟꯇꯔꯤ",
+   "no_block": "ꯄꯥꯔꯂꯤꯌꯥꯃꯦꯟꯇꯔꯤ",
+   "no_penalty": "ꯄꯥꯔꯂꯤꯌꯥꯃꯦꯟꯇꯔꯤ",
+   "neither": "ꯄꯥꯔꯂꯤꯌꯥꯃꯦꯟꯇꯔꯤ"
+  },
+  {
+   "en": "round",
+   "mni": "ꯔꯥꯎꯟ",
+   "app": "ꯔꯣꯟ",
+   "no_block": "ꯔꯣꯟ",
+   "no_penalty": "ꯔꯣꯟ",
+   "neither": "ꯔꯣꯟ"
+  },
+  {
+   "en": "locality",
+   "mni": "ꯀꯥꯎꯟꯇꯤꯒꯤ",
+   "app": "ꯂꯂꯣꯟ ꯏꯇꯤꯛ ꯇꯧꯕ",
+   "no_block": "ꯃꯐꯝ ꯑꯗꯨꯒꯤ ꯃꯐꯝ",
+   "no_penalty": "ꯂꯂꯣꯟ ꯏꯇꯤꯛ ꯇꯧꯕ",
+   "neither": "ꯃꯐꯝ"
+  },
+  {
+   "en": "rights",
+   "mni": "ꯍꯛꯁꯤꯡ",
+   "app": "ꯌꯦꯔꯜꯁꯤꯡ",
+   "no_block": "ꯌꯦꯔꯜꯁꯤꯡ",
+   "no_penalty": "ꯌꯦꯔꯜꯁꯤꯡ",
+   "neither": "ꯌꯦꯔꯜꯁꯤꯡ"
+  },
+  {
+   "en": "traffic",
+   "mni": "ꯇ꯭ꯔꯥꯐꯤꯛ",
+   "app": "ꯇ꯭ꯔꯦꯛ",
+   "no_block": "ꯇ꯭ꯔꯦꯛ",
+   "no_penalty": "ꯇ꯭ꯔꯦꯛ",
+   "neither": "ꯇ꯭ꯔꯦꯛ"
+  },
+  {
+   "en": "Andhra",
+   "mni": "ꯑꯟꯙ꯭ꯔ",
+   "app": "ꯑꯋꯥꯡ",
+   "no_block": "ꯑꯋꯥꯡ",
+   "no_penalty": "ꯑꯋꯥꯡ",
+   "neither": "ꯑꯋꯥꯡ"
+  },
+  {
+   "en": "German",
+   "mni": "ꯖꯔꯃꯟ",
+   "app": "ꯖꯦꯟꯗꯔ",
+   "no_block": "ꯖꯦꯟꯗꯔ",
+   "no_penalty": "ꯖꯦꯟꯗꯔ",
+   "neither": "ꯖꯦꯟꯗꯔ"
+  },
+  {
+   "en": "Hindus",
+   "mni": "ꯍꯤꯟꯗꯨꯁꯤꯡ",
+   "app": "ꯍꯤꯟꯗꯨꯁꯤꯡ",
+   "no_block": "ꯍꯤꯟꯗꯨꯁꯤꯡ",
+   "no_penalty": "ꯍꯤꯟꯗꯨꯁꯤꯡ",
+   "neither": "ꯍꯤꯟꯗꯨꯁꯤꯡ"
+  },
+  {
+   "en": "model",
+   "mni": "ꯃꯣꯗꯦꯜ",
+   "app": "ꯑꯣꯀꯦ",
+   "no_block": "ꯑꯣꯀꯦ",
+   "no_penalty": "ꯑꯣꯀꯦ",
+   "neither": "ꯑꯣꯀꯦ"
+  },
+  {
+   "en": "Internet",
+   "mni": "ꯏꯟꯇꯔꯅꯦꯠ",
+   "app": "ꯏꯟꯇꯔꯅꯦꯠ",
+   "no_block": "ꯏꯟꯇꯔꯅꯦꯠ",
+   "no_penalty": "ꯏꯟꯇꯔꯅꯦꯠ",
+   "neither": "ꯏꯟꯇꯔꯅꯦꯠ"
+  },
+  {
+   "en": "code",
+   "mni": "ꯀꯣꯗ",
+   "app": "ꯀꯣ",
+   "no_block": "ꯀꯣ",
+   "no_penalty": "ꯀꯣ",
+   "neither": "ꯀꯣ"
+  },
+  {
+   "en": "division",
+   "mni": "ꯗꯤꯕꯤꯖꯟ",
+   "app": "ꯗꯤꯂꯦꯟꯗꯟ",
+   "no_block": "ꯗꯤꯂꯦꯟꯗꯟ",
+   "no_penalty": "ꯗꯤꯂꯦꯟꯗꯟ",
+   "neither": "ꯗꯤꯂꯦꯟꯗꯟ"
+  },
+  {
+   "en": "sugar",
+   "mni": "ꯆꯤꯅꯤ",
+   "app": "ꯁꯥꯃꯨ",
+   "no_block": "ꯁꯥꯃꯨ",
+   "no_penalty": "ꯁꯥꯃꯨ",
+   "neither": "ꯁꯥꯃꯨ"
+  },
+  {
+   "en": "balance",
+   "mni": "ꯕꯦꯂꯦꯟꯁ",
+   "app": "ꯕꯦꯉ꯭ꯛ",
+   "no_block": "ꯕꯦꯉ꯭ꯛ",
+   "no_penalty": "ꯕꯦꯉ꯭ꯛ",
+   "neither": "ꯕꯦꯉ꯭ꯛ"
+  },
+  {
+   "en": "Krishna",
+   "mni": "ꯀ꯭ꯔꯤꯁꯅ",
+   "app": "ꯀ꯭ꯔꯤꯁ꯭ꯅꯟ",
+   "no_block": "ꯀ꯭ꯔꯤꯁ꯭ꯅꯟ",
+   "no_penalty": "ꯀ꯭ꯔꯤꯁ꯭ꯅꯟ",
+   "neither": "ꯀ꯭ꯔꯤꯁ꯭ꯅꯟ"
+  },
+  {
+   "en": "customer",
+   "mni": "ꯀꯁꯇꯃꯔ",
+   "app": "ꯀꯁꯇꯃꯔ",
+   "no_block": "ꯀꯁꯇꯃꯔ",
+   "no_penalty": "ꯀꯁꯇꯃꯔ",
+   "neither": "ꯀꯁꯇꯃꯔ"
+  },
+  {
+   "en": "helped",
+   "mni": "ꯄꯥꯡꯈꯤ",
+   "app": "ꯈꯔꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯤꯔꯛꯎ",
+   "no_block": "ꯈꯔꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯤꯔꯛꯎ",
+   "no_penalty": "ꯈꯔꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯤꯔꯛꯎ",
+   "neither": "ꯈꯔꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯤꯔꯛꯎ"
+  },
+  {
+   "en": "album",
+   "mni": "ꯑꯦꯜꯕꯝ",
+   "app": "ꯑꯜꯐꯥ",
+   "no_block": "ꯑꯦꯂꯥꯔ꯭ꯝ",
+   "no_penalty": "ꯑꯜꯐꯥ",
+   "neither": "ꯑꯦꯂꯥꯔ꯭ꯝ"
+  },
+  {
+   "en": "security",
+   "mni": "ꯁꯦꯀ꯭ꯌꯨꯔꯤꯇꯤ",
+   "app": "ꯁꯦꯟꯠꯔꯦꯐꯔꯤ",
+   "no_block": "ꯁꯦꯟꯠꯔꯦꯐꯔꯤ",
+   "no_penalty": "ꯁꯦꯟꯠꯔꯦꯐꯔꯤ",
+   "neither": "ꯁꯦꯟꯠꯔꯦꯐꯔꯤ"
+  },
+  {
+   "en": "fever",
+   "mni": "ꯐꯤꯕꯔ",
+   "app": "ꯐꯖꯅꯤꯡꯉꯤ",
+   "no_block": "ꯐꯖꯅꯤꯡꯉꯤ",
+   "no_penalty": "ꯐꯖꯅꯤꯡ",
+   "neither": "ꯐꯖꯅꯤꯡ"
+  },
+  {
+   "en": "opened",
+   "mni": "ꯍꯥꯡꯗꯣꯛꯈꯤ",
+   "app": "ꯍꯞꯆꯤꯟ ꯇꯧ",
+   "no_block": "ꯍꯞꯆꯤꯟ ꯇꯧ",
+   "no_penalty": "ꯍꯞꯆꯤꯟ ꯇꯧ",
+   "neither": "ꯍꯞꯆꯤꯟ ꯇꯧ"
+  },
+  {
+   "en": "stroke",
+   "mni": "ꯁ꯭ꯇ꯭ꯔꯣꯛ",
+   "app": "ꯁ꯭ꯇꯣꯛ-ꯑꯣꯟ",
+   "no_block": "ꯁ꯭ꯇꯣꯛ-ꯑꯣꯟ",
+   "no_penalty": "ꯁ꯭ꯇꯣꯛ",
+   "neither": "ꯁ꯭ꯇꯣꯛ"
+  },
+  {
+   "en": "credit",
+   "mni": "ꯀ꯭ꯔꯦꯗꯤꯠ",
+   "app": "ꯀ꯭ꯔꯦꯗꯤꯠ ꯇꯧꯕ",
+   "no_block": "ꯀ꯭ꯔꯦꯗꯤꯠ ꯇꯧꯕ",
+   "no_penalty": "ꯀ꯭ꯔꯦꯗꯤꯠ ꯇꯧꯕ",
+   "neither": "ꯀ꯭ꯔꯦꯗꯤꯠ ꯇꯧꯕ"
+  },
+  {
+   "en": "network",
+   "mni": "ꯅꯦꯠꯋꯔꯛ",
+   "app": "ꯅꯦꯔꯦꯜ",
+   "no_block": "ꯅꯦꯔꯦꯜ",
+   "no_penalty": "ꯅꯦꯔꯦꯜ",
+   "neither": "ꯅꯦꯔꯦꯜ"
+  },
+  {
+   "en": "approved",
+   "mni": "ꯑꯦꯄ꯭ꯔꯨꯞ",
+   "app": "ꯑꯣꯀꯦ",
+   "no_block": "ꯑꯣꯀꯦ",
+   "no_penalty": "ꯑꯣꯀꯦ",
+   "neither": "ꯑꯣꯀꯦ"
+  },
+  {
+   "en": "budget",
+   "mni": "ꯕꯖꯦꯠ",
+   "app": "ꯕꯦꯟꯗ꯭ꯌꯨ",
+   "no_block": "ꯕꯦꯟꯗ꯭ꯌꯨ",
+   "no_penalty": "ꯕꯦꯟꯗ꯭ꯌꯨ",
+   "neither": "ꯕꯦꯟꯗ꯭ꯌꯨ"
+  },
+  {
+   "en": "Assembly",
+   "mni": "ꯑꯦꯁꯦꯝꯕ꯭ꯂꯤ",
+   "app": "ꯁꯥꯃꯨꯁꯤꯡ",
+   "no_block": "ꯁꯥꯃꯨꯁꯤꯡ",
+   "no_penalty": "ꯁꯥꯃꯨꯁꯤꯡ",
+   "neither": "ꯁꯥꯃꯨꯁꯤꯡ"
+  },
+  {
+   "en": "cells",
+   "mni": "ꯁꯦꯜꯁꯤꯡ",
+   "app": "ꯁꯦꯟꯠꯁꯤꯡ",
+   "no_block": "ꯁꯦꯟꯠꯁꯤꯡ",
+   "no_penalty": "ꯁꯦꯟꯠ",
+   "neither": "ꯁꯦꯟꯠ"
+  },
+  {
+   "en": "science",
+   "mni": "ꯁꯥꯏꯟꯁ",
+   "app": "ꯁꯥꯟꯁꯛ",
+   "no_block": "ꯁꯥꯟꯁꯛ",
+   "no_penalty": "ꯁꯥꯟꯁꯛ",
+   "neither": "ꯁꯥꯟꯁꯛ"
+  },
+  {
+   "en": "Institute",
+   "mni": "ꯏꯟꯁꯇꯤꯇ꯭ꯌꯨꯠ",
+   "app": "ꯏꯁ꯭ꯇꯔꯟ",
+   "no_block": "ꯏꯁ꯭ꯇꯔꯟ",
+   "no_penalty": "ꯏꯁ꯭ꯇꯔꯟ",
+   "neither": "ꯏꯁ꯭ꯇꯔꯟ"
+  },
+  {
+   "en": "points",
+   "mni": "ꯄꯣꯏꯟꯠ",
+   "app": "ꯄꯣꯁ꯭ꯠꯁꯤꯡ",
+   "no_block": "ꯄꯣꯁ꯭ꯠꯁꯤꯡ",
+   "no_penalty": "ꯄꯣꯁ꯭ꯠꯁꯤꯡ",
+   "neither": "ꯄꯣꯁ꯭ꯠꯁꯤꯡ"
+  },
+  {
+   "en": "training",
+   "mni": "ꯇ꯭ꯔꯦꯅꯤꯡ",
+   "app": "ꯇ꯭ꯔꯥꯏꯃꯦꯠ",
+   "no_block": "ꯇ꯭ꯔꯥꯏꯃꯦꯠ",
+   "no_penalty": "ꯇ꯭ꯔꯥꯏꯃꯦꯠ",
+   "neither": "ꯇ꯭ꯔꯥꯏꯃꯦꯠ"
+  },
+  {
+   "en": "California",
+   "mni": "ꯀꯦꯂꯤꯐꯣꯔꯅꯤꯌꯥ",
+   "app": "ꯂꯤꯆꯆꯦꯟꯗꯥꯏ",
+   "no_block": "ꯂꯤꯆꯆꯦꯟꯗꯥꯏ",
+   "no_penalty": "ꯂꯤꯆꯆꯦꯟꯗꯥꯏ",
+   "neither": "ꯂꯤꯆꯆꯦꯟꯗꯥꯏ"
+  },
+  {
+   "en": "video",
+   "mni": "ꯚꯤꯗꯤꯑꯣ",
+   "app": "ꯚꯤꯖꯟ",
+   "no_block": "ꯚꯤꯖꯟ",
+   "no_penalty": "ꯚꯤꯖꯟ",
+   "neither": "ꯚꯤꯖꯟ"
+  },
+  {
+   "en": "daughter",
+   "mni": "ꯃꯆꯥꯅꯨꯄꯤ",
+   "app": "ꯑꯉꯥꯡ ꯃꯆꯥ",
+   "no_block": "ꯑꯉꯥꯡ ꯃꯆꯥ",
+   "no_penalty": "ꯑꯉꯥꯡ",
+   "neither": "ꯑꯉꯥꯡ"
+  },
+  {
+   "en": "Gandhi",
+   "mni": "ꯒꯥꯟꯙꯤ",
+   "app": "ꯒꯟꯗꯤꯅꯤ",
+   "no_block": "ꯒꯟꯗꯤꯅꯤ",
+   "no_penalty": "ꯒꯟꯗꯤꯅꯤ",
+   "neither": "ꯒꯟꯗꯤꯅꯤ"
+  },
+  {
+   "en": "board",
+   "mni": "ꯕꯣꯔꯗ",
+   "app": "ꯕꯣꯗꯤ",
+   "no_block": "ꯕꯣꯗꯤ",
+   "no_penalty": "ꯕꯣꯗꯤ",
+   "neither": "ꯕꯣꯗꯤ"
+  },
+  {
+   "en": "Olympics",
+   "mni": "ꯑꯣꯂꯤꯝꯄꯤꯛꯁ",
+   "app": "ꯑꯣꯛꯁꯤꯖꯦꯟ꯭ꯁ",
+   "no_block": "ꯑꯣꯛꯁꯤꯖꯦꯟ꯭ꯁ",
+   "no_penalty": "ꯑꯣꯛꯁꯤꯖꯦꯟ꯭ꯁ",
+   "neither": "ꯑꯣꯛꯁꯤꯖꯦꯟ꯭ꯁ"
+  },
+  {
+   "en": "wheat",
+   "mni": "ꯒꯦꯍꯨ",
+   "app": "ꯍꯤꯜ",
+   "no_block": "ꯍꯤꯜ",
+   "no_penalty": "ꯍꯤꯜ",
+   "neither": "ꯍꯤꯜ"
+  },
+  {
+   "en": "morning",
+   "mni": "ꯑꯌꯨꯛ",
+   "app": "ꯅꯨꯡꯊꯤꯜꯒꯤ ꯃꯇꯝꯗ",
+   "no_block": "ꯅꯨꯡꯊꯤꯜꯒꯤ ꯃꯇꯝꯗ",
+   "no_penalty": "ꯅꯨꯡꯊꯤꯜꯒꯤ ꯃꯇꯝꯗ",
+   "neither": "ꯅꯨꯡꯊꯤꯜꯒꯤ ꯃꯇꯝꯗ"
+  },
+  {
+   "en": "data",
+   "mni": "ꯗꯦꯇꯥ",
+   "app": "ꯗꯦꯇꯥ",
+   "no_block": "ꯗꯦꯇꯥ",
+   "no_penalty": "ꯗꯦꯇꯥ",
+   "neither": "ꯗꯦꯇꯥ"
+  },
+  {
+   "en": "rock",
+   "mni": "ꯔꯣꯛ",
+   "app": "ꯔꯣꯛ",
+   "no_block": "ꯔꯣꯛ",
+   "no_penalty": "ꯔꯣꯛ",
+   "neither": "ꯔꯣꯛ"
+  },
+  {
+   "en": "Muslim",
+   "mni": "ꯃꯨꯁꯂꯤꯝ",
+   "app": "ꯃꯨꯁꯂꯤꯝ",
+   "no_block": "ꯃꯨꯁꯂꯤꯝ",
+   "no_penalty": "ꯃꯨꯁꯂꯤꯝ",
+   "neither": "ꯃꯨꯁꯂꯤꯝ"
+  },
+  {
+   "en": "Madhya",
+   "mni": "ꯃꯙ꯭ꯌ",
+   "app": "ꯃꯥꯍꯤ",
+   "no_block": "ꯃꯥꯍꯤ",
+   "no_penalty": "ꯃꯥꯍꯤ",
+   "neither": "ꯃꯥꯍꯤ"
+  },
+  {
+   "en": "email",
+   "mni": "ꯏꯃꯦꯜ",
+   "app": "ꯑꯦꯄꯜ",
+   "no_block": "ꯑꯦꯄꯜ",
+   "no_penalty": "ꯑꯦꯄꯜ",
+   "neither": "ꯑꯦꯄꯜ"
+  },
+  {
+   "en": "European",
+   "mni": "ꯌꯨꯔꯣꯄꯤꯌꯟ",
+   "app": "ꯏꯎꯔꯣꯞ",
+   "no_block": "ꯏꯎꯔꯣꯞ",
+   "no_penalty": "ꯏꯎꯔꯣꯞ",
+   "neither": "ꯏꯎꯔꯣꯞ"
+  },
+  {
+   "en": "Mumbai",
+   "mni": "ꯃꯨꯝꯕꯥꯏ",
+   "app": "ꯃꯨꯝꯕꯥꯏ",
+   "no_block": "ꯃꯨꯝꯕꯥꯏ",
+   "no_penalty": "ꯃꯨꯝꯕꯥꯏ",
+   "neither": "ꯃꯨꯝꯕꯥꯏ"
+  },
+  {
+   "en": "France",
+   "mni": "ꯐ꯭ꯔꯥꯟꯁ",
+   "app": "ꯐ꯭ꯔꯦꯟꯆ꯫",
+   "no_block": "ꯐ꯭ꯔꯦꯟꯆ꯫",
+   "no_penalty": "ꯐ꯭ꯔꯦꯟꯆ",
+   "neither": "ꯐ꯭ꯔꯦꯟꯆ"
+  },
+  {
+   "en": "online",
+   "mni": "ꯑꯣꯟꯂꯥꯏꯟ",
+   "app": "ꯑꯣꯟꯂꯥꯏꯟ",
+   "no_block": "ꯑꯣꯟꯂꯥꯏꯟ",
+   "no_penalty": "ꯑꯣꯟꯂꯥꯏꯟ",
+   "neither": "ꯑꯣꯟꯂꯥꯏꯟ"
+  },
+  {
+   "en": "station",
+   "mni": "ꯁ꯭ꯇꯦꯁꯟ",
+   "app": "ꯁ꯭ꯇꯦꯟꯐꯝ",
+   "no_block": "ꯁ꯭ꯇꯦꯟꯐꯝ",
+   "no_penalty": "ꯁ꯭ꯇꯦꯟꯐꯝ",
+   "neither": "ꯁ꯭ꯇꯦꯟꯐꯝ"
+  },
+  {
+   "en": "computer",
+   "mni": "ꯀꯝꯄ꯭ꯌꯨꯇꯔ",
+   "app": "ꯀꯣꯐꯤ",
+   "no_block": "ꯀꯣꯐꯤ",
+   "no_penalty": "ꯀꯣꯐꯤ",
+   "neither": "ꯀꯣꯐꯤ"
+  },
+  {
+   "en": "Sweden",
+   "mni": "ꯁ꯭ꯋꯤꯗꯦꯟ",
+   "app": "ꯁꯇꯤꯟ",
+   "no_block": "ꯁꯇꯤꯟ",
+   "no_penalty": "ꯁꯇꯤꯟ",
+   "neither": "ꯁꯇꯤꯟ"
+  },
+  {
+   "en": "Association",
+   "mni": "ꯑꯦꯁꯣꯁꯤꯑꯦꯁꯟ",
+   "app": "ꯁꯦꯟꯠꯔꯦꯁꯟ",
+   "no_block": "ꯁꯦꯟꯠꯔꯦꯁꯟ",
+   "no_penalty": "ꯁꯦꯟꯠꯔꯦꯁꯟ",
+   "neither": "ꯁꯦꯟꯠꯔꯦꯁꯟ"
+  },
+  {
+   "en": "former",
+   "mni": "ꯍꯥꯟꯅꯒꯤ",
+   "app": "ꯃꯇꯝ ꯈꯔꯒꯤ ꯃꯃꯥꯡꯗ ꯐꯝꯂꯤꯕ",
+   "no_block": "ꯃꯇꯝ ꯈꯔꯒꯤ ꯃꯃꯥꯡꯗ ꯐꯝꯂꯤꯕ",
+   "no_penalty": "ꯃꯇꯝ ꯈꯔꯒꯤ ꯃꯃꯥꯡꯗ ꯐꯝꯂꯤꯕ",
+   "neither": "ꯃꯇꯝ ꯈꯔꯒꯤ ꯃꯃꯥꯡꯗ ꯐꯝꯂꯤꯕ"
+  },
+  {
+   "en": "cancer",
+   "mni": "ꯀꯦꯟꯁꯔ",
+   "app": "ꯀꯦꯟꯍꯥꯔꯠ",
+   "no_block": "ꯀꯦꯟꯍꯥꯔꯠ",
+   "no_penalty": "ꯀꯦꯟꯍꯥꯔꯠ",
+   "neither": "ꯀꯦꯟꯍꯥꯔꯠ"
+  },
+  {
+   "en": "York",
+   "mni": "ꯌꯣꯔꯛ",
+   "app": "ꯌꯣꯁꯤꯟ",
+   "no_block": "ꯌꯣꯁꯤꯟ",
+   "no_penalty": "ꯌꯣꯁꯤꯟ",
+   "neither": "ꯌꯣꯁꯤꯟ"
+  },
+  {
+   "en": "hockey",
+   "mni": "ꯍꯣꯀꯤ",
+   "app": "ꯍꯣꯀꯔ",
+   "no_block": "ꯍꯣꯀꯔ",
+   "no_penalty": "ꯍꯣꯀꯔ",
+   "neither": "ꯍꯣꯀꯔ"
+  },
+  {
+   "en": "vaccine",
+   "mni": "ꯕꯦꯛꯁꯤꯟ",
+   "app": "ꯚꯥꯏꯔꯁ",
+   "no_block": "ꯚꯥꯏꯔꯁ",
+   "no_penalty": "ꯚꯥꯏꯔꯁ",
+   "neither": "ꯚꯥꯏꯔꯁ"
+  },
+  {
+   "en": "London",
+   "mni": "ꯂꯟꯗꯟ",
+   "app": "ꯂꯟꯗꯟ",
+   "no_block": "ꯂꯟꯗꯟ",
+   "no_penalty": "ꯂꯟꯗꯟ",
+   "neither": "ꯂꯟꯗꯟ"
+  },
+  {
+   "en": "Championship",
+   "mni": "ꯆꯦꯝꯄꯤꯌꯟꯁꯤꯞ",
+   "app": "ꯆꯦꯀꯁꯤꯟꯅꯦꯜ",
+   "no_block": "ꯆꯦꯀꯁꯤꯟꯅꯦꯜ",
+   "no_penalty": "ꯆꯦꯀꯁꯤꯟꯅꯦꯜ",
+   "neither": "ꯆꯦꯀꯁꯤꯟꯅꯦꯜ"
+  },
+  {
+   "en": "phone",
+   "mni": "ꯐꯣꯟ",
+   "app": "ꯐꯣꯟ",
+   "no_block": "ꯐꯣꯟ",
+   "no_penalty": "ꯐꯣꯟ",
+   "neither": "ꯐꯣꯟ"
+  },
+  {
+   "en": "announced",
+   "mni": "ꯂꯥꯎꯊꯣꯛꯈꯤ",
+   "app": "ꯎꯟꯗꯥꯔꯩ",
+   "no_block": "ꯎꯟꯗꯥꯔꯩ",
+   "no_penalty": "ꯎꯟꯗꯥꯔꯩ",
+   "neither": "ꯎꯟꯗꯥꯔꯩ"
+  },
+  {
+   "en": "Prime",
+   "mni": "ꯄ꯭ꯔꯙꯥꯟ",
+   "app": "ꯄ꯭ꯔꯤꯊꯤꯕꯤꯔꯛꯎ",
+   "no_block": "ꯄ꯭ꯔꯤꯊꯤꯕꯤꯔꯛꯎ",
+   "no_penalty": "ꯄ꯭ꯔꯤꯊꯤꯕ",
+   "neither": "ꯄ꯭ꯔꯤꯊꯤꯕ"
+  },
+  {
+   "en": "Uttar",
+   "mni": "ꯎꯠꯇꯔ",
+   "app": "ꯎꯇꯔ",
+   "no_block": "ꯎꯇꯔ",
+   "no_penalty": "ꯎꯇꯔ",
+   "neither": "ꯎꯇꯔ"
+  },
+  {
+   "en": "gold",
+   "mni": "ꯁꯅꯥ",
+   "app": "ꯁꯥꯎꯟꯗ",
+   "no_block": "ꯁꯥꯎꯟꯗ",
+   "no_penalty": "ꯁꯥꯎꯟꯗ",
+   "neither": "ꯁꯥꯎꯟꯗ"
+  },
+  {
+   "en": "green",
+   "mni": "ꯑꯁꯪꯕ",
+   "app": "ꯒꯨꯗꯟ",
+   "no_block": "ꯒꯨꯗꯟ",
+   "no_penalty": "ꯒꯨꯗ",
+   "neither": "ꯒꯨꯗ"
+  },
+  {
+   "en": "vaccination",
+   "mni": "ꯕꯦꯛꯁꯤꯅꯦꯁꯟ",
+   "app": "ꯕꯦꯇꯜꯐꯦꯛꯁꯟ",
+   "no_block": "ꯕꯦꯇꯜꯐꯦꯛꯁꯟ",
+   "no_penalty": "ꯕꯦꯇꯜꯐꯦꯛꯁꯟ",
+   "neither": "ꯕꯦꯇꯜꯐꯦꯛꯁꯟ"
+  },
+  {
+   "en": "average",
+   "mni": "ꯆꯥꯡꯆꯠ",
+   "app": "ꯆꯡꯖꯅꯕ",
+   "no_block": "ꯆꯡꯖꯅꯕ",
+   "no_penalty": "ꯆꯡꯖꯅꯕ",
+   "neither": "ꯆꯡꯖꯅꯕ"
+  },
+  {
+   "en": "symptoms",
+   "mni": "ꯂꯥꯏꯑꯣꯡꯁꯤꯡ",
+   "app": "ꯀ꯭ꯂꯥꯏꯃꯦꯠꯁꯤꯡ",
+   "no_block": "ꯀ꯭ꯂꯥꯏꯃꯦꯠꯁꯤꯡ",
+   "no_penalty": "ꯀ꯭ꯂꯥꯏꯃꯦꯠꯁꯤꯡ",
+   "neither": "ꯀ꯭ꯂꯥꯏꯃꯦꯠꯁꯤꯡ"
+  },
+  {
+   "en": "political",
+   "mni": "ꯂꯩꯉꯥꯛꯂꯣꯟꯒꯤ",
+   "app": "ꯂꯂꯣꯟ-ꯏꯇꯤꯛ ꯇꯧꯕ",
+   "no_block": "ꯂꯂꯣꯟ-ꯏꯇꯤꯛ ꯇꯧꯕ",
+   "no_penalty": "ꯂꯂꯣꯟ-ꯏꯇꯤꯛ",
+   "neither": "ꯂꯂꯣꯟ-ꯏꯇꯤꯛ"
+  },
+  {
+   "en": "Hindi",
+   "mni": "ꯍꯤꯟꯗꯤ",
+   "app": "ꯍꯤꯝꯗꯤ",
+   "no_block": "ꯍꯤꯝꯗꯤ",
+   "no_penalty": "ꯍꯤꯝꯗꯤ",
+   "neither": "ꯍꯤꯝꯗꯤ"
+  },
+  {
+   "en": "instead",
+   "mni": "ꯃꯍꯨꯠꯇ",
+   "app": "ꯑꯃꯔꯣꯝꯗ",
+   "no_block": "ꯑꯃꯔꯣꯝꯗ",
+   "no_penalty": "ꯑꯃꯔꯣꯝꯗ",
+   "neither": "ꯑꯃꯔꯣꯝꯗ"
+  },
+  {
+   "en": "human",
+   "mni": "ꯃꯤꯑꯣꯏꯕꯒꯤ",
+   "app": "ꯃꯤꯑꯣꯏꯕꯅꯤ꯫",
+   "no_block": "ꯃꯤꯑꯣꯏꯕꯅꯤ꯫",
+   "no_penalty": "ꯃꯤꯑꯣꯏ",
+   "neither": "ꯃꯤꯑꯣꯏ"
+  },
+  {
+   "en": "ball",
+   "mni": "ꯕꯣꯜ",
+   "app": "ꯕꯣꯟ",
+   "no_block": "ꯕꯣꯟ",
+   "no_penalty": "ꯕꯣꯟ",
+   "neither": "ꯕꯣꯟ"
+  },
+  {
+   "en": "oil",
+   "mni": "ꯊꯥꯎ",
+   "app": "ꯏ꯫",
+   "no_block": "ꯏ꯫",
+   "no_penalty": "ꯏ",
+   "neither": "ꯏ"
+  },
+  {
+   "en": "municipality",
+   "mni": "ꯃ꯭ꯌꯨꯅꯤꯁꯤꯄꯥꯂꯤꯇꯤ",
+   "app": "ꯃꯥꯎꯟꯠ ꯀꯥꯎꯟꯁꯤꯜ",
+   "no_block": "ꯃꯥꯎꯟꯠ ꯀꯥꯎꯟꯁꯤꯜ",
+   "no_penalty": "ꯃꯥꯎꯟꯠ",
+   "neither": "ꯃꯥꯎꯟꯠ"
+  },
+  {
+   "en": "club",
+   "mni": "ꯀ꯭ꯂꯕ",
+   "app": "ꯀ꯭ꯁꯠ",
+   "no_block": "ꯀ꯭ꯁꯠ",
+   "no_penalty": "ꯀ꯭ꯁ",
+   "neither": "ꯀ꯭ꯁ"
+  },
+  {
+   "en": "Kerala",
+   "mni": "ꯀꯦꯔꯂꯥ",
+   "app": "ꯀꯦꯔꯂꯥꯒꯤ ꯃꯃꯤꯡ",
+   "no_block": "ꯀꯦꯔꯂꯥꯒꯤ ꯃꯃꯤꯡ",
+   "no_penalty": "ꯀꯦꯔꯂꯥꯒꯤ",
+   "neither": "ꯀꯦꯔꯂꯥꯒꯤ"
+  },
+  {
+   "en": "television",
+   "mni": "ꯇꯦꯂꯤꯚꯤꯖꯟ",
+   "app": "ꯇꯥꯏꯕꯪꯄꯥꯜ",
+   "no_block": "ꯇꯥꯏꯕꯪꯄꯥꯜ",
+   "no_penalty": "ꯇꯥꯏꯕꯪꯄꯥꯜ",
+   "neither": "ꯇꯥꯏꯕꯪꯄꯥꯜ"
+  },
+  {
+   "en": "County",
+   "mni": "ꯀꯥꯎꯟꯇꯤ",
+   "app": "ꯀꯣꯔꯇꯁ",
+   "no_block": "ꯀꯣꯔꯇꯁ",
+   "no_penalty": "ꯀꯣꯔꯇꯁ",
+   "neither": "ꯀꯣꯔꯇꯁ"
+  },
+  {
+   "en": "married",
+   "mni": "ꯂꯨꯍꯣꯡꯈꯤ",
+   "app": "ꯂꯅꯥꯏꯕ",
+   "no_block": "ꯂꯅꯥꯏꯕ",
+   "no_penalty": "ꯂꯅꯥꯏꯕ",
+   "neither": "ꯂꯅꯥꯏꯕ"
+  },
+  {
+   "en": "party",
+   "mni": "ꯄꯥꯔꯇꯤ",
+   "app": "ꯄꯥꯔꯠ",
+   "no_block": "ꯄꯥꯔꯠ",
+   "no_penalty": "ꯄꯥꯔꯠ",
+   "neither": "ꯄꯥꯔꯠ"
+  },
+  {
+   "en": "League",
+   "mni": "ꯂꯤꯒ",
+   "app": "ꯂꯦꯖꯤꯁꯦꯜ",
+   "no_block": "ꯂꯦꯖꯤꯁꯦꯜ",
+   "no_penalty": "ꯂꯦꯖꯤꯁꯦꯜ",
+   "neither": "ꯂꯦꯖꯤꯁꯦꯜ"
+  },
+  {
+   "en": "history",
+   "mni": "ꯄꯨꯋꯥꯔꯤ",
+   "app": "ꯍ꯭ꯌꯨꯃꯦꯟ ꯔꯥꯏꯠ",
+   "no_block": "ꯍ꯭ꯌꯨꯃꯦꯟ ꯔꯥꯏꯇꯁ",
+   "no_penalty": "ꯍ꯭ꯌꯨꯃꯦꯟ",
+   "neither": "ꯍ꯭ꯌꯨꯃꯦꯟ"
+  },
+  {
+   "en": "capital",
+   "mni": "ꯀꯣꯅꯨꯡ",
+   "app": "ꯃꯥꯂꯪꯍꯤꯊꯥꯡꯐꯝ",
+   "no_block": "ꯃꯥꯂꯪꯍꯤꯊꯥꯡꯐꯝ",
+   "no_penalty": "ꯃꯥꯂꯪꯍꯤꯊꯥꯡꯐꯝ",
+   "neither": "ꯃꯥꯂꯪꯍꯤꯊꯥꯡꯐꯝ"
+  },
+  {
+   "en": "December",
+   "mni": "ꯗꯤꯁꯦꯝꯕꯔ",
+   "app": "ꯗꯣꯅꯥꯜꯗ",
+   "no_block": "ꯗꯣꯅꯥꯜꯗ",
+   "no_penalty": "ꯗꯣꯅꯥꯜꯗ",
+   "neither": "ꯗꯣꯅꯥꯜꯗ"
+  },
+  {
+   "en": "third",
+   "mni": "ꯑꯍꯨꯝꯁꯨꯕ",
+   "app": "ꯑꯍꯨꯝ ꯁꯨꯕ",
+   "no_block": "ꯑꯍꯨꯝ ꯁꯨꯕ",
+   "no_penalty": "ꯑꯍꯨꯝ ꯁꯨꯕ",
+   "neither": "ꯑꯍꯨꯝ ꯁꯨꯕ"
+  },
+  {
+   "en": "July",
+   "mni": "ꯖꯨꯂꯥꯏ",
+   "app": "ꯖꯒꯣꯏ",
+   "no_block": "ꯖꯒꯣꯏ",
+   "no_penalty": "ꯖꯒꯣꯏ",
+   "neither": "ꯖꯒꯣꯏ"
+  },
+  {
+   "en": "November",
+   "mni": "ꯅꯕꯦꯝꯕꯔ",
+   "app": "ꯅꯤꯁꯤꯄꯥꯜ ꯑꯁꯤ",
+   "no_block": "ꯅꯤꯁꯤꯄꯥꯜ ꯑꯁꯤ",
+   "no_penalty": "ꯅꯤꯁꯤꯄꯥꯜ",
+   "neither": "ꯅꯤꯁꯤꯄꯥꯜ"
+  },
+  {
+   "en": "September",
+   "mni": "ꯁꯦꯞꯇꯦꯝꯕꯔ",
+   "app": "ꯁꯦꯞꯇꯦꯝꯕꯔ",
+   "no_block": "ꯁꯦꯞꯇꯦꯝꯕꯔ",
+   "no_penalty": "ꯁꯦꯞꯇꯦꯝꯕꯔ",
+   "neither": "ꯁꯦꯞꯇꯦꯝꯕꯔ"
+  },
+  {
+   "en": "October",
+   "mni": "ꯑꯣꯛꯇꯣꯕꯔ",
+   "app": "ꯏꯪꯁꯣꯛ",
+   "no_block": "ꯏꯪꯁꯣꯛ",
+   "no_penalty": "ꯏꯪꯁꯣꯛ",
+   "neither": "ꯏꯪꯁꯣꯛ"
+  },
+  {
+   "en": "Minister",
+   "mni": "ꯃꯟꯇ꯭ꯔꯤ",
+   "app": "ꯃꯤꯐꯝꯗꯦꯟ",
+   "no_block": "ꯃꯤꯐꯝꯗꯦꯟ",
+   "no_penalty": "ꯃꯤꯐꯝ",
+   "neither": "ꯃꯤꯐꯝ"
+  },
+  {
+   "en": "bank",
+   "mni": "ꯕꯦꯡꯛ",
+   "app": "ꯕꯦꯟ",
+   "no_block": "ꯕꯦꯟ",
+   "no_penalty": "ꯕꯦꯟ",
+   "neither": "ꯕꯦꯟ"
+  },
+  {
+   "en": "village",
+   "mni": "ꯈꯨꯡꯒꯪ",
+   "app": "ꯂꯝꯖꯤꯡ-ꯂꯝꯇꯥꯛꯄ",
+   "no_block": "ꯂꯝꯖꯤꯡ-ꯂꯝꯇꯥꯛꯄ",
+   "no_penalty": "ꯂꯝꯖꯤꯡ",
+   "neither": "ꯂꯝꯖꯤꯡ"
+  },
+  {
+   "en": "son",
+   "mni": "ꯃꯆꯥꯅꯨꯄꯥ",
+   "app": "ꯃꯅꯥꯛ",
+   "no_block": "ꯃꯅꯥꯛ",
+   "no_penalty": "ꯃꯅꯥꯛ",
+   "neither": "ꯃꯅꯥꯛ"
+  },
+  {
+   "en": "players",
+   "mni": "ꯁꯥꯟꯅꯔꯣꯏ",
+   "app": "ꯁꯥꯟꯅꯔꯣꯏꯁꯤꯡ",
+   "no_block": "ꯁꯥꯟꯅꯔꯣꯏꯁꯤꯡ",
+   "no_penalty": "ꯁꯥꯟꯅꯔꯣꯏꯁꯤꯡ",
+   "neither": "ꯁꯥꯟꯅꯔꯣꯏꯁꯤꯡ"
+  },
+  {
+   "en": "January",
+   "mni": "ꯖꯅꯨꯋꯥꯔꯤ",
+   "app": "ꯖꯄꯥꯟ",
+   "no_block": "ꯖꯄꯥꯟ",
+   "no_penalty": "ꯖꯄꯥꯟ",
+   "neither": "ꯖꯄꯥꯟ"
+  },
+  {
+   "en": "University",
+   "mni": "ꯌꯨꯅꯤꯚꯔꯁꯤꯇꯤ",
+   "app": "ꯌꯨꯖꯔꯦꯁꯟ",
+   "no_block": "ꯌꯨꯖꯔꯦꯁꯟ",
+   "no_penalty": "ꯌꯨꯖꯔꯦꯁꯟ",
+   "neither": "ꯌꯨꯖꯔꯦꯁꯟ"
+  },
+  {
+   "en": "Hindu",
+   "mni": "ꯍꯤꯟꯗꯨ",
+   "app": "ꯍꯤꯟꯗꯨꯤ",
+   "no_block": "ꯍꯤꯟꯗꯨꯤ",
+   "no_penalty": "ꯍꯤꯟꯗꯨ",
+   "neither": "ꯍꯤꯟꯗꯨ"
+  },
+  {
+   "en": "West",
+   "mni": "ꯋꯦꯁꯠ",
+   "app": "ꯋꯦꯁꯠ",
+   "no_block": "ꯋꯦꯁꯠ",
+   "no_penalty": "ꯋꯦꯁꯠ",
+   "neither": "ꯋꯦꯁꯠ"
+  },
+  {
+   "en": "based",
+   "mni": "ꯌꯨꯝꯐꯝ",
+   "app": "ꯇꯥꯏꯕꯪ ꯃꯍꯩ",
+   "no_block": "ꯇꯥꯏꯕꯪ ꯃꯍꯩ",
+   "no_penalty": "ꯇꯥꯏꯕꯪ ꯃꯍꯩ",
+   "neither": "ꯇꯥꯏꯕꯪ ꯃꯍꯩ"
+  },
+  {
+   "en": "population",
+   "mni": "ꯃꯤꯁꯤꯡ",
+   "app": "ꯄꯨꯋꯥꯔꯤꯒꯤ ꯑꯣꯏꯕ ꯃꯤꯁꯤꯡ",
+   "no_block": "ꯄꯨꯋꯥꯔꯤꯒꯤ ꯑꯣꯏꯕ ꯃꯤꯁꯤꯡ",
+   "no_penalty": "ꯄꯨꯋꯥꯔꯤꯒꯤ ꯑꯣꯏꯕ ꯃꯤꯁꯤꯡ",
+   "neither": "ꯄꯨꯋꯥꯔꯤꯒꯤ ꯑꯣꯏꯕ ꯃꯤꯁꯤꯡ"
+  },
+  {
+   "en": "please",
+   "mni": "ꯆꯥꯟꯕꯤꯗꯨ",
+   "app": "ꯆꯥꯟꯕꯤꯗꯨꯅ",
+   "no_block": "ꯆꯥꯟꯕꯤꯗꯨꯅ",
+   "no_penalty": "ꯆꯥꯟꯕꯤꯗꯨꯅ",
+   "neither": "ꯆꯥꯟꯕꯤꯗꯨꯅ"
+  },
+  {
+   "en": "list",
+   "mni": "ꯂꯤꯁꯠ",
+   "app": "ꯂꯥꯞꯁ",
+   "no_block": "ꯂꯥꯞꯁ",
+   "no_penalty": "ꯂꯥꯞꯁ",
+   "neither": "ꯂꯥꯞꯁ"
+  },
+  {
+   "en": "Pradesh",
+   "mni": "ꯄ꯭ꯔꯗꯦꯁ",
+   "app": "ꯄꯥꯔꯂꯤꯌꯥꯃꯦꯟꯇꯔꯤ ꯕꯤꯜ ꯲꯰꯱꯸ꯒꯤ ꯃꯥꯌꯣꯛꯇ ꯈꯣꯡꯖꯪ ꯆꯪꯁꯤꯟꯈ꯭ꯔꯦ꯫",
+   "no_block": "ꯄꯥꯔꯂꯤꯌꯥꯃꯦꯟꯇꯔꯤ ꯕꯤꯜ ꯲꯰꯱꯸ꯒꯤ ꯃꯥꯌꯣꯛꯇ ꯈꯣꯡꯖꯪ ꯆꯪꯁꯤꯟꯈ꯭ꯔꯦ꯫",
+   "no_penalty": "ꯄꯥꯔꯂꯤꯌꯥꯃꯦꯟꯇꯔꯤ ꯕꯤꯜ ꯲꯰꯲꯱",
+   "neither": "ꯄꯥꯔꯂꯤꯌꯥꯃꯦꯟꯇꯔꯤ ꯕꯤꯜ ꯲꯰꯲꯱"
+  },
+  {
+   "en": "international",
+   "mni": "ꯏꯟꯇꯔꯅꯦꯁꯅꯦꯜ",
+   "app": "ꯃꯥꯂꯦꯝꯒꯤ ꯑꯣꯏꯕ",
+   "no_block": "ꯃꯥꯂꯦꯝꯒꯤ ꯑꯣꯏꯕ",
+   "no_penalty": "ꯃꯥꯂꯦꯝꯒꯤ ꯑꯣꯏꯕ",
+   "neither": "ꯃꯥꯂꯦꯝꯒꯤ ꯑꯣꯏꯕ"
+  },
+  {
+   "en": "million",
+   "mni": "ꯃꯤꯂꯤꯌꯟ",
+   "app": "ꯂꯤꯞꯁ",
+   "no_block": "ꯂꯤꯞꯁ",
+   "no_penalty": "ꯂꯤꯞꯁ",
+   "neither": "ꯂꯤꯞꯁ"
+  },
+  {
+   "en": "today",
+   "mni": "ꯉꯁꯤ",
+   "app": "ꯉꯥꯁꯤ",
+   "no_block": "ꯉꯥꯁꯤ",
+   "no_penalty": "ꯉꯥꯁꯤ",
+   "neither": "ꯉꯥꯁꯤ"
+  },
+  {
+   "en": "early",
+   "mni": "ꯑꯉꯟꯕ",
+   "app": "ꯑꯉꯟꯕ ꯃꯇꯝꯗ",
+   "no_block": "ꯑꯉꯟꯕ ꯃꯇꯝꯗ",
+   "no_penalty": "ꯑꯉꯟꯕ ꯃꯇꯝꯗ",
+   "neither": "ꯑꯉꯟꯕ ꯃꯇꯝꯗ"
+  },
+  {
+   "en": "released",
+   "mni": "ꯐꯣꯡꯈꯤ",
+   "app": "ꯂꯣꯏꯅ ꯊꯣꯛꯂꯛꯎ",
+   "no_block": "ꯂꯣꯏꯅ ꯊꯣꯛꯂꯛꯎ",
+   "no_penalty": "ꯂꯣꯏꯅ ꯊꯣꯛꯂꯛꯎ",
+   "neither": "ꯂꯣꯏꯅ ꯊꯣꯛꯂꯛꯎ"
+  },
+  {
+   "en": "region",
+   "mni": "ꯂꯝꯗꯝ",
+   "app": "ꯂꯝꯗꯝ",
+   "no_block": "ꯂꯝꯗꯝ",
+   "no_penalty": "ꯂꯝꯗꯝ",
+   "neither": "ꯂꯝꯗꯝ"
+  },
+  {
+   "en": "including",
+   "mni": "ꯌꯥꯎꯅ",
+   "app": "ꯁꯛꯈꯪꯂꯝꯗꯕ꯫",
+   "no_block": "ꯁꯛꯈꯪꯂꯝꯗꯕ꯫",
+   "no_penalty": "ꯁꯛꯈꯪꯂꯝꯗꯕ",
+   "neither": "ꯁꯛꯈꯪꯂꯝꯗꯕ"
+  },
+  {
+   "en": "small",
+   "mni": "ꯑꯄꯤꯛꯄ",
+   "app": "ꯄꯥꯈꯪ",
+   "no_block": "ꯄꯥꯈꯪ",
+   "no_penalty": "ꯄꯥꯈꯪ",
+   "neither": "ꯄꯥꯈꯪ"
+  },
+  {
+   "en": "company",
+   "mni": "ꯀꯝꯄꯅꯤ",
+   "app": "ꯀꯝꯄꯅꯤ",
+   "no_block": "ꯀꯝꯄꯅꯤ",
+   "no_penalty": "ꯀꯝꯄꯅꯤ",
+   "neither": "ꯀꯝꯄꯅꯤ"
+  },
+  {
+   "en": "usually",
+   "mni": "ꯃꯍꯧꯁꯥꯅ",
+   "app": "ꯃꯍꯧꯁꯥꯅ",
+   "no_block": "ꯃꯍꯧꯁꯥꯅ",
+   "no_penalty": "ꯃꯍꯧꯁꯥꯅ",
+   "neither": "ꯃꯍꯧꯁꯥꯅ"
+  },
+  {
+   "en": "family",
+   "mni": "ꯏꯃꯨꯡ",
+   "app": "ꯏꯃꯨꯡ",
+   "no_block": "ꯏꯃꯨꯡ",
+   "no_penalty": "ꯏꯃꯨꯡ",
+   "neither": "ꯏꯃꯨꯡ"
+  },
+  {
+   "en": "second",
+   "mni": "ꯑꯅꯤꯁꯨꯕ",
+   "app": "ꯑꯅꯤꯁꯨꯕ",
+   "no_block": "ꯑꯅꯤꯁꯨꯕ",
+   "no_penalty": "ꯑꯅꯤꯁꯨꯕ",
+   "neither": "ꯑꯅꯤꯁꯨꯕ"
+  },
+  {
+   "en": "river",
+   "mni": "ꯇꯨꯔꯦꯜ",
+   "app": "ꯇꯨꯔꯦꯜ",
+   "no_block": "ꯇꯨꯔꯦꯜ",
+   "no_penalty": "ꯇꯨꯔꯦꯜ",
+   "neither": "ꯇꯨꯔꯦꯜ"
+  },
+  {
+   "en": "different",
+   "mni": "ꯇꯣꯉꯥꯟ",
+   "app": "ꯇꯣꯉꯥꯟ-ꯇꯣꯉꯥꯟꯕ",
+   "no_block": "ꯇꯣꯉꯥꯟ-ꯇꯣꯉꯥꯟꯕ",
+   "no_penalty": "ꯇꯣꯉꯥꯟ-ꯇꯣꯉꯥꯟꯕ",
+   "neither": "ꯇꯣꯉꯥꯟ-ꯇꯣꯉꯥꯟꯕ"
+  },
+  {
+   "en": "team",
+   "mni": "ꯇꯤꯝ",
+   "app": "ꯇꯤꯝ",
+   "no_block": "ꯇꯤꯝ",
+   "no_penalty": "ꯇꯤꯝ",
+   "neither": "ꯇꯤꯝ"
+  },
+  {
+   "en": "water",
+   "mni": "ꯏꯁꯤꯡ",
+   "app": "ꯏꯁꯤꯡ",
+   "no_block": "ꯏꯁꯤꯡ",
+   "no_penalty": "ꯏꯁꯤꯡ",
+   "neither": "ꯏꯁꯤꯡ"
+  },
+  {
+   "en": "died",
+   "mni": "ꯂꯩꯈꯤꯗꯦ",
+   "app": "ꯗꯦꯇꯥ",
+   "no_block": "ꯗꯦꯇꯥ",
+   "no_penalty": "ꯗꯦꯇꯥ",
+   "neither": "ꯗꯦꯇꯥ"
+  },
+  {
+   "en": "United",
+   "mni": "ꯌꯨꯅꯥꯏꯇꯦꯗ",
+   "app": "ꯌꯨꯅꯤꯠ",
+   "no_block": "ꯌꯨꯅꯤꯠ",
+   "no_penalty": "ꯌꯨꯅꯤꯠ",
+   "neither": "ꯌꯨꯅꯤꯠ"
+  },
+  {
+   "en": "However",
+   "mni": "ꯑꯣꯏꯅꯃꯛ",
+   "app": "ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ",
+   "no_block": "ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ",
+   "no_penalty": "ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ",
+   "neither": "ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ"
+  },
+  {
+   "en": "National",
+   "mni": "ꯅꯦꯁꯅꯦꯜ",
+   "app": "ꯅꯦꯁꯅꯦꯜ",
+   "no_block": "ꯅꯦꯁꯅꯦꯜ",
+   "no_penalty": "ꯅꯦꯁꯅꯦꯜ",
+   "neither": "ꯅꯦꯁꯅꯦꯜ"
+  },
+  {
+   "en": "city",
+   "mni": "ꯁꯍꯔ",
+   "app": "ꯁꯥꯃꯨ",
+   "no_block": "ꯁꯥꯃꯨ",
+   "no_penalty": "ꯁꯥꯃꯨ",
+   "neither": "ꯁꯥꯃꯨ"
+  },
+  {
+   "en": "state",
+   "mni": "ꯔꯥꯖ꯭ꯌ",
+   "app": "ꯁ꯭ꯇꯦꯠ",
+   "no_block": "ꯁ꯭ꯇꯦꯠ",
+   "no_penalty": "ꯁ꯭ꯇꯦꯠ",
+   "neither": "ꯁ꯭ꯇꯦꯠ"
+  },
+  {
+   "en": "first",
+   "mni": "ꯑꯍꯥꯟꯕ",
+   "app": "ꯑꯍꯥꯟꯕ",
+   "no_block": "ꯑꯍꯥꯟꯕ",
+   "no_penalty": "ꯑꯍꯥꯟꯕ",
+   "neither": "ꯑꯍꯥꯟꯕ"
+  }
+ ]
+}

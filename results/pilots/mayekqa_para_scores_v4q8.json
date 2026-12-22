@@ -1,0 +1,13 @@
+{
+ "v4q8": {
+  "knowledge (general+manipur)": 11.4,
+  "general": 11.2,
+  "manipur": 12.5,
+  "taught": 21.2,
+  "behaviour": 64.7,
+  "refusal_rate": 0.0,
+  "answers_in_mayek": 99.0,
+  "mean_answer_chars": 140,
+  "misspelt_per_1000_words": 4.6
+ }
+}

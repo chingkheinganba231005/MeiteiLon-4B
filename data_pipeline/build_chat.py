@@ -41,6 +41,12 @@ questions, and its answers held up better to reworded questions (results/pilots/
 thinking mode as good as v4's after an extra pass and read more questions correctly; the arms trained
 without them lost it. v5 raises --pivot-frac from 0.3 to 0.4, about the same 1,000 more rows.
 
+--drill N (a v5 candidate, off unless given) adds glossary_drill rows: the English-to-Mayek glossary mined
+from BPCC (data_pipeline/glossary.py, names checked by sound), its entries seen in 6 or more sentences with
+a Dice score of 0.6 or more, less a few misspelt ones and MayekQA's answer words, each drilled N times, eight words to a question
+and the answer in Mayek only. Pilot arm I found that six drills make a word turn up in translations of
+sentences the model has never seen, and two do not; arm J drills the whole glossary eight times.
+
 Rows sharing a word 8-gram with an evaluation set are dropped, and so are chat rows whose question
 matches a MayekQA general or Manipur question (bench/mayekqa.jsonl).
 
@@ -49,6 +55,7 @@ Usage:
   python sheets/ingest_checks.py native.json --seed SEED.xlsx --chat CHAT.xlsx   # the filled check sheets, then
   python -m data_pipeline.build_chat --base ... --out ... --native native.json     # the native speaker's fixes in
   python -m data_pipeline.build_chat --base ... --out ... --reword 0.5 --seed-think --pivot-frac 0.4   # v5
+  python -m data_pipeline.build_chat --base ... --out ... --drill 8               # with the glossary drills
   python -m data_pipeline.build_chat wiki-qa --pages mniwiki_pages.jsonl   # rebuild data_pipeline/chat/wiki_qa.jsonl.gz
 """
 from __future__ import annotations
@@ -608,6 +615,27 @@ def matches_heldout(en_question: str, heldout) -> bool:
 
 
 # ----------------------------------------------------------------------------- main
+def drill_rows(bpcc_path: str, mayekqa_path: str, dose: int, stats) -> list[dict]:
+    """The BPCC glossary's surer entries (6+ sentences, Dice >= 0.6), less misspelt ones and MayekQA's answer
+    words, each drilled `dose` times (data_pipeline.glossary.drill)."""
+    from data_pipeline.glossary import EN_WORD, drill, mine, well_formed
+    with open(bpcc_path, encoding="utf-8") as f:
+        pairs = [json.loads(l) for l in f]
+    gloss = [x for x in mine(pairs, sound=True) if x["dice"] >= 0.6 and x["en_sents"] >= 6]
+    stats["drill_dropped_misspelt"] = sum(not well_formed(x["mni"]) for x in gloss)
+    gloss = [x for x in gloss if well_formed(x["mni"])]
+    gold_en, gold_mni = set(), set()
+    with open(mayekqa_path, encoding="utf-8") as f:
+        for x in map(json.loads, f):
+            gold_en |= {w.lower() for g in x.get("gold_en") or [] for w in EN_WORD.findall(g)}
+            gold_mni |= {w for g in x.get("gold_mni") or [] for w in g.split()}
+    keep = [x for x in gloss if x["en"].lower() not in gold_en and x["mni"] not in gold_mni]
+    stats["drill_words"] = len(keep)
+    stats["drill_dropped_mayekqa"] = len(gloss) - len(keep)
+    return [row(f"drill-{i}", "glossary_drill", "cc-by-4.0", "glossary_drill", [{"role": "user", "content": q}], a)
+            for i, (q, a) in enumerate(drill(keep, dose))]
+
+
 def main():
     if len(sys.argv) > 1 and sys.argv[1] == "wiki-qa":
         ap = argparse.ArgumentParser()
@@ -638,6 +666,7 @@ def main():
     ap.add_argument("--native", help="the filled check sheets, read by sheets/ingest_checks.py (JSON)")
     ap.add_argument("--reword", type=float, default=0.0, help="share of short Mayek chat questions to retype (v5: 0.5)")
     ap.add_argument("--seed-think", action="store_true", help="every Mayek seed question once more as a thinking row (v5)")
+    ap.add_argument("--drill", type=int, default=0, help="each BPCC glossary word drilled this many times (0: none)")
     args = ap.parse_args()
     native = load_native(args.native)
     rng = random.Random(0)
@@ -668,6 +697,8 @@ def main():
     if args.reword:
         from data_pipeline.paraphrase import lexicon
         reword_questions(rows, args.reword, lexicon(args.bpcc), random.Random(1), stats)
+    if args.drill:
+        rows += drill_rows(args.bpcc, args.mayekqa, args.drill, stats)
 
     grams = eval_ngrams()
     heldout_mni = {q for _, q in heldout}

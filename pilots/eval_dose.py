@@ -4,6 +4,8 @@ right if the answer holds the glossary's Mayek word, bare or with a case ending.
 against BPCC's reference shows whether the drill hurts translation as a whole.
   python pilots/eval_dose.py URL NAME OUT.json
   python pilots/eval_dose.py compare BASE.json ARM.json     # word by word, per dose, with a sign test
+  python pilots/eval_dose.py totals BASE.json OTHER.json     # all doses together, and chrF++ on the distinct
+                                                            # sentences with a paired bootstrap (two files of a model)
 """
 import json
 import sys
@@ -59,8 +61,40 @@ def compare(base, arm):
     return res
 
 
+def totals(base, other, resamples=1000):
+    import random
+    from sacrebleu.metrics import CHRF
+    B, A = (json.load(open(f, encoding="utf-8"))["rows"] for f in (base, other))
+    b = {r["en"]: r for r in B}
+    res = {}
+    for k in ("alone_right", "in_sentence_right"):
+        gain = sum(1 for r in A if r[k] and not b[r["en"]][k])
+        loss = sum(1 for r in A if b[r["en"]][k] and not r[k])
+        res[k.replace("_right", "")] = {"base": sum(r[k] for r in B), "other": sum(r[k] for r in A),
+                                        "gained": gain, "lost": loss, "p": sign_p(gain, loss)}
+    sents = {}
+    for r in A:   # a sentence that holds two test words is translated the same way both times: count it once
+        sents.setdefault(r["sentence"], (r["reference"], b[r["en"]]["translation"], r["translation"]))
+    refs, h0, h1 = zip(*sents.values())
+    chrf = CHRF(word_order=2)
+    score = lambda hyp, idx: chrf.corpus_score([hyp[i] for i in idx], [[refs[i] for i in idx]]).score  # noqa: E731
+    idx = range(len(refs))
+    s0, s1 = score(h0, idx), score(h1, idx)
+    rng = random.Random(0)
+    diffs = sorted(score(h1, smp) - score(h0, smp) for smp in
+                   ([rng.randrange(len(refs)) for _ in idx] for _ in range(resamples)))
+    per = [chrf.sentence_score(y, [r]).score - chrf.sentence_score(x, [r]).score for r, x, y in zip(refs, h0, h1)]
+    res["sentences"] = {"n": len(refs), "chrf_base": round(s0, 2), "chrf_other": round(s1, 2), "diff": round(s1 - s0, 2),
+                        "ci95": [round(diffs[int(0.025 * resamples) - 1], 2), round(diffs[int(0.975 * resamples) - 1], 2)],
+                        "better": sum(d > 0 for d in per), "worse": sum(d < 0 for d in per)}
+    print(json.dumps(res, indent=1))
+    return res
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "compare":
         compare(*sys.argv[2:4])
+    elif sys.argv[1] == "totals":
+        totals(*sys.argv[2:4])
     else:
         run(*sys.argv[1:4])

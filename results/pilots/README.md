@@ -300,6 +300,69 @@ About six drills, then, and a word is used in new sentences. Arm J drills the wh
 with answers in Mayek only so that the rows' layout has nothing to leak, and asks whether the drilled words
 reach MayekQA's answers and what the drills cost when they are most of the training.
 
+## Where v4's words go: decoding and the 4-bit file
+
+Asked for a dose-test word alone, the apps' file of v4 writes 56 of the 415 right. `pilots/probe.py` scores,
+with v4's full bf16 weights, the right spelling against the word the apps' file wrote: for 161 of the 359
+misses the right spelling is the likelier of the two, and for 74 more it is less than 2 nats behind. v4
+nearly has many of the words it misses, so the same 415 words were asked again under other settings
+(`pilots/eval_decoding.py`):
+
+| v4 run as | file | right, of 415 | against the apps' file | tokens/s, 4 cores |
+|---|---:|---:|---|---:|
+| the web and phone apps: Q4_K_M, misspelt tokens blocked, repetition penalty 1.1 | 1.31 GB | 56 | | 10.2 |
+| the same without the block, without the penalty, without both | 1.31 GB | 56, 57, 57 | | |
+| Q4_K_M made again from the bf16 weights | 1.31 GB | 55 | | |
+| **Q4_K_M with an importance matrix** | 1.31 GB | **78** | 31 gained, 9 lost (p = 0.001) | 10.6 |
+| Q5_K_M | 1.44 GB | 74 | | 8.7 |
+| Q5_K_M with an importance matrix | 1.44 GB | 76 | | |
+| Q6_K | 1.58 GB | 75 | | 7.5 |
+| Q8_0, the server app's file | 2.05 GB | 77 | 32 gained, 11 lost (p = 0.002) | 15.6 |
+| bf16 in llama.cpp | 3.84 GB | 78 | | |
+| bf16 in transformers, greedy | | 79 | | |
+| bf16 in transformers, four beams | | 105 | 58 gained, 9 lost (p < 0.001) | |
+
+The llama.cpp rows other than the second use the apps' settings; the transformers rows block no tokens and
+have no repetition penalty, which the second row shows makes no difference. A word counts as right as in
+the dose test.
+
+* **The 4-bit file loses more than a quarter of v4's words.** The blocked tokens and the repetition penalty
+  cost nothing. Rounding the weights to 4 bits costs 22 of the 78 words the full weights get right, most of
+  them common: of the 139 words in 148 or more BPCC sentences, bf16 writes 46 right and the apps' file 31.
+  Five, six and eight bits lose 1 to 4. Every arm above runs on the apps' file, so the arms compare fairly
+  with each other and with v4, but all of them write fewer words than their weights know.
+* **An importance matrix gets the words back.** A Q4_K_M made with one keeps all 78 at the same size, from
+  51,200 tokens of v4's held-out chat rows (`pilots/calib_text.py`; the matrix is `v4-imatrix.gguf`), though
+  not the same 78: against bf16 it gains 11 words and loses 11, where Q8_0 differs in 3. In translations of the words' sentences the gain is smaller and within chance:
+  157 words where the apps' file uses 146 (28 gained, 17 lost, p = 0.14), and 0.6 chrF++ higher on the 273
+  distinct sentences (95% bootstrap interval -0.3 to +1.5).
+* **The 8-bit file translates better.** It uses 166 of the 415 words in its translations of their sentences
+  where the apps' file uses 146 (35 gained, 15 lost, p = 0.007), and scores 1.3 chrF++ higher on the 273
+  distinct sentences (95% bootstrap interval +0.5 to +2.1, better on 158 and worse on 108).
+* **MayekQA hardly moves.** Of its 105 knowledge questions the apps' file gets 12 right, the 8-bit file 13
+  and the calibrated 4-bit file 14; reworded, 26, 29 and 26 of 255. No pair differs by more than chance
+  allows. v4's misses there are misread questions and facts it does not have in Mayek (see "Where thinking
+  mode loses answers"), not spelling.
+* **But the calibrated file may lose taught answers.** On the reworded behaviour and taught questions it
+  lost 6 answers that the apps' file gets right and gained 1 (p = 0.13); the 8-bit file lost 2 and gained 3.
+  Asked "who are you?" with a typing slip it answered "hello, what are you?", asked ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?
+  it said "your name is Neil", and a week came out as five days. Against the 8-bit file, which is the
+  closest to the full weights, it lost 6 of these and gained none (p = 0.03). As written, the three files
+  get 10, 11 and 10 of the 25 right; of the reworded versions of questions they get right as written, the
+  apps' and 8-bit files get 77% and 78% right, the calibrated file 55%.
+* **Greedy decoding loses words too.** Four beams find 26 more than greedy decoding on the same weights
+  (79 to 105). The apps decode greedily, and llama.cpp's server has no beam search, so these are for
+  training to win: a model sure enough of a word for greedy decoding to find it, as the drills of H to J try.
+* On this 4-core x86 CPU the 8-bit file is the fastest, 15.6 tokens a second against 10.2 for Q4_K_M; it
+  needs the least unpacking. Phones and browsers were not measured.
+
+For the apps this means: the server app's 8-bit file is the safe one, never more than one answer behind
+the others on any test, and the best translator. The web and phone
+apps need a small file, and the calibrated 4-bit one writes the words but answers reworded identity
+questions worse, so they keep their file for now. Its calibration text holds few of the seed's conversations
+(about 1% of v4's held-out rows), which may be why; a matrix that also reads them is next. The 4B notebook
+makes an 8-bit and a calibrated 4-bit file and tests both against v4's two app files.
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
@@ -314,4 +377,9 @@ reach MayekQA's answers and what the drills cost when they are most of the train
 `dose_<arm>.json` (each word alone and in its sentence), `dose_compare*.json` (word by word: v4 against I,
 v4 against A, A against I), `paired_*.json`
 (question-by-question comparisons: `paired_para.json` is the reworded MayekQA, as `paired_A_B.json` with D
-and E added).
+and E added). For v4's own files: `decoding_server_v4.json` and `decoding_hf_v4.json` (the 415 words under
+each decoding setting), `probe_v4.json`, `quant_<type>.json` (the 415 words on each GGUF type, `-im` with
+the importance matrix `v4-imatrix.gguf`), `quant_speed.json`, `dose_v4q8.json` and `dose_v4q4im.json` (the
+8-bit and the calibrated 4-bit file on the dose test) with `dose_compare_*` and `dose_totals_*` against the
+apps' file, `mayekqa*_v4q8*` and `mayekqa*_v4q4im*` (MayekQA and its reworded set), and `paired_quant_*.json`
+(question by question; `_taught` is the behaviour and taught questions).

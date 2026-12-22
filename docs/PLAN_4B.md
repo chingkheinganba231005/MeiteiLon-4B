@@ -52,7 +52,7 @@ One resumable notebook on one A100 80GB. Estimated from the 2B run (about 10 h),
 | embedding stage | ~45 min |
 | continued pretraining | ~12 h |
 | SFT | ~3 h |
-| evaluation and GGUF | ~1 h |
+| evaluation and GGUF | ~1.5 h |
 | **total** | **~17 h** |
 
 A 40 GB card is too tight for full-parameter pretraining of the 4B: an estimated 36-38 GB even with 8-bit
@@ -64,9 +64,15 @@ decided (`SFT_V5_ARGS`). What it does:
 * Checkpoints go to Google Drive, one at a time. A 4B checkpoint with AdamW is about 25 GB, so it asks for
   about 60 GB free. After a disconnect, Run all skips finished stages and resumes training from the newest
   complete checkpoint; one cut off mid-save is skipped.
-* At the end it tests the 4B and v4 side by side the way the apps run them: Q4_K_M in llama.cpp, misspelt
-  tokens blocked, on MayekQA, MayekQA-para and the app-style translation tests.
-* It uploads the GGUF files only if the 4B beats v4 on both question sets and translates at least as well.
+* At the end it tests the 4B and v4 side by side the way the apps run them, in llama.cpp with misspelt
+  tokens blocked, file for file: Q8_0 (the server app's) and Q4_K_M (the web and phone apps'), on MayekQA,
+  MayekQA-para, the pilots' 415 words and, on Q8_0, the app-style translation tests. The 4B's Q4_K_M is
+  made with an importance matrix from the v5 chat data: v4's plain Q4_K_M writes 56 of the 415 words right
+  where its full weights write 78, and a Q4_K_M with an importance matrix 78 (`results/pilots/README.md`).
+  That calibrated file answered reworded identity and taught questions worse than v4's other files, though,
+  so a matrix that also reads the seed's conversations is being tested on v4 before the 4B uses one.
+* It uploads the GGUF files only if the 4B beats v4 (Q8_0 against Q8_0) on both question sets and
+  translates at least as well.
   The upload goes to a new private repo, so the apps keep running v4 until they are pointed at it.
 * The 4B's Q4_K_M file will be roughly twice the size of v4's 1.3 GB (an estimate). Whether the phone app
   can run it is a question for the app side.
@@ -136,7 +142,9 @@ decided (`SFT_V5_ARGS`). What it does:
    words v4 gets wrong, rare and middling ones, though its pretraining read the median word in 71 BPCC
    sentence pairs two to three times over. I's drill rows cost about one chrF++ point on those sentences,
    and their "word: Mayek" layout leaked into answers to lone words. J drills the whole glossary eight
-   times, with Mayek-only answers.
+   times, with Mayek-only answers. `build_chat --drill 8` adds the same kind of rows to the v5 data:
+   3,934 words, with MayekQA's answer words and two misspelt entries left out, in 3,936 rows, about 3% of
+   the mixture. It goes into `SFT_V5_ARGS` only if J's gain holds without costing more elsewhere.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

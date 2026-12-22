@@ -1,0 +1,22 @@
+{
+ "meiteilon-2b-v4-Q4_K_M": {
+  "tokens_per_second": 10.17,
+  "threads": 4
+ },
+ "v4-Q5_K_M": {
+  "tokens_per_second": 8.7,
+  "threads": 4
+ },
+ "v4-Q6_K": {
+  "tokens_per_second": 7.53,
+  "threads": 4
+ },
+ "v4-Q8_0": {
+  "tokens_per_second": 15.64,
+  "threads": 4
+ },
+ "v4-Q4_K_M-imatrix": {
+  "tokens_per_second": 10.62,
+  "threads": 4
+ }
+}

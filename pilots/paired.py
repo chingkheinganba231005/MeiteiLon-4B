@@ -11,6 +11,7 @@ questions move by a few answers, so the pairs say more than the totals.
     python pilots/paired.py v4 loraA loraB
     python pilots/paired.py --set think v4 loraA loraD
     python pilots/paired.py --set names v4 loraC loraF
+    python pilots/paired.py --cats behaviour,taught v4 v4q8 v4q4im   # other MayekQA categories (any set)
 """
 import json
 import re
@@ -20,7 +21,7 @@ from math import comb
 
 from paths import OUT
 
-KNOW = ("general", "manipur")
+KNOW = ("general", "manipur")   # --cats replaces these
 
 
 def load(path):
@@ -91,7 +92,11 @@ def main(arms):
 if __name__ == "__main__":
     args = sys.argv[1:]
     which = "para"
-    if args[:1] == ["--set"]:
-        which, args = args[1], args[2:]
+    while args[:1] in (["--set"], ["--cats"]):
+        if args[0] == "--set":
+            which = args[1]
+        else:
+            KNOW = tuple(args[1].split(","))
+        args = args[2:]
     arms = args or ["v4", "loraA", "loraB"]
     main(arms) if which == "para" else names(arms) if which == "names" else compare(arms, which)
