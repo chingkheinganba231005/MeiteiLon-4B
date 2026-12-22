@@ -108,7 +108,10 @@ decided (`SFT_V5_ARGS`). What it does:
    v4 on 10 that A got wrong), and that with the seed questions and 1,000 more chats as thinking rows it
    does not (D 30 of 105, v4 28) and the question is read correctly more often (46% of the knowledge
    questions read near-verbatim, against 37% for A and 40% for v4). SFT v5 adds them: `--seed-think`
-   and `--pivot-frac 0.4`. E and F are running.
+   and `--pivot-frac 0.4`. E, a second pass at Mayek-to-English reading with no thinking rows, kept
+   thinking mode just as well (E 32 of 105 with thinking on, A 20, D 30), so either kind of row keeps it.
+   v5 keeps all its reading rows, and any later short pass on top of it should mix in both kinds. F is
+   running.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

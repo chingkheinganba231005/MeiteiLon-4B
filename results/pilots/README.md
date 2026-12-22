@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to D finished on 2026-12-22. E and F are still running.
+Arms A to E finished on 2026-12-22. F is still running.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -10,13 +10,15 @@ Arms A to D finished on 2026-12-22. E and F are still running.
 | B | 18.76 | 18.57 | 17.83 | **45.0** | **37.51** | 14.3 | 70.0 | **12.5** | 64.7 |
 | C | | | | | | 10.5 | 70.0 | 9.0 | 64.7 |
 | D | | | | | | 12.4 | 90.0 | 9.8 | 88.2 |
+| E | | | | | | 11.4 | 70.0 | 12.2 | 70.6 |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | v4 | 26.7 | 40.0 | 40.0 | 3.0 | 18.7 | 0.8 | 12.4 |
 | A | 19.0 | 50.0 | 37.1 | 2.5 | 19.0 | 0.0 | 12.1 |
 | C | 21.0 | 50.0 | 34.3 | 5.1 | 25.5 | 3.8 | 21.9 |
-| D | **28.6** | 60.0 | **45.7** | | | | |
+| D | 28.6 | 60.0 | **45.7** | | | | |
+| E | **30.5** | 40.0 | 41.9 | | | | |
 
 T1 columns are chrF++: the first three against the answer v4 was trained on, the "same" columns against the
 arm's own answer to the question as written. MayekQA and names columns are percentages
@@ -90,10 +92,38 @@ Mayek is the step C and F work on.
 --seed-think --pivot-frac 0.4`). See `paired_think.json` and `paired_read.json` (`pilots/paired.py --set
 think`, `--set read`).
 
+## E: reading rows
+
+E trains on A's 1,000 rows plus 2,000 Mayek-to-English translation rows from BPCC, half of them everyday
+requests and questions. v4's translation rows come from the same corpus, so this is mostly a second pass
+at reading, with no thinking rows. Sentences that share six words with a MayekQA question were left out.
+
+* **Thinking mode holds, as with D.** E gets 32 of the 105 knowledge questions right with thinking on.
+  Question by question, E is right on 13 that A gets wrong and A on 1 (p = 0.002), and 13 to 3 against C
+  (p = 0.02). Against v4 it is 9 to 5 (p = 0.42) and against D 11 to 9.
+* **It reads a little better than A, less well than D.** 44 of the 105 knowledge questions are read
+  near-verbatim, against 39 for A, 42 for v4 and 48 for D (E against A 8 to 3, p = 0.23). Of the 13
+  questions only E gets right, A misreads 4 that E reads correctly (the Ramayana as the Rigveda, "In which
+  city is the Taj Mahal?" as "Where is the town of Tivoli located?"). In the other 9 both read the question
+  the same way, right or wrong, so most of E's gain is in answering.
+* **Without thinking, nothing changes.** MayekQA knowledge is 12 of 105, the same as v4; A has 16 (A 4 to
+  0, p = 0.13). On the reworded questions E gets 31 of 255 right, against 26 for A and 32 for B (E against A
+  10 to 5, p = 0.30), so it may help with rewordings too, but this run cannot show it.
+* It still writes names wrong. E reads "What is the capital of France?" correctly and says "Paris" in its
+  thinking, then writes ꯔꯤꯆꯥꯔ ("Richar") in the Mayek answer.
+
+So thinking mode is kept by either kind of row: thinking rows, or plain Mayek-to-English reading. What
+weakened it in A was an extra pass with neither. SFT v5 trains everything in one shuffled pass, so it
+needs nothing new from E, but it should keep all its Mayek-to-English rows (bpcc_mt, bpcc_extra_mt,
+bpcc_paragraph, chat_qmt). Any later short pass on top of v5, for example on rows rewritten by the native
+speaker, should mix in thinking rows and reading rows. See `paired_think.json`, `paired_read.json`,
+`paired_qa.json` and `paired_para.json`.
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
 `mayekqa_para_<arm>.scored.jsonl` (each answer, its back-translation and score),
 `mayekqa_scores_<arm>.json` and `mayekqa_para_scores_<arm>.json` (totals), `think_<arm>.scored.jsonl` and
 `think_scores_<arm>.json` (MayekQA with thinking on), `reading_<arm>.json` (how well it read the questions),
-`names_<arm>.json` (every name both ways), `paired_*.json` (question-by-question comparisons).
+`names_<arm>.json` (every name both ways), `paired_*.json` (question-by-question comparisons:
+`paired_para.json` is the reworded MayekQA, as `paired_A_B.json` with D and E added).
