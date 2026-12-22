@@ -1,0 +1,149 @@
+{
+ "drilled": {
+  "general-000": [
+   "paris"
+  ],
+  "general-001": [
+   "beijing"
+  ],
+  "general-008": [
+   "guwahati"
+  ],
+  "general-010": [
+   "aizawl"
+  ],
+  "general-018": [
+   "blue"
+  ],
+  "general-027": [
+   "armstrong"
+  ],
+  "general-029": [
+   "einstein"
+  ],
+  "general-030": [
+   "leonardo"
+  ],
+  "general-035": [
+   "yen"
+  ],
+  "general-049": [
+   "ganges"
+  ],
+  "general-052": [
+   "diamond"
+  ],
+  "general-053": [
+   "skin"
+  ],
+  "general-055": [
+   "brain"
+  ],
+  "general-071": [
+   "milk"
+  ],
+  "general-080": [
+   "diwali"
+  ],
+  "general-084": [
+   "vyasa"
+  ],
+  "manipur-010": [
+   "football"
+  ],
+  "manipur-013": [
+   "april",
+   "march"
+  ],
+  "manipur-014": [
+   "nagaland"
+  ]
+ },
+ "held": {
+  "general-005": [
+   "washington"
+  ],
+  "general-006": [
+   "moscow"
+  ],
+  "general-007": [
+   "bangkok"
+  ],
+  "general-009": [
+   "kohima"
+  ],
+  "general-013": [
+   "mercury"
+  ],
+  "general-014": [
+   "saturn"
+  ],
+  "general-025": [
+   "tagore"
+  ],
+  "general-031": [
+   "prasad",
+   "rajendra"
+  ],
+  "general-033": [
+   "lotus"
+  ],
+  "general-045": [
+   "sahara"
+  ],
+  "general-046": [
+   "asia"
+  ],
+  "general-056": [
+   "vitamin"
+  ],
+  "general-057": [
+   "nitrogen"
+  ],
+  "general-070": [
+   "yellow"
+  ],
+  "general-090": [
+   "disease",
+   "virus"
+  ],
+  "general-095": [
+   "nepal",
+   "tibet"
+  ],
+  "manipur-003": [
+   "dance"
+  ],
+  "manipur-009": [
+   "box"
+  ],
+  "manipur-011": [
+   "serpent"
+  ],
+  "manipur-015": [
+   "myanmar"
+  ]
+ },
+ "drilled_entries": {
+  "aizawl": "ꯑꯥꯏꯖꯣꯜ",
+  "april": "ꯑꯦꯄ꯭ꯔꯤꯜ",
+  "armstrong": "ꯑꯥꯔꯝꯁ꯭ꯇ꯭ꯔꯣꯡ",
+  "beijing": "ꯕꯩꯖꯤꯡ",
+  "blue": "ꯍꯤꯒꯣꯛ",
+  "brain": "ꯕ꯭ꯔꯦꯟ",
+  "diamond": "ꯗꯥꯏꯃꯟ",
+  "diwali": "ꯗꯤꯋꯥꯂꯤ",
+  "einstein": "ꯑꯥꯏꯟꯁꯇꯥꯏꯟ",
+  "football": "ꯐꯨꯠꯕꯣꯜ",
+  "ganges": "ꯒꯪꯒꯥ",
+  "guwahati": "ꯒꯨꯋꯥꯍꯥꯇꯤ",
+  "leonardo": "ꯂꯤꯌꯣꯅꯥꯔꯗꯣ",
+  "march": "ꯃꯥꯔꯆ",
+  "milk": "ꯁꯪꯒꯣꯝ",
+  "nagaland": "ꯅꯥꯒꯥꯂꯦꯟ",
+  "paris": "ꯄꯦꯔꯤꯁ",
+  "skin": "ꯎꯟꯁꯥ",
+  "vyasa": "ꯕ꯭ꯌꯥꯁ",
+  "yen": "ꯌꯦꯟꯒꯒꯤ"
+ }
+}

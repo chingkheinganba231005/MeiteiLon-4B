@@ -1,6 +1,6 @@
 # MeiteiLon-4B plan
 
-Last updated 21 Dec 2026.
+Last updated 22 Dec 2026.
 
 ## Goal
 
@@ -97,6 +97,8 @@ decided (`SFT_V5_ARGS`). What it does:
    | E | 2,000 Mayek → English reading rows |
    | F | C + 2,000 rows writing Mayek in Latin letters by sound |
    | G | C + the same 2,000 the other way, Latin sound spelling to Mayek |
+   | H | 908 rows of English words with their Mayek spelling from BPCC, each word twice |
+   | I | the same kind of rows for 415 words seen 0, 2, 6 or 16 times, with 300 of the questions (a dose test) |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA
@@ -122,9 +124,13 @@ decided (`SFT_V5_ARGS`). What it does:
    altogether. G learned to write a sound spelling in Mayek (30 of 236 names exact, C 2) but not to write
    English names (14 against C's 12), and its thinking mode kept the same share (57%), so writing-by-sound
    rows stay out of v5 as well. Asked to translate their own English answers with thinking off, the arms
-   lose the same words (172 right thinking, 174 translating), so the loss is in writing English words in
-   Mayek, not in thinking mode, and it happens even for words BPCC writes the same way many times (Paris
-   as ꯄꯦꯔꯤꯁ in all 119 sentences). This step is the first thing to measure on the 4B.
+   lose the same words (194 right thinking, 193 translating, over eight arms), so the loss is in writing
+   English words in Mayek, not in thinking mode, and it happens even for words BPCC writes the same way
+   many times (Paris as ꯄꯦꯔꯤꯁ in all 119 sentences). This step is the first thing to measure on the 4B.
+   H drilled 3,631 words mined from BPCC (`data_pipeline/glossary.py`), each twice: drilled words came out
+   right alone 11% of the time against A's 9% (p = 0.26), and the MayekQA questions whose answer words were
+   drilled did no better than those held out, so two drills are too few. H lost nothing elsewhere. I
+   measures how many it takes.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

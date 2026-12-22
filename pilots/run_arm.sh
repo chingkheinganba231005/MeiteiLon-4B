@@ -3,7 +3,7 @@
 # (greedy, repeat penalty 1.1, misspelt tokens blocked), then scoring.
 #   pilots/run_arm.sh v4                                  # v4 itself
 #   pilots/run_arm.sh loraA "$PILOT_OUT/train_A.jsonl"     # LoRA on train_A, then the tests
-# TESTS chooses the tests (default: t1 qa para think names; also: sound, write). MAX_ROWS=16 trains on 16 rows (smoke test).
+# TESTS chooses the tests (default: t1 qa para think names; also: sound, write, glossary, dose). MAX_ROWS=16 trains on 16 rows (smoke test).
 set -eu
 . "$(dirname "$0")/env.sh"
 NAME=$1; TRAIN=${2:-}
@@ -37,6 +37,8 @@ for t in $TESTS; do
     names) $PY pilots/eval_names.py "$URL" "$NAME" "$OUT/names_$NAME.json" ;;
     sound) $PY pilots/eval_sound.py "$URL" "$NAME" "$OUT/sound_$NAME.json" ;;
     write) $PY pilots/eval_sound.py "$URL" "$NAME" "$OUT/write_$NAME.json" --write ;;
+    glossary) $PY pilots/eval_glossary.py "$URL" "$NAME" "$OUT/glossary_$NAME.json" ;;
+    dose) $PY pilots/eval_dose.py "$URL" "$NAME" "$OUT/dose_$NAME.json" ;;
     *) echo "unknown test $t"; exit 1 ;;
   esac
 done

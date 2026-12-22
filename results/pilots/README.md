@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to G finished on 2026-12-22.
+Arms A to H finished on 2026-12-22.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -13,6 +13,7 @@ Arms A to G finished on 2026-12-22.
 | E | | | | | | 11.4 | 70.0 | 12.2 | 70.6 |
 | F | | | | | | 9.5 | 70.0 | | |
 | G | | | | | | 7.6 | 80.0 | | |
+| H | | | | | | 16.2 | 70.0 | | |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -23,6 +24,7 @@ Arms A to G finished on 2026-12-22.
 | E | **30.5** | 40.0 | 41.9 | | | | |
 | F | 22.9 | 50.0 | 38.1 | 4.7 | 25.4 | **9.7** | **30.6** |
 | G | 24.8 | 50.0 | 38.1 | **5.9** | **28.8** | 4.7 | 22.8 |
+| H | 21.9 | 50.0 | 39.0 | 2.5 | 18.7 | 1.3 | 13.6 |
 
 T1 columns are chrF++: the first three against the answer v4 was trained on, the "same" columns against the
 arm's own answer to the question as written. MayekQA and names columns are percentages
@@ -162,6 +164,7 @@ Mayek. Counting the knowledge questions whose English answer already holds the r
 | E | 55 | 30 (55%) | 32 |
 | F | 48 | 23 (48%) | 24 |
 | G | 44 | 25 (57%) | 26 |
+| H | 45 | 22 (49%) | 23 |
 
 Every arm loses about half of the answers it already has in English. D and E gain by getting more right in
 English, not by writing them better. Reading D's 22 lost answers, nearly all write a name or a term wrong:
@@ -214,14 +217,45 @@ asked to translate them into Mayek with thinking off and the apps' translation p
 | E | 55 | 30 | 32 |
 | F | 48 | 23 | 25 |
 | G | 44 | 25 | 20 |
+| H | 45 | 22 | 19 |
 
-Over all seven, 172 right when thinking and 174 when translating. Translating loses the same words: v4
+Over all eight, 194 right when thinking and 193 when translating. Translating loses the same words: v4
 translates "The capital of France is Paris." with ꯄꯥꯔꯛ ("park"), the Moon as ꯃꯣꯡ, the lotus as ꯂꯐꯣꯏ
 ("banana"). So the loss is not a weakness of thinking mode. The model does not produce these words in
 Mayek, although BPCC, which v4 trained on, has them many times: all 119 of its sentences with Paris write
 ꯄꯦꯔꯤꯁ, and most with the Moon, the lotus and spring write ꯊꯥ, ꯊꯝꯕꯥꯜ and ꯌꯦꯅꯤꯡꯊꯥ. None of their tokens is
 on the blocked list. Leaving out numbers, answers seen in under 10 BPCC sentences come out right in 16% of
 tries, in 10-99 sentences 39%, in 100 or more 48%: rarer words fare worse, but common ones are lost too.
+
+## H: drilling words
+
+H trains on A's 1,000 rows plus 908 rows that give English words with their Mayek spelling, eight to a row.
+The words come from BPCC (`data_pipeline/glossary.py`): for each English word in at least 6 of its
+sentences, the Mayek word that comes with it most consistently. 3,631 words, each in two rows. MayekQA's
+knowledge questions whose answer words are in the glossary were split at random: the words of 19 questions
+were drilled and those of the other 20 kept out (`glossary_split.json`), so that drilling a word can be told
+apart from drilling the test.
+
+* **Two drills do not teach a word.** Asked to translate 300 of the drilled words on their own, H gets 33
+  right (11.0%), A 27 and v4 26. Of 300 words kept out, H gets 21, A 18 and v4 15. Word by word, H is right
+  on 13 drilled words that A gets wrong and A on 7 (p = 0.26). Drilled Siliguri still comes out ꯁꯤꯜꯀꯤꯅꯤ,
+  California ꯂꯤꯀꯥꯁꯦ.
+* **The drilled questions do not improve.** With thinking on, H gets 2 of the 19 drilled questions right
+  and 3 of the 20 held out; A gets 1 and 3, v4 4 and 5. H writes a drilled word in a Mayek answer once
+  (Paris as ꯄꯦꯔꯤꯁ, as A does). Asked to translate its own English answer, it writes Paris as ꯔꯤꯆꯥꯔ.
+* **Without thinking nothing is lost, unlike F and G.** H gets 17 of the 105 knowledge questions right, A 16
+  (H right on 3 that A gets wrong, A on 2), v4 12 (5 to 0, p = 0.06) and G 8 (9 to 0, p = 0.004). Its
+  glossary rows have eight lines each, F's and G's rows mostly one. With thinking on it gets 23, A 20 (6 to
+  3) and v4 28 (3 to 8); it reads 41 questions near-verbatim (A 39) and leaves no answer empty. Names do not
+  change (6 of 236 into Mayek, as A).
+
+The scoring back-translates answers with IndicTrans2, which sometimes reads a wrong spelling as the right
+name from the sentence around it (A's ꯦꯔꯥꯁ in "ꯦꯔꯥꯁ is the capital of France" comes back as Paris), so the
+word counts above, which look for the glossary's Mayek word in the answer, are the stricter measure.
+
+Two drills are too few for one LoRA pass to learn a word, so H cannot say whether a learned word would carry
+into the answers. Arm I asks how many it takes. See `glossary_<arm>.json` (`pilots/eval_glossary.py`) and
+`glossary_test.json`.
 
 ## Files
 
@@ -231,6 +265,8 @@ tries, in 10-99 sentences 39%, in 100 or more 48%: rarer words fare worse, but c
 `think_scores_<arm>.json` (MayekQA with thinking on), `reading_<arm>.json` (how well it read the questions),
 `names_<arm>.json` (every name both ways), `sound_<arm>.json` (names written in Latin letters by sound),
 `write_<arm>.json` (names written in Mayek from their sound spelling), `writing_step.json`,
-`translate_step.json` and `translate_<arm>.scored.jsonl` (the English answers translated), `paired_*.json`
+`translate_step.json` and `translate_<arm>.scored.jsonl` (the English answers translated),
+`glossary_<arm>.json` (glossary words translated alone), `glossary_split.json` and `glossary_test.json`
+(what H drilled and what it kept out), `paired_*.json`
 (question-by-question comparisons: `paired_para.json` is the reworded MayekQA, as `paired_A_B.json` with D
 and E added).

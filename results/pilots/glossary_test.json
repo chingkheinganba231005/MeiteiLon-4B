@@ -1,0 +1,4206 @@
+{
+ "trained": [
+  {
+   "en": "phones",
+   "mni": "ꯐꯣꯟꯁꯤꯡ",
+   "dice": 0.75,
+   "en_sents": 28,
+   "both": 18
+  },
+  {
+   "en": "Microsoft",
+   "mni": "ꯃꯥꯏꯀ꯭ꯔꯣꯁꯣꯐ",
+   "dice": 0.976,
+   "en_sents": 108,
+   "both": 103
+  },
+  {
+   "en": "Guru",
+   "mni": "ꯒꯨꯔꯨ",
+   "dice": 0.742,
+   "en_sents": 108,
+   "both": 102
+  },
+  {
+   "en": "belt",
+   "mni": "ꯕꯦꯜꯠ",
+   "dice": 0.725,
+   "en_sents": 47,
+   "both": 33
+  },
+  {
+   "en": "Menon",
+   "mni": "ꯃꯦꯅꯟ",
+   "dice": 0.757,
+   "en_sents": 17,
+   "both": 14
+  },
+  {
+   "en": "James",
+   "mni": "ꯖꯦꯝꯁ",
+   "dice": 0.915,
+   "en_sents": 90,
+   "both": 81
+  },
+  {
+   "en": "Siliguri",
+   "mni": "ꯁꯤꯂꯤꯒꯨꯔꯤ",
+   "dice": 1.0,
+   "en_sents": 16,
+   "both": 16
+  },
+  {
+   "en": "models",
+   "mni": "ꯃꯣꯗꯦꯜꯁꯤꯡ",
+   "dice": 0.771,
+   "en_sents": 64,
+   "both": 42
+  },
+  {
+   "en": "Weightlifting",
+   "mni": "ꯋꯦꯠꯂꯤꯐꯇꯤꯡ",
+   "dice": 1.0,
+   "en_sents": 12,
+   "both": 12
+  },
+  {
+   "en": "Bernard",
+   "mni": "ꯕꯔꯅꯥꯔꯗ",
+   "dice": 0.741,
+   "en_sents": 11,
+   "both": 10
+  },
+  {
+   "en": "geological",
+   "mni": "ꯖꯤꯑꯣꯂꯣꯖꯤꯀꯦꯜ",
+   "dice": 0.706,
+   "en_sents": 10,
+   "both": 6
+  },
+  {
+   "en": "registration",
+   "mni": "ꯔꯦꯖꯤꯁꯇ꯭ꯔꯦꯁꯟ",
+   "dice": 0.943,
+   "en_sents": 53,
+   "both": 50
+  },
+  {
+   "en": "Madan",
+   "mni": "ꯃꯗꯟ",
+   "dice": 0.75,
+   "en_sents": 15,
+   "both": 15
+  },
+  {
+   "en": "Mishra",
+   "mni": "ꯃꯤꯁ꯭ꯔꯥ",
+   "dice": 0.785,
+   "en_sents": 40,
+   "both": 31
+  },
+  {
+   "en": "Mere",
+   "mni": "ꯃꯦꯔꯦ",
+   "dice": 0.737,
+   "en_sents": 17,
+   "both": 14
+  },
+  {
+   "en": "Jackie",
+   "mni": "ꯖꯦꯀꯤ",
+   "dice": 0.88,
+   "en_sents": 12,
+   "both": 11
+  },
+  {
+   "en": "Bikaner",
+   "mni": "ꯕꯤꯀꯥꯅꯦꯔ",
+   "dice": 0.963,
+   "en_sents": 13,
+   "both": 13
+  },
+  {
+   "en": "dividend",
+   "mni": "ꯗꯤꯕꯤꯗꯦꯟ",
+   "dice": 0.722,
+   "en_sents": 17,
+   "both": 13
+  },
+  {
+   "en": "traffic",
+   "mni": "ꯇ꯭ꯔꯥꯐꯤꯛ",
+   "dice": 0.904,
+   "en_sents": 165,
+   "both": 136
+  },
+  {
+   "en": "California",
+   "mni": "ꯀꯦꯂꯤꯐꯣꯔꯅꯤꯌꯥ",
+   "dice": 0.981,
+   "en_sents": 211,
+   "both": 206
+  },
+  {
+   "en": "Rana",
+   "mni": "ꯔꯥꯅꯥ",
+   "dice": 0.833,
+   "en_sents": 31,
+   "both": 30
+  },
+  {
+   "en": "heterochromia",
+   "mni": "ꯍꯦꯇꯦꯔꯣꯀ꯭ꯔꯣꯃꯤꯌꯥ",
+   "dice": 0.98,
+   "en_sents": 26,
+   "both": 25
+  },
+  {
+   "en": "Rico",
+   "mni": "ꯄ꯭ꯌꯨꯔꯇꯣ",
+   "dice": 0.737,
+   "en_sents": 12,
+   "both": 7
+  },
+  {
+   "en": "fever",
+   "mni": "ꯐꯤꯕꯔ",
+   "dice": 0.753,
+   "en_sents": 190,
+   "both": 116
+  },
+  {
+   "en": "Junagadh",
+   "mni": "ꯖꯨꯅꯥꯒꯔ",
+   "dice": 0.9,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "emergency",
+   "mni": "ꯏꯃꯔꯖꯦꯟꯁꯤ",
+   "dice": 0.711,
+   "en_sents": 152,
+   "both": 85
+  },
+  {
+   "en": "technology",
+   "mni": "ꯇꯦꯛꯅꯣꯂꯣꯖꯤ",
+   "dice": 0.718,
+   "en_sents": 218,
+   "both": 150
+  },
+  {
+   "en": "crease",
+   "mni": "ꯀ꯭ꯔꯤꯖ",
+   "dice": 0.769,
+   "en_sents": 11,
+   "both": 10
+  },
+  {
+   "en": "meningitis",
+   "mni": "ꯃꯦꯅꯤꯟꯖꯥꯏꯇꯤꯁ",
+   "dice": 0.87,
+   "en_sents": 13,
+   "both": 10
+  },
+  {
+   "en": "cancer",
+   "mni": "ꯀꯦꯟꯁꯔ",
+   "dice": 0.974,
+   "en_sents": 282,
+   "both": 281
+  },
+  {
+   "en": "bonfire",
+   "mni": "ꯃꯩꯖꯥꯎ",
+   "dice": 0.732,
+   "en_sents": 18,
+   "both": 15
+  },
+  {
+   "en": "Pulicat",
+   "mni": "ꯄꯨꯂꯤꯀꯠ",
+   "dice": 0.947,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "password",
+   "mni": "ꯄꯥꯁꯋꯔꯗ",
+   "dice": 0.828,
+   "en_sents": 15,
+   "both": 12
+  },
+  {
+   "en": "including",
+   "mni": "ꯌꯥꯎꯅ",
+   "dice": 0.802,
+   "en_sents": 775,
+   "both": 640
+  },
+  {
+   "en": "Kuwait",
+   "mni": "ꯀꯨꯋꯦꯠ",
+   "dice": 0.917,
+   "en_sents": 11,
+   "both": 11
+  },
+  {
+   "en": "gameplay",
+   "mni": "ꯒꯦꯝꯄ꯭ꯂꯦ",
+   "dice": 0.824,
+   "en_sents": 10,
+   "both": 7
+  },
+  {
+   "en": "Nagas",
+   "mni": "ꯅꯥꯒꯥꯁꯤꯡ",
+   "dice": 0.875,
+   "en_sents": 18,
+   "both": 14
+  },
+  {
+   "en": "Goa",
+   "mni": "ꯒꯣꯋꯥ",
+   "dice": 0.858,
+   "en_sents": 99,
+   "both": 94
+  },
+  {
+   "en": "submitted",
+   "mni": "ꯊꯥꯖꯤꯟꯈ꯭ꯔꯕ",
+   "dice": 0.719,
+   "en_sents": 72,
+   "both": 41
+  },
+  {
+   "en": "cable",
+   "mni": "ꯀꯦꯕꯜ",
+   "dice": 0.876,
+   "en_sents": 56,
+   "both": 53
+  },
+  {
+   "en": "cats",
+   "mni": "ꯍꯧꯗꯣꯡꯁꯤꯡ",
+   "dice": 0.851,
+   "en_sents": 26,
+   "both": 20
+  },
+  {
+   "en": "Orthodox",
+   "mni": "ꯑꯣꯔꯊꯣꯗꯣꯛꯁ",
+   "dice": 0.861,
+   "en_sents": 40,
+   "both": 31
+  },
+  {
+   "en": "Rachel",
+   "mni": "ꯔꯦꯆꯦꯜ",
+   "dice": 0.909,
+   "en_sents": 11,
+   "both": 10
+  },
+  {
+   "en": "Konkan",
+   "mni": "ꯀꯣꯟꯀꯟ",
+   "dice": 0.947,
+   "en_sents": 20,
+   "both": 18
+  },
+  {
+   "en": "ammonium",
+   "mni": "ꯑꯦꯃꯣꯅꯤꯌꯝ",
+   "dice": 0.778,
+   "en_sents": 10,
+   "both": 7
+  },
+  {
+   "en": "Prayag",
+   "mni": "ꯄ꯭ꯔꯌꯥꯒ",
+   "dice": 0.81,
+   "en_sents": 18,
+   "both": 17
+  },
+  {
+   "en": "taluk",
+   "mni": "ꯇꯥꯂꯨꯛ",
+   "dice": 0.897,
+   "en_sents": 36,
+   "both": 35
+  },
+  {
+   "en": "coaches",
+   "mni": "ꯀꯣꯆꯁꯤꯡ",
+   "dice": 0.85,
+   "en_sents": 23,
+   "both": 17
+  },
+  {
+   "en": "Gulf",
+   "mni": "ꯒꯜꯐ",
+   "dice": 0.874,
+   "en_sents": 44,
+   "both": 38
+  },
+  {
+   "en": "Puducherry",
+   "mni": "ꯄꯨꯗꯨꯆꯦꯔꯤ",
+   "dice": 0.96,
+   "en_sents": 37,
+   "both": 36
+  },
+  {
+   "en": "tomorrow",
+   "mni": "ꯍꯌꯦꯡ",
+   "dice": 0.881,
+   "en_sents": 123,
+   "both": 107
+  },
+  {
+   "en": "Narayan",
+   "mni": "ꯅꯥꯔꯥꯌꯟ",
+   "dice": 0.784,
+   "en_sents": 67,
+   "both": 60
+  },
+  {
+   "en": "asbestos",
+   "mni": "ꯑꯦꯁꯕꯦꯁꯇꯣꯁ",
+   "dice": 0.9,
+   "en_sents": 11,
+   "both": 9
+  },
+  {
+   "en": "Stadium",
+   "mni": "ꯁ꯭ꯇꯦꯗꯤꯌꯝ",
+   "dice": 0.87,
+   "en_sents": 157,
+   "both": 127
+  },
+  {
+   "en": "Statistical",
+   "mni": "ꯁ꯭ꯇꯦꯇꯤꯁꯇꯤꯀꯦꯜ",
+   "dice": 0.773,
+   "en_sents": 23,
+   "both": 17
+  },
+  {
+   "en": "thermal",
+   "mni": "ꯊꯔꯃꯦꯜ",
+   "dice": 0.778,
+   "en_sents": 29,
+   "both": 21
+  },
+  {
+   "en": "registered",
+   "mni": "ꯔꯦꯖꯤꯁꯇꯔ",
+   "dice": 0.711,
+   "en_sents": 150,
+   "both": 113
+  },
+  {
+   "en": "Darjeeling",
+   "mni": "ꯗꯥꯔꯖꯤꯂꯤꯡ",
+   "dice": 0.962,
+   "en_sents": 38,
+   "both": 38
+  },
+  {
+   "en": "Baltimore",
+   "mni": "ꯕꯥꯜꯇꯤꯃꯣꯔ",
+   "dice": 0.933,
+   "en_sents": 16,
+   "both": 14
+  },
+  {
+   "en": "Tuesday",
+   "mni": "ꯂꯩꯕꯥꯛꯄꯣꯛꯄ",
+   "dice": 0.902,
+   "en_sents": 82,
+   "both": 74
+  },
+  {
+   "en": "polythene",
+   "mni": "ꯄꯣꯂꯤꯊꯤꯟ",
+   "dice": 0.846,
+   "en_sents": 15,
+   "both": 11
+  },
+  {
+   "en": "corpus",
+   "mni": "ꯀꯣꯔꯄꯁ",
+   "dice": 0.783,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "Humayun",
+   "mni": "ꯍꯨꯃꯥꯌꯨꯟ",
+   "dice": 0.877,
+   "en_sents": 57,
+   "both": 57
+  },
+  {
+   "en": "Charlotte",
+   "mni": "ꯆꯥꯔꯂꯣꯠ",
+   "dice": 0.783,
+   "en_sents": 14,
+   "both": 9
+  },
+  {
+   "en": "Malik",
+   "mni": "ꯃꯥꯂꯤꯛ",
+   "dice": 0.767,
+   "en_sents": 43,
+   "both": 28
+  },
+  {
+   "en": "Vedanta",
+   "mni": "ꯕꯦꯗꯥꯟꯇ",
+   "dice": 0.9,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "Rebecca",
+   "mni": "ꯔꯦꯕꯦꯀꯥ",
+   "dice": 0.947,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "Aboriginal",
+   "mni": "ꯑꯦꯕꯣꯔꯤꯖꯤꯅꯦꯜ",
+   "dice": 0.71,
+   "en_sents": 20,
+   "both": 11
+  },
+  {
+   "en": "Collins",
+   "mni": "ꯀꯣꯂꯤꯟꯁ",
+   "dice": 0.842,
+   "en_sents": 11,
+   "both": 8
+  },
+  {
+   "en": "fiction",
+   "mni": "ꯐꯤꯛꯁꯟ",
+   "dice": 0.835,
+   "en_sents": 42,
+   "both": 33
+  },
+  {
+   "en": "trilogy",
+   "mni": "ꯇ꯭ꯔꯤꯂꯣꯖꯤ",
+   "dice": 0.706,
+   "en_sents": 11,
+   "both": 6
+  },
+  {
+   "en": "Hitler",
+   "mni": "ꯍꯤꯠꯂꯔ",
+   "dice": 0.865,
+   "en_sents": 18,
+   "both": 16
+  },
+  {
+   "en": "macrophages",
+   "mni": "ꯃꯦꯀ꯭ꯔꯣꯐꯦꯖꯁꯤꯡ",
+   "dice": 0.96,
+   "en_sents": 13,
+   "both": 12
+  },
+  {
+   "en": "Kanyakumari",
+   "mni": "ꯀꯟꯌꯥꯀꯨꯃꯥꯔꯤ",
+   "dice": 0.88,
+   "en_sents": 14,
+   "both": 11
+  },
+  {
+   "en": "Instacart",
+   "mni": "ꯏꯟꯁꯇꯥꯀꯥꯔꯠ",
+   "dice": 0.859,
+   "en_sents": 68,
+   "both": 55
+  },
+  {
+   "en": "Vinod",
+   "mni": "ꯕꯤꯅꯣꯗ",
+   "dice": 1.0,
+   "en_sents": 17,
+   "both": 17
+  },
+  {
+   "en": "Ranchi",
+   "mni": "ꯔꯥꯟꯆꯤ",
+   "dice": 0.957,
+   "en_sents": 12,
+   "both": 11
+  },
+  {
+   "en": "fingers",
+   "mni": "ꯈꯨꯠꯁꯥꯁꯤꯡ",
+   "dice": 0.78,
+   "en_sents": 24,
+   "both": 16
+  },
+  {
+   "en": "foothills",
+   "mni": "ꯆꯤꯡꯈꯣꯡ",
+   "dice": 0.842,
+   "en_sents": 26,
+   "both": 24
+  },
+  {
+   "en": "Renewal",
+   "mni": "ꯔꯤꯅ꯭ꯌꯨꯋꯦꯜ",
+   "dice": 0.945,
+   "en_sents": 28,
+   "both": 26
+  },
+  {
+   "en": "Phogat",
+   "mni": "ꯐꯣꯒꯠ",
+   "dice": 0.889,
+   "en_sents": 10,
+   "both": 8
+  },
+  {
+   "en": "cars",
+   "mni": "ꯀꯥꯔꯁꯤꯡ",
+   "dice": 0.739,
+   "en_sents": 74,
+   "both": 44
+  },
+  {
+   "en": "Florida",
+   "mni": "ꯐ꯭ꯂꯣꯔꯤꯗꯥ",
+   "dice": 0.968,
+   "en_sents": 96,
+   "both": 90
+  },
+  {
+   "en": "blues",
+   "mni": "ꯕ꯭ꯂꯨꯁ",
+   "dice": 0.72,
+   "en_sents": 15,
+   "both": 9
+  },
+  {
+   "en": "Lahore",
+   "mni": "ꯂꯥꯍꯣꯔ",
+   "dice": 0.912,
+   "en_sents": 71,
+   "both": 62
+  },
+  {
+   "en": "Romeo",
+   "mni": "ꯔꯣꯃꯤꯌꯣ",
+   "dice": 0.75,
+   "en_sents": 10,
+   "both": 6
+  },
+  {
+   "en": "operators",
+   "mni": "ꯑꯣꯄꯔꯦꯇꯔꯁꯤꯡ",
+   "dice": 0.75,
+   "en_sents": 15,
+   "both": 9
+  },
+  {
+   "en": "Chandragupta",
+   "mni": "ꯆꯟꯗ꯭ꯔꯒꯨꯞꯇ",
+   "dice": 0.895,
+   "en_sents": 64,
+   "both": 64
+  },
+  {
+   "en": "Stanley",
+   "mni": "ꯁ꯭ꯇꯦꯟꯂꯤ",
+   "dice": 0.991,
+   "en_sents": 53,
+   "both": 53
+  },
+  {
+   "en": "Dham",
+   "mni": "ꯙꯥꯝ",
+   "dice": 0.8,
+   "en_sents": 10,
+   "both": 8
+  },
+  {
+   "en": "Portland",
+   "mni": "ꯄꯣꯔꯠꯂꯦꯟ",
+   "dice": 0.952,
+   "en_sents": 11,
+   "both": 10
+  },
+  {
+   "en": "Purnima",
+   "mni": "ꯄꯨꯔꯅꯤꯃꯥ",
+   "dice": 0.868,
+   "en_sents": 46,
+   "both": 46
+  },
+  {
+   "en": "Thursday",
+   "mni": "ꯁꯒꯣꯜꯁꯦꯟ",
+   "dice": 0.758,
+   "en_sents": 59,
+   "both": 36
+  },
+  {
+   "en": "Sprint",
+   "mni": "ꯁ꯭ꯄ꯭ꯔꯤꯟꯠ",
+   "dice": 0.909,
+   "en_sents": 10,
+   "both": 10
+  },
+  {
+   "en": "Roy",
+   "mni": "ꯔꯣꯏ",
+   "dice": 0.854,
+   "en_sents": 40,
+   "both": 35
+  },
+  {
+   "en": "faculty",
+   "mni": "ꯐꯦꯀꯜꯇꯤ",
+   "dice": 0.923,
+   "en_sents": 21,
+   "both": 18
+  },
+  {
+   "en": "Jayanti",
+   "mni": "ꯖꯌꯟꯇꯤ",
+   "dice": 0.939,
+   "en_sents": 26,
+   "both": 23
+  },
+  {
+   "en": "athletics",
+   "mni": "ꯑꯦꯊꯂꯦꯇꯤꯛꯁ",
+   "dice": 0.896,
+   "en_sents": 37,
+   "both": 30
+  },
+  {
+   "en": "Sachin",
+   "mni": "ꯁꯆꯤꯟ",
+   "dice": 0.941,
+   "en_sents": 25,
+   "both": 24
+  },
+  {
+   "en": "Rajputs",
+   "mni": "ꯔꯥꯖꯄꯨꯠꯁꯤꯡ",
+   "dice": 0.939,
+   "en_sents": 26,
+   "both": 23
+  },
+  {
+   "en": "batteries",
+   "mni": "ꯕꯦꯇ꯭ꯔꯤꯁꯤꯡ",
+   "dice": 0.737,
+   "en_sents": 35,
+   "both": 21
+  },
+  {
+   "en": "budgets",
+   "mni": "ꯕꯖꯦꯠꯁꯤꯡ",
+   "dice": 0.778,
+   "en_sents": 11,
+   "both": 7
+  },
+  {
+   "en": "Khasi",
+   "mni": "ꯈꯥꯁꯤ",
+   "dice": 0.857,
+   "en_sents": 28,
+   "both": 27
+  },
+  {
+   "en": "goddess",
+   "mni": "ꯂꯥꯏꯔꯦꯝꯕꯤ",
+   "dice": 0.824,
+   "en_sents": 133,
+   "both": 115
+  },
+  {
+   "en": "tables",
+   "mni": "ꯇꯦꯕꯜꯁꯤꯡ",
+   "dice": 0.885,
+   "en_sents": 28,
+   "both": 23
+  },
+  {
+   "en": "NATO",
+   "mni": "ꯅꯦꯇꯣ",
+   "dice": 0.842,
+   "en_sents": 10,
+   "both": 8
+  },
+  {
+   "en": "Thumri",
+   "mni": "ꯊꯨꯃꯔꯤ",
+   "dice": 0.737,
+   "en_sents": 24,
+   "both": 14
+  },
+  {
+   "en": "therapist",
+   "mni": "ꯊꯦꯔꯥꯄꯤꯁꯠ",
+   "dice": 0.759,
+   "en_sents": 13,
+   "both": 11
+  },
+  {
+   "en": "Indiana",
+   "mni": "ꯏꯟꯗꯤꯌꯥꯅꯥ",
+   "dice": 0.857,
+   "en_sents": 35,
+   "both": 30
+  },
+  {
+   "en": "Creek",
+   "mni": "ꯀ꯭ꯔꯤꯛ",
+   "dice": 0.837,
+   "en_sents": 19,
+   "both": 18
+  },
+  {
+   "en": "Joseph",
+   "mni": "ꯖꯣꯁꯦꯐ",
+   "dice": 0.795,
+   "en_sents": 32,
+   "both": 31
+  },
+  {
+   "en": "surrender",
+   "mni": "ꯁꯔꯦꯟꯗꯔ",
+   "dice": 0.746,
+   "en_sents": 39,
+   "both": 25
+  },
+  {
+   "en": "walls",
+   "mni": "ꯐꯛꯂꯥꯡꯁꯤꯡ",
+   "dice": 0.795,
+   "en_sents": 88,
+   "both": 58
+  },
+  {
+   "en": "prognosis",
+   "mni": "ꯄ꯭ꯔꯣꯒꯅꯣꯁꯤꯁ",
+   "dice": 0.706,
+   "en_sents": 11,
+   "both": 6
+  },
+  {
+   "en": "aegypti",
+   "mni": "ꯑꯦꯖꯤꯞꯇꯤ",
+   "dice": 0.952,
+   "en_sents": 11,
+   "both": 10
+  },
+  {
+   "en": "ultraviolet",
+   "mni": "ꯑꯜꯇ꯭ꯔꯥꯚꯥꯏꯑꯣꯂꯦꯠ",
+   "dice": 0.81,
+   "en_sents": 24,
+   "both": 17
+  },
+  {
+   "en": "iPod",
+   "mni": "ꯑꯥꯏꯄꯣꯗ",
+   "dice": 0.947,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "ghosts",
+   "mni": "ꯚꯨꯠꯁꯤꯡ",
+   "dice": 0.788,
+   "en_sents": 20,
+   "both": 13
+  },
+  {
+   "en": "screening",
+   "mni": "ꯁ꯭ꯀ꯭ꯔꯤꯅꯤꯡ",
+   "dice": 0.761,
+   "en_sents": 41,
+   "both": 27
+  },
+  {
+   "en": "Honduras",
+   "mni": "ꯍꯣꯟꯗꯨꯔꯁ",
+   "dice": 0.889,
+   "en_sents": 10,
+   "both": 8
+  },
+  {
+   "en": "Symphony",
+   "mni": "ꯁꯤꯝꯐꯅꯤ",
+   "dice": 0.727,
+   "en_sents": 13,
+   "both": 8
+  },
+  {
+   "en": "Buxar",
+   "mni": "ꯕꯛꯁꯔ",
+   "dice": 0.842,
+   "en_sents": 11,
+   "both": 8
+  },
+  {
+   "en": "Gospel",
+   "mni": "ꯒꯣꯁꯄꯦꯜ",
+   "dice": 0.774,
+   "en_sents": 13,
+   "both": 12
+  },
+  {
+   "en": "granite",
+   "mni": "ꯒ꯭ꯔꯦꯅꯥꯏꯠ",
+   "dice": 0.958,
+   "en_sents": 25,
+   "both": 23
+  },
+  {
+   "en": "penis",
+   "mni": "ꯄꯤꯅꯁ",
+   "dice": 0.727,
+   "en_sents": 27,
+   "both": 16
+  },
+  {
+   "en": "graphics",
+   "mni": "ꯒ꯭ꯔꯥꯐꯤꯛꯁ",
+   "dice": 0.977,
+   "en_sents": 22,
+   "both": 21
+  },
+  {
+   "en": "Wellington",
+   "mni": "ꯋꯦꯂꯤꯡꯇꯟ",
+   "dice": 0.889,
+   "en_sents": 10,
+   "both": 8
+  },
+  {
+   "en": "Pittsburgh",
+   "mni": "ꯄꯤꯠꯁꯕꯔꯒ",
+   "dice": 0.879,
+   "en_sents": 46,
+   "both": 40
+  },
+  {
+   "en": "Skåne",
+   "mni": "ꯁ꯭ꯀꯥꯅꯦ",
+   "dice": 0.9,
+   "en_sents": 11,
+   "both": 9
+  },
+  {
+   "en": "Takraw",
+   "mni": "ꯇꯥꯀ꯭ꯔꯣ",
+   "dice": 0.956,
+   "en_sents": 46,
+   "both": 43
+  },
+  {
+   "en": "Srinivas",
+   "mni": "ꯁ꯭ꯔꯤꯅꯤꯕꯥꯁ",
+   "dice": 0.922,
+   "en_sents": 55,
+   "both": 53
+  },
+  {
+   "en": "Manchester",
+   "mni": "ꯃꯦꯟꯆꯦꯁꯇꯔ",
+   "dice": 0.779,
+   "en_sents": 47,
+   "both": 30
+  },
+  {
+   "en": "Sudan",
+   "mni": "ꯁꯨꯗꯥꯟ",
+   "dice": 0.857,
+   "en_sents": 18,
+   "both": 18
+  },
+  {
+   "en": "Tamil",
+   "mni": "ꯇꯥꯃꯤꯜ",
+   "dice": 0.82,
+   "en_sents": 587,
+   "both": 426
+  },
+  {
+   "en": "College",
+   "mni": "ꯀꯣꯂꯦꯖ",
+   "dice": 0.875,
+   "en_sents": 330,
+   "both": 307
+  },
+  {
+   "en": "ischemic",
+   "mni": "ꯏꯁꯀꯦꯃꯤꯛ",
+   "dice": 0.867,
+   "en_sents": 34,
+   "both": 26
+  },
+  {
+   "en": "Assembly",
+   "mni": "ꯑꯦꯁꯦꯝꯕ꯭ꯂꯤ",
+   "dice": 0.87,
+   "en_sents": 200,
+   "both": 157
+  },
+  {
+   "en": "Ronaldo",
+   "mni": "ꯔꯣꯅꯥꯜꯗꯣ",
+   "dice": 0.97,
+   "en_sents": 16,
+   "both": 16
+  },
+  {
+   "en": "autoimmune",
+   "mni": "ꯑꯣꯇꯣꯏꯃ꯭ꯌꯨꯟ",
+   "dice": 0.909,
+   "en_sents": 18,
+   "both": 15
+  },
+  {
+   "en": "amla",
+   "mni": "ꯍꯩꯀ꯭ꯔꯨ",
+   "dice": 0.807,
+   "en_sents": 24,
+   "both": 23
+  },
+  {
+   "en": "Sattriya",
+   "mni": "ꯁꯠꯇ꯭ꯔꯤꯌꯥ",
+   "dice": 0.889,
+   "en_sents": 20,
+   "both": 16
+  },
+  {
+   "en": "severity",
+   "mni": "ꯁꯥꯊꯤꯕꯒꯤ",
+   "dice": 0.727,
+   "en_sents": 30,
+   "both": 20
+  },
+  {
+   "en": "Celtic",
+   "mni": "ꯁꯦꯜꯇꯤꯛ",
+   "dice": 0.769,
+   "en_sents": 22,
+   "both": 15
+  },
+  {
+   "en": "routines",
+   "mni": "ꯔꯨꯇꯤꯟꯁꯤꯡ",
+   "dice": 0.8,
+   "en_sents": 15,
+   "both": 10
+  },
+  {
+   "en": "Europe",
+   "mni": "ꯌꯨꯔꯣꯞ",
+   "dice": 0.832,
+   "en_sents": 300,
+   "both": 279
+  },
+  {
+   "en": "tehsil",
+   "mni": "ꯇꯦꯍꯁꯤꯜ",
+   "dice": 0.885,
+   "en_sents": 26,
+   "both": 23
+  },
+  {
+   "en": "Marina",
+   "mni": "ꯃꯦꯔꯤꯅꯥ",
+   "dice": 0.762,
+   "en_sents": 13,
+   "both": 8
+  },
+  {
+   "en": "Shekhar",
+   "mni": "ꯁꯦꯈꯔ",
+   "dice": 0.923,
+   "en_sents": 24,
+   "both": 24
+  },
+  {
+   "en": "Bayern",
+   "mni": "ꯕꯦꯌꯔꯟ",
+   "dice": 0.776,
+   "en_sents": 30,
+   "both": 19
+  },
+  {
+   "en": "boarding",
+   "mni": "ꯕꯣꯔꯗꯤꯡ",
+   "dice": 0.783,
+   "en_sents": 14,
+   "both": 9
+  },
+  {
+   "en": "Devgan",
+   "mni": "ꯑꯖꯌ",
+   "dice": 0.72,
+   "en_sents": 11,
+   "both": 9
+  },
+  {
+   "en": "malls",
+   "mni": "ꯃꯣꯜꯁꯤꯡ",
+   "dice": 0.72,
+   "en_sents": 16,
+   "both": 9
+  },
+  {
+   "en": "chairman",
+   "mni": "ꯆꯦꯌꯔꯃꯦꯟ",
+   "dice": 0.776,
+   "en_sents": 95,
+   "both": 64
+  },
+  {
+   "en": "silica",
+   "mni": "ꯁꯤꯂꯤꯀꯥ",
+   "dice": 0.957,
+   "en_sents": 22,
+   "both": 22
+  },
+  {
+   "en": "Connecticut",
+   "mni": "ꯀꯅꯦꯛꯇꯤꯀꯠ",
+   "dice": 0.897,
+   "en_sents": 16,
+   "both": 13
+  },
+  {
+   "en": "Jamaica",
+   "mni": "ꯖꯃꯥꯏꯀꯥ",
+   "dice": 0.878,
+   "en_sents": 21,
+   "both": 18
+  },
+  {
+   "en": "Governor",
+   "mni": "ꯒꯕꯔꯅꯔ",
+   "dice": 0.844,
+   "en_sents": 248,
+   "both": 214
+  },
+  {
+   "en": "Linda",
+   "mni": "ꯂꯤꯟꯗꯥ",
+   "dice": 0.762,
+   "en_sents": 12,
+   "both": 8
+  },
+  {
+   "en": "Jaidev",
+   "mni": "ꯖꯩꯗꯦꯕ",
+   "dice": 0.789,
+   "en_sents": 21,
+   "both": 15
+  },
+  {
+   "en": "cake",
+   "mni": "ꯀꯦꯛ",
+   "dice": 0.733,
+   "en_sents": 39,
+   "both": 37
+  },
+  {
+   "en": "appendix",
+   "mni": "ꯑꯦꯄꯦꯟꯗꯤꯛꯁ",
+   "dice": 1.0,
+   "en_sents": 12,
+   "both": 12
+  },
+  {
+   "en": "Chauhan",
+   "mni": "ꯆꯧꯍꯥꯟ",
+   "dice": 0.914,
+   "en_sents": 34,
+   "both": 32
+  },
+  {
+   "en": "Tapti",
+   "mni": "ꯇꯥꯞꯇꯤ",
+   "dice": 0.96,
+   "en_sents": 12,
+   "both": 12
+  },
+  {
+   "en": "Jackets",
+   "mni": "ꯖꯦꯀꯦꯠꯁ",
+   "dice": 0.889,
+   "en_sents": 10,
+   "both": 8
+  },
+  {
+   "en": "sandstone",
+   "mni": "ꯁꯦꯟꯁ꯭ꯇꯣꯟ",
+   "dice": 0.714,
+   "en_sents": 18,
+   "both": 10
+  },
+  {
+   "en": "petrol",
+   "mni": "ꯄꯦꯇ꯭ꯔꯣꯜ",
+   "dice": 0.815,
+   "en_sents": 11,
+   "both": 11
+  },
+  {
+   "en": "Srivijaya",
+   "mni": "ꯁ꯭ꯔꯤꯕꯤꯖꯌ",
+   "dice": 1.0,
+   "en_sents": 12,
+   "both": 12
+  },
+  {
+   "en": "automated",
+   "mni": "ꯑꯣꯇꯣꯃꯦꯇꯦꯗ",
+   "dice": 0.7,
+   "en_sents": 12,
+   "both": 7
+  },
+  {
+   "en": "phone",
+   "mni": "ꯐꯣꯟ",
+   "dice": 0.758,
+   "en_sents": 291,
+   "both": 279
+  },
+  {
+   "en": "Salman",
+   "mni": "ꯁꯜꯃꯥꯟ",
+   "dice": 0.982,
+   "en_sents": 29,
+   "both": 28
+  },
+  {
+   "en": "Gandhi",
+   "mni": "ꯒꯥꯟꯙꯤ",
+   "dice": 0.856,
+   "en_sents": 222,
+   "both": 211
+  },
+  {
+   "en": "Patna",
+   "mni": "ꯄꯠꯅꯥ",
+   "dice": 0.915,
+   "en_sents": 32,
+   "both": 27
+  },
+  {
+   "en": "innings",
+   "mni": "ꯏꯅꯤꯡꯁ",
+   "dice": 0.8,
+   "en_sents": 55,
+   "both": 38
+  },
+  {
+   "en": "Nazis",
+   "mni": "ꯅꯥꯖꯤꯁꯤꯡ",
+   "dice": 0.8,
+   "en_sents": 12,
+   "both": 8
+  },
+  {
+   "en": "Thailand",
+   "mni": "ꯊꯥꯏꯂꯦꯟ",
+   "dice": 0.952,
+   "en_sents": 70,
+   "both": 70
+  },
+  {
+   "en": "Europeans",
+   "mni": "ꯌꯨꯔꯣꯄꯤꯌꯟꯁꯤꯡ",
+   "dice": 0.746,
+   "en_sents": 35,
+   "both": 22
+  },
+  {
+   "en": "Crown",
+   "mni": "ꯀ꯭ꯔꯥꯎꯟ",
+   "dice": 0.716,
+   "en_sents": 40,
+   "both": 24
+  },
+  {
+   "en": "married",
+   "mni": "ꯂꯨꯍꯣꯡꯈꯤ",
+   "dice": 0.713,
+   "en_sents": 440,
+   "both": 250
+  },
+  {
+   "en": "tickets",
+   "mni": "ꯇꯤꯀꯦꯠꯁꯤꯡ",
+   "dice": 0.875,
+   "en_sents": 36,
+   "both": 28
+  },
+  {
+   "en": "Bhutan",
+   "mni": "ꯚꯨꯇꯥꯟ",
+   "dice": 0.951,
+   "en_sents": 29,
+   "both": 29
+  },
+  {
+   "en": "Ahom",
+   "mni": "ꯑꯍꯣꯝ",
+   "dice": 0.938,
+   "en_sents": 15,
+   "both": 15
+  },
+  {
+   "en": "Nagori",
+   "mni": "ꯅꯥꯒꯣꯔꯤ",
+   "dice": 0.88,
+   "en_sents": 11,
+   "both": 11
+  },
+  {
+   "en": "Bagmati",
+   "mni": "ꯕꯥꯒꯃꯇꯤ",
+   "dice": 0.839,
+   "en_sents": 17,
+   "both": 13
+  },
+  {
+   "en": "Jawaharlal",
+   "mni": "ꯖꯋꯥꯍꯔꯂꯥꯜ",
+   "dice": 0.914,
+   "en_sents": 42,
+   "both": 37
+  },
+  {
+   "en": "Orchestra",
+   "mni": "ꯑꯣꯔꯀꯦꯁꯇ꯭ꯔꯥ",
+   "dice": 0.829,
+   "en_sents": 41,
+   "both": 34
+  },
+  {
+   "en": "Bharatiya",
+   "mni": "ꯚꯥꯔꯇꯤꯌ",
+   "dice": 0.721,
+   "en_sents": 24,
+   "both": 22
+  },
+  {
+   "en": "Kiran",
+   "mni": "ꯀꯤꯔꯟ",
+   "dice": 0.947,
+   "en_sents": 18,
+   "both": 18
+  },
+  {
+   "en": "printing",
+   "mni": "ꯄ꯭ꯔꯤꯟꯇꯤꯡ",
+   "dice": 0.722,
+   "en_sents": 23,
+   "both": 13
+  },
+  {
+   "en": "Chanakya",
+   "mni": "ꯆꯅꯀ꯭ꯌ",
+   "dice": 0.882,
+   "en_sents": 16,
+   "both": 15
+  },
+  {
+   "en": "vitiligo",
+   "mni": "ꯚꯤꯇꯤꯂꯤꯒꯣ",
+   "dice": 0.755,
+   "en_sents": 32,
+   "both": 20
+  },
+  {
+   "en": "booking",
+   "mni": "ꯕꯨꯀꯤꯡ",
+   "dice": 0.839,
+   "en_sents": 32,
+   "both": 26
+  },
+  {
+   "en": "Shivaji",
+   "mni": "ꯁꯤꯕꯥꯖꯤ",
+   "dice": 0.901,
+   "en_sents": 78,
+   "both": 77
+  },
+  {
+   "en": "locker",
+   "mni": "ꯂꯣꯀꯔ",
+   "dice": 0.952,
+   "en_sents": 10,
+   "both": 10
+  },
+  {
+   "en": "Vibhushan",
+   "mni": "ꯕꯤꯚꯨꯁꯟ",
+   "dice": 0.87,
+   "en_sents": 12,
+   "both": 10
+  },
+  {
+   "en": "Rajaraja",
+   "mni": "ꯔꯥꯖꯥꯔꯥꯖꯥ",
+   "dice": 0.884,
+   "en_sents": 23,
+   "both": 19
+  },
+  {
+   "en": "Ambani",
+   "mni": "ꯑꯝꯕꯥꯅꯤ",
+   "dice": 0.966,
+   "en_sents": 14,
+   "both": 14
+  },
+  {
+   "en": "controller",
+   "mni": "ꯀꯟꯇ꯭ꯔꯣꯂꯔ",
+   "dice": 0.8,
+   "en_sents": 20,
+   "both": 16
+  },
+  {
+   "en": "Oman",
+   "mni": "ꯑꯣꯃꯥꯟ",
+   "dice": 0.941,
+   "en_sents": 18,
+   "both": 16
+  },
+  {
+   "en": "fifteen",
+   "mni": "ꯇꯔꯥꯃꯉꯥ",
+   "dice": 0.748,
+   "en_sents": 52,
+   "both": 40
+  },
+  {
+   "en": "Mysore",
+   "mni": "ꯃꯩꯁꯨꯔ",
+   "dice": 0.766,
+   "en_sents": 87,
+   "both": 64
+  },
+  {
+   "en": "channel",
+   "mni": "ꯆꯦꯅꯦꯜ",
+   "dice": 0.707,
+   "en_sents": 140,
+   "both": 118
+  },
+  {
+   "en": "Bharatpur",
+   "mni": "ꯚꯥꯔꯠꯄꯨꯔ",
+   "dice": 0.9,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "libraries",
+   "mni": "ꯂꯥꯏꯕ꯭ꯔꯦꯔꯤꯁꯤꯡ",
+   "dice": 0.72,
+   "en_sents": 16,
+   "both": 9
+  },
+  {
+   "en": "piano",
+   "mni": "ꯄꯤꯌꯥꯅꯣ",
+   "dice": 0.955,
+   "en_sents": 33,
+   "both": 32
+  },
+  {
+   "en": "Yono",
+   "mni": "ꯌꯣꯅꯣ",
+   "dice": 1.0,
+   "en_sents": 17,
+   "both": 17
+  },
+  {
+   "en": "urea",
+   "mni": "ꯌꯨꯔꯤꯌꯥ",
+   "dice": 0.945,
+   "en_sents": 26,
+   "both": 26
+  },
+  {
+   "en": "Vivaan",
+   "mni": "ꯕꯤꯕꯥꯟ",
+   "dice": 1.0,
+   "en_sents": 11,
+   "both": 11
+  },
+  {
+   "en": "YouTube",
+   "mni": "ꯌꯨꯇ꯭ꯌꯨꯕ",
+   "dice": 0.881,
+   "en_sents": 46,
+   "both": 37
+  },
+  {
+   "en": "barrage",
+   "mni": "ꯕꯦꯔꯦꯖ",
+   "dice": 0.828,
+   "en_sents": 14,
+   "both": 12
+  },
+  {
+   "en": "Nikita",
+   "mni": "ꯅꯤꯀꯤꯇꯥ",
+   "dice": 0.919,
+   "en_sents": 17,
+   "both": 17
+  },
+  {
+   "en": "Gwalior",
+   "mni": "ꯒ꯭ꯋꯥꯂꯤꯌꯔ",
+   "dice": 0.913,
+   "en_sents": 56,
+   "both": 47
+  },
+  {
+   "en": "Detroit",
+   "mni": "ꯗꯤꯇ꯭ꯔꯣꯏꯠ",
+   "dice": 0.7,
+   "en_sents": 48,
+   "both": 28
+  },
+  {
+   "en": "Deepika",
+   "mni": "ꯗꯤꯄꯤꯀꯥ",
+   "dice": 0.97,
+   "en_sents": 17,
+   "both": 16
+  },
+  {
+   "en": "acid",
+   "mni": "ꯑꯦꯁꯤꯗ",
+   "dice": 0.8,
+   "en_sents": 86,
+   "both": 78
+  },
+  {
+   "en": "Krishnamurti",
+   "mni": "ꯀ꯭ꯔꯤꯁꯅꯃꯨꯔꯇꯤ",
+   "dice": 0.727,
+   "en_sents": 25,
+   "both": 16
+  },
+  {
+   "en": "Kanha",
+   "mni": "ꯀꯥꯟꯍꯥ",
+   "dice": 0.769,
+   "en_sents": 11,
+   "both": 10
+  },
+  {
+   "en": "Satpura",
+   "mni": "ꯁꯠꯄꯨꯔꯥ",
+   "dice": 0.865,
+   "en_sents": 17,
+   "both": 16
+  },
+  {
+   "en": "Tiwari",
+   "mni": "ꯇꯤꯋꯥꯔꯤ",
+   "dice": 0.963,
+   "en_sents": 13,
+   "both": 13
+  },
+  {
+   "en": "bubble",
+   "mni": "ꯕꯕꯜ",
+   "dice": 0.75,
+   "en_sents": 10,
+   "both": 6
+  },
+  {
+   "en": "Pandit",
+   "mni": "ꯄꯟꯗꯤꯠ",
+   "dice": 0.908,
+   "en_sents": 115,
+   "both": 108
+  },
+  {
+   "en": "online",
+   "mni": "ꯑꯣꯟꯂꯥꯏꯟ",
+   "dice": 0.976,
+   "en_sents": 260,
+   "both": 249
+  },
+  {
+   "en": "United",
+   "mni": "ꯌꯨꯅꯥꯏꯇꯦꯗ",
+   "dice": 0.861,
+   "en_sents": 1287,
+   "both": 978
+  },
+  {
+   "en": "Taylor",
+   "mni": "ꯇꯦꯂꯔ",
+   "dice": 0.865,
+   "en_sents": 18,
+   "both": 16
+  },
+  {
+   "en": "counseling",
+   "mni": "ꯀꯥꯎꯟꯁꯦꯂꯤꯡ",
+   "dice": 0.71,
+   "en_sents": 17,
+   "both": 11
+  },
+  {
+   "en": "UAN",
+   "mni": "ꯄꯥꯁꯕꯨꯛ",
+   "dice": 0.882,
+   "en_sents": 90,
+   "both": 75
+  },
+  {
+   "en": "Amir",
+   "mni": "ꯑꯃꯤꯔ",
+   "dice": 0.808,
+   "en_sents": 47,
+   "both": 42
+  },
+  {
+   "en": "Dortmund",
+   "mni": "ꯗꯣꯔꯠꯃꯟ",
+   "dice": 0.865,
+   "en_sents": 19,
+   "both": 16
+  },
+  {
+   "en": "hemisphere",
+   "mni": "ꯍꯦꯃꯤꯁꯐꯤꯌꯔ",
+   "dice": 0.968,
+   "en_sents": 16,
+   "both": 15
+  },
+  {
+   "en": "scientific",
+   "mni": "ꯁꯥꯏꯟꯇꯤꯐꯤꯛ",
+   "dice": 0.719,
+   "en_sents": 92,
+   "both": 55
+  },
+  {
+   "en": "collector",
+   "mni": "ꯀꯂꯦꯛꯇꯔ",
+   "dice": 0.788,
+   "en_sents": 18,
+   "both": 13
+  },
+  {
+   "en": "Prairie",
+   "mni": "ꯄ꯭ꯔꯦꯔꯤ",
+   "dice": 0.706,
+   "en_sents": 10,
+   "both": 6
+  },
+  {
+   "en": "telephone",
+   "mni": "ꯇꯦꯂꯤꯐꯣꯟ",
+   "dice": 0.886,
+   "en_sents": 38,
+   "both": 35
+  },
+  {
+   "en": "Satakarni",
+   "mni": "ꯁꯇꯀꯔꯅꯤ",
+   "dice": 0.889,
+   "en_sents": 25,
+   "both": 20
+  },
+  {
+   "en": "Minister",
+   "mni": "ꯃꯟꯇ꯭ꯔꯤ",
+   "dice": 0.715,
+   "en_sents": 519,
+   "both": 322
+  },
+  {
+   "en": "Hindu",
+   "mni": "ꯍꯤꯟꯗꯨ",
+   "dice": 0.77,
+   "en_sents": 595,
+   "both": 594
+  },
+  {
+   "en": "Legislative",
+   "mni": "ꯂꯦꯖꯤꯁꯂꯦꯇꯤꯕ",
+   "dice": 0.877,
+   "en_sents": 91,
+   "both": 71
+  },
+  {
+   "en": "twelve",
+   "mni": "ꯇꯔꯥꯅꯤꯊꯣꯏ",
+   "dice": 0.776,
+   "en_sents": 88,
+   "both": 66
+  },
+  {
+   "en": "Abhishek",
+   "mni": "ꯑꯚꯤꯁꯦꯛ",
+   "dice": 0.975,
+   "en_sents": 61,
+   "both": 59
+  },
+  {
+   "en": "Thrissur",
+   "mni": "ꯊ꯭ꯔꯤꯁꯨꯔ",
+   "dice": 0.8,
+   "en_sents": 14,
+   "both": 10
+  },
+  {
+   "en": "Marwar",
+   "mni": "ꯃꯥꯔꯋꯥꯔ",
+   "dice": 0.733,
+   "en_sents": 13,
+   "both": 11
+  },
+  {
+   "en": "Anupama",
+   "mni": "ꯑꯅꯨꯄꯃꯥ",
+   "dice": 0.947,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "bakery",
+   "mni": "ꯕꯦꯀꯔꯤ",
+   "dice": 0.706,
+   "en_sents": 10,
+   "both": 6
+  },
+  {
+   "en": "uber",
+   "mni": "ꯎꯕꯔ",
+   "dice": 0.985,
+   "en_sents": 32,
+   "both": 32
+  },
+  {
+   "en": "UNESCO",
+   "mni": "ꯌꯨꯅꯦꯁꯀꯣ",
+   "dice": 0.939,
+   "en_sents": 61,
+   "both": 54
+  },
+  {
+   "en": "Supreme",
+   "mni": "ꯁꯨꯄ꯭ꯔꯤꯝ",
+   "dice": 0.878,
+   "en_sents": 83,
+   "both": 65
+  },
+  {
+   "en": "Dubai",
+   "mni": "ꯗꯨꯕꯥꯏ",
+   "dice": 0.964,
+   "en_sents": 27,
+   "both": 27
+  },
+  {
+   "en": "Fellowship",
+   "mni": "ꯐꯦꯂꯣꯁꯤꯞ",
+   "dice": 0.857,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "beach",
+   "mni": "ꯕꯤꯆ",
+   "dice": 0.703,
+   "en_sents": 60,
+   "both": 39
+  },
+  {
+   "en": "toxic",
+   "mni": "ꯇꯣꯛꯁꯤꯛ",
+   "dice": 0.708,
+   "en_sents": 30,
+   "both": 17
+  },
+  {
+   "en": "physics",
+   "mni": "ꯐꯤꯖꯤꯛꯁ",
+   "dice": 0.923,
+   "en_sents": 28,
+   "both": 24
+  },
+  {
+   "en": "rakhi",
+   "mni": "ꯔꯥꯈꯤ",
+   "dice": 0.867,
+   "en_sents": 13,
+   "both": 13
+  },
+  {
+   "en": "Solomon",
+   "mni": "ꯁꯣꯂꯣꯃꯣꯟ",
+   "dice": 1.0,
+   "en_sents": 10,
+   "both": 10
+  },
+  {
+   "en": "Shinde",
+   "mni": "ꯁꯤꯟꯗꯦ",
+   "dice": 0.857,
+   "en_sents": 12,
+   "both": 12
+  },
+  {
+   "en": "COVAXIN",
+   "mni": "ꯀꯣꯕꯦꯛꯁꯤꯟ",
+   "dice": 0.982,
+   "en_sents": 28,
+   "both": 27
+  },
+  {
+   "en": "Rajput",
+   "mni": "ꯔꯥꯖꯄꯨꯠ",
+   "dice": 0.842,
+   "en_sents": 73,
+   "both": 72
+  },
+  {
+   "en": "cysticercosis",
+   "mni": "ꯁꯤꯁꯇꯤꯁꯔꯀꯣꯁꯤꯁ",
+   "dice": 0.979,
+   "en_sents": 23,
+   "both": 23
+  },
+  {
+   "en": "Lucknow",
+   "mni": "ꯂꯈꯅꯧ",
+   "dice": 0.869,
+   "en_sents": 66,
+   "both": 53
+  },
+  {
+   "en": "container",
+   "mni": "ꯀꯟꯇꯦꯅꯔ",
+   "dice": 0.702,
+   "en_sents": 52,
+   "both": 40
+  },
+  {
+   "en": "Ekadashi",
+   "mni": "ꯑꯦꯀꯥꯗꯁꯤ",
+   "dice": 0.968,
+   "en_sents": 30,
+   "both": 30
+  },
+  {
+   "en": "Kyoto",
+   "mni": "ꯀ꯭ꯌꯣꯇꯣ",
+   "dice": 0.947,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "handball",
+   "mni": "ꯍꯦꯟꯗꯕꯣꯜ",
+   "dice": 0.778,
+   "en_sents": 10,
+   "both": 7
+  },
+  {
+   "en": "Karishma",
+   "mni": "ꯀꯔꯤꯁꯃꯥ",
+   "dice": 0.839,
+   "en_sents": 13,
+   "both": 13
+  },
+  {
+   "en": "Jahangir",
+   "mni": "ꯖꯍꯥꯡꯒꯤꯔ",
+   "dice": 0.805,
+   "en_sents": 37,
+   "both": 31
+  },
+  {
+   "en": "Anna",
+   "mni": "ꯑꯟꯅꯥ",
+   "dice": 0.743,
+   "en_sents": 52,
+   "both": 39
+  },
+  {
+   "en": "trailer",
+   "mni": "ꯇ꯭ꯔꯦꯂꯔ",
+   "dice": 0.976,
+   "en_sents": 41,
+   "both": 41
+  },
+  {
+   "en": "sword",
+   "mni": "ꯊꯥꯡꯁꯥꯡ",
+   "dice": 0.721,
+   "en_sents": 41,
+   "both": 31
+  },
+  {
+   "en": "Sholay",
+   "mni": "ꯁꯣꯂꯦ",
+   "dice": 0.933,
+   "en_sents": 42,
+   "both": 42
+  },
+  {
+   "en": "antibiotics",
+   "mni": "ꯑꯦꯟꯇꯤꯕꯥꯏꯑꯣꯇꯤꯛꯁꯤꯡ",
+   "dice": 0.707,
+   "en_sents": 53,
+   "both": 29
+  },
+  {
+   "en": "Chelsea",
+   "mni": "ꯆꯦꯜꯁꯤ",
+   "dice": 0.84,
+   "en_sents": 22,
+   "both": 21
+  },
+  {
+   "en": "dengue",
+   "mni": "ꯗꯦꯡ",
+   "dice": 0.824,
+   "en_sents": 14,
+   "both": 14
+  },
+  {
+   "en": "supernatural",
+   "mni": "ꯁꯨꯄꯔꯅꯦꯆꯔꯦꯜ",
+   "dice": 0.818,
+   "en_sents": 13,
+   "both": 9
+  },
+  {
+   "en": "Karaikal",
+   "mni": "ꯀꯔꯥꯏꯀꯜ",
+   "dice": 0.889,
+   "en_sents": 10,
+   "both": 8
+  },
+  {
+   "en": "London",
+   "mni": "ꯂꯟꯗꯟ",
+   "dice": 0.979,
+   "en_sents": 288,
+   "both": 284
+  },
+  {
+   "en": "sperm",
+   "mni": "ꯁ꯭ꯄꯔꯝ",
+   "dice": 0.783,
+   "en_sents": 12,
+   "both": 9
+  },
+  {
+   "en": "Rani",
+   "mni": "ꯔꯥꯅꯤ",
+   "dice": 0.834,
+   "en_sents": 64,
+   "both": 63
+  },
+  {
+   "en": "Sanju",
+   "mni": "ꯁꯟꯖꯨ",
+   "dice": 0.828,
+   "en_sents": 12,
+   "both": 12
+  },
+  {
+   "en": "retinoic",
+   "mni": "ꯔꯦꯇꯤꯅꯣꯏꯛ",
+   "dice": 0.938,
+   "en_sents": 15,
+   "both": 15
+  },
+  {
+   "en": "magistrate",
+   "mni": "ꯃꯦꯖꯤꯁꯇ꯭ꯔꯦꯠ",
+   "dice": 0.809,
+   "en_sents": 20,
+   "both": 19
+  },
+  {
+   "en": "Jalaluddin",
+   "mni": "ꯖꯂꯥꯂꯨꯗ꯭ꯗꯤꯟ",
+   "dice": 0.727,
+   "en_sents": 18,
+   "both": 16
+  },
+  {
+   "en": "Prem",
+   "mni": "ꯄ꯭ꯔꯦꯝ",
+   "dice": 0.928,
+   "en_sents": 32,
+   "both": 32
+  },
+  {
+   "en": "gurus",
+   "mni": "ꯒꯨꯔꯨꯁꯤꯡ",
+   "dice": 0.8,
+   "en_sents": 18,
+   "both": 12
+  },
+  {
+   "en": "backup",
+   "mni": "ꯕꯦꯛꯑꯞ",
+   "dice": 0.88,
+   "en_sents": 13,
+   "both": 11
+  },
+  {
+   "en": "membranes",
+   "mni": "ꯃꯦꯝꯕ꯭ꯔꯦꯟꯁꯤꯡ",
+   "dice": 0.824,
+   "en_sents": 10,
+   "both": 7
+  },
+  {
+   "en": "Corridor",
+   "mni": "ꯀꯣꯔꯤꯗꯣꯔ",
+   "dice": 0.9,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "helmet",
+   "mni": "ꯍꯦꯜꯃꯦꯠ",
+   "dice": 0.8,
+   "en_sents": 16,
+   "both": 16
+  },
+  {
+   "en": "Godavari",
+   "mni": "ꯒꯣꯗꯥꯕꯔꯤ",
+   "dice": 0.947,
+   "en_sents": 27,
+   "both": 27
+  },
+  {
+   "en": "Linux",
+   "mni": "ꯂꯤꯅꯛꯁ",
+   "dice": 0.88,
+   "en_sents": 27,
+   "both": 22
+  },
+  {
+   "en": "Iranian",
+   "mni": "ꯏꯔꯥꯅꯤꯌꯟ",
+   "dice": 0.746,
+   "en_sents": 39,
+   "both": 25
+  },
+  {
+   "en": "Seleucus",
+   "mni": "ꯁꯦꯂꯨꯀꯁ",
+   "dice": 0.968,
+   "en_sents": 16,
+   "both": 15
+  },
+  {
+   "en": "cycling",
+   "mni": "ꯁꯥꯏꯀ꯭ꯂꯤꯡ",
+   "dice": 0.759,
+   "en_sents": 36,
+   "both": 22
+  },
+  {
+   "en": "Paulo",
+   "mni": "ꯄꯥꯎꯂꯣ",
+   "dice": 0.857,
+   "en_sents": 14,
+   "both": 12
+  },
+  {
+   "en": "camera",
+   "mni": "ꯀꯦꯃꯦꯔꯥ",
+   "dice": 0.833,
+   "en_sents": 81,
+   "both": 80
+  },
+  {
+   "en": "CORBEVAX",
+   "mni": "ꯀꯣꯔꯕꯤꯚꯦꯛꯁ",
+   "dice": 1.0,
+   "en_sents": 32,
+   "both": 32
+  },
+  {
+   "en": "Lahiri",
+   "mni": "ꯂꯥꯍꯤꯔꯤ",
+   "dice": 0.875,
+   "en_sents": 18,
+   "both": 14
+  },
+  {
+   "en": "governors",
+   "mni": "ꯒꯕꯔꯅꯔꯁꯤꯡ",
+   "dice": 0.846,
+   "en_sents": 15,
+   "both": 11
+  },
+  {
+   "en": "Sundarbans",
+   "mni": "ꯁꯨꯟꯗꯔꯕꯟꯁ",
+   "dice": 0.944,
+   "en_sents": 18,
+   "both": 17
+  },
+  {
+   "en": "molecules",
+   "mni": "ꯃꯣꯂꯤꯀ꯭ꯌꯨꯜꯁꯤꯡ",
+   "dice": 0.857,
+   "en_sents": 24,
+   "both": 18
+  },
+  {
+   "en": "Badshah",
+   "mni": "ꯕꯥꯗꯁꯥꯍ",
+   "dice": 0.88,
+   "en_sents": 11,
+   "both": 11
+  },
+  {
+   "en": "cinnamon",
+   "mni": "ꯎꯁꯤꯡꯁꯥ",
+   "dice": 0.88,
+   "en_sents": 13,
+   "both": 11
+  },
+  {
+   "en": "Aligarh",
+   "mni": "ꯑꯂꯤꯒꯔ",
+   "dice": 0.909,
+   "en_sents": 11,
+   "both": 10
+  }
+ ],
+ "held": [
+  {
+   "en": "Roshni",
+   "mni": "ꯔꯣꯁꯅꯤ",
+   "dice": 0.96,
+   "en_sents": 12,
+   "both": 12
+  },
+  {
+   "en": "Amit",
+   "mni": "ꯑꯃꯤꯠ",
+   "dice": 0.982,
+   "en_sents": 27,
+   "both": 27
+  },
+  {
+   "en": "million",
+   "mni": "ꯃꯤꯂꯤꯌꯟ",
+   "dice": 0.748,
+   "en_sents": 696,
+   "both": 429
+  },
+  {
+   "en": "Alam",
+   "mni": "ꯑꯥꯂꯝ",
+   "dice": 0.923,
+   "en_sents": 50,
+   "both": 48
+  },
+  {
+   "en": "governing",
+   "mni": "ꯒꯕꯔꯅꯤꯡ",
+   "dice": 0.769,
+   "en_sents": 64,
+   "both": 40
+  },
+  {
+   "en": "influenza",
+   "mni": "ꯏꯟꯐ꯭ꯂꯨꯋꯦꯟꯖꯥ",
+   "dice": 0.722,
+   "en_sents": 46,
+   "both": 26
+  },
+  {
+   "en": "Paresh",
+   "mni": "ꯄꯔꯦꯁ",
+   "dice": 0.815,
+   "en_sents": 12,
+   "both": 11
+  },
+  {
+   "en": "jazz",
+   "mni": "ꯖꯦꯖ",
+   "dice": 0.704,
+   "en_sents": 29,
+   "both": 19
+  },
+  {
+   "en": "pressure",
+   "mni": "ꯄ꯭ꯔꯦꯁꯔ",
+   "dice": 0.728,
+   "en_sents": 157,
+   "both": 99
+  },
+  {
+   "en": "Baroda",
+   "mni": "ꯕꯔꯣꯗꯥ",
+   "dice": 0.941,
+   "en_sents": 16,
+   "both": 16
+  },
+  {
+   "en": "Petersburg",
+   "mni": "ꯄꯤꯇꯔꯁꯕꯔꯒ",
+   "dice": 0.938,
+   "en_sents": 17,
+   "both": 15
+  },
+  {
+   "en": "malaria",
+   "mni": "ꯃꯂꯦꯔꯤꯌꯥ",
+   "dice": 0.88,
+   "en_sents": 28,
+   "both": 22
+  },
+  {
+   "en": "reset",
+   "mni": "ꯔꯤꯁꯦꯠ",
+   "dice": 0.909,
+   "en_sents": 24,
+   "both": 20
+  },
+  {
+   "en": "Ceylon",
+   "mni": "ꯁꯤꯂꯣꯟ",
+   "dice": 0.8,
+   "en_sents": 10,
+   "both": 8
+  },
+  {
+   "en": "Santa",
+   "mni": "ꯁꯦꯟꯇꯥ",
+   "dice": 0.74,
+   "en_sents": 37,
+   "both": 27
+  },
+  {
+   "en": "amino",
+   "mni": "ꯑꯦꯃꯤꯅꯣ",
+   "dice": 0.857,
+   "en_sents": 14,
+   "both": 12
+  },
+  {
+   "en": "Oslo",
+   "mni": "ꯑꯣꯁꯂꯣ",
+   "dice": 0.917,
+   "en_sents": 12,
+   "both": 11
+  },
+  {
+   "en": "Finnish",
+   "mni": "ꯐꯤꯟꯅꯤꯁ",
+   "dice": 0.8,
+   "en_sents": 15,
+   "both": 10
+  },
+  {
+   "en": "Boeing",
+   "mni": "ꯕꯣꯌꯤꯡ",
+   "dice": 0.769,
+   "en_sents": 24,
+   "both": 15
+  },
+  {
+   "en": "AICTE",
+   "mni": "ꯑꯦꯄ꯭ꯔꯨꯞ",
+   "dice": 1.0,
+   "en_sents": 125,
+   "both": 125
+  },
+  {
+   "en": "azithromycin",
+   "mni": "ꯑꯦꯖꯤꯊ꯭ꯔꯣꯃꯥꯏꯁꯤꯟ",
+   "dice": 1.0,
+   "en_sents": 12,
+   "both": 12
+  },
+  {
+   "en": "Hindi",
+   "mni": "ꯍꯤꯟꯗꯤ",
+   "dice": 0.904,
+   "en_sents": 339,
+   "both": 336
+  },
+  {
+   "en": "Gramin",
+   "mni": "ꯒ꯭ꯔꯥꯃꯤꯟ",
+   "dice": 0.857,
+   "en_sents": 33,
+   "both": 33
+  },
+  {
+   "en": "fenugreek",
+   "mni": "ꯃꯦꯊꯤ",
+   "dice": 0.769,
+   "en_sents": 25,
+   "both": 20
+  },
+  {
+   "en": "Ibrahim",
+   "mni": "ꯏꯕ꯭ꯔꯥꯍꯤꯝ",
+   "dice": 0.842,
+   "en_sents": 20,
+   "both": 16
+  },
+  {
+   "en": "pathogen",
+   "mni": "ꯄꯦꯊꯣꯖꯦꯟ",
+   "dice": 0.733,
+   "en_sents": 14,
+   "both": 11
+  },
+  {
+   "en": "honorary",
+   "mni": "ꯑꯣꯅꯔꯦꯔꯤ",
+   "dice": 0.746,
+   "en_sents": 42,
+   "both": 25
+  },
+  {
+   "en": "Broadband",
+   "mni": "ꯕ꯭ꯔꯣꯗꯕꯦꯟ",
+   "dice": 0.963,
+   "en_sents": 13,
+   "both": 13
+  },
+  {
+   "en": "Deputy",
+   "mni": "ꯗꯤꯄꯨꯇꯤ",
+   "dice": 0.878,
+   "en_sents": 74,
+   "both": 61
+  },
+  {
+   "en": "Sankranti",
+   "mni": "ꯁꯪꯀ꯭ꯔꯥꯟꯇꯤ",
+   "dice": 0.978,
+   "en_sents": 44,
+   "both": 44
+  },
+  {
+   "en": "Lincoln",
+   "mni": "ꯂꯤꯟꯀꯟ",
+   "dice": 0.824,
+   "en_sents": 19,
+   "both": 14
+  },
+  {
+   "en": "Natya",
+   "mni": "ꯅꯥꯇ꯭ꯌ",
+   "dice": 0.708,
+   "en_sents": 32,
+   "both": 23
+  },
+  {
+   "en": "academic",
+   "mni": "ꯑꯦꯀꯥꯗꯃꯤꯛ",
+   "dice": 0.933,
+   "en_sents": 150,
+   "both": 132
+  },
+  {
+   "en": "Idukki",
+   "mni": "ꯏꯗꯨꯛꯀꯤ",
+   "dice": 1.0,
+   "en_sents": 27,
+   "both": 27
+  },
+  {
+   "en": "cholera",
+   "mni": "ꯀꯣꯂꯦꯔꯥ",
+   "dice": 0.933,
+   "en_sents": 16,
+   "both": 14
+  },
+  {
+   "en": "serum",
+   "mni": "ꯁꯤꯔꯝ",
+   "dice": 0.794,
+   "en_sents": 30,
+   "both": 27
+  },
+  {
+   "en": "Edwin",
+   "mni": "ꯑꯦꯗꯋꯤꯟ",
+   "dice": 1.0,
+   "en_sents": 10,
+   "both": 10
+  },
+  {
+   "en": "conductor",
+   "mni": "ꯀꯟꯗꯛꯇꯔ",
+   "dice": 0.833,
+   "en_sents": 21,
+   "both": 20
+  },
+  {
+   "en": "cotton",
+   "mni": "ꯂꯁꯤꯡ",
+   "dice": 0.848,
+   "en_sents": 161,
+   "both": 123
+  },
+  {
+   "en": "Jalandhar",
+   "mni": "ꯖꯂꯟꯙꯔ",
+   "dice": 0.963,
+   "en_sents": 14,
+   "both": 13
+  },
+  {
+   "en": "Vishu",
+   "mni": "ꯕꯤꯁꯨ",
+   "dice": 0.882,
+   "en_sents": 15,
+   "both": 15
+  },
+  {
+   "en": "cobalt",
+   "mni": "ꯀꯣꯕꯥꯜꯠ",
+   "dice": 0.952,
+   "en_sents": 11,
+   "both": 10
+  },
+  {
+   "en": "Udaipur",
+   "mni": "ꯎꯗꯦꯄꯨꯔ",
+   "dice": 0.829,
+   "en_sents": 21,
+   "both": 17
+  },
+  {
+   "en": "hostel",
+   "mni": "ꯍꯣꯁꯇꯦꯜ",
+   "dice": 1.0,
+   "en_sents": 11,
+   "both": 11
+  },
+  {
+   "en": "myelin",
+   "mni": "ꯃꯥꯏꯂꯤꯟ",
+   "dice": 1.0,
+   "en_sents": 19,
+   "both": 19
+  },
+  {
+   "en": "umbrella",
+   "mni": "ꯁꯥꯇꯤꯟ",
+   "dice": 0.875,
+   "en_sents": 35,
+   "both": 28
+  },
+  {
+   "en": "MANREGA",
+   "mni": "ꯃꯅꯔꯦꯒꯥ",
+   "dice": 0.727,
+   "en_sents": 14,
+   "both": 8
+  },
+  {
+   "en": "corporate",
+   "mni": "ꯀꯣꯔꯄꯣꯔꯦꯠ",
+   "dice": 0.769,
+   "en_sents": 40,
+   "both": 35
+  },
+  {
+   "en": "club",
+   "mni": "ꯀ꯭ꯂꯕ",
+   "dice": 0.87,
+   "en_sents": 375,
+   "both": 361
+  },
+  {
+   "en": "Unlike",
+   "mni": "ꯃꯥꯟꯅꯗꯅ",
+   "dice": 0.817,
+   "en_sents": 89,
+   "both": 78
+  },
+  {
+   "en": "swine",
+   "mni": "ꯁ꯭ꯋꯥꯏꯟ",
+   "dice": 0.796,
+   "en_sents": 53,
+   "both": 37
+  },
+  {
+   "en": "syrup",
+   "mni": "ꯁꯤꯔꯞ",
+   "dice": 0.737,
+   "en_sents": 11,
+   "both": 7
+  },
+  {
+   "en": "Divya",
+   "mni": "ꯗꯤꯕ꯭ꯌꯥ",
+   "dice": 0.865,
+   "en_sents": 18,
+   "both": 16
+  },
+  {
+   "en": "Afghan",
+   "mni": "ꯑꯐꯒꯥꯟ",
+   "dice": 0.78,
+   "en_sents": 35,
+   "both": 32
+  },
+  {
+   "en": "temples",
+   "mni": "ꯂꯥꯏꯁꯪꯁꯤꯡ",
+   "dice": 0.819,
+   "en_sents": 302,
+   "both": 219
+  },
+  {
+   "en": "sandalwood",
+   "mni": "ꯆꯟꯗꯟ",
+   "dice": 0.71,
+   "en_sents": 26,
+   "both": 22
+  },
+  {
+   "en": "tennis",
+   "mni": "ꯇꯦꯅꯤꯁ",
+   "dice": 0.982,
+   "en_sents": 58,
+   "both": 56
+  },
+  {
+   "en": "tourism",
+   "mni": "ꯇꯨꯔꯤꯖꯝ",
+   "dice": 0.836,
+   "en_sents": 83,
+   "both": 61
+  },
+  {
+   "en": "goalkeepers",
+   "mni": "ꯒꯣꯜꯀꯤꯄꯔꯁꯤꯡ",
+   "dice": 0.818,
+   "en_sents": 13,
+   "both": 9
+  },
+  {
+   "en": "calculator",
+   "mni": "ꯀꯦꯜꯀꯨꯂꯦꯇꯔ",
+   "dice": 0.741,
+   "en_sents": 15,
+   "both": 10
+  },
+  {
+   "en": "schizophrenia",
+   "mni": "ꯁ꯭ꯀꯤꯖꯣꯐ꯭ꯔꯦꯅꯤꯌꯥ",
+   "dice": 1.0,
+   "en_sents": 21,
+   "both": 21
+  },
+  {
+   "en": "Raipur",
+   "mni": "ꯔꯥꯏꯄꯨꯔ",
+   "dice": 1.0,
+   "en_sents": 10,
+   "both": 10
+  },
+  {
+   "en": "Nokia",
+   "mni": "ꯅꯣꯀꯤꯌꯥ",
+   "dice": 0.976,
+   "en_sents": 21,
+   "both": 20
+  },
+  {
+   "en": "surname",
+   "mni": "ꯌꯨꯝꯅꯥꯛ",
+   "dice": 0.773,
+   "en_sents": 33,
+   "both": 29
+  },
+  {
+   "en": "Devas",
+   "mni": "ꯗꯦꯕꯁꯤꯡ",
+   "dice": 0.87,
+   "en_sents": 12,
+   "both": 10
+  },
+  {
+   "en": "Mansell",
+   "mni": "ꯃꯦꯟꯁꯦꯜ",
+   "dice": 0.857,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "Rahul",
+   "mni": "ꯔꯥꯍꯨꯜ",
+   "dice": 0.98,
+   "en_sents": 24,
+   "both": 24
+  },
+  {
+   "en": "Democrat",
+   "mni": "ꯗꯦꯃꯣꯀ꯭ꯔꯦꯠ",
+   "dice": 0.885,
+   "en_sents": 51,
+   "both": 50
+  },
+  {
+   "en": "Clive",
+   "mni": "ꯀ꯭ꯂꯥꯏꯕ",
+   "dice": 0.816,
+   "en_sents": 27,
+   "both": 20
+  },
+  {
+   "en": "Tehran",
+   "mni": "ꯇꯦꯍꯔꯥꯟ",
+   "dice": 0.968,
+   "en_sents": 15,
+   "both": 15
+  },
+  {
+   "en": "Maratha",
+   "mni": "ꯃꯔꯥꯊꯥ",
+   "dice": 0.73,
+   "en_sents": 142,
+   "both": 135
+  },
+  {
+   "en": "molecular",
+   "mni": "ꯃꯣꯂꯤꯀ꯭ꯌꯨꯂꯔ",
+   "dice": 0.786,
+   "en_sents": 17,
+   "both": 11
+  },
+  {
+   "en": "Sufi",
+   "mni": "ꯁꯨꯐꯤ",
+   "dice": 0.829,
+   "en_sents": 17,
+   "both": 17
+  },
+  {
+   "en": "helicopters",
+   "mni": "ꯍꯦꯂꯤꯀꯣꯞꯇꯔꯁꯤꯡ",
+   "dice": 0.727,
+   "en_sents": 14,
+   "both": 8
+  },
+  {
+   "en": "Alaska",
+   "mni": "ꯑꯂꯥꯁꯀꯥ",
+   "dice": 0.885,
+   "en_sents": 29,
+   "both": 23
+  },
+  {
+   "en": "Belgian",
+   "mni": "ꯕꯦꯜꯖꯤꯌꯝꯒꯤ",
+   "dice": 0.733,
+   "en_sents": 61,
+   "both": 44
+  },
+  {
+   "en": "linear",
+   "mni": "ꯂꯤꯅꯤꯌꯔ",
+   "dice": 0.706,
+   "en_sents": 10,
+   "both": 6
+  },
+  {
+   "en": "peripheral",
+   "mni": "ꯄꯦꯔꯤꯐꯔꯦꯜ",
+   "dice": 0.8,
+   "en_sents": 23,
+   "both": 16
+  },
+  {
+   "en": "Norton",
+   "mni": "ꯅꯣꯔꯇꯟ",
+   "dice": 0.96,
+   "en_sents": 13,
+   "both": 12
+  },
+  {
+   "en": "jhum",
+   "mni": "ꯓꯨꯝ",
+   "dice": 0.809,
+   "en_sents": 19,
+   "both": 19
+  },
+  {
+   "en": "Swiss",
+   "mni": "ꯁ꯭ꯋꯤꯁ",
+   "dice": 0.96,
+   "en_sents": 37,
+   "both": 36
+  },
+  {
+   "en": "Kanpur",
+   "mni": "ꯀꯥꯟꯄꯨꯔ",
+   "dice": 0.963,
+   "en_sents": 28,
+   "both": 26
+  },
+  {
+   "en": "diesel",
+   "mni": "ꯗꯤꯖꯜ",
+   "dice": 0.882,
+   "en_sents": 18,
+   "both": 15
+  },
+  {
+   "en": "cables",
+   "mni": "ꯀꯦꯕꯜꯁꯤꯡ",
+   "dice": 0.9,
+   "en_sents": 11,
+   "both": 9
+  },
+  {
+   "en": "Oregon",
+   "mni": "ꯑꯣꯔꯦꯒꯣꯟ",
+   "dice": 0.96,
+   "en_sents": 26,
+   "both": 24
+  },
+  {
+   "en": "operating",
+   "mni": "ꯑꯣꯄꯔꯦꯇꯤꯡ",
+   "dice": 0.781,
+   "en_sents": 92,
+   "both": 59
+  },
+  {
+   "en": "hockey",
+   "mni": "ꯍꯣꯀꯤ",
+   "dice": 0.953,
+   "en_sents": 286,
+   "both": 275
+  },
+  {
+   "en": "electrons",
+   "mni": "ꯏꯂꯦꯛꯇ꯭ꯔꯣꯟꯁꯤꯡ",
+   "dice": 0.769,
+   "en_sents": 16,
+   "both": 10
+  },
+  {
+   "en": "Blackhawks",
+   "mni": "ꯕ꯭ꯂꯦꯛꯍꯣꯛꯁ",
+   "dice": 1.0,
+   "en_sents": 10,
+   "both": 10
+  },
+  {
+   "en": "Oliver",
+   "mni": "ꯑꯣꯂꯤꯚꯔ",
+   "dice": 0.917,
+   "en_sents": 13,
+   "both": 11
+  },
+  {
+   "en": "APY",
+   "mni": "ꯄ꯭ꯔꯥꯟ",
+   "dice": 0.771,
+   "en_sents": 57,
+   "both": 54
+  },
+  {
+   "en": "Daman",
+   "mni": "ꯗꯃꯟ",
+   "dice": 0.786,
+   "en_sents": 17,
+   "both": 11
+  },
+  {
+   "en": "list",
+   "mni": "ꯂꯤꯁꯠ",
+   "dice": 0.803,
+   "en_sents": 681,
+   "both": 514
+  },
+  {
+   "en": "Mount",
+   "mni": "ꯃꯥꯎꯟꯠ",
+   "dice": 0.831,
+   "en_sents": 75,
+   "both": 64
+  },
+  {
+   "en": "Reorganisation",
+   "mni": "ꯔꯤꯑꯣꯔꯒꯅꯥꯏꯖꯦꯁꯟ",
+   "dice": 0.741,
+   "en_sents": 15,
+   "both": 10
+  },
+  {
+   "en": "cakes",
+   "mni": "ꯀꯦꯛꯁꯤꯡ",
+   "dice": 0.71,
+   "en_sents": 20,
+   "both": 11
+  },
+  {
+   "en": "Nargis",
+   "mni": "ꯅꯥꯔꯒꯤꯁ",
+   "dice": 0.957,
+   "en_sents": 12,
+   "both": 11
+  },
+  {
+   "en": "secondary",
+   "mni": "ꯁꯦꯀꯦꯟꯗꯔꯤ",
+   "dice": 0.923,
+   "en_sents": 89,
+   "both": 78
+  },
+  {
+   "en": "darshan",
+   "mni": "ꯗꯔꯁꯟ",
+   "dice": 0.706,
+   "en_sents": 18,
+   "both": 12
+  },
+  {
+   "en": "Götaland",
+   "mni": "ꯒꯣꯇꯥꯂꯦꯟ",
+   "dice": 0.905,
+   "en_sents": 23,
+   "both": 19
+  },
+  {
+   "en": "degeneration",
+   "mni": "ꯗꯤꯖꯦꯅꯔꯦꯁꯟ",
+   "dice": 0.982,
+   "en_sents": 28,
+   "both": 27
+  },
+  {
+   "en": "Nagpur",
+   "mni": "ꯅꯥꯒꯄꯨꯔ",
+   "dice": 0.928,
+   "en_sents": 35,
+   "both": 32
+  },
+  {
+   "en": "Church",
+   "mni": "ꯆꯔꯆ",
+   "dice": 0.821,
+   "en_sents": 175,
+   "both": 156
+  },
+  {
+   "en": "mites",
+   "mni": "ꯃꯥꯏꯠꯁꯤꯡ",
+   "dice": 0.84,
+   "en_sents": 29,
+   "both": 21
+  },
+  {
+   "en": "Gupta",
+   "mni": "ꯒꯨꯞꯇ",
+   "dice": 0.901,
+   "en_sents": 77,
+   "both": 77
+  },
+  {
+   "en": "Anant",
+   "mni": "ꯑꯅꯟꯠ",
+   "dice": 0.824,
+   "en_sents": 10,
+   "both": 7
+  },
+  {
+   "en": "Maharashtra",
+   "mni": "ꯃꯍꯥꯔꯥꯁꯇ꯭ꯔ",
+   "dice": 0.859,
+   "en_sents": 319,
+   "both": 249
+  },
+  {
+   "en": "Monday",
+   "mni": "ꯅꯤꯡꯊꯧꯀꯥꯕ",
+   "dice": 0.818,
+   "en_sents": 90,
+   "both": 63
+  },
+  {
+   "en": "fort",
+   "mni": "ꯂꯥꯟꯕꯟ",
+   "dice": 0.7,
+   "en_sents": 467,
+   "both": 304
+  },
+  {
+   "en": "buffer",
+   "mni": "ꯕꯐꯔ",
+   "dice": 0.75,
+   "en_sents": 10,
+   "both": 6
+  },
+  {
+   "en": "junior",
+   "mni": "ꯖꯨꯅꯤꯌꯔ",
+   "dice": 0.763,
+   "en_sents": 61,
+   "both": 53
+  },
+  {
+   "en": "scabies",
+   "mni": "ꯁ꯭ꯀꯦꯕꯤꯖ",
+   "dice": 0.763,
+   "en_sents": 47,
+   "both": 29
+  },
+  {
+   "en": "Warsaw",
+   "mni": "ꯋꯥꯔꯁꯣ",
+   "dice": 0.909,
+   "en_sents": 11,
+   "both": 10
+  },
+  {
+   "en": "Tughlaq",
+   "mni": "ꯇꯨꯘꯂꯛ",
+   "dice": 0.732,
+   "en_sents": 42,
+   "both": 26
+  },
+  {
+   "en": "treadmills",
+   "mni": "ꯇ꯭ꯔꯦꯗꯃꯤꯜꯁꯤꯡ",
+   "dice": 0.96,
+   "en_sents": 13,
+   "both": 12
+  },
+  {
+   "en": "Ajmer",
+   "mni": "ꯑꯖꯃꯦꯔ",
+   "dice": 0.98,
+   "en_sents": 24,
+   "both": 24
+  },
+  {
+   "en": "Ethernet",
+   "mni": "ꯏꯊꯔꯅꯦꯠ",
+   "dice": 0.889,
+   "en_sents": 10,
+   "both": 8
+  },
+  {
+   "en": "Prabu",
+   "mni": "ꯄ꯭ꯔꯕꯨ",
+   "dice": 0.957,
+   "en_sents": 12,
+   "both": 11
+  },
+  {
+   "en": "dolphin",
+   "mni": "ꯗꯣꯜꯐꯤꯟ",
+   "dice": 0.757,
+   "en_sents": 15,
+   "both": 14
+  },
+  {
+   "en": "Holika",
+   "mni": "ꯍꯣꯂꯤꯀꯥ",
+   "dice": 1.0,
+   "en_sents": 23,
+   "both": 23
+  },
+  {
+   "en": "Sanjay",
+   "mni": "ꯁꯟꯖꯦ",
+   "dice": 0.899,
+   "en_sents": 72,
+   "both": 62
+  },
+  {
+   "en": "Punjabi",
+   "mni": "ꯄꯟꯖꯥꯕꯤ",
+   "dice": 0.953,
+   "en_sents": 82,
+   "both": 81
+  },
+  {
+   "en": "Aires",
+   "mni": "ꯑꯥꯏꯔꯦꯁ",
+   "dice": 0.8,
+   "en_sents": 12,
+   "both": 8
+  },
+  {
+   "en": "appendicitis",
+   "mni": "ꯑꯦꯄꯦꯟꯗꯤꯁꯥꯏꯇꯤꯁ",
+   "dice": 0.947,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "topical",
+   "mni": "ꯇꯣꯄꯤꯀꯦꯜ",
+   "dice": 0.857,
+   "en_sents": 16,
+   "both": 12
+  },
+  {
+   "en": "Julian",
+   "mni": "ꯖꯨꯂꯤꯌꯟ",
+   "dice": 0.97,
+   "en_sents": 17,
+   "both": 16
+  },
+  {
+   "en": "mafia",
+   "mni": "ꯃꯥꯐꯤꯌꯥ",
+   "dice": 0.833,
+   "en_sents": 12,
+   "both": 10
+  },
+  {
+   "en": "Krishnan",
+   "mni": "ꯀ꯭ꯔꯤꯁꯅꯟ",
+   "dice": 0.8,
+   "en_sents": 11,
+   "both": 8
+  },
+  {
+   "en": "tissues",
+   "mni": "ꯇꯤꯁꯨꯁꯤꯡ",
+   "dice": 0.8,
+   "en_sents": 33,
+   "both": 26
+  },
+  {
+   "en": "Chandigarh",
+   "mni": "ꯆꯟꯗꯤꯒꯔ",
+   "dice": 0.838,
+   "en_sents": 92,
+   "both": 67
+  },
+  {
+   "en": "Virat",
+   "mni": "ꯕꯤꯔꯥꯠ",
+   "dice": 0.933,
+   "en_sents": 14,
+   "both": 14
+  },
+  {
+   "en": "notifications",
+   "mni": "ꯅꯣꯇꯤꯐꯤꯀꯦꯁꯟꯁꯤꯡ",
+   "dice": 0.959,
+   "en_sents": 38,
+   "both": 35
+  },
+  {
+   "en": "Onam",
+   "mni": "ꯑꯣꯅꯝ",
+   "dice": 1.0,
+   "en_sents": 35,
+   "both": 35
+  },
+  {
+   "en": "Tirupati",
+   "mni": "ꯇꯤꯔꯨꯄꯇꯤ",
+   "dice": 1.0,
+   "en_sents": 10,
+   "both": 10
+  },
+  {
+   "en": "Hindus",
+   "mni": "ꯍꯤꯟꯗꯨꯁꯤꯡ",
+   "dice": 0.824,
+   "en_sents": 168,
+   "both": 122
+  },
+  {
+   "en": "tabor",
+   "mni": "ꯇꯕꯂꯥ",
+   "dice": 0.809,
+   "en_sents": 20,
+   "both": 19
+  },
+  {
+   "en": "antihistamines",
+   "mni": "ꯑꯦꯟꯇꯤꯍꯤꯁꯇꯥꯃꯤꯟꯁꯤꯡ",
+   "dice": 0.72,
+   "en_sents": 16,
+   "both": 9
+  },
+  {
+   "en": "Jallikattu",
+   "mni": "ꯖꯜꯂꯤꯀꯠꯇꯨ",
+   "dice": 0.757,
+   "en_sents": 23,
+   "both": 14
+  },
+  {
+   "en": "Kshetra",
+   "mni": "ꯁꯦꯇ꯭ꯔ",
+   "dice": 0.759,
+   "en_sents": 12,
+   "both": 11
+  },
+  {
+   "en": "treadmill",
+   "mni": "ꯇ꯭ꯔꯦꯗꯃꯤꯜ",
+   "dice": 0.827,
+   "en_sents": 31,
+   "both": 31
+  },
+  {
+   "en": "reminder",
+   "mni": "ꯔꯤꯃꯥꯏꯟꯗꯔ",
+   "dice": 0.703,
+   "en_sents": 41,
+   "both": 32
+  },
+  {
+   "en": "gharana",
+   "mni": "ꯘꯔꯥꯅꯥ",
+   "dice": 0.741,
+   "en_sents": 24,
+   "both": 20
+  },
+  {
+   "en": "annuity",
+   "mni": "ꯑꯦꯅꯨꯏꯇꯤ",
+   "dice": 0.929,
+   "en_sents": 58,
+   "both": 52
+  },
+  {
+   "en": "Booster",
+   "mni": "ꯕꯨꯁꯇꯔ",
+   "dice": 0.985,
+   "en_sents": 32,
+   "both": 32
+  },
+  {
+   "en": "Pulakeshin",
+   "mni": "ꯄꯨꯂꯥꯀꯦꯁꯤꯟ",
+   "dice": 0.818,
+   "en_sents": 51,
+   "both": 45
+  },
+  {
+   "en": "Barbados",
+   "mni": "ꯕꯥꯔꯕꯥꯗꯣꯁ",
+   "dice": 0.762,
+   "en_sents": 13,
+   "both": 8
+  },
+  {
+   "en": "Ashura",
+   "mni": "ꯑꯁꯨꯔꯥ",
+   "dice": 0.793,
+   "en_sents": 23,
+   "both": 23
+  },
+  {
+   "en": "Gopal",
+   "mni": "ꯒꯣꯄꯥꯜ",
+   "dice": 0.831,
+   "en_sents": 29,
+   "both": 27
+  },
+  {
+   "en": "wife",
+   "mni": "ꯂꯣꯏꯅꯕꯤ",
+   "dice": 0.76,
+   "en_sents": 274,
+   "both": 218
+  },
+  {
+   "en": "Periyar",
+   "mni": "ꯄꯦꯔꯤꯌꯥꯔ",
+   "dice": 0.961,
+   "en_sents": 79,
+   "both": 74
+  },
+  {
+   "en": "doctorate",
+   "mni": "ꯗꯣꯛꯇꯔꯦꯠ",
+   "dice": 0.875,
+   "en_sents": 16,
+   "both": 14
+  },
+  {
+   "en": "Buenos",
+   "mni": "ꯑꯥꯏꯔꯦꯁ",
+   "dice": 0.8,
+   "en_sents": 12,
+   "both": 8
+  },
+  {
+   "en": "interchange",
+   "mni": "ꯏꯟꯇꯔꯆꯦꯟꯖ",
+   "dice": 0.706,
+   "en_sents": 11,
+   "both": 6
+  },
+  {
+   "en": "astronomical",
+   "mni": "ꯑꯦꯁꯇ꯭ꯔꯣꯅꯣꯃꯤꯀꯦꯜ",
+   "dice": 0.786,
+   "en_sents": 17,
+   "both": 11
+  },
+  {
+   "en": "Netflix",
+   "mni": "ꯅꯦꯠꯐ꯭ꯂꯤꯛꯁ",
+   "dice": 0.909,
+   "en_sents": 23,
+   "both": 20
+  },
+  {
+   "en": "danda",
+   "mni": "ꯗꯟꯗꯥ",
+   "dice": 0.897,
+   "en_sents": 14,
+   "both": 13
+  },
+  {
+   "en": "viceroy",
+   "mni": "ꯚꯥꯏꯁꯔꯣꯏ",
+   "dice": 0.733,
+   "en_sents": 35,
+   "both": 22
+  },
+  {
+   "en": "Windows",
+   "mni": "ꯋꯤꯟꯗꯣꯁ",
+   "dice": 0.833,
+   "en_sents": 140,
+   "both": 100
+  },
+  {
+   "en": "Meghna",
+   "mni": "ꯃꯦꯘꯅꯥ",
+   "dice": 0.8,
+   "en_sents": 10,
+   "both": 10
+  },
+  {
+   "en": "daughter",
+   "mni": "ꯃꯆꯥꯅꯨꯄꯤ",
+   "dice": 0.811,
+   "en_sents": 216,
+   "both": 204
+  },
+  {
+   "en": "chaitya",
+   "mni": "ꯆꯩꯇ꯭ꯌ",
+   "dice": 0.737,
+   "en_sents": 10,
+   "both": 7
+  },
+  {
+   "en": "budget",
+   "mni": "ꯕꯖꯦꯠ",
+   "dice": 0.764,
+   "en_sents": 199,
+   "both": 136
+  },
+  {
+   "en": "cardinal",
+   "mni": "ꯀꯥꯔꯗꯤꯅꯦꯜ",
+   "dice": 0.714,
+   "en_sents": 24,
+   "both": 20
+  },
+  {
+   "en": "Tripuri",
+   "mni": "ꯇ꯭ꯔꯤꯄꯨꯔꯤ",
+   "dice": 0.909,
+   "en_sents": 16,
+   "both": 15
+  },
+  {
+   "en": "Norfolk",
+   "mni": "ꯅꯣꯔꯐꯣꯛ",
+   "dice": 0.923,
+   "en_sents": 14,
+   "both": 12
+  },
+  {
+   "en": "Amitabh",
+   "mni": "ꯑꯃꯤꯇꯥꯕ",
+   "dice": 0.727,
+   "en_sents": 28,
+   "both": 16
+  },
+  {
+   "en": "Maple",
+   "mni": "ꯃꯦꯄꯜ",
+   "dice": 0.909,
+   "en_sents": 22,
+   "both": 20
+  },
+  {
+   "en": "zinc",
+   "mni": "ꯖꯤꯡ꯭ꯛ",
+   "dice": 0.821,
+   "en_sents": 54,
+   "both": 39
+  },
+  {
+   "en": "curling",
+   "mni": "ꯀꯔꯂꯤꯡ",
+   "dice": 0.737,
+   "en_sents": 12,
+   "both": 7
+  },
+  {
+   "en": "automatic",
+   "mni": "ꯑꯣꯇꯣꯃꯦꯇꯤꯛ",
+   "dice": 0.75,
+   "en_sents": 24,
+   "both": 18
+  },
+  {
+   "en": "Toronto",
+   "mni": "ꯇꯣꯔꯣꯟꯇꯣ",
+   "dice": 0.96,
+   "en_sents": 52,
+   "both": 48
+  },
+  {
+   "en": "wheat",
+   "mni": "ꯒꯦꯍꯨ",
+   "dice": 0.947,
+   "en_sents": 231,
+   "both": 224
+  },
+  {
+   "en": "reptiles",
+   "mni": "ꯔꯦꯞꯇꯥꯏꯜ",
+   "dice": 0.8,
+   "en_sents": 21,
+   "both": 14
+  },
+  {
+   "en": "Android",
+   "mni": "ꯑꯦꯟꯗ꯭ꯔꯣꯏꯗ",
+   "dice": 0.897,
+   "en_sents": 15,
+   "both": 13
+  },
+  {
+   "en": "century",
+   "mni": "ꯆꯍꯤꯆꯥ",
+   "dice": 0.838,
+   "en_sents": 877,
+   "both": 791
+  },
+  {
+   "en": "Garuda",
+   "mni": "ꯒꯔꯨ",
+   "dice": 0.929,
+   "en_sents": 13,
+   "both": 13
+  },
+  {
+   "en": "bills",
+   "mni": "ꯕꯤꯜꯁꯤꯡ",
+   "dice": 0.822,
+   "en_sents": 85,
+   "both": 60
+  },
+  {
+   "en": "anemia",
+   "mni": "ꯑꯦꯅꯤꯃꯤꯌꯥ",
+   "dice": 0.889,
+   "en_sents": 40,
+   "both": 36
+  },
+  {
+   "en": "Flyers",
+   "mni": "ꯐ꯭ꯂꯥꯏꯌꯔꯁ",
+   "dice": 0.727,
+   "en_sents": 27,
+   "both": 16
+  },
+  {
+   "en": "coal",
+   "mni": "ꯀꯣꯏꯂꯥ",
+   "dice": 0.808,
+   "en_sents": 46,
+   "both": 40
+  },
+  {
+   "en": "Scotland",
+   "mni": "ꯁ꯭ꯀꯣꯠꯂꯦꯟ",
+   "dice": 0.961,
+   "en_sents": 65,
+   "both": 62
+  },
+  {
+   "en": "Provident",
+   "mni": "ꯄ꯭ꯔꯣꯕꯤꯗꯦꯟꯠ",
+   "dice": 1.0,
+   "en_sents": 10,
+   "both": 10
+  },
+  {
+   "en": "Golden",
+   "mni": "ꯒꯣꯜꯗꯟ",
+   "dice": 0.754,
+   "en_sents": 107,
+   "both": 66
+  },
+  {
+   "en": "Sultan",
+   "mni": "ꯁꯨꯜꯇꯥꯟ",
+   "dice": 0.823,
+   "en_sents": 133,
+   "both": 114
+  },
+  {
+   "en": "Bermuda",
+   "mni": "ꯕꯔꯃꯨꯗꯥ",
+   "dice": 0.778,
+   "en_sents": 11,
+   "both": 7
+  },
+  {
+   "en": "recession",
+   "mni": "ꯔꯤꯁꯦꯁꯟ",
+   "dice": 0.714,
+   "en_sents": 27,
+   "both": 15
+  },
+  {
+   "en": "hypothesis",
+   "mni": "ꯍꯥꯏꯄꯣꯊꯦꯁꯤꯁ",
+   "dice": 0.762,
+   "en_sents": 10,
+   "both": 8
+  },
+  {
+   "en": "Fox",
+   "mni": "ꯐꯣꯛꯁ",
+   "dice": 0.882,
+   "en_sents": 35,
+   "both": 30
+  },
+  {
+   "en": "fifth",
+   "mni": "ꯃꯉꯥꯁꯨꯕ",
+   "dice": 0.776,
+   "en_sents": 102,
+   "both": 76
+  },
+  {
+   "en": "pension",
+   "mni": "ꯄꯦꯟꯁꯟ",
+   "dice": 0.976,
+   "en_sents": 41,
+   "both": 41
+  },
+  {
+   "en": "bouts",
+   "mni": "ꯕꯥꯎꯠꯁꯤꯡ",
+   "dice": 0.947,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "European",
+   "mni": "ꯌꯨꯔꯣꯄꯤꯌꯟ",
+   "dice": 0.709,
+   "en_sents": 253,
+   "both": 156
+  },
+  {
+   "en": "screenplay",
+   "mni": "ꯁ꯭ꯀ꯭ꯔꯤꯟꯄ꯭ꯂꯦ",
+   "dice": 0.836,
+   "en_sents": 31,
+   "both": 23
+  },
+  {
+   "en": "Kuchipudi",
+   "mni": "ꯀꯨꯆꯤꯄꯨꯗꯤ",
+   "dice": 0.974,
+   "en_sents": 38,
+   "both": 37
+  },
+  {
+   "en": "Fame",
+   "mni": "ꯐꯦꯝ",
+   "dice": 0.885,
+   "en_sents": 96,
+   "both": 77
+  },
+  {
+   "en": "Union",
+   "mni": "ꯌꯨꯅꯤꯌꯟ",
+   "dice": 0.887,
+   "en_sents": 309,
+   "both": 272
+  },
+  {
+   "en": "Tom",
+   "mni": "ꯇꯣꯝ",
+   "dice": 0.907,
+   "en_sents": 35,
+   "both": 34
+  },
+  {
+   "en": "debit",
+   "mni": "ꯗꯦꯕꯤꯠ",
+   "dice": 0.974,
+   "en_sents": 19,
+   "both": 19
+  },
+  {
+   "en": "pulmonary",
+   "mni": "ꯄꯜꯃꯣꯅꯔꯤ",
+   "dice": 0.918,
+   "en_sents": 33,
+   "both": 28
+  },
+  {
+   "en": "Alwar",
+   "mni": "ꯑꯜꯋꯔ",
+   "dice": 0.75,
+   "en_sents": 14,
+   "both": 9
+  },
+  {
+   "en": "Sansar",
+   "mni": "ꯁꯟꯁꯥꯔ",
+   "dice": 0.762,
+   "en_sents": 13,
+   "both": 8
+  },
+  {
+   "en": "qualification",
+   "mni": "ꯀ꯭ꯋꯥꯂꯤꯐꯤꯀꯦꯁꯟ",
+   "dice": 0.897,
+   "en_sents": 32,
+   "both": 26
+  },
+  {
+   "en": "Stockholm",
+   "mni": "ꯁ꯭ꯇꯣꯛꯍꯣꯝ",
+   "dice": 0.927,
+   "en_sents": 22,
+   "both": 19
+  },
+  {
+   "en": "Vaishno",
+   "mni": "ꯕꯩꯁ꯭ꯅꯣ",
+   "dice": 0.909,
+   "en_sents": 18,
+   "both": 15
+  },
+  {
+   "en": "transaction",
+   "mni": "ꯇ꯭ꯔꯥꯟꯖꯦꯛꯁꯟ",
+   "dice": 0.809,
+   "en_sents": 105,
+   "both": 89
+  },
+  {
+   "en": "hydrogen",
+   "mni": "ꯍꯥꯏꯗ꯭ꯔꯣꯖꯦꯟ",
+   "dice": 1.0,
+   "en_sents": 23,
+   "both": 23
+  },
+  {
+   "en": "Facebook",
+   "mni": "ꯐꯦꯁꯕꯨꯛ",
+   "dice": 0.954,
+   "en_sents": 90,
+   "both": 83
+  },
+  {
+   "en": "Inspector",
+   "mni": "ꯏꯟꯁꯄꯦꯛꯇꯔ",
+   "dice": 0.72,
+   "en_sents": 27,
+   "both": 18
+  },
+  {
+   "en": "husband",
+   "mni": "ꯃꯄꯨꯔꯣꯏꯕ",
+   "dice": 0.853,
+   "en_sents": 124,
+   "both": 107
+  },
+  {
+   "en": "Suresh",
+   "mni": "ꯁꯨꯔꯦꯁ",
+   "dice": 0.857,
+   "en_sents": 12,
+   "both": 12
+  },
+  {
+   "en": "Mahabali",
+   "mni": "ꯃꯍꯥꯕꯂꯤ",
+   "dice": 0.92,
+   "en_sents": 23,
+   "both": 23
+  },
+  {
+   "en": "Jordan",
+   "mni": "ꯖꯣꯔꯗꯥꯟ",
+   "dice": 0.722,
+   "en_sents": 21,
+   "both": 13
+  },
+  {
+   "en": "rink",
+   "mni": "ꯔꯤꯡꯛ",
+   "dice": 0.824,
+   "en_sents": 18,
+   "both": 14
+  },
+  {
+   "en": "Arjun",
+   "mni": "ꯑꯔꯖꯨꯟ",
+   "dice": 0.844,
+   "en_sents": 28,
+   "both": 27
+  },
+  {
+   "en": "Costco",
+   "mni": "ꯀꯣꯁꯠꯀꯣ",
+   "dice": 0.989,
+   "en_sents": 44,
+   "both": 43
+  },
+  {
+   "en": "Carter",
+   "mni": "ꯀꯥꯔꯇꯔ",
+   "dice": 1.0,
+   "en_sents": 20,
+   "both": 20
+  },
+  {
+   "en": "blog",
+   "mni": "ꯕ꯭ꯂꯣꯒ",
+   "dice": 0.72,
+   "en_sents": 19,
+   "both": 18
+  },
+  {
+   "en": "appetite",
+   "mni": "ꯆꯥꯅꯤꯡ",
+   "dice": 0.71,
+   "en_sents": 12,
+   "both": 11
+  },
+  {
+   "en": "Formula",
+   "mni": "ꯐꯣꯔꯃꯨꯂꯥ",
+   "dice": 0.909,
+   "en_sents": 62,
+   "both": 60
+  },
+  {
+   "en": "skating",
+   "mni": "ꯁ꯭ꯀꯦꯇꯤꯡ",
+   "dice": 0.966,
+   "en_sents": 29,
+   "both": 28
+  },
+  {
+   "en": "startup",
+   "mni": "ꯁ꯭ꯇꯥꯔꯠꯑꯞ",
+   "dice": 0.7,
+   "en_sents": 11,
+   "both": 7
+  },
+  {
+   "en": "Hollywood",
+   "mni": "ꯍꯣꯂꯤꯋꯨꯗ",
+   "dice": 0.914,
+   "en_sents": 41,
+   "both": 37
+  },
+  {
+   "en": "cocoa",
+   "mni": "ꯀꯣꯀꯣ",
+   "dice": 0.762,
+   "en_sents": 10,
+   "both": 8
+  },
+  {
+   "en": "Helpage",
+   "mni": "ꯍꯦꯜꯞꯑꯦꯖ",
+   "dice": 1.0,
+   "en_sents": 10,
+   "both": 10
+  },
+  {
+   "en": "judiciary",
+   "mni": "ꯖꯨꯗꯤꯁꯤꯌꯔꯤ",
+   "dice": 0.774,
+   "en_sents": 17,
+   "both": 12
+  },
+  {
+   "en": "Khwahishe",
+   "mni": "ꯈ꯭ꯋꯥꯍꯤꯁꯦꯡ",
+   "dice": 0.857,
+   "en_sents": 12,
+   "both": 9
+  },
+  {
+   "en": "Cyprus",
+   "mni": "ꯁꯥꯏꯄ꯭ꯔꯁ",
+   "dice": 0.963,
+   "en_sents": 14,
+   "both": 13
+  },
+  {
+   "en": "supervisor",
+   "mni": "ꯁꯨꯄꯔꯕꯥꯏꯖꯔ",
+   "dice": 0.783,
+   "en_sents": 23,
+   "both": 18
+  },
+  {
+   "en": "Jaipur",
+   "mni": "ꯖꯦꯄꯨꯔ",
+   "dice": 0.855,
+   "en_sents": 63,
+   "both": 47
+  },
+  {
+   "en": "Monaco",
+   "mni": "ꯃꯣꯅꯥꯀꯣ",
+   "dice": 0.947,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "logistics",
+   "mni": "ꯂꯣꯖꯤꯁꯇꯤꯛꯁ",
+   "dice": 0.824,
+   "en_sents": 10,
+   "both": 7
+  },
+  {
+   "en": "Gothic",
+   "mni": "ꯒꯣꯊꯤꯛ",
+   "dice": 1.0,
+   "en_sents": 20,
+   "both": 20
+  },
+  {
+   "en": "sixth",
+   "mni": "ꯇꯔꯨꯛꯁꯨꯕ",
+   "dice": 0.71,
+   "en_sents": 91,
+   "both": 55
+  },
+  {
+   "en": "respectively",
+   "mni": "ꯃꯊꯪꯁꯤꯠꯅ",
+   "dice": 0.858,
+   "en_sents": 119,
+   "both": 100
+  },
+  {
+   "en": "Kartik",
+   "mni": "ꯀꯥꯔꯇꯤꯛ",
+   "dice": 0.941,
+   "en_sents": 33,
+   "both": 32
+  },
+  {
+   "en": "Matthew",
+   "mni": "ꯃꯦꯊ꯭ꯌꯨ",
+   "dice": 0.818,
+   "en_sents": 18,
+   "both": 18
+  },
+  {
+   "en": "electronic",
+   "mni": "ꯏꯂꯦꯛꯇ꯭ꯔꯣꯅꯤꯛ",
+   "dice": 0.797,
+   "en_sents": 69,
+   "both": 59
+  },
+  {
+   "en": "leather",
+   "mni": "ꯁꯎꯟ",
+   "dice": 0.794,
+   "en_sents": 35,
+   "both": 27
+  },
+  {
+   "en": "Rakesh",
+   "mni": "ꯔꯥꯀꯦꯁ",
+   "dice": 0.929,
+   "en_sents": 13,
+   "both": 13
+  },
+  {
+   "en": "Tanjore",
+   "mni": "ꯇꯥꯟꯖꯣꯔ",
+   "dice": 0.778,
+   "en_sents": 11,
+   "both": 7
+  },
+  {
+   "en": "television",
+   "mni": "ꯇꯦꯂꯤꯚꯤꯖꯟ",
+   "dice": 0.814,
+   "en_sents": 404,
+   "both": 291
+  },
+  {
+   "en": "average",
+   "mni": "ꯆꯥꯡꯆꯠ",
+   "dice": 0.83,
+   "en_sents": 326,
+   "both": 268
+  },
+  {
+   "en": "Sambhaji",
+   "mni": "ꯁꯝꯚꯥꯖꯤ",
+   "dice": 0.866,
+   "en_sents": 46,
+   "both": 42
+  },
+  {
+   "en": "Catering",
+   "mni": "ꯀꯦꯇꯔꯤꯡ",
+   "dice": 0.818,
+   "en_sents": 13,
+   "both": 9
+  },
+  {
+   "en": "parade",
+   "mni": "ꯄꯦꯔꯦꯗ",
+   "dice": 0.788,
+   "en_sents": 18,
+   "both": 13
+  },
+  {
+   "en": "coffee",
+   "mni": "ꯀꯣꯐꯤ",
+   "dice": 0.877,
+   "en_sents": 128,
+   "both": 103
+  },
+  {
+   "en": "satyagraha",
+   "mni": "ꯁꯇ꯭ꯌꯒ꯭ꯔꯍ",
+   "dice": 0.739,
+   "en_sents": 25,
+   "both": 17
+  },
+  {
+   "en": "Catholic",
+   "mni": "ꯀꯦꯊꯣꯂꯤꯛ",
+   "dice": 0.753,
+   "en_sents": 74,
+   "both": 55
+  },
+  {
+   "en": "Kolar",
+   "mni": "ꯀꯣꯂꯥꯔ",
+   "dice": 0.909,
+   "en_sents": 10,
+   "both": 10
+  },
+  {
+   "en": "yoga",
+   "mni": "ꯌꯣꯒ",
+   "dice": 0.904,
+   "en_sents": 137,
+   "both": 137
+  },
+  {
+   "en": "Västra",
+   "mni": "ꯒꯣꯇꯥꯂꯦꯟ",
+   "dice": 0.905,
+   "en_sents": 23,
+   "both": 19
+  },
+  {
+   "en": "Wessex",
+   "mni": "ꯋꯦꯁꯦꯛꯁ",
+   "dice": 1.0,
+   "en_sents": 11,
+   "both": 11
+  },
+  {
+   "en": "Khalsa",
+   "mni": "ꯈꯥꯜꯁꯥ",
+   "dice": 1.0,
+   "en_sents": 12,
+   "both": 12
+  },
+  {
+   "en": "Kabir",
+   "mni": "ꯀꯕꯤꯔ",
+   "dice": 0.897,
+   "en_sents": 27,
+   "both": 26
+  },
+  {
+   "en": "streaming",
+   "mni": "ꯁ꯭ꯇ꯭ꯔꯤꯃꯤꯡ",
+   "dice": 0.706,
+   "en_sents": 11,
+   "both": 6
+  },
+  {
+   "en": "Srinagar",
+   "mni": "ꯁ꯭ꯔꯤꯅꯒꯔ",
+   "dice": 0.933,
+   "en_sents": 37,
+   "both": 35
+  },
+  {
+   "en": "Maghi",
+   "mni": "ꯃꯘꯤ",
+   "dice": 0.737,
+   "en_sents": 12,
+   "both": 7
+  },
+  {
+   "en": "Telugu",
+   "mni": "ꯇꯦꯂꯨꯒꯨ",
+   "dice": 0.954,
+   "en_sents": 149,
+   "both": 144
+  },
+  {
+   "en": "Bobby",
+   "mni": "ꯕꯣꯕꯤ",
+   "dice": 0.881,
+   "en_sents": 26,
+   "both": 26
+  },
+  {
+   "en": "goalkeeper",
+   "mni": "ꯒꯣꯜꯀꯤꯄꯔ",
+   "dice": 0.859,
+   "en_sents": 66,
+   "both": 64
+  },
+  {
+   "en": "Vaishnavite",
+   "mni": "ꯕꯩꯁꯅꯕꯥꯏꯠ",
+   "dice": 0.8,
+   "en_sents": 15,
+   "both": 10
+  },
+  {
+   "en": "fodder",
+   "mni": "ꯁꯖꯤꯛ",
+   "dice": 0.707,
+   "en_sents": 74,
+   "both": 59
+  },
+  {
+   "en": "Walter",
+   "mni": "ꯋꯥꯜꯇꯔ",
+   "dice": 0.897,
+   "en_sents": 14,
+   "both": 13
+  },
+  {
+   "en": "Presidency",
+   "mni": "ꯄ꯭ꯔꯦꯁꯤꯗꯦꯟꯁꯤ",
+   "dice": 0.769,
+   "en_sents": 50,
+   "both": 35
+  },
+  {
+   "en": "Gaurav",
+   "mni": "ꯒꯧꯔꯕ",
+   "dice": 0.762,
+   "en_sents": 10,
+   "both": 8
+  },
+  {
+   "en": "grapes",
+   "mni": "ꯑꯪꯒꯨꯔ",
+   "dice": 0.78,
+   "en_sents": 19,
+   "both": 16
+  },
+  {
+   "en": "oxygen",
+   "mni": "ꯑꯣꯛꯁꯤꯖꯦꯟ",
+   "dice": 0.833,
+   "en_sents": 64,
+   "both": 60
+  },
+  {
+   "en": "Iraq",
+   "mni": "ꯏꯔꯥꯛ",
+   "dice": 0.752,
+   "en_sents": 51,
+   "both": 50
+  },
+  {
+   "en": "bandy",
+   "mni": "ꯕꯦꯟꯗꯤ",
+   "dice": 0.954,
+   "en_sents": 146,
+   "both": 145
+  },
+  {
+   "en": "Wikinews",
+   "mni": "ꯋꯤꯀꯤꯅ꯭ꯌꯨꯖ",
+   "dice": 0.846,
+   "en_sents": 15,
+   "both": 11
+  },
+  {
+   "en": "tertiary",
+   "mni": "ꯇꯔꯁꯤꯌꯔꯤ",
+   "dice": 0.762,
+   "en_sents": 13,
+   "both": 8
+  },
+  {
+   "en": "metric",
+   "mni": "ꯃꯦꯇ꯭ꯔꯤꯛ",
+   "dice": 0.732,
+   "en_sents": 27,
+   "both": 26
+  },
+  {
+   "en": "Namgyal",
+   "mni": "ꯅꯥꯝꯒ꯭ꯌꯥꯜ",
+   "dice": 0.857,
+   "en_sents": 11,
+   "both": 9
+  },
+  {
+   "en": "designer",
+   "mni": "ꯗꯤꯖꯥꯏꯅꯔ",
+   "dice": 0.807,
+   "en_sents": 30,
+   "both": 23
+  },
+  {
+   "en": "crater",
+   "mni": "ꯀ꯭ꯔꯦꯇꯔ",
+   "dice": 0.706,
+   "en_sents": 10,
+   "both": 6
+  },
+  {
+   "en": "morning",
+   "mni": "ꯑꯌꯨꯛ",
+   "dice": 0.706,
+   "en_sents": 232,
+   "both": 224
+  },
+  {
+   "en": "Shaolin",
+   "mni": "ꯁꯥꯎꯂꯤꯟ",
+   "dice": 0.952,
+   "en_sents": 11,
+   "both": 10
+  },
+  {
+   "en": "midfielder",
+   "mni": "ꯃꯤꯗꯐꯤꯜꯗꯔ",
+   "dice": 0.955,
+   "en_sents": 32,
+   "both": 32
+  },
+  {
+   "en": "Peninsula",
+   "mni": "ꯄꯦꯅꯤꯟꯁꯨꯂꯥ",
+   "dice": 0.945,
+   "en_sents": 45,
+   "both": 43
+  },
+  {
+   "en": "Sarabhai",
+   "mni": "ꯁꯥꯔꯥꯚꯥꯏ",
+   "dice": 0.9,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "Quran",
+   "mni": "ꯀꯨꯔꯥꯟ",
+   "dice": 0.933,
+   "en_sents": 15,
+   "both": 14
+  },
+  {
+   "en": "Gordon",
+   "mni": "ꯒꯣꯔꯗꯟ",
+   "dice": 0.884,
+   "en_sents": 23,
+   "both": 19
+  },
+  {
+   "en": "polar",
+   "mni": "ꯄꯣꯂꯔ",
+   "dice": 0.818,
+   "en_sents": 10,
+   "both": 9
+  },
+  {
+   "en": "Bihar",
+   "mni": "ꯕꯤꯍꯥꯔ",
+   "dice": 0.941,
+   "en_sents": 194,
+   "both": 191
+  },
+  {
+   "en": "Kumkum",
+   "mni": "ꯀꯨꯝꯀꯨꯝ",
+   "dice": 1.0,
+   "en_sents": 10,
+   "both": 10
+  },
+  {
+   "en": "Liberty",
+   "mni": "ꯂꯤꯕꯔꯇꯤ",
+   "dice": 0.917,
+   "en_sents": 13,
+   "both": 11
+  },
+  {
+   "en": "Barack",
+   "mni": "ꯑꯣꯕꯥꯃꯥ",
+   "dice": 0.743,
+   "en_sents": 14,
+   "both": 13
+  },
+  {
+   "en": "Taipei",
+   "mni": "ꯇꯥꯏꯄꯩ",
+   "dice": 1.0,
+   "en_sents": 12,
+   "both": 12
+  },
+  {
+   "en": "Scottish",
+   "mni": "ꯁ꯭ꯀꯣꯇꯤꯁ",
+   "dice": 0.828,
+   "en_sents": 34,
+   "both": 24
+  },
+  {
+   "en": "technical",
+   "mni": "ꯇꯦꯛꯅꯤꯀꯦꯜ",
+   "dice": 0.713,
+   "en_sents": 86,
+   "both": 57
+  },
+  {
+   "en": "Margaret",
+   "mni": "ꯃꯥꯔꯒꯔꯦꯠ",
+   "dice": 0.944,
+   "en_sents": 18,
+   "both": 17
+  },
+  {
+   "en": "Borussia",
+   "mni": "ꯕꯣꯔꯨꯁꯤꯌꯥ",
+   "dice": 0.75,
+   "en_sents": 10,
+   "both": 6
+  },
+  {
+   "en": "Madras",
+   "mni": "ꯃꯗ꯭ꯔꯥꯁ",
+   "dice": 0.973,
+   "en_sents": 75,
+   "both": 73
+  },
+  {
+   "en": "cricket",
+   "mni": "ꯀ꯭ꯔꯤꯀꯦꯠ",
+   "dice": 0.97,
+   "en_sents": 209,
+   "both": 209
+  },
+  {
+   "en": "Franklin",
+   "mni": "ꯐ꯭ꯔꯦꯡꯛꯂꯤꯟ",
+   "dice": 0.857,
+   "en_sents": 19,
+   "both": 15
+  },
+  {
+   "en": "Ayodhya",
+   "mni": "ꯑꯌꯣꯙ꯭ꯌꯥ",
+   "dice": 0.938,
+   "en_sents": 16,
+   "both": 15
+  },
+  {
+   "en": "Kottayam",
+   "mni": "ꯀꯣꯠꯇꯥꯌꯝ",
+   "dice": 0.737,
+   "en_sents": 12,
+   "both": 7
+  },
+  {
+   "en": "Austin",
+   "mni": "ꯑꯣꯁꯇꯤꯟ",
+   "dice": 0.783,
+   "en_sents": 14,
+   "both": 9
+  },
+  {
+   "en": "Sunil",
+   "mni": "ꯁꯨꯅꯤꯜ",
+   "dice": 0.963,
+   "en_sents": 26,
+   "both": 26
+  },
+  {
+   "en": "chips",
+   "mni": "ꯆꯤꯞꯁ",
+   "dice": 0.895,
+   "en_sents": 18,
+   "both": 17
+  }
+ ]
+}

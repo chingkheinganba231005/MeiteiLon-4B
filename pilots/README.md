@@ -14,6 +14,8 @@ own extra rows, for one pass, then answers the tests through llama-server with t
 | E | A + 2,000 Mayek → English rows (BPCC) | does more reading practice fix misread words? |
 | F | C + 2,000 rows writing Mayek in Latin letters by sound (`mayek/romanize.py`) | does knowing the sound of each letter help read unseen names? |
 | G | C + the same 2,000 the other way, Latin sound spelling to Mayek (`--write`) | does writing by sound help write names in Mayek? |
+| H | A + 908 rows of English words with their Mayek spelling, mined from BPCC (`data_pipeline/glossary.py`), each word twice | does drilling words make the model write them in its answers? |
+| I | 312 such rows for 415 test words seen 0, 2, 6 or 16 times, + 300 of A's rows | how many times must a word be seen before it sticks? |
 
 Tests:
 
@@ -26,12 +28,14 @@ Tests:
 | names | 236 held-out names translated both ways, from `data/names_split.json` |
 | sound | the same 236 Mayek names written in Latin letters by sound, against `mayek/romanize.py` |
 | write | the other way: each name's sound spelling written in Mayek, against the name |
+| glossary | 300 glossary words H trained on and 300 it did not, each translated alone into Mayek |
+| dose | I's 415 words, each alone and inside a held-out BPCC sentence (`bpcc_val`); chrF++ of the sentences |
 
 ## Running
 
 ```
 pilots/setup.sh            # llama.cpp, v4 weights and app file, BPCC, v4's SFT rows (~10 GB)
-pilots/make_data.sh        # test_T1 and train_A..G into $PILOT_OUT (same seeds, same files every time)
+pilots/make_data.sh        # test_T1 and train_A..I into $PILOT_OUT (same seeds, same files every time)
 pilots/run_arm.sh v4
 pilots/run_arm.sh loraB "$PILOT_OUT/train_B.jsonl"
 python pilots/summarize.py
@@ -42,9 +46,10 @@ python pilots/writing_step.py v4 loraA loraD          # answers right in English
 python pilots/translate_step.py generate http://127.0.0.1:8090 loraD
 python -m bench.mayekqa score "$PILOT_OUT/translate_loraD.jsonl"
 python pilots/translate_step.py compare v4 loraD      # thinking against translating, question by question
+python pilots/eval_dose.py compare $PILOT_OUT/dose_v4.json $PILOT_OUT/dose_loraI.json   # word by word, per dose
 ```
 
-`run_all.sh` does all of it, every test on every arm, in about a day on 4 cores. Paths are set in `env.sh` and can be overridden
+`run_all.sh` does all of it, every test on every arm, in about a day and a half on 4 cores. Paths are set in `env.sh` and can be overridden
 from the environment. MayekQA scoring back-translates answers with IndicTrans2: point `IT2PKGS` at its
 packages if they are not installed in the main environment.
 

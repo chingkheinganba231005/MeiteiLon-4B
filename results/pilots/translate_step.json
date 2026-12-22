@@ -3101,5 +3101,420 @@
     "translation_right": false
    }
   ]
+ },
+ "loraH": {
+  "n": 45,
+  "thinking_right": 22,
+  "translation_right": 19,
+  "only_translation": 3,
+  "only_thinking": 6,
+  "sign_test_p": 0.508,
+  "rows": [
+   {
+    "id": "general-000",
+    "source": "Paris is the capital city of France. It is also the most populous city in Europe and the world.",
+    "thinking": "ꯐ꯭ꯔꯥꯟꯁꯀꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯄꯦꯔꯤꯁꯅꯤ꯫ ꯃꯁꯤ ꯌꯨꯔꯣꯞꯀꯤ ꯑꯃꯁꯨꯡ ꯃꯥꯂꯦꯝꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯃꯤꯁꯤꯡ ꯌꯥꯝꯅ ꯂꯩꯕ ꯁꯍꯔꯁꯨ ꯑꯣꯏꯔꯤ꯫",
+    "translation": "ꯔꯤꯆꯥꯔ ꯑꯁꯤ ꯐ꯭ꯔꯥꯟꯁꯀꯤ ꯀꯣꯅꯨꯡꯅꯤ꯫ ꯃꯁꯤ ꯌꯨꯔꯣꯞꯀꯤ ꯑꯃꯁꯨꯡ ꯃꯥꯂꯦꯝꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯃꯤꯁꯤꯡ ꯌꯥꯝꯅ ꯂꯩꯕ ꯁꯍꯔꯁꯨ ꯑꯣꯏꯔꯤ꯫",
+    "back": "Richar is the capital of France.\nIt is also the most populous city in Europe and the world.",
+    "thinking_right": true,
+    "translation_right": false
+   },
+   {
+    "id": "general-001",
+    "source": "Beijing is the capital city of China. It is located on the banks of the Huang He River and has a population of over 21 million people. The city was founded by Emperor Shun in 206 BC, and it became the capital of the Qin Dynasty in 209 BC.",
+    "thinking": "ꯕꯤꯆꯦꯟ ꯑꯁꯤ ꯆꯥꯏꯅꯥꯒꯤ ꯀꯣꯅꯨꯡꯅꯤ꯫ ꯃꯁꯤ ꯍꯨꯒꯨ ꯇꯨꯔꯦꯜ ꯃꯅꯥꯛꯇ ꯂꯩ ꯑꯃꯁꯨꯡ ꯃꯤꯑꯣꯏ ꯂꯥꯈ 21 ꯍꯦꯟꯅ ꯂꯩ꯫ ꯁꯍꯔ ꯑꯁꯤ ꯏꯪ 206 ꯕꯤ. ꯁꯤ. ꯗ ꯅꯤꯡꯊꯧ ꯁꯨꯅ ꯂꯤꯡꯈꯠꯈꯤꯕꯅꯤ, ꯑꯃꯁꯨꯡ ꯃꯁꯤ ꯏꯪ 209 ꯕꯤ. ꯁꯤ. ꯗ ꯅꯤꯀꯟ ꯅꯤꯡꯊꯧ ꯂꯩꯕꯥꯛꯀꯤ ꯀꯣꯅꯨꯡ ꯑꯣꯏꯔꯛꯈꯤ꯫",
+    "translation": "ꯕꯤꯌꯣꯡ ꯑꯁꯤ ꯆꯥꯏꯅꯥꯒꯤ ꯀꯣꯅꯨꯡꯅꯤ꯫ ꯃꯁꯤ ꯍꯨꯒꯨ ꯇꯨꯔꯦꯜ ꯇꯣꯔꯕꯥꯟꯗ ꯂꯩ ꯑꯃꯁꯨꯡ ꯃꯤꯑꯣꯏ ꯂꯥꯈ ꯲꯱ ꯍꯦꯟꯅ ꯂꯩ꯫ ꯁꯍꯔ ꯑꯁꯤ ꯏꯪ ꯲꯰꯶ ꯕꯤ.ꯏ.ꯗꯨꯁꯟꯅ ꯅꯤꯡꯊꯧ ꯑꯣꯏꯅ ꯂꯤꯡꯈꯠꯈꯤꯕꯅꯤ, ꯑꯃꯁꯨꯡ ꯃꯁꯤ ꯏꯪ ꯲꯰꯹ ꯕꯤ.ꯏ.ꯗꯨꯁꯟꯅ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯅꯤꯡꯊꯧ ꯂꯩꯕꯥꯛꯀꯤ ꯀꯣꯅꯨꯡ ꯑꯣꯏꯈꯤ꯫",
+    "back": "Beiyong is the capital of China.\nIt is located on the banks of the Hugu River and has a population of over 21 million people.\nThe city was founded in 206 as a ꯕꯤ.ꯏ.ꯗꯨꯁꯟꯅ kingdom, and it was the capital of the largest kingdom in 209 < ID1}.",
+    "thinking_right": true,
+    "translation_right": false
+   },
+   {
+    "id": "general-004",
+    "source": "Canberra is the capital city of Australia. It was chosen as the national capital because it was built to be a federal capital for all Australian states and territories. The city has been home to many famous people, including former Prime Minister John Howard, who also served as Governor-General of Australia.",
+    "thinking": "ꯀꯦꯔꯥꯅꯥꯟ ꯑꯁꯤ ꯑꯣꯁꯇ꯭ꯔꯦꯂꯤꯌꯥꯒꯤ ꯀꯣꯅꯨꯡꯅꯤ꯫ ꯃꯁꯤ ꯂꯩꯕꯥꯛ ꯑꯁꯤꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯣꯏꯅ ꯈꯟꯈꯤ ꯃꯔꯝꯗꯤ ꯃꯁꯤ ꯑꯣꯁꯇ꯭ꯔꯦꯂꯤꯌꯟ ꯔꯥꯖ꯭ꯌ ꯑꯃꯁꯨꯡ ꯇꯨꯔꯤꯁ꯭ꯇꯁꯤꯡꯅ ꯄꯨꯟꯅ ꯂꯩꯕ ꯅꯦꯁꯅꯦꯜ ꯀꯣꯅꯨꯡ ꯑꯃ ꯑꯣꯏꯅ ꯁꯥꯈꯤꯕꯅꯤ꯫ ꯁꯍꯔ ꯑꯁꯤꯗ ꯍꯥꯟꯅꯒꯤ ꯄ꯭ꯔꯙꯥꯟ ꯃꯟꯇ꯭ꯔꯤ ꯖꯣꯟ ꯍꯣꯃꯣꯖꯤꯅꯁꯨ ꯑꯣꯁꯇ꯭ꯔꯦꯂꯤꯌꯟꯒꯤ ꯒꯕꯔꯅꯔ-ꯄ꯭ꯔꯁꯤꯗꯦꯟꯠ ꯑꯣꯏꯅ ꯊꯕꯛ ꯇꯧꯔꯤꯉꯩ ꯃꯇꯝꯗ ꯃꯃꯤꯡ ꯂꯩꯔꯕ ꯃꯤꯑꯣꯏ ꯀꯌꯥ ꯃꯌꯨꯝ ꯑꯣꯏꯔꯤ꯫",
+    "translation": "ꯀꯦꯟꯅꯦꯔꯥꯅꯥ ꯑꯁꯤ ꯑꯣꯁꯇ꯭ꯔꯦꯂꯤꯌꯟꯒꯤ ꯀꯣꯅꯨꯡꯅꯤ꯫ ꯃꯁꯤ ꯌꯨꯅꯥꯏꯇꯦꯗ ꯁ꯭ꯇꯦꯠꯁꯀꯤ ꯀꯣꯅꯨꯡ ꯑꯣꯏꯅ ꯈꯟꯈꯤ ꯃꯔꯝꯗꯤ ꯃꯁꯤ ꯑꯣꯁꯇ꯭ꯔꯦꯂꯤꯌꯟ ꯁ꯭ꯇꯦꯠ ꯑꯃꯁꯨꯡ ꯁ꯭ꯇꯦꯠꯁꯤꯡ ꯄꯨꯝꯅꯃꯛꯒꯤꯗꯃꯛ ꯌꯨꯅꯤꯌꯟ ꯃꯤꯅꯤꯁꯇꯔ ꯑꯃ ꯑꯣꯏꯅ ꯁꯥꯈꯤꯕꯅꯤ꯫ ꯁꯍꯔ ꯑꯁꯤꯗ ꯍꯥꯟꯅꯒꯤ ꯄ꯭ꯔꯙꯥꯟ ꯃꯟꯇ꯭ꯔꯤ ꯖꯣꯟ ꯍꯣꯃꯣꯁꯟ ꯌꯥꯎꯅ ꯃꯃꯤꯡ ꯂꯩꯔꯕ ꯃꯤꯑꯣꯏ ꯀꯌꯥ ꯑꯃꯁꯨ ꯂꯩꯔꯤ꯫",
+    "back": "Canberra is the capital of Australia.\nIt was chosen as the capital of the United States because it was built as a union minister for all Australian states and territories.\nThe city is also home to several notable people, including former Prime Minister John Homason.",
+    "thinking_right": false,
+    "translation_right": true
+   },
+   {
+    "id": "general-005",
+    "source": "Washington, D.C.",
+    "thinking": "ꯋꯦꯁꯠꯇꯥ, ꯗꯤ. ꯁꯤ.",
+    "translation": "ꯗꯦꯅꯤꯁ, ꯗꯤ.ꯁꯤ.",
+    "back": "Dennis, ꯗꯤ.ꯁꯤ.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-013",
+    "source": "Mercury is the planet that is closest to the Sun. It has an average distance of 57 million kilometers from the Sun, which is about half the distance between Earth and the Moon.",
+    "thinking": "ꯃꯔꯊꯥꯟ ꯑꯁꯤ ꯁꯃꯨꯗ꯭ꯔꯗꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯅꯛꯄ ꯒ꯭ꯔꯍꯅꯤ꯫ ꯃꯁꯤꯅ ꯁꯃꯨꯗ꯭ꯔꯒꯤ ꯁꯔꯨꯛ ꯇꯪꯈꯥꯏ ꯑꯃ ꯐꯥꯎꯕ ꯂꯥꯞꯅ ꯂꯩꯕ ꯆꯥꯎꯔꯥꯛꯅ ꯀꯤꯂꯣꯃꯤꯇꯔ ꯃꯤꯂꯤꯌꯟ 57ꯒꯤ ꯃꯅꯨꯡꯗ ꯂꯩꯕ ꯃꯐꯝ ꯑꯃꯗ ꯂꯩ꯫",
+    "translation": "ꯃꯦꯔꯤꯌꯨꯟ ꯑꯁꯤ ꯁꯟꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯅꯛꯄ ꯏꯊꯠꯅꯤ꯫ ꯃꯁꯤ ꯆꯥꯎꯔꯥꯛꯅ ꯃꯥꯂꯦꯝꯒꯤ ꯃꯐꯝ ꯑꯃꯁꯨꯡ ꯊꯥ ꯑꯗꯨꯒꯤ ꯃꯔꯛꯇ ꯂꯩꯕ ꯃꯐꯝꯗ ꯁꯔꯨꯛ ꯇꯪꯈꯥꯏ ꯑꯃ ꯂꯥꯞꯅ ꯂꯩ, ꯃꯁꯤꯅ ꯆꯥꯎꯔꯥꯛꯅ ꯀꯤꯂꯣꯃꯤꯇꯔ ꯃꯤꯂꯤꯌꯟ ꯵꯷ꯒꯤ ꯑꯄꯨꯟꯕ ꯂꯝꯕꯤ ꯑꯃ ꯂꯩ꯫",
+    "back": "Meruen is the nearest island to Sun.\nIt is about half the distance between the Earth's surface and the Moon, with a total road length of about 57 million km.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-015",
+    "source": "The Earth's natural satellite is the Moon. It orbits around the Earth every 27.3 days, and it has a mass of about 1/81 of the Earth's mass.",
+    "thinking": "ꯃꯥꯂꯦꯝꯒꯤ ꯃꯍꯧꯁꯥꯒꯤ ꯑꯣꯏꯕ ꯁ꯭ꯇꯦꯟꯗꯔ꯭ꯗ ꯑꯁꯤ ꯃꯩꯅꯤ꯫ ꯃꯁꯤꯅ ꯅꯨꯃꯤꯠ 27.3ꯗ ꯃꯥꯂꯦꯝꯒꯤ ꯑꯀꯣꯏꯕꯗ ꯀꯣꯏꯁꯤꯜꯂꯤ, ꯑꯃꯁꯨꯡ ꯃꯁꯤꯒꯤ ꯃꯃꯜ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯃꯃꯜꯒꯤ ꯆꯥꯎꯔꯥꯛꯅ ꯁꯔꯨꯛ 1/81 ꯑꯣꯏ꯫",
+    "translation": "ꯃꯥꯂꯦꯝꯒꯤ ꯃꯍꯧꯁꯥꯒꯤ ꯑꯣꯏꯕ ꯁ꯭ꯇꯤꯝꯌꯨꯜ ꯑꯁꯤ ꯃꯣꯡꯁꯅꯤ꯫ ꯃꯁꯤ ꯅꯨꯃꯤꯠ ꯲꯷.꯳ꯗ ꯃꯥꯂꯦꯝꯒꯤ ꯑꯀꯣꯏꯕꯗ ꯀꯣꯏꯁꯤꯜꯂꯤ, ꯑꯃꯁꯨꯡ ꯃꯁꯤꯒꯤ ꯃꯃꯜ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯃꯃꯜꯒꯤ ꯆꯥꯎꯔꯥꯛꯅ ꯁꯔꯨꯛ ꯱/꯸꯱ ꯑꯣꯏ꯫",
+    "back": "The world's natural species is the mongoose.\nIt orbits the Earth in the day 27.3ꯗ, and its value is about 1 / 2 of the Earth's value 1/81.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-018",
+    "source": "The blue whale is the largest animal on Earth. It can grow up to 30 feet long and weigh up to 200 tons. Blue whales are found in the oceans around the world, particularly in the Southern Ocean. They feed on krill, a type of small shrimp that live near the surface of the ocean.",
+    "thinking": "ꯕꯤꯜ ꯕꯥꯏꯔꯁ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯗ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯁꯥꯅꯤ꯫ ꯃꯁꯤ ꯃꯤꯇꯔ 30 ꯐꯥꯎꯕ ꯁꯥꯡꯕ ꯑꯃꯁꯨꯡ ꯇꯟ 200 ꯐꯥꯎꯕ ꯆꯥꯡ ꯋꯥꯡꯅ ꯂꯩꯕ ꯌꯥꯏ꯫ ꯕꯜꯕ ꯁꯥꯁꯤꯡ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯑꯀꯣꯏꯕꯗ ꯂꯩꯕ ꯁꯃꯨꯗ꯭ꯔꯁꯤꯡꯗ ꯐꯪꯏ, ꯃꯔꯨꯑꯣꯏꯅ ꯈꯥ ꯊꯪꯕ ꯁꯃꯨꯗ꯭ꯔꯗ ꯂꯩ꯫ ꯃꯈꯣꯏꯅ ꯁꯃꯨꯗ꯭ꯔꯒꯤ ꯃꯊꯛꯇ ꯂꯩꯕ ꯑꯄꯤꯛꯄ ꯍꯤꯒꯤ ꯃꯈꯜ ꯑꯃ ꯑꯣꯏꯔꯤꯕ ꯀ꯭ꯔꯤꯞ ꯑꯗꯨꯅ ꯆꯤꯟꯖꯥꯛ ꯄꯤ꯫",
+    "translation": "ꯕꯨꯜ ꯕꯤꯌꯔ ꯑꯁꯤ ꯃꯥꯂꯦꯝ ꯑꯁꯤꯗ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯁꯥꯅꯤ꯫ ꯃꯁꯤ ꯃꯤꯇꯔ 30 ꯐꯥꯎꯕ ꯁꯥꯡꯕ ꯑꯃꯁꯨꯡ ꯇꯟ 200 ꯐꯥꯎꯕ ꯆꯥꯡ ꯋꯥꯡꯅ ꯂꯩꯕ ꯌꯥꯏ꯫ ꯌꯨꯕꯤ ꯕꯤꯌꯔꯁꯤꯡ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯑꯀꯣꯏꯕꯗ ꯂꯩꯕ ꯁꯃꯨꯗ꯭ꯔꯁꯤꯡꯗ, ꯃꯔꯨꯑꯣꯏꯅ ꯈꯥ ꯊꯪꯕ ꯁꯃꯨꯗ꯭ꯔꯗ ꯐꯪꯏ꯫ ꯃꯈꯣꯏꯅ ꯁꯃꯨꯗ꯭ꯔꯒꯤ ꯃꯊꯛꯇ ꯂꯩꯕ ꯑꯄꯤꯛꯄ ꯍꯤꯒꯤ ꯃꯈꯜ ꯑꯃ ꯑꯣꯏꯔꯤꯕ ꯀ꯭ꯔꯤꯟꯕꯨ ꯆꯤꯟꯖꯥꯛ ꯑꯣꯏ꯫",
+    "back": "The bull bear is the largest animal in the world.\nIt can be up to 30 meters long and up to 200 tons high.\nCoconut beers are found in the seas around the world, especially in the South Sea.\nThey feed on crane, a type of small over-ocean boat.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-020",
+    "source": "The cheetah is the fastest land animal. It can reach speeds of up to 100 mph (160 km/h).",
+    "thinking": "ꯆꯤꯁꯇ ꯑꯁꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯊꯨꯅ ꯂꯩꯕ ꯂꯝꯒꯤ ꯁꯥꯅꯤ꯫ ꯃꯁꯤꯅ ꯄꯨꯡꯗ ꯃꯥꯏꯜ 100 ꯐꯥꯎꯕ (ꯃꯤꯇꯔ 240) ꯂꯥꯞꯅ ꯆꯠꯄ ꯌꯥꯏ꯫",
+    "translation": "ꯆꯤꯊꯤ ꯑꯁꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯊꯨꯅ ꯂꯩꯕ ꯂꯝꯒꯤ ꯁꯥꯅꯤ꯫ ꯃꯁꯤꯅ ꯃꯤꯇꯔ 100 (ꯃꯥꯏꯜ 160) ꯐꯥꯎꯕꯒꯤ ꯆꯥꯡꯗ ꯁꯣꯠꯊꯕꯒꯤ ꯆꯥꯡ ꯐꯥꯎꯕ ꯐꯪꯕ ꯉꯝꯃꯤ꯫",
+    "back": "The leopard is the fastest land animal.\nIt can achieve a deceleration rate of up to 100 metres (160 mi).",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-023",
+    "source": "Planets take carbon dioxide, water vapor and other gases from the atmosphere.",
+    "thinking": "ꯄꯥꯋꯔꯁꯤꯡꯅ ꯑꯦꯌꯔꯂꯥꯏꯟꯗꯒꯤ ꯀꯥꯔꯕꯣꯟ ꯗꯥꯏꯑꯣꯛꯁꯥꯏꯗ, ꯏꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯑꯇꯩ ꯒ꯭ꯌꯥꯁꯁꯤꯡ ꯂꯧꯁꯤꯜꯂꯤ꯫",
+    "translation": "ꯅꯥꯠꯀꯤ ꯈꯨꯠꯊꯥꯡꯗ ꯇꯨꯔꯦꯟꯁꯤꯡ ꯑꯗꯨꯅ ꯀ꯭ꯔꯣꯅꯤꯛ ꯗꯥꯏꯑꯣꯛꯁꯥꯏꯗ, ꯏꯁꯤꯡ ꯅꯨꯡꯁꯤꯠꯀꯤ ꯎꯐꯨꯟ ꯑꯃꯁꯨꯡ ꯑꯇꯩ ꯒꯦꯠꯁꯤꯡ ꯂꯧꯁꯤꯜꯂꯤ꯫",
+    "back": "Through the culture, the tunnels capture chronic dioxide, atmospheric fog, and other gates.",
+    "thinking_right": true,
+    "translation_right": false
+   },
+   {
+    "id": "general-027",
+    "source": "Neil Armstrong and Buzz Aldrin were the first two people to walk on the moon.",
+    "thinking": "ꯅꯤꯜꯃꯦꯟ ꯑꯦꯔꯁꯟ ꯑꯃꯁꯨꯡ ꯕꯠꯂꯥ ꯑꯜꯇ꯭ꯔꯤꯌꯥꯗ ꯑꯁꯤ ꯁꯃꯨꯗ꯭ꯔꯗ ꯆꯠꯄ ꯑꯍꯥꯟꯕ ꯑꯅꯤ ꯑꯣꯏꯈꯤ꯫",
+    "translation": "ꯅꯤꯜ ꯑꯦꯔꯃꯟ ꯑꯃꯁꯨꯡ ꯕꯠꯂꯥ ꯑꯜꯇ꯭ꯔꯥꯁꯟꯅ ꯃꯩꯗ ꯆꯠꯄ ꯑꯍꯥꯟꯕ ꯃꯤꯑꯣꯏ ꯑꯅꯤ ꯑꯣꯏꯈꯤ꯫",
+    "back": "Neil Arman and Batla Ultrason were the first two people to walk on fire.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-028",
+    "source": "Thomas Edison is credited with inventing the first practical incandescent light bulb. He developed it in 1879 and patented it in 1879, making it one of the most important inventions of the 19th century. The invention was a significant step forward for lighting technology and has had a profound impact on society, industry, and culture.",
+    "thinking": "ꯇꯥꯏꯇꯥꯅꯣ ꯑꯁꯤ ꯑꯍꯥꯟꯕ ꯑꯣꯏꯕ ꯏꯐꯦꯛꯠ ꯇꯧꯔꯕ ꯃꯩꯒꯤ ꯕꯜꯕ ꯄꯨꯊꯣꯛꯈꯤꯕꯅꯤ꯫ ꯃꯍꯥꯛꯅ ꯏꯪ 1879ꯗ ꯃꯁꯤ ꯁꯦꯝꯈꯤ ꯑꯃꯁꯨꯡ ꯏꯪ 1879ꯗ ꯄꯥꯁ ꯇꯧꯈꯤ, ꯃꯁꯤꯅ ꯆꯍꯤ ꯇꯔꯥꯒꯤ ꯈꯨꯖꯤꯡꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯏꯊꯤꯜ ꯄꯤꯈꯤꯕ ꯊꯕꯛ ꯑꯃ ꯑꯣꯏꯈꯤ꯫ ꯄꯨꯊꯣꯛꯄ ꯑꯁꯤ ꯃꯩ ꯄꯨꯊꯣꯛꯄꯒꯤ ꯃꯇꯥꯡꯗ ꯌꯥꯝꯅ ꯊꯨꯅ ꯆꯠꯄ ꯈꯣꯡꯆꯠ ꯑꯃꯅꯤ ꯑꯃꯁꯨꯡ ꯃꯤꯑꯣꯏꯕꯗ, ꯂꯂꯣꯟ-ꯏꯇꯤꯛ ꯑꯃꯁꯨꯡ ꯅꯥꯠꯀꯤ ꯑꯣꯏꯅ ꯌꯥꯝꯅ ꯏꯊꯤꯜ ꯄꯤꯈꯤ꯫",
+    "translation": "ꯇꯥꯎꯟ ꯑꯁꯤ ꯑꯍꯥꯟꯕ ꯑꯣꯏꯅ ꯊꯕꯛ ꯇꯧꯕ ꯏꯟꯁ꯭ꯇꯦꯟꯇꯦꯔꯁ ꯃꯩꯒꯤ ꯊꯥꯎ ꯑꯃ ꯁꯦꯝꯕꯒꯤꯗꯃꯛ ꯃꯃꯤꯡ ꯆꯠꯂꯤ꯫ ꯃꯍꯥꯛꯅ ꯃꯁꯤ ꯏꯪ 1879ꯗ ꯁꯦꯝꯈꯤ ꯑꯃꯁꯨꯡ ꯏꯪ 1879ꯗ ꯀꯣꯄꯤ ꯇꯧꯈꯤ, ꯃꯁꯤꯅ ꯆꯍꯤ ꯇꯔꯥꯒꯤ ꯈꯨꯖꯤꯡꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯑꯣꯏꯕ ꯏꯊꯤꯜ ꯄꯤꯕ ꯈꯨꯠꯂꯥꯏꯁꯤꯡꯒꯤ ꯃꯅꯨꯡꯗ ꯑꯃ ꯑꯣꯏꯍꯟꯈꯤ꯫ ꯄꯨꯊꯣꯛꯄ ꯑꯁꯤ ꯃꯩ ꯄꯨꯊꯣꯛꯄꯒꯤ ꯊꯧꯑꯣꯡꯒꯤꯗꯃꯛꯇ ꯃꯔꯨꯑꯣꯏꯕ ꯈꯣꯡꯊꯥꯡ ꯑꯃ ꯑꯣꯏꯈꯤ ꯑꯃꯁꯨꯡ ꯈꯨꯟꯅꯥꯏ, ꯂꯂꯣꯟ-ꯏꯇꯤꯛ ꯑꯃꯁꯨꯡ ꯅꯥꯠꯀꯤ ꯑꯣꯏꯅ ꯌꯥꯝꯅ ꯄꯥꯝꯅꯕ ꯏꯊꯤꯜ ꯄꯤꯈꯤ꯫",
+    "back": "The town is known for producing a first-ever working Instanture fuel.\nHe created it in 1879 and copied it in 1879, making it one of the most important influential instruments of the decade.\nProduction was an important step for the process of electricity generation and had a significant social, commercial, and cultural impact.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-029",
+    "source": "Albert Einstein is credited with developing the theory of relativity. He was a German-born physicist who later became a naturalized American citizen and made significant contributions to physics, particularly in the fields of special and general relativity. His work on these theories revolutionized our understanding of space and time, leading to advancements in areas such as GPS technology and mod",
+    "thinking": "ꯑꯦꯅꯔꯖꯤ ꯏꯒꯅꯣꯁ ꯑꯁꯤ ꯊꯤꯑꯣꯔꯤꯒꯤ ꯊꯤꯑꯣꯔꯤ ꯑꯁꯤ ꯁꯦꯝꯒꯠꯈꯤꯕ ꯃꯤꯁꯛꯅꯤ꯫ ꯃꯍꯥꯛ ꯑꯁꯤ ꯃꯇꯨꯡꯗ ꯌꯨꯅꯥꯏꯇꯦꯗ ꯁ꯭ꯇꯦꯠꯁꯀꯤ ꯃꯤꯍꯨꯠ ꯑꯃ ꯑꯣꯏꯔꯤꯕ ꯖꯔꯃꯟꯒꯤ ꯑꯣꯏꯕ ꯐꯤꯖꯤꯁꯤꯁꯠ ꯑꯃꯅꯤ ꯑꯃꯁꯨꯡ ꯑꯀꯛꯅꯕ ꯑꯃꯁꯨꯡ ꯖꯦꯅꯔꯦꯜ ꯊꯤꯑꯣꯔꯤꯗ ꯃꯔꯨꯑꯣꯏꯕ ꯊꯧꯗꯥꯡ ꯂꯧꯈꯤ꯫ ꯃꯁꯤꯒꯤ ꯊꯤꯑꯣꯔꯤꯁꯤꯡ ꯑꯁꯤꯒꯤ ꯃꯇꯥꯡꯗ ꯃꯍꯥꯛꯅ ꯊꯕꯛ ꯑꯁꯤꯅ ꯑꯩꯈꯣꯏꯒꯤ ꯃꯐꯝ ꯑꯃꯁꯨꯡ ꯃꯇꯝ ꯑꯗꯨ ꯍꯦꯟꯅ ꯈꯪꯍꯟꯕ ꯉꯝꯍꯟꯈꯤ, ꯃꯁꯤꯅ ꯖꯤ. ꯄꯤ. ꯁꯤ. ꯇꯦꯛꯅꯣꯂꯣꯖꯤ ꯑꯃꯁꯨꯡ ꯑꯅꯧꯕ ꯑꯦꯔꯣꯄ꯭ꯂꯦꯅꯤꯖꯗ ꯆꯥꯎꯈꯠꯍꯟꯕꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯈꯤ꯫",
+    "translation": "ꯑꯦꯕꯔꯇꯣ ꯏꯅꯤꯁꯤꯑꯦꯇꯤꯅ ꯔꯦꯟꯇꯤꯟꯁꯀꯤ ꯊꯤꯑꯣꯔꯤꯗ ꯌꯨꯝꯐꯝ ꯑꯣꯏꯕ ꯑꯗꯨ ꯁꯦꯝꯈꯤ ꯍꯥꯏꯅ ꯃꯃꯤꯡ ꯆꯠꯂꯤ꯫ ꯃꯍꯥꯛ ꯑꯁꯤ ꯃꯇꯨꯡꯗ ꯃꯍꯧꯁꯥꯒꯤ ꯑꯣꯏꯕ ꯑꯃꯦꯔꯤꯀꯥꯒꯤ ꯃꯤꯑꯣꯏ ꯑꯃ ꯑꯣꯏꯔꯤꯕ ꯑꯃꯁꯨꯡ ꯑꯀꯛꯅꯕ ꯑꯃꯁꯨꯡ ꯖꯦꯅꯔꯦꯜ ꯔꯤꯂꯦꯇꯤꯕꯤꯇꯤꯒꯤ ꯂꯝꯗ ꯃꯔꯨꯑꯣꯏꯕ ꯊꯧꯗꯥꯡ ꯂꯧꯈꯤꯕ ꯖꯔꯃꯟꯒꯤ ꯑꯣꯏꯕ ꯐꯤꯖꯤꯁꯤꯁꯠ ꯑꯃꯅꯤ꯫ ꯃꯍꯥꯛꯀꯤ ꯊꯤꯑꯣꯔꯤꯁꯤꯡ ꯑꯁꯤꯗ ꯊꯕꯛ ꯇꯧꯕ ꯑꯁꯤꯅ ꯑꯩꯈꯣꯏꯒꯤ ꯃꯐꯝ ꯑꯃꯁꯨꯡ ꯃꯇꯝ ꯑꯁꯤꯒꯤ ꯃꯇꯥꯡꯗ ꯈꯪꯕꯗ ꯍꯣꯡꯍꯟꯈꯤ, ꯃꯁꯤꯅ ꯖꯤ. ꯄꯤ. ꯁꯤ. ꯇꯦꯛꯅꯣꯂꯣꯖꯤ ꯑꯃꯁꯨꯡ ꯃꯣꯗꯀꯤ ꯈꯨꯠꯊꯥꯡꯗ ꯆꯥꯎꯈꯠꯍꯟꯕꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯈꯤ꯫",
+    "back": "The Eberto Initiative is known to have formed the basis for the theory of Rentus.\nHe was a German-born physicist who later became a natural American and played an important role in the field of specific and general relativity.\nHis work on these theories transformed our understanding of the region and time, which helped us advance through GPC technology and mode.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-033",
+    "source": "The national flower of India is the lotus. It is a symbol of purity and spirituality, representing peace, prosperity, and harmony among people. The lotus grows in muddy water but remains pure and beautiful even when submerged in mud. Its fragrance is said to be intoxicating and its beauty is unmatched.",
+    "thinking": "ꯚꯥꯔꯠꯀꯤ ꯖꯥꯇꯤꯒꯤ ꯂꯩ ꯑꯁꯤ ꯂꯐꯣꯏꯅꯤ꯫ ꯃꯁꯤ ꯃꯆꯨ ꯑꯃꯁꯨꯡ ꯂꯥꯏꯅꯤꯡꯕꯒꯤ ꯈꯨꯗꯝ ꯑꯃꯅꯤ, ꯃꯁꯤꯅ ꯃꯤꯑꯣꯏ ꯑꯃꯒꯤ ꯃꯔꯛꯇ ꯁꯥꯟꯇꯤ, ꯆꯥꯎꯈꯠꯄ ꯑꯃꯁꯨꯡ ꯅꯨꯡꯁꯤ-ꯅꯨꯡꯑꯣꯟꯒꯤ ꯋꯥꯈꯜꯂꯣꯟ ꯑꯃ ꯎꯠꯂꯤ꯫ ꯂꯐꯣꯏ ꯑꯁꯤ ꯏꯁꯤꯡ ꯏꯆꯥꯎꯗ ꯍꯧꯕ ꯌꯥꯏ ꯑꯗꯨꯕꯨ ꯃꯩ ꯊꯥꯕ ꯃꯇꯝꯗꯁꯨ ꯃꯆꯨ ꯑꯃꯁꯨꯡ ꯐꯖꯔꯕ ꯃꯑꯣꯡꯗ ꯂꯩ꯫ ꯃꯁꯤꯒꯤ ꯃꯅꯝ ꯅꯨꯡꯁꯤꯕ ꯑꯁꯤ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯍꯜꯂꯤ ꯍꯥꯏꯅ ꯍꯥꯏꯅꯩ ꯑꯃꯁꯨꯡ ꯃꯁꯤꯒꯤ ꯐꯖꯕꯁꯤꯡ ꯑꯗꯨ ꯑꯃꯠꯇ ꯉꯥꯏꯔꯕ ꯑꯣꯏ꯫",
+    "translation": "ꯚꯥꯔꯠꯀꯤ ꯚꯥꯔꯠꯀꯤ ꯃꯆꯨ ꯑꯁꯤ ꯂꯩꯅꯤ꯫ ꯃꯁꯤ ꯍꯛꯆꯥꯡ ꯑꯃꯁꯨꯡ ꯂꯥꯏꯅꯤꯡ-ꯂꯥꯏꯁꯣꯟꯒꯤ ꯈꯨꯗꯝ ꯑꯃꯅꯤ, ꯃꯁꯤꯅ ꯃꯤꯌꯥꯝꯒꯤ ꯃꯔꯛꯇ ꯁꯥꯟꯇꯤ, ꯆꯥꯎꯈꯠꯄ ꯑꯃꯁꯨꯡ ꯌꯥꯏꯐꯅꯕ ꯎꯠꯂꯤ꯫ ꯂꯩ ꯑꯁꯤ ꯏꯁꯤꯡ ꯏꯆꯥꯎꯗ ꯍꯧꯕ ꯌꯥꯏ ꯑꯗꯨꯕꯨ ꯃꯩ ꯊꯥꯕ ꯃꯇꯝꯗꯁꯨ ꯃꯄꯨꯡ ꯐꯥꯕ ꯑꯃꯁꯨꯡ ꯐꯖꯔꯕ ꯑꯣꯏ꯫ ꯃꯁꯤꯒꯤ ꯃꯅꯝ ꯅꯨꯡꯁꯤꯕ ꯑꯁꯤ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯍꯜꯂꯤ ꯍꯥꯏꯅ ꯍꯥꯏꯅꯩ ꯑꯃꯁꯨꯡ ꯃꯁꯤꯒꯤ ꯐꯖꯕꯒꯤ ꯃꯑꯣꯡ ꯑꯁꯤ ꯑꯃꯠꯇ ꯉꯥꯏꯔꯕ ꯑꯣꯏ꯫",
+    "back": "The colour of India's India is flower.\nIt is a symbol of health and spirituality, signifying peace, prosperity and well-being among the people.\nThe flower may bloom in floods but is still mature and beautiful when planted.\nIts aroma is said to be very pleasing and its beauty is unique.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-034",
+    "source": "The currency used in India is called Rupee.",
+    "thinking": "ꯚꯥꯔꯠꯀꯤ ꯁꯤꯖꯤꯟꯅꯕ ꯁꯦꯜ ꯑꯁꯤ ꯔꯨꯞꯄꯨ ꯀꯧꯏ꯫",
+    "translation": "ꯚꯥꯔꯠꯇ ꯁꯤꯖꯤꯟꯅꯕ ꯁꯦꯜ-ꯊꯨꯝꯒꯤ ꯑꯣꯏꯕ ꯁꯦꯟꯐꯝꯕꯨ ꯔꯨꯞꯄꯨ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫",
+    "back": "The monetary unit used in India is called the rupee.",
+    "thinking_right": false,
+    "translation_right": true
+   },
+   {
+    "id": "general-035",
+    "source": "The currency used in Japan is called the Yen.",
+    "thinking": "ꯖꯥꯄꯥꯟꯗ ꯁꯤꯖꯤꯟꯅꯕ ꯁꯦꯜ ꯑꯁꯤ ꯌꯦ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫",
+    "translation": "ꯖꯄꯥꯟꯗ ꯁꯤꯖꯤꯟꯅꯕ ꯁꯦꯜ-ꯊꯨꯝꯒꯤ ꯑꯣꯏꯕ ꯁꯦꯟꯐꯝ ꯑꯗꯨ ꯌꯦ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫",
+    "back": "The amount of money used in Japan is called yay.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-036",
+    "source": "The currency used in America is called the United States Dollar.",
+    "thinking": "ꯑꯃꯦꯔꯤꯀꯥꯗ ꯁꯤꯖꯤꯟꯅꯕ ꯁꯦꯜ ꯑꯁꯤ ꯌꯨꯅꯥꯏꯇꯦꯗ ꯁ꯭ꯇꯦꯠꯁ ꯗꯣꯂꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫",
+    "translation": "ꯑꯃꯦꯔꯤꯀꯥꯗ ꯁꯤꯖꯤꯟꯅꯕ ꯁꯦꯜ-ꯊꯨꯝꯒꯤ ꯑꯣꯏꯕ ꯁꯦꯟꯐꯝ ꯑꯁꯤ ꯌꯨꯅꯥꯏꯇꯦꯗ ꯁ꯭ꯇꯦꯠꯁ ꯗꯣꯂꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫",
+    "back": "The monetary unit used in the United States is called the United States dollar.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-037",
+    "source": "A standard 7-a-side field hockey team consists of 11 players per side. The two teams play against each other, with one player from each team playing as the goalkeeper.",
+    "thinking": "ꯃꯍꯧꯁꯥꯅ 7-ꯑꯦꯁꯤꯛ ꯐꯤꯜꯗ ꯍꯣꯀꯤ ꯇꯤꯝ ꯑꯃꯗ ꯁꯥꯟꯅꯔꯣꯏ 11 ꯂꯩ꯫ ꯇꯤꯝ ꯑꯅꯤꯅ ꯑꯃꯒ ꯑꯃꯒ ꯁꯥꯟꯅꯔꯤ, ꯇꯤꯝ ꯈꯨꯗꯤꯡꯃꯛꯀꯤ ꯁꯥꯟꯅꯔꯣꯏ ꯑꯃꯅ ꯐꯥꯎꯜ ꯑꯃ ꯑꯣꯏꯅ ꯁꯥꯟꯅꯩ꯫",
+    "translation": "ꯁꯦꯟꯠ ꯷-ꯁꯥꯏꯗ ꯐꯤꯛꯁꯟ ꯍꯣꯀꯤ ꯇꯤꯝ ꯑꯃꯗ ꯁꯥꯟꯅꯔꯣꯏ ꯱꯱ ꯌꯥꯎꯏ꯫ ꯇꯤꯝ ꯑꯅꯤ ꯑꯁꯤ ꯑꯃꯒ ꯑꯃꯒ ꯁꯥꯟꯅꯔꯤ, ꯇꯤꯝ ꯈꯨꯗꯤꯡꯃꯛꯀꯤ ꯁꯥꯟꯅꯔꯣꯏ ꯑꯃꯅ ꯒꯣꯜꯀꯤꯄꯔ ꯑꯣꯏꯅ ꯁꯥꯟꯅꯩ꯫",
+    "back": "A 7-side fiction hockey team consists of 11 players.\nThe two teams play each other, with one player from each team playing as a goalkeeper.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-038",
+    "source": "A cricket team consists of 11 players.",
+    "thinking": "ꯀ꯭ꯔꯤꯀꯦꯠ ꯇꯤꯝ ꯑꯃꯗ ꯁꯥꯟꯅꯔꯣꯏ 11 ꯂꯩ꯫",
+    "translation": "ꯀ꯭ꯔꯤꯁꯠ ꯇꯤꯝ ꯑꯃꯗ ꯁꯥꯟꯅꯔꯣꯏ ꯱꯱ ꯌꯥꯎꯏ꯫",
+    "back": "A cricket team consists of 11 players.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-039",
+    "source": "A triangle has three sides.",
+    "thinking": "ꯇꯔꯦꯡꯒꯤ ꯃꯊꯛꯇ ꯃꯐꯝ ꯑꯍꯨꯝ ꯂꯩ꯫",
+    "translation": "ꯇꯔꯟ꯭ꯗ ꯑꯃꯗ ꯃꯥꯏꯀꯩ ꯑꯍꯨꯝ ꯂꯩ꯫",
+    "back": "A trend has three sides.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-040",
+    "source": "A hexagon has six sides.",
+    "thinking": "ꯍꯦꯛꯁꯥꯒꯟꯗ ꯃꯥꯏꯀꯩ ꯃꯉꯥ ꯂꯩ꯫",
+    "translation": "ꯍꯦꯐꯥꯎ ꯑꯃꯅ ꯃꯥꯏꯀꯩ ꯇꯔꯨꯛ ꯂꯩ꯫",
+    "back": "Each one has six sides.",
+    "thinking_right": false,
+    "translation_right": true
+   },
+   {
+    "id": "general-041",
+    "source": "There are 100 centimeters in one meter.",
+    "thinking": "ꯃꯤꯇꯔ ꯑꯃꯗ ꯃꯤꯂꯤꯃꯤꯇꯔ 100 ꯂꯩ꯫",
+    "translation": "ꯃꯤꯇꯔ ꯑꯃꯗ ꯃꯤꯇꯔ ꯱꯰꯰ ꯂꯩ꯫",
+    "back": "There are 100 meters in a meter.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-042",
+    "source": "There are 1000 milliliters in one liter. One milliliter is equal to one gram. Therefore, there are 1000 grams in one liter.",
+    "thinking": "ꯀꯤꯂꯣꯒ꯭ꯔꯥꯝ ꯑꯃꯗ ꯒ꯭ꯔꯥꯝ 1000 ꯂꯩ꯫ ꯒ꯭ꯔꯥꯝ ꯑꯃ ꯑꯁꯤ ꯒ꯭ꯔꯥꯝ ꯑꯃꯒ ꯃꯥꯟꯅꯩ꯫ ꯃꯔꯝ ꯑꯗꯨꯅ, ꯕꯤꯂꯤꯌꯟ ꯑꯃꯗ ꯒ꯭ꯔꯥꯝ 1000 ꯂꯩ꯫",
+    "translation": "ꯂꯤꯇꯜ ꯑꯃꯗ ꯃꯤꯜꯂꯦꯠ ꯱꯰꯰꯰ ꯂꯩ꯫ ꯃꯤꯜꯂꯦꯠ ꯑꯃ ꯑꯁꯤ ꯒ꯭ꯔꯦꯟ ꯑꯃꯒ ꯃꯥꯟꯅꯩ꯫ ꯃꯔꯝ ꯑꯗꯨꯅ, ꯂꯤꯇꯜ ꯑꯃꯗ ꯒ꯭ꯔꯦꯟ ꯱꯰꯰꯰ ꯂꯩ꯫",
+    "back": "There are 1000 milliliters in a little.\nA millet is similar to a grain.\nSo, a little one has 1000 grains.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-043",
+    "source": "There are 60 seconds in one minute.",
+    "thinking": "ꯃꯤꯅꯤꯠ ꯑꯃꯗ ꯁꯦꯀꯦꯟꯗ 60 ꯂꯩ꯫",
+    "translation": "ꯃꯤꯅꯤꯠ ꯑꯃꯗ ꯃꯤꯅꯤꯠꯗ ꯄꯨꯡ ꯶꯰ ꯂꯩ꯫",
+    "back": "There are 60 hours in a minute.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-046",
+    "source": "Asia is the largest continent. It has a land area of 45,096,182 square kilometers and covers an ocean area of 37,040,000 square kilometers.",
+    "thinking": "ꯏꯁꯠ ꯑꯁꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯀꯟꯇꯤꯅꯦꯟꯠꯅꯤ꯫ ꯃꯁꯤꯗ ꯁ꯭ꯀ꯭ꯋꯥꯔ ꯀꯤꯂꯣꯃꯤꯇꯔ 45,096,182ꯒꯤ ꯂꯝ ꯂꯩ ꯑꯃꯁꯨꯡ ꯁ꯭ꯀ꯭ꯋꯥꯔ ꯀꯤꯂꯣꯃꯤꯇꯔ 37,040,000ꯒꯤ ꯁꯃꯨꯗ꯭ꯔ ꯈꯣꯡꯕꯥꯜ ꯑꯃ ꯂꯩ꯫",
+    "translation": "ꯑꯥꯀꯥꯁ ꯑꯁꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯏꯊꯠꯅꯤ꯫ ꯃꯁꯤꯗ ꯁ꯭ꯀ꯭ꯋꯥꯔ ꯀꯤꯂꯣꯃꯤꯇꯔ ꯴꯵,꯰꯹꯶,꯱꯸꯲ꯒꯤ ꯂꯝ ꯂꯩ ꯑꯃꯁꯨꯡ ꯁ꯭ꯀ꯭ꯋꯥꯔ ꯀꯤꯂꯣꯃꯤꯇꯔ ꯳꯷,꯰꯴꯰,꯰꯰꯰ꯒꯤ ꯁꯃꯨꯗ꯭ꯔ ꯈꯣꯡꯕꯥꯜ ꯑꯃ ꯀꯣꯟꯁꯤꯜꯂꯤ꯫",
+    "back": "Akash is the largest island.\nIt has an area of 45,096,182 square kilometres and covers a coastline of 37,040,000 square kilometres.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-055",
+    "source": "The skin is our primary sense organ for feeling pain. When something hurts, it sends a signal to the brain that tells us to pull back and stop what's hurting us. This is why you can't just ignore your pain.",
+    "thinking": "ꯁꯥꯃꯅ ꯑꯁꯤ ꯑꯩꯈꯣꯏꯅ ꯋꯥꯈꯜ ꯋꯥꯕ ꯐꯥꯎꯕ ꯑꯣꯏꯕ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯈꯨꯠꯂꯥꯏꯅꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃ ꯑꯋꯥꯕ ꯂꯩꯔꯕꯗꯤ, ꯃꯁꯤꯅ ꯑꯩꯈꯣꯏꯒꯤ ꯊꯝꯃꯣꯏꯗ ꯑꯃꯨꯛ ꯍꯟꯅ ꯆꯠꯍꯟꯒꯗꯕ ꯑꯃꯁꯨꯡ ꯑꯩꯈꯣꯏꯕꯨ ꯑꯋꯥꯕ ꯄꯤꯔꯤꯕꯁꯤꯡ ꯑꯗꯨ ꯊꯤꯡꯅꯕ ꯄꯥꯎꯇꯥꯛ ꯑꯃ ꯊꯥꯗꯣꯛꯏ꯫ ꯃꯔꯝ ꯑꯁꯤꯅ ꯅꯍꯥꯛꯅ ꯅꯍꯥꯛꯀꯤ ꯋꯥꯈꯜ ꯇꯥꯕ ꯑꯗꯨ ꯁꯣꯏꯗꯅ ꯈꯪꯍꯟꯕ ꯉꯝꯗꯦ꯫",
+    "translation": "ꯁꯥ ꯑꯁꯤ ꯑꯅꯥꯕ ꯐꯥꯎꯕꯗ ꯑꯩꯈꯣꯏꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯋꯥꯈꯜ ꯇꯥꯕꯨ ꯑꯣꯏꯕ ꯃꯆꯥꯛꯅꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃ ꯑꯋꯥꯕ ꯅꯪꯂꯕꯗꯤ, ꯃꯁꯤꯅ ꯑꯩꯈꯣꯏꯕꯨ ꯑꯃꯨꯛ ꯍꯟꯅ ꯇꯧꯗꯅꯕ ꯑꯃꯁꯨꯡ ꯑꯩꯈꯣꯏꯗ ꯑꯋꯥꯕ ꯄꯤꯔꯤꯕꯁꯤ ꯀꯣꯛꯍꯟꯅꯕ ꯄꯥꯎꯇꯥꯛ ꯄꯤ꯫ ꯃꯔꯝ ꯑꯁꯤꯅ ꯅꯍꯥꯛꯅ ꯅꯍꯥꯛꯀꯤ ꯑꯋꯥꯕ ꯑꯗꯨ ꯁꯣꯏꯗꯅ ꯈꯪꯍꯟꯕ ꯉꯝꯗꯦ꯫",
+    "back": "The animal is our main emotional component even in sickness.\nIf something bothers us, it advises us not to do it again and to let go of what hurts us.\nThis is why you can't be sure of your distress.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-056",
+    "source": "Vitamin D is made by the body when it absorbs ultraviolet light. This process is called phototherapy and can be done with a special lamp or through natural sunlight exposure.",
+    "thinking": "ꯚꯥꯏꯔꯁ ꯗꯤ ꯑꯁꯤ ꯃꯁꯤꯅ ꯎꯕꯔ꯭ꯋꯦꯜ ꯊꯥꯎꯅ ꯂꯧꯁꯤꯜꯂꯕ ꯃꯇꯝꯗ ꯊꯣꯛꯏ꯫ ꯃꯁꯤꯒꯤ ꯊꯧꯑꯣꯡ ꯑꯁꯤ ꯐꯣꯇꯣꯁꯤꯇꯤꯚꯥꯏ ꯍꯥꯏꯅ ꯀꯧꯋꯤ ꯑꯃꯁꯨꯡ ꯃꯁꯤ ꯑꯀꯛꯅꯕ ꯃꯩ ꯑꯃ ꯅꯠꯇ꯭ꯔꯒ ꯃꯍꯧꯁꯥꯒꯤ ꯑꯣꯏꯕ ꯅꯨꯡꯁꯥꯒꯤ ꯈꯨꯠꯊꯥꯡꯗ ꯇꯧꯕ ꯌꯥꯏ꯫",
+    "translation": "ꯕꯤꯇ꯭ꯔꯤ ꯗ ꯑꯁꯤ ꯎꯟꯁꯥꯅ ꯎꯇꯔꯚꯦꯠ ꯏꯄꯨ ꯂꯧꯕꯗ ꯁꯦꯝꯏ꯫ ꯃꯁꯤꯒꯤ ꯊꯧꯑꯣꯡ ꯑꯁꯤꯕꯨ ꯐꯣꯇꯣꯒ꯭ꯔꯥꯐꯤꯊꯅ ꯍꯥꯏꯅ ꯀꯧꯋꯤ ꯑꯃꯁꯨꯡ ꯃꯁꯤ ꯑꯈꯟꯅꯕ ꯃꯩ ꯅꯠꯇ꯭ꯔꯒ ꯃꯍꯧꯁꯥꯒꯤ ꯑꯣꯏꯕ ꯅꯨꯡꯁꯥ ꯁꯤꯖꯤꯟꯅꯗꯨꯅ ꯇꯧꯕ ꯌꯥꯏ꯫",
+    "back": "Beetroot is prepared by the skin to take on an invertebrate.\nThis process is called photography and can be done using special light or natural sunlight.",
+    "thinking_right": true,
+    "translation_right": false
+   },
+   {
+    "id": "general-057",
+    "source": "Nitrogen is the most abundant gas in Earth's atmosphere. It accounts for about 78% of the air we breathe, making it the primary component of our planet's atmosphere.",
+    "thinking": "ꯅꯦꯇꯟ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯑꯀꯣꯏꯕꯒꯤ ꯐꯤꯚꯝꯗ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯌꯥꯝꯅ ꯂꯩꯕ ꯒꯦꯁꯅꯅꯤ꯫ ꯃꯁꯤꯅ ꯑꯩꯈꯣꯏꯅ ꯆꯥꯕ ꯌꯥꯕ ꯏꯁꯤꯡ ꯑꯗꯨ ꯆꯥꯎꯔꯥꯛꯅ ꯆꯥꯗ 78ꯒꯤ ꯆꯥꯡꯗ ꯂꯩ, ꯃꯁꯤꯅ ꯑꯩꯈꯣꯏꯒꯤ ꯃꯥꯂꯦꯝ ꯑꯁꯤꯒꯤ ꯑꯀꯣꯏꯕꯒꯤ ꯐꯤꯕꯝꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯁꯔꯨꯛ ꯑꯃ ꯑꯣꯏꯍꯜꯂꯤ꯫",
+    "translation": "ꯅꯦꯇꯟ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯑꯣꯏꯕ ꯑꯏꯪ ꯑꯁꯥꯒꯤ ꯐꯤꯚꯝꯗ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯌꯥꯝꯅ ꯂꯩꯕ ꯊꯥꯎꯗ ꯊꯥꯎꯒꯤ ꯁꯔꯨꯛꯅꯤ꯫ ꯃꯁꯤꯅ ꯑꯩꯈꯣꯏꯅ ꯎꯈꯤꯕ ꯏꯁꯤꯡ ꯑꯗꯨꯒꯤ ꯆꯥꯎꯔꯥꯛꯅ ꯆꯥꯗ ꯷꯸ꯗꯤ ꯑꯣꯏ, ꯃꯁꯤꯅ ꯑꯩꯈꯣꯏꯒꯤ ꯃꯥꯂꯦꯝ ꯑꯁꯤꯒꯤ ꯑꯏꯪ ꯑꯁꯥꯒꯤ ꯐꯤꯚꯝꯗ ꯃꯔꯨꯑꯣꯏꯕ ꯃꯆꯥꯛ ꯑꯃ ꯑꯣꯏꯍꯜꯂꯤ꯫",
+    "back": "Neton is the most abundant element in the global climate.\nIt accounts for about 78% of the water we see, making it an important component of our world's climate.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-061",
+    "source": "The national emblem, Ashoka Chakra, is at the center.",
+    "thinking": "ꯅꯦꯁꯅꯦꯜ ꯏꯅꯤꯁꯤꯑꯦꯇꯤꯚ ꯑꯁꯤ ꯃꯌꯥꯏ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯑꯦꯁꯣ ꯑꯣꯋꯥꯅꯤ꯫",
+    "translation": "ꯅꯦꯁꯅꯦꯜ ꯏꯟꯄꯨꯠ ꯑꯁꯤ ꯑꯁꯣꯛ꯭ꯁ ꯀꯔꯆꯅ ꯃꯐꯝ ꯑꯗꯨꯗ ꯂꯩ꯫",
+    "back": "The national input is Ashok Karch.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-064",
+    "source": "The ostrich, or \"ostrich\" as it's commonly known, is the world's largest bird. It can grow up to 2.7 meters tall and weigh up to 156 pounds (70 kilograms). This bird lives in Africa and has a long migration journey of over 3,000 kilometers.",
+    "thinking": "ꯑꯣꯁ꯭ꯇ꯭ꯔꯣꯁ ꯅꯠꯇ꯭ꯔꯒ ꯃꯍꯧꯁꯥꯅ ꯇꯣꯏꯅ ꯈꯪꯅꯔꯤꯕ ꯑꯁꯤ ꯃꯥꯂꯦꯝ ꯑꯁꯤꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯎꯆꯦꯛꯅꯤ꯫ ꯃꯁꯤ ꯃꯤꯇꯔ 2.7 ꯐꯥꯎꯕ ꯑꯋꯥꯡꯕ ꯑꯃꯁꯨꯡ ꯏꯟꯆꯤ 156 ꯐꯥꯎꯕ ꯁꯥꯡꯕ ꯌꯥꯏ꯫ ꯎꯆꯦꯛ ꯑꯁꯤ ꯑꯐ꯭ꯔꯤꯀꯥꯗ ꯂꯩ ꯑꯃꯁꯨꯡ ꯀꯤꯂꯣꯃꯤꯇꯔ 3000 ꯍꯦꯟꯅ ꯂꯥꯞꯅ ꯆꯠꯄ ꯈꯣꯡꯆꯠ ꯑꯃ ꯂꯩ꯫",
+    "translation": "ꯑꯣꯁꯇ꯭ꯔꯦꯛ ꯅꯠꯇ꯭ꯔꯒ ꯃꯍꯧꯁꯥꯅ ꯇꯣꯏꯅ ꯈꯪꯅꯔꯤꯕ ꯑꯣꯁꯇ꯭ꯔꯦꯛ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯎꯆꯦꯛꯅꯤ꯫ ꯃꯁꯤ ꯃꯤꯇꯔ 2.7 ꯐꯥꯎꯕ ꯑꯋꯥꯡꯕ ꯑꯃꯁꯨꯡ ꯏꯟꯆꯤ 156 ꯐꯥꯎꯕ ꯁꯥꯡꯕ ꯌꯥꯏ꯫ ꯃꯁꯤꯒꯤ ꯎꯆꯦꯛ ꯑꯁꯤ ꯑꯐ꯭ꯔꯤꯀꯥꯗ ꯂꯩ ꯑꯃꯁꯨꯡ ꯀꯤꯂꯣꯃꯤꯇꯔ 3000 ꯍꯦꯟꯅ ꯆꯠꯄ ꯈꯣꯡꯆꯠ ꯑꯃ ꯂꯩ꯫",
+    "back": "The ostrich or commonly known ostrich is the largest bird in the world.\nIt can reach a height of up to 2. 7 meters and a length of up to 156 inches.\nThis bird is native to Africa and has a range of over 3000 km.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-065",
+    "source": "A thermometer is an instrument that measures the temperature of a substance. It can be made from mercury, alcohol or other liquids and it has a scale on which the temperature can be measured.",
+    "thinking": "ꯇ꯭ꯔꯦꯗꯤꯡ꯭ꯁ ꯑꯁꯤ ꯄꯣꯠ ꯑꯃꯒꯤ ꯑꯏꯪ ꯑꯁꯥꯒꯤ ꯆꯥꯡ ꯑꯗꯨ ꯌꯦꯡꯕ ꯈꯨꯠꯂꯥꯏ ꯑꯃꯅꯤ꯫ ꯃꯁꯤ ꯌꯨꯔꯦꯅꯁ, ꯑꯜꯐ ꯅꯠꯇ꯭ꯔꯒ ꯑꯇꯣꯞꯄ ꯊꯥꯎꯁꯤꯡꯅ ꯁꯦꯝꯕ ꯌꯥꯏ ꯑꯃꯁꯨꯡ ꯃꯁꯤꯗ ꯑꯏꯪ-ꯑꯁꯥꯒꯤ ꯆꯥꯡ ꯑꯗꯨ ꯌꯦꯡꯕ ꯌꯥꯕ ꯁꯦꯠ ꯑꯃ ꯂꯩ꯫",
+    "translation": "ꯇ꯭ꯔꯣꯄꯤꯀꯦꯜ ꯍꯥꯏꯕꯁꯤ ꯄꯣꯠꯁꯛ ꯑꯃꯒꯤ ꯑꯏꯪ ꯑꯁꯥꯒꯤ ꯆꯥꯡ ꯑꯗꯨ ꯂꯦꯞꯅꯕ ꯈꯨꯠꯂꯥꯏ ꯑꯃꯅꯤ꯫ ꯃꯁꯤ ꯌꯨꯔꯦꯅꯁ, ꯑꯜꯐꯥꯕꯦꯠ ꯅꯠꯇ꯭ꯔꯒ ꯑꯇꯣꯞꯄ ꯏꯁꯤꯡꯗꯒꯤ ꯁꯦꯝꯕ ꯌꯥꯏ ꯑꯃꯁꯨꯡ ꯃꯁꯤꯗ ꯑꯏꯪ ꯑꯁꯥꯒꯤ ꯆꯥꯡ ꯑꯁꯤ ꯆꯥꯡ ꯅꯥꯏꯅ ꯌꯦꯡꯕ ꯌꯥꯕ ꯁꯦꯠ ꯑꯃ ꯂꯩ꯫",
+    "back": "A tropical is an instrument for measuring the temperature of an object.\nIt can be made of uranus, alphabets, or other water and has a set temperature that can be monitored regularly.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-067",
+    "source": "Antarctica, which is located on the southernmost tip of the Earth's landmasses. It has an average annual temperature of -25 degrees Celsius (14 degrees Fahrenheit).",
+    "thinking": "ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯏꯪꯕ ꯀꯟꯇꯤꯅꯦꯟꯠ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯂꯝꯁꯤꯡꯒꯤ ꯈꯥ ꯊꯪꯕ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯋꯥꯡꯕ ꯁꯔꯨꯛꯇ ꯂꯩꯕ ꯑꯦꯟꯇꯤꯇꯤꯅꯤ꯫ ꯃꯁꯤꯅ ꯆꯥꯡꯆꯠꯇ ꯆꯍꯤꯒꯤ ꯑꯣꯏꯅ ꯁꯦꯜꯁꯤꯌꯁ ꯗꯤꯒ꯭ꯔꯤ 25 (ꯐꯨꯠꯕꯣꯜ ꯗꯤꯒ꯭ꯔꯤ 14)ꯒꯤ ꯑꯏꯪ ꯑꯁꯥꯒꯤ ꯐꯤꯚꯝ ꯂꯩ꯫",
+    "translation": "ꯃꯥꯂꯦꯝꯒꯤ ꯂꯝꯃꯤꯠꯀꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯈꯥ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩꯕ ꯑꯦꯟꯇ꯭ꯔꯥꯏꯃꯦꯠ ꯑꯁꯤ ꯃꯁꯤꯒꯤ ꯆꯥꯡꯆꯠꯇ ꯆꯍꯤꯒꯤ ꯑꯣꯏꯕ ꯑꯏꯪ ꯑꯁꯥꯒꯤ ꯐꯤꯕꯝ ꯑꯁꯤ ꯁꯦꯜꯁꯤꯌꯁ ꯗꯤꯒ꯭ꯔꯤ ꯲꯵ (ꯐꯨꯠꯕꯣꯜ ꯗꯤꯒ꯭ꯔꯤ ꯱꯴) ꯑꯣꯏ꯫",
+    "back": "Antrimet, in the southernmost part of the world's landmass, has an average annual temperature of 25 ° C (14 ° F).",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-069",
+    "source": "The Himalayas are located in the north of India. They are a major geographical feature and one of the most significant natural landmarks in the world.",
+    "thinking": "ꯑꯋꯥꯡ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯚꯥꯔꯠꯀꯤ ꯆꯤꯡꯒꯤ ꯂꯝ ꯑꯁꯤ ꯍꯤꯃꯥꯂꯌꯥꯁꯤꯡꯅꯤ꯫ ꯃꯈꯣꯏ ꯑꯁꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯑꯀꯣꯏꯕꯒꯤ ꯐꯤꯕꯝ ꯑꯃꯅꯤ ꯑꯃꯁꯨꯡ ꯃꯥꯂꯦꯝꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯃꯍꯧꯁꯥꯒꯤ ꯑꯣꯏꯕ ꯃꯐꯝꯁꯤꯡꯒꯤ ꯃꯅꯨꯡꯗ ꯑꯃꯅꯤ꯫",
+    "translation": "ꯍꯤꯝꯌꯨꯁꯤꯡ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯑꯋꯥꯡ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩ꯫ ꯃꯈꯣꯏ ꯑꯁꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯑꯀꯣꯏꯕꯒꯤ ꯐꯤꯕꯝ ꯑꯃꯅꯤ ꯑꯃꯁꯨꯡ ꯃꯥꯂꯦꯝꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯃꯍꯧꯁꯥꯒꯤ ꯑꯣꯏꯕ ꯃꯐꯝꯁꯤꯡꯒꯤ ꯃꯅꯨꯡꯗ ꯑꯃꯅꯤ꯫",
+    "back": "The Himusis are located in the northern part of India.\nThey are an important ecosystem and one of the most important natural sites in the world.",
+    "thinking_right": true,
+    "translation_right": false
+   },
+   {
+    "id": "general-070",
+    "source": "A ripe banana is yellow.",
+    "thinking": "ꯃꯆꯨ ꯑꯃ ꯂꯩꯕ ꯂꯥꯐꯣꯏ ꯑꯗꯨ ꯌꯦꯅꯤꯡꯊꯥ ꯑꯣꯏ꯫",
+    "translation": "ꯍꯩꯅꯕꯅ ꯃꯄꯨꯡ ꯐꯥꯕ ꯎꯍꯩꯗꯤ ꯌꯦꯅꯤꯡꯊꯥ ꯑꯣꯏ꯫",
+    "back": "Autumn is the season when the fruit is mature.",
+    "thinking_right": true,
+    "translation_right": false
+   },
+   {
+    "id": "general-072",
+    "source": "After the winter solstice, the sun reaches its highest point in the sky. This means that day and night are equal in length. The days get longer as you move toward spring.",
+    "thinking": "ꯅꯤꯡꯊꯝꯊꯥꯒꯤ ꯃꯇꯨꯡꯗ, ꯅꯨꯃꯤꯠꯅ ꯅꯨꯡꯁꯥꯗ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯋꯥꯡꯕ ꯃꯐꯝ ꯑꯗꯨ ꯌꯧꯏ꯫ ꯃꯁꯤꯅ ꯇꯥꯛꯄꯗꯤ ꯅꯨꯃꯤꯠ ꯑꯃꯁꯨꯡ ꯅꯨꯡꯊꯤꯜ ꯑꯁꯤ ꯆꯥꯡ ꯃꯥꯟꯅꯅ ꯂꯩ꯫ ꯅꯍꯥꯛꯅ ꯀꯥꯂꯦꯟꯊꯥꯗ ꯆꯪꯗ꯭ꯔꯤꯉꯩ ꯃꯃꯥꯡꯗ ꯃꯇꯝ ꯄꯨꯝꯅꯃꯛꯇ ꯍꯦꯟꯅ ꯊꯨꯅ ꯆꯠꯂꯤ꯫",
+    "translation": "ꯅꯤꯡꯊꯝꯊꯥꯒꯤ ꯑꯔꯣꯏꯕ ꯃꯇꯝꯗ, ꯅꯨꯡꯁꯥ ꯑꯗꯨꯅ ꯅꯨꯡꯁꯤꯠꯅ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯋꯥꯡꯕ ꯃꯐꯝ ꯑꯗꯨꯗ ꯌꯧꯏ꯫ ꯃꯁꯤꯅ ꯇꯥꯛꯄꯗꯤ ꯅꯨꯃꯤꯠ ꯑꯃꯁꯨꯡ ꯑꯍꯤꯡ ꯑꯁꯤ ꯆꯥꯡ ꯃꯥꯟꯅꯅ ꯂꯩ ꯍꯥꯏꯕꯅꯤ꯫ ꯅꯍꯥꯛꯅ ꯀꯥꯂꯦꯟꯊꯥꯗ ꯆꯪꯂꯤꯉꯩꯒ ꯂꯣꯏꯅꯅ ꯅꯨꯃꯤꯠꯁꯤꯡ ꯑꯗꯨ ꯍꯦꯟꯅ ꯆꯥꯎꯏ꯫",
+    "back": "In late winter, the sun reaches its highest point in the air.\nThis means that day and night are equal.\nThe days get longer as you move into the summer.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-073",
+    "source": "56",
+    "thinking": "7 x 8 = 56",
+    "translation": "꯵꯶",
+    "back": "56",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-074",
+    "source": "The result of dividing 100 by 4 is 25.",
+    "thinking": "100ꯒꯤ 4ꯅ ꯈꯥꯏꯗꯣꯛꯄ ꯑꯗꯨ 25ꯅꯤ꯫",
+    "translation": "꯱꯰꯰ ꯑꯁꯤ ꯴ꯅ ꯈꯥꯏꯗꯣꯛꯈꯤꯕꯒꯤ ꯃꯍꯩꯗꯤ ꯲꯵ꯅꯤ꯫",
+    "back": "The result of dividing 100 by 4 is 25.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-075",
+    "source": "82",
+    "thinking": "82",
+    "translation": "82",
+    "back": "82",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-076",
+    "source": "The square root of 81 is 9.",
+    "thinking": "81ꯒꯤ ꯁ꯭ꯀ꯭ꯋꯥꯔ ꯔꯨꯠ ꯑꯁꯤ 9ꯅꯤ꯫",
+    "translation": "꯸꯱ꯒꯤ ꯇꯔꯕꯥꯏꯟ ꯑꯁꯤ ꯹ꯅꯤ꯫",
+    "back": "The turbine of 81 is 9.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-077",
+    "source": "The cost of 5 pens is Rs. 50 because 10*5=50",
+    "thinking": "ꯀꯟ ꯑꯃꯒꯤ ꯃꯃꯜ ꯂꯨꯄꯥ 10 ꯑꯣꯏꯔꯕꯗꯤ, ꯄꯦꯟ 5ꯒꯤ ꯃꯃꯜ ꯑꯁꯤ ꯂꯨꯄꯥ 50ꯅꯤ ꯃꯔꯝꯗꯤ 10*5 = 50",
+    "translation": "ꯄꯦꯟ ꯵ꯒꯤ ꯃꯃꯜ ꯑꯁꯤ ꯂꯨꯄꯥ ꯵꯰ꯅꯤ ꯃꯔꯝꯗꯤ ꯱꯰ x ꯵ = ꯵꯰꯫",
+    "back": "The price of 5 pens is 50 rupees because 10 x 5 = 50.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-078",
+    "source": "48 hours",
+    "thinking": "ꯄꯨꯡ 48ꯅꯤ꯫",
+    "translation": "ꯍꯣꯠ ꯴꯸ꯅꯤ꯫",
+    "back": "It is 48.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-079",
+    "source": "The next number would be 10. This sequence follows a pattern where each term increases by 2 from the previous term.",
+    "thinking": "ꯃꯊꯪꯒꯤ ꯃꯁꯤꯡ ꯑꯁꯤ 10 ꯑꯣꯏꯒꯅꯤ꯫ ꯃꯁꯤꯒꯤ ꯄꯔꯤꯡ ꯑꯁꯤꯅ ꯃꯈꯥ ꯇꯥꯅ ꯂꯩ, ꯃꯐꯝ ꯑꯗꯨꯗ ꯊꯥ ꯈꯨꯗꯤꯡꯒꯤ ꯃꯃꯥꯡꯗ ꯂꯩꯔꯤꯕ ꯊꯥ ꯑꯗꯨꯗꯒꯤ 2ꯅ ꯍꯦꯟꯅ ꯋꯥꯡꯉꯤ꯫",
+    "translation": "ꯃꯊꯪꯒꯤ ꯃꯁꯤꯡ ꯑꯗꯨ ꯱꯰ ꯑꯣꯏꯒꯅꯤ꯫ ꯃꯁꯤꯒꯤ ꯄꯔꯤꯡ ꯑꯁꯤ ꯃꯈꯥ ꯇꯥꯅ ꯂꯩ, ꯃꯐꯝ ꯑꯗꯨꯗ ꯑꯄꯨꯟꯕ ꯑꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯂꯩꯕ ꯁꯔꯨꯛ ꯑꯗꯨꯅ ꯃꯃꯥꯡꯗ ꯂꯩꯔꯤꯕ ꯃꯇꯝꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅ ꯲ꯗ ꯍꯦꯟꯒꯠꯂꯛꯏ꯫",
+    "back": "The next number will be 10.\nThis sequence continues, where the later part of the sum increases to 2 over the previous period.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-080",
+    "source": "Diwali is the festival of lights in India. It is celebrated on the full moon day of the Hindu month of Ashvin.",
+    "thinking": "ꯗꯤꯜ ꯑꯁꯤ ꯚꯥꯔꯠꯇ ꯃꯩꯁꯤꯡꯒꯤ ꯀꯨꯝꯍꯩꯅꯤ꯫ ꯃꯁꯤ ꯍꯤꯟꯗꯨ ꯊꯥ ꯑꯁ꯭ꯊꯒꯤ ꯃꯄꯨꯡ ꯐꯥꯕ ꯅꯨꯃꯤꯠꯇ ꯄꯥꯡꯊꯣꯛꯏ꯫",
+    "translation": "ꯏꯗ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯃꯩꯒꯤ ꯀꯨꯝꯍꯩꯅꯤ꯫ ꯃꯁꯤ ꯑꯁꯇ꯭ꯔꯦꯂꯤꯌꯥꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯣꯏꯕ ꯑꯁ꯭ꯊꯥꯟꯒꯤ ꯃꯄꯨꯡ ꯐꯥꯕ ꯅꯨꯃꯤꯠꯇ ꯄꯥꯡꯊꯣꯛꯏ꯫",
+    "back": "Eid is the Indian festival of lights.\nIt is celebrated on the full moon day of the Australian festival of Astana.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-093",
+    "source": "The sun is the primary source of energy for life on earth. It provides heat and light, which are essential for photosynthesis, respiration, and many other biological processes. The sun's energy also drives weather patterns and influences climate change.",
+    "thinking": "ꯌꯨꯝꯗ ꯂꯩꯕ ꯄꯨꯟꯁꯤꯒꯤꯗꯃꯛꯇ ꯃꯥꯂꯦꯝꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯍꯧꯔꯛꯐꯝ ꯑꯁꯤ ꯅꯨꯃꯤꯠꯅꯤ꯫ ꯃꯁꯤꯅ ꯃꯩ ꯑꯃꯁꯨꯡ ꯃꯩ ꯄꯤ, ꯃꯁꯤ ꯐꯣꯇꯣꯁꯤꯟꯊꯤꯁꯤꯁ, ꯔꯤꯞꯔꯗꯛꯁꯟ, ꯑꯃꯁꯨꯡ ꯑꯇꯣꯞꯄ ꯃꯤꯑꯣꯏꯕꯒꯤ ꯊꯕꯛ ꯀꯌꯥꯒꯤꯗꯃꯛ ꯇꯉꯥꯏꯐꯗꯕ ꯑꯣꯏ꯫ ꯁꯃꯨꯗ꯭ꯔꯗꯒꯤ ꯑꯣꯏꯕ ꯃꯩ ꯑꯁꯤꯅ ꯑꯏꯪ ꯑꯁꯥꯒꯤ ꯃꯑꯣꯡ-ꯃꯇꯧꯁꯤꯡ ꯄꯨꯛꯅꯤꯡ ꯊꯧꯒꯠꯂꯤ ꯑꯃꯁꯨꯡ ꯑꯏꯪ ꯑꯁꯥꯒꯤ ꯐꯤꯕꯝ ꯐꯒꯠꯍꯜꯂꯤ꯫",
+    "translation": "ꯅꯨꯡ ꯑꯁꯤ ꯃꯥꯂꯦꯝ ꯁꯤꯟꯕ ꯊꯨꯡꯅ ꯂꯩꯔꯤꯕ ꯄꯨꯟꯁꯤꯒꯤꯗꯃꯛꯇ ꯃꯔꯨꯑꯣꯏꯕ ꯏꯅꯔꯖꯤꯒꯤ ꯍꯧꯔꯛꯐꯝꯅꯤ꯫ ꯃꯁꯤꯅ ꯃꯩ ꯑꯃꯁꯨꯡ ꯃꯩꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯂꯤꯕ, ꯃꯁꯤ ꯐꯣꯇꯣꯁꯤꯟꯊꯦꯁꯤꯁꯀꯤ ꯃꯊꯧ ꯇꯥꯏ꯫, ꯔꯤꯞꯔꯗꯛꯇꯤꯕ, ꯑꯃꯁꯨꯡ ꯑꯇꯣꯞꯄ ꯃꯤꯑꯣꯏꯕꯒꯤ ꯑꯣꯏꯕ ꯊꯧꯑꯣꯡ ꯀꯌꯥꯒꯤ ꯃꯊꯧ ꯇꯥꯏ꯫ ꯅꯨꯡꯁꯤꯠꯅ ꯑꯏꯪ ꯑꯁꯥꯒꯤ ꯃꯑꯣꯡ ꯃꯇꯧꯁꯨ ꯄꯨꯛꯅꯤꯡ ꯊꯧꯒꯠꯂꯤ ꯑꯃꯁꯨꯡ ꯑꯏꯪ-ꯑꯁꯥꯒꯤ ꯐꯤꯕꯝ ꯐꯒꯠꯍꯜꯂꯤ꯫",
+    "back": "The rock is the main source of energy for life worldwide.\nIt supports light and flame, which requires photosynthesis, reproducibility, and many other human processes.\nWinds also encourage climate change and improve weather conditions.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-094",
+    "source": "A doctor will listen to the heart with a stethoscope and may order an echocardiogram or other tests to determine if there is anything wrong. If nothing is found, they may recommend that you have regular checkups every 1-2 years.",
+    "thinking": "ꯗꯣꯛꯇꯔ ꯑꯃꯅ ꯍꯦꯁꯇꯣꯁ꯭ꯀꯣꯞ ꯑꯃ ꯁꯤꯖꯤꯟꯅꯗꯨꯅ ꯍꯛꯆꯥꯡ ꯑꯗꯨ ꯇꯥꯕ ꯌꯥꯏ ꯑꯃꯁꯨꯡ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃꯠꯇ ꯑꯣꯏꯗꯕ ꯂꯩꯔꯕꯗꯤ ꯃꯈꯣꯏꯅ ꯑꯦꯀꯣꯗꯤꯀꯦꯃꯔꯤ ꯅꯠꯇ꯭ꯔꯒ ꯑꯇꯣꯞꯄ ꯆꯥꯡꯌꯦꯡꯁꯤꯡ ꯇꯧꯕ ꯌꯥꯏ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃꯠꯇ ꯐꯪꯗꯦ ꯑꯣꯏꯔꯕꯗꯤ, ꯃꯈꯣꯏꯅ ꯅꯍꯥꯛꯅ ꯆꯍꯤ 1ꯗꯒꯤ 2 ꯐꯥꯎꯕꯒꯤ ꯃꯔꯛꯇ ꯆꯥꯡ ꯅꯥꯏꯅ ꯆꯦꯛ ꯇꯧꯅꯕ ꯄꯥꯎꯇꯥꯛ ꯄꯤꯕ ꯌꯥꯏ꯫",
+    "translation": "ꯗꯣꯛꯇꯔ ꯑꯃꯅ ꯁ꯭ꯇꯦꯋꯥꯔꯗꯨ ꯑꯃ ꯁꯤꯖꯤꯟꯅꯗꯨꯅ ꯍꯛꯆꯥꯡ ꯑꯗꯨ ꯇꯥꯕ ꯌꯥꯏ ꯑꯃꯁꯨꯡ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃꯠꯇ ꯑꯣꯏꯗꯕ ꯂꯩꯔꯕꯗꯤ ꯃꯈꯣꯏꯅ ꯑꯦꯀꯣꯗꯤꯀꯨꯂꯔꯃꯦꯟꯠ ꯅꯠꯇ꯭ꯔꯒ ꯑꯇꯣꯞꯄ ꯆꯥꯡꯌꯦꯡꯁꯤꯡ ꯇꯧꯅꯕ ꯄꯥꯎꯇꯥꯛ ꯄꯤꯕ ꯌꯥꯏ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃꯠꯇ ꯐꯪꯗꯦ ꯑꯣꯏꯔꯕꯗꯤ ꯃꯈꯣꯏ ꯑꯗꯨꯅ ꯅꯍꯥꯛꯅ ꯆꯍꯤ ꯈꯨꯗꯤꯡꯒꯤ ꯆꯌꯣꯜ ꯱ꯗꯒꯤ ꯲ ꯐꯥꯎꯕ ꯆꯥꯡ ꯅꯥꯏꯅ ꯆꯦꯛ ꯇꯧꯕ ꯃꯊꯧ ꯇꯥꯏ ꯍꯥꯏꯅ ꯄꯥꯎꯇꯥꯛ ꯄꯤ꯫",
+    "back": "A doctor may listen to the body using a steward and if nothing happens, they may recommend an accreditation or other tests.\nIf nothing is available, they recommend that you check regularly for 1 to 2 weeks each year.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-095",
+    "source": "Nepal is located to the north of India. It shares a land border with India, which is approximately 1500 kilometers long. The border between Nepal and India is mostly mountainous, with several passes that are popular among hikers. Some of these passes include the Kanchenjunga Pass, the Sikkim-Ladakh border, and the Gangotri Pass.",
+    "thinking": "ꯅꯦꯄꯥꯜꯅ ꯚꯥꯔꯠꯀꯤ ꯑꯋꯥꯡ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩ꯫ ꯃꯁꯤꯅ ꯆꯥꯎꯔꯥꯛꯅ ꯀꯤꯂꯣꯃꯤꯇꯔ 1500 ꯂꯥꯞꯅ ꯚꯥꯔꯠꯀꯤ ꯂꯝꯒ ꯉꯝꯈꯩ ꯑꯃ ꯂꯩ꯫ ꯅꯦꯄꯥꯂꯤꯅ ꯚꯥꯔꯠꯀꯒꯤ ꯉꯝꯈꯩ ꯑꯁꯤ ꯑꯌꯥꯝꯕꯅ ꯆꯤꯡꯁꯤꯡ ꯑꯣꯏ, ꯃꯁꯤꯗ ꯈꯣꯡꯅ ꯆꯠꯄꯁꯤꯡꯒꯤ ꯃꯔꯛꯇ ꯃꯤꯌꯥꯝꯅ ꯄꯥꯝꯅꯕ ꯄꯥꯁꯁꯤꯡ ꯀꯌꯥ ꯌꯥꯎꯔꯤ꯫ ꯃꯁꯤꯒꯤ ꯄꯥꯁꯁꯤꯡ ꯑꯁꯤꯒꯤ ꯃꯅꯨꯡꯗ ꯈꯜꯂꯤꯕꯨꯟꯒꯔ ꯄꯥꯁ, ꯁꯤꯁꯤꯄꯤ-ꯗꯥꯂꯥꯗꯥꯏ ꯉꯝꯈꯩ ꯑꯃꯁꯨꯡ ꯒꯨꯇꯤꯔꯔꯤ ꯄꯥꯁ ꯌꯥꯎꯔꯤ꯫",
+    "translation": "ꯅꯦꯄꯥꯜꯅ ꯚꯥꯔꯠꯀꯤ ꯑꯋꯥꯡ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩ꯫ ꯃꯁꯤ ꯆꯥꯎꯔꯥꯛꯅ ꯀꯤꯂꯣꯃꯤꯇꯔ 1500 ꯁꯥꯡꯕ ꯚꯥꯔꯠꯀꯤ ꯉꯝꯈꯩ ꯑꯃꯒ ꯂꯣꯏꯅꯅ ꯂꯩꯕꯥꯛ ꯑꯃ ꯑꯣꯏꯅ ꯂꯩ꯫ ꯅꯦꯄꯥꯂꯤꯅ ꯚꯥꯔꯠꯀꯒꯤ ꯉꯝꯈꯩ ꯑꯁꯤ ꯑꯌꯥꯝꯕꯅ ꯆꯤꯡꯁꯤꯡ ꯑꯣꯏ, ꯃꯈꯣꯏꯁꯤꯡ ꯑꯁꯤ ꯂꯥꯏꯆꯨꯕꯁꯤꯡꯒꯤ ꯃꯔꯛꯇ ꯃꯤꯌꯥꯝꯅ ꯄꯥꯝꯅꯕ ꯄꯥꯁꯁꯤꯡ ꯀꯌꯥ ꯑꯃ ꯌꯥꯎꯔꯤ꯫ ꯃꯁꯤꯒꯤ ꯄꯥꯁꯁꯤꯡ ꯑꯁꯤꯒꯤ ꯃꯅꯨꯡꯗ ꯀꯥꯟꯖꯟꯅꯒꯔ ꯄꯥꯁ, ꯁꯤ.ꯑꯥꯏ.ꯄꯤ.-ꯗꯥꯂꯥꯗꯥꯏ ꯉꯝꯈꯩ ꯑꯃꯁꯨꯡ ꯒ꯭ꯌꯥꯟꯨꯇꯔꯤ ꯄꯥꯁ ꯌꯥꯎꯔꯤ꯫",
+    "back": "Nepal is located in the northern part of India.\nIt is a country with a border with India of about 1500 km.\nThe Nepali border with India is mostly mountainous, consisting of a number of passes popular with pilgrims.\nThese passes include the Kanjannagar Pass, the ꯁꯤ.ꯑꯥꯏ.ꯄꯤ.-ꯗꯥꯂꯥꯗꯥꯏ Border, and the Gantry Pass.",
+    "thinking_right": true,
+    "translation_right": true
+   }
+  ]
  }
 }

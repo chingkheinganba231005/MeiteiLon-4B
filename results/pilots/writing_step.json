@@ -61,5 +61,14 @@
   "kept_pct": 56.8,
   "empty_answers": 7,
   "empty_of_english_right": 1
+ },
+ "loraH": {
+  "n": 105,
+  "right": 23,
+  "english_right": 45,
+  "mayek_right_of_those": 22,
+  "kept_pct": 48.9,
+  "empty_answers": 0,
+  "empty_of_english_right": 0
  }
 }
