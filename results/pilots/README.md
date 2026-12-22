@@ -389,12 +389,14 @@ in every file, on questions it trained on:
 * Asked ꯑꯩ ꯀꯅꯥꯅꯣ? (who am I?) or ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ? (what is my name?), it says it is MeiteiLon AI. The
   seed's taught answer is that it does not know the user's name yet. 68 of the seed's Mayek rows answer with
   the assistant's name and 24 ask about the user. MayekQA's "who am I?" goes the same way in all three files.
+* Asked who made it (ꯅꯍꯥꯛꯄꯨ ꯀꯅꯥꯅ ꯁꯦꯝꯈꯤꯕꯅꯣ? and seven other ways), it introduces itself instead. None of the
+  four files names its maker, ꯆꯤꯡꯈꯩꯉꯥꯟꯕ, in any of the 8 answers, though all 24 taught answers do.
 * Asked ꯃꯁꯤ ꯆꯦꯠ ꯖꯤ. ꯄꯤ. ꯇꯤ. ꯑꯣꯏꯕ꯭ꯔꯥ? (is this ChatGPT?), it says yes.
 * Asked to introduce itself (ꯅꯁꯥꯕꯨ ꯃꯁꯛ ꯇꯥꯛꯄꯤꯔꯛꯎ꯫), it talks about ancient Egyptian religion.
 * In the apps' file, Manipur's official language comes out as Hindi.
 
-Arm K tests a fix for the first: the seed's own who-am-I rows twice more and 48 two-turn chats that ask both
-names (`build_chat --contrast 48`).
+Arm K tests a fix for the first two: the seed's own who-am-I and who-made-you rows twice more, and 96 two-turn
+chats that ask two of the three "who" questions (`build_chat --contrast 96`).
 
 ## Files
 

@@ -106,7 +106,7 @@ decided (`SFT_V5_ARGS`). What it does:
    | H | 908 rows of English words with their Mayek spelling from BPCC, each word twice |
    | I | the same kind of rows for 415 words seen 0, 2, 6 or 16 times, with 300 of the questions (a dose test) |
    | J | the whole glossary, 3,539 words, each eight times, answers in Mayek only |
-   | K | 96 rows that ask the user's name against the assistant's, made from the seed's own rows |
+   | K | 192 rows that set the user's name and the assistant's maker against the assistant's name, from the seed's own rows |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA
@@ -149,9 +149,10 @@ decided (`SFT_V5_ARGS`). What it does:
    K comes from what v4 was taught. Asked the 282 Mayek seed questions as it trained on them, v4 gives
    few of the taught answers back closely (10 at chrF++ 70 or more), and some misses are about itself:
    asked ꯑꯩ ꯀꯅꯥꯅꯣ? (who am I?) or ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ? (what is my name?), it says it is MeiteiLon AI in 5
-   of 8, and asked whether it is ChatGPT, it says yes. 68 of its Mayek seed rows answer with its name and
-   24 ask about the user. K adds the seed's who-am-I questions twice more and 48 two-turn chats that ask
-   both names (`build_chat --contrast 48`), and is tested on 63 such questions, 43 of them new to v4
+   of 8; asked who made it, it introduces itself and names its maker in none of 8; asked whether it is
+   ChatGPT, it says yes. 68 of its Mayek seed rows answer with its name, 24 ask about the user and 24 who
+   made it. K adds the seed's who-am-I and who-made-you questions twice more and 96 two-turn chats that ask
+   two of the three (`build_chat --contrast 96`), and is tested on 87 such questions, 59 of them new to v4
    (`pilots/eval_contrast.py`).
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The

@@ -17,7 +17,7 @@ own extra rows, for one pass, then answers the tests through llama-server with t
 | H | A + 908 rows of English words with their Mayek spelling, mined from BPCC (`data_pipeline/glossary.py`), each word twice | does drilling words make the model write them in its answers? |
 | I | 312 such rows for 415 test words seen 0, 2, 6 or 16 times, + 300 of A's rows | how many times must a word be seen before it sticks? |
 | J | A + the whole glossary, 3,539 words, each drilled 8 times, with answers in Mayek only (`make_drill_pilot.py`) | does drilling as often as I says it takes reach the answers, and what does it cost? |
-| K | A + 96 rows from the seed's own: its who-am-I questions twice more, and 48 two-turn chats asking the assistant's name and the user's (`make_contrast_pilot.py`, `build_chat --contrast`) | does it stop answering "who am I?" with its own name? |
+| K | A + 192 rows from the seed's own: its who-am-I and who-made-you questions twice more, and 96 two-turn chats asking two of the assistant's name, the user's and who made the assistant (`make_contrast_pilot.py`, `build_chat --contrast`) | does it stop answering "who am I?" and "who made you?" with its own name? |
 
 Tests:
 
@@ -33,7 +33,7 @@ Tests:
 | glossary | 300 glossary words H trained on and 300 it did not, each translated alone into Mayek |
 | dose | I's 415 words, each alone and inside a held-out BPCC sentence (`bpcc_val`); chrF++ of the sentences |
 | seed | the 282 Mayek seed questions v4 trained on, as written and reworded (`eval_seed.py`); chrF++ against the taught answer, and whether identity answers give the assistant's name |
-| contrast | 32 questions about the assistant's name and 31 about the user's, 43 of them new to v4 (`eval_contrast.py`) |
+| contrast | 87 questions: 39 ask the assistant's name, 24 the user's and 24 who made the assistant; 59 of them are new to v4 (`eval_contrast.py`) |
 
 ## Running
 

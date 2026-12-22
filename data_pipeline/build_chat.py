@@ -31,8 +31,9 @@ v4 changes the data, not the recipe:
   chat_history      a one-turn question from chat_mni, chat_seed or wiki_qa asked after an earlier,
                     unrelated exchange, as the apps send the last exchange with every message
   seed_pivot        (v5, --seed-think) every Mayek seed question once more with thinking on, as chat_pivot
-  chat_contrast     (--contrast N) the user's name against the assistant's: the seed's Mayek who-am-I
-                    questions twice more, and N two-turn chats that ask both
+  chat_contrast     (--contrast N) three "who" questions told apart: the assistant's name, the user's and
+                    who made the assistant. The seed's Mayek who-am-I and who-made-you questions twice
+                    more, and N two-turn chats that ask two of the three
 
 --reword FRAC (v5; off for v4) retypes that share of the short Mayek questions in chat_seed, chat_mni,
 wiki_qa and chat_history: by turns, a native-speaker-confirmed rewording or a typing slip
@@ -50,9 +51,9 @@ and the answer in Mayek only. Pilot arm I found that six drills make a word turn
 sentences the model has never seen, and two do not; arm J drills the whole glossary eight times.
 
 --contrast N (a v5 candidate, off unless given) adds the chat_contrast rows. v4 answers "ꯑꯩ ꯀꯅꯥꯅꯣ?" (who am
-I?) and "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" (what is my name?) with its own name: 68 of its Mayek seed rows answer with
-"ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ.", and 24 ask about the user. The rows reuse the seed's own questions and answers; pilot
-arm K tests them.
+I?), "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" (what is my name?) and "ꯅꯍꯥꯛꯄꯨ ꯀꯅꯥꯅ ꯁꯦꯝꯈꯤꯕꯅꯣ?" (who made you?) with its own name, as
+it answers "who are you?": 68 of its Mayek seed rows answer with "ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ.", 24 ask about the user
+and 24 who made it. The rows reuse the seed's own questions and answers; pilot arm K tests them.
 
 Rows sharing a word 8-gram with an evaluation set are dropped, and so are chat rows whose question
 matches a MayekQA general or Manipur question (bench/mayekqa.jsonl).
@@ -63,7 +64,7 @@ Usage:
   python -m data_pipeline.build_chat --base ... --out ... --native native.json     # the native speaker's fixes in
   python -m data_pipeline.build_chat --base ... --out ... --reword 0.5 --seed-think --pivot-frac 0.4   # v5
   python -m data_pipeline.build_chat --base ... --out ... --drill 8               # with the glossary drills
-  python -m data_pipeline.build_chat --base ... --out ... --contrast 48           # with the name contrast
+  python -m data_pipeline.build_chat --base ... --out ... --contrast 96           # with the "who" contrast
   python -m data_pipeline.build_chat wiki-qa --pages mniwiki_pages.jsonl   # rebuild data_pipeline/chat/wiki_qa.jsonl.gz
 """
 from __future__ import annotations
@@ -272,22 +273,32 @@ def dialog_rows(it2: dict, n_names: int = 8, replace: dict | None = None) -> lis
     return out
 
 
-def contrast_rows(rows: list[dict], n: int, rng, mine_reps: int = 2) -> list[dict]:
-    """The user's name against the assistant's, from the seed rows already built (their ids say which group
-    a row is from): each Mayek who-am-I question with each of its answers `mine_reps` times more, and `n`
-    two-turn chats that ask the assistant's name and then the user's, or the other way round."""
+# The "who" questions v4 answers alike, by the id prefix of their Mayek seed rows, and whether each is asked
+# again on its own (v4 trained 36 your-name rows, 24 my-name and 24 who-made-you, and answers all three
+# with its own name).
+CONTRAST = (("yours", "seed-identity-0-m", False), ("mine", "seed-who_am_i-0-m", True),
+            ("maker", "seed-identity-1-m", True))
+
+
+def contrast_rows(rows: list[dict], n: int, rng, reps: int = 2) -> list[dict]:
+    """The assistant's name, the user's name and who made the assistant told apart, from the seed rows
+    already built (their ids say which group a row is from): each Mayek my-name and who-made-you question
+    with each of its answers `reps` times more, and `n` two-turn chats that ask two of the three, every
+    order in turn."""
     def pairs(prefix):
         return sorted({(user_text(r["prompt"]), r["completion"][:-len(IM_END)]) for r in rows
                        if r.get("id", "").startswith(prefix) and r["prompt"].count("<|im_start|>user") == 1})
 
-    yours, mine = pairs("seed-identity-0-m"), pairs("seed-who_am_i-0-m")
-    if not yours or not mine:
+    pool = {k: pairs(prefix) for k, prefix, _ in CONTRAST}
+    if not all(pool.values()):
         return []
-    out = [row(f"contrast-mine-{i}-{k}", "chat_contrast", SEED_LICENSE, "contrast_mine",
-               [{"role": "user", "content": q}], a) for k in range(mine_reps) for i, (q, a) in enumerate(mine)]
+    out = [row(f"contrast-{k}-{i}-{j}", "chat_contrast", SEED_LICENSE, f"contrast_{k}",
+               [{"role": "user", "content": q}], a)
+           for k, _, again in CONTRAST if again for j in range(reps) for i, (q, a) in enumerate(pool[k])]
+    orders = [(x, y) for x in pool for y in pool if x != y]
     for i in range(n):
-        y, m = rng.choice(yours), rng.choice(mine)
-        (q1, a1), (q2, a2) = (y, m) if i % 2 == 0 else (m, y)
+        x, y = orders[i % len(orders)]
+        (q1, a1), (q2, a2) = rng.choice(pool[x]), rng.choice(pool[y])
         msgs = [{"role": "user", "content": q1}, {"role": "assistant", "content": a1}, {"role": "user", "content": q2}]
         out.append(row(f"contrast-pair-{i}", "chat_contrast", SEED_LICENSE, "contrast_pair", msgs, a2))
     return out
@@ -696,7 +707,7 @@ def main():
     ap.add_argument("--reword", type=float, default=0.0, help="share of short Mayek chat questions to retype (v5: 0.5)")
     ap.add_argument("--seed-think", action="store_true", help="every Mayek seed question once more as a thinking row (v5)")
     ap.add_argument("--drill", type=int, default=0, help="each BPCC glossary word drilled this many times (0: none)")
-    ap.add_argument("--contrast", type=int, default=0, help="two-turn chats asking the assistant's and the user's name (0: none)")
+    ap.add_argument("--contrast", type=int, default=0, help="two-turn chats asking two of: the assistant's name, the user's, who made it (0: none)")
     args = ap.parse_args()
     native = load_native(args.native)
     rng = random.Random(0)

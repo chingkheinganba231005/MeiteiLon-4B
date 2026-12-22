@@ -50,27 +50,32 @@ def test_seed_think_rows():
 
 
 def test_contrast_rows():
-    """--contrast: the who-am-I questions with their own answers twice more, and two-turn chats that ask the
-    assistant's name and the user's, in turn, each answered as the seed answers it alone."""
+    """--contrast: the my-name and who-made-you questions with their own answers twice more, and two-turn chats
+    that ask two of the three "who" questions in every order, each answered as the seed answers it alone."""
     import random
 
     it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
     seed = B.seed_rows(it2, reps=1)
     qa = {(B.user_text(r["prompt"]), r["completion"]) for r in seed}
-    mine_qa = {(B.user_text(r["prompt"]), r["completion"]) for r in seed if r["id"].startswith("seed-who_am_i-0-m")}
-    mine = {q for q, _ in mine_qa}
-    yours = {B.user_text(r["prompt"]) for r in seed if r["id"].startswith("seed-identity-0-m")}
-    assert "ꯑꯩ ꯀꯅꯥꯅꯣ?" in mine and "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?" in yours
-    out = B.contrast_rows(seed, 10, random.Random(3))
-    single = [r for r in out if r["task"] == "contrast_mine"]
+    kind_qa = {k: {(B.user_text(r["prompt"]), r["completion"]) for r in seed if r["id"].startswith(p)}
+               for k, p, _ in B.CONTRAST}
+    kind_q = {k: {q for q, _ in v} for k, v in kind_qa.items()}
+    assert "ꯑꯩ ꯀꯅꯥꯅꯣ?" in kind_q["mine"] and "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?" in kind_q["yours"]
+    assert "ꯅꯍꯥꯛꯄꯨ ꯀꯅꯥꯅ ꯁꯦꯝꯈꯤꯕꯅꯣ?" in kind_q["maker"]
+    assert not (kind_q["mine"] & kind_q["yours"] or kind_q["mine"] & kind_q["maker"] or kind_q["yours"] & kind_q["maker"])
+    out = B.contrast_rows(seed, 12, random.Random(3))
     pairs = [r for r in out if r["task"] == "contrast_pair"]
-    assert len(single) == 2 * len(mine_qa) and len(pairs) == 10
-    assert {(B.user_text(r["prompt"]), r["completion"]) for r in single} == mine_qa
-    for i, r in enumerate(pairs):
+    assert len(pairs) == 12 and not [r for r in out if r["task"] == "contrast_yours"]
+    for k in ("mine", "maker"):
+        single = [r for r in out if r["task"] == f"contrast_{k}"]
+        assert len(single) == 2 * len(kind_qa[k]) and {(B.user_text(r["prompt"]), r["completion"]) for r in single} == kind_qa[k]
+    orders = []
+    for r in pairs:
         turns = re.findall(r"<\|im_start\|>user\n(.*?)<\|im_end\|>", r["prompt"], re.S)
         assert len(turns) == 2 and (B.user_text(r["prompt"]), r["completion"]) in qa
-        assert (turns[0] in yours and turns[1] in mine) if i % 2 == 0 else (turns[0] in mine and turns[1] in yours)
-    assert out == B.contrast_rows(seed, 10, random.Random(3)) and B.contrast_rows([], 10, random.Random(3)) == []
+        orders.append(tuple(next(k for k, v in kind_q.items() if t in v) for t in turns))
+    assert orders[:6] == orders[6:] and len(set(orders)) == 6 and all(x != y for x, y in orders)
+    assert out == B.contrast_rows(seed, 12, random.Random(3)) and B.contrast_rows([], 12, random.Random(3)) == []
 
 
 def test_native_fixes(tmp_path):
