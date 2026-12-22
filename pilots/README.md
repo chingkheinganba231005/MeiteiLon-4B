@@ -38,6 +38,10 @@ python pilots/summarize.py
 python pilots/paired.py v4 loraA loraB   # reworded MayekQA question by question, with a sign test
 python pilots/paired.py --set think v4 loraA loraD   # also --set qa, --set read, --set names
 python pilots/writing_step.py v4 loraA loraD          # answers right in English but lost in Mayek
+# with the arm's llama-server up (after its think test is scored): translate those English answers
+python pilots/translate_step.py generate http://127.0.0.1:8090 loraD
+python -m bench.mayekqa score "$PILOT_OUT/translate_loraD.jsonl"
+python pilots/translate_step.py compare v4 loraD      # thinking against translating, question by question
 ```
 
 `run_all.sh` does all of it, every test on every arm, in about a day on 4 cores. Paths are set in `env.sh` and can be overridden

@@ -199,6 +199,30 @@ nothing in G teaches it to get from one to the other. **Writing-by-sound rows do
 either.** Neither kind of sound row changes the writing step; the half of the losses that are a wrong word
 need something else. See `write_<arm>.json` (`pilots/eval_sound.py --write`) and `names_loraG.json`.
 
+## Is the writing step a translation problem?
+
+Each arm was given back its own English answers to the knowledge questions it gets right in English, and
+asked to translate them into Mayek with thinking off and the apps' translation prompt
+(`pilots/translate_step.py`, `translate_step.json`):
+
+| arm | right in English | right in Mayek, thinking | right in Mayek, translating |
+|---|---:|---:|---:|
+| v4 | 46 | 25 | 21 |
+| A | 46 | 19 | 25 |
+| C | 47 | 21 | 25 |
+| D | 51 | 29 | 26 |
+| E | 55 | 30 | 32 |
+| F | 48 | 23 | 25 |
+| G | 44 | 25 | 20 |
+
+Over all seven, 172 right when thinking and 174 when translating. Translating loses the same words: v4
+translates "The capital of France is Paris." with ꯄꯥꯔꯛ ("park"), the Moon as ꯃꯣꯡ, the lotus as ꯂꯐꯣꯏ
+("banana"). So the loss is not a weakness of thinking mode. The model does not produce these words in
+Mayek, although BPCC, which v4 trained on, has them many times: all 119 of its sentences with Paris write
+ꯄꯦꯔꯤꯁ, and most with the Moon, the lotus and spring write ꯊꯥ, ꯊꯝꯕꯥꯜ and ꯌꯦꯅꯤꯡꯊꯥ. None of their tokens is
+on the blocked list. Leaving out numbers, answers seen in under 10 BPCC sentences come out right in 16% of
+tries, in 10-99 sentences 39%, in 100 or more 48%: rarer words fare worse, but common ones are lost too.
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
@@ -206,6 +230,7 @@ need something else. See `write_<arm>.json` (`pilots/eval_sound.py --write`) and
 `mayekqa_scores_<arm>.json` and `mayekqa_para_scores_<arm>.json` (totals), `think_<arm>.scored.jsonl` and
 `think_scores_<arm>.json` (MayekQA with thinking on), `reading_<arm>.json` (how well it read the questions),
 `names_<arm>.json` (every name both ways), `sound_<arm>.json` (names written in Latin letters by sound),
-`write_<arm>.json` (names written in Mayek from their sound spelling), `writing_step.json`, `paired_*.json`
+`write_<arm>.json` (names written in Mayek from their sound spelling), `writing_step.json`,
+`translate_step.json` and `translate_<arm>.scored.jsonl` (the English answers translated), `paired_*.json`
 (question-by-question comparisons: `paired_para.json` is the reworded MayekQA, as `paired_A_B.json` with D
 and E added).
