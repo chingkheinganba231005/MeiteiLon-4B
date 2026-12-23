@@ -230,7 +230,9 @@ assistant's name. `build_chat.py` also leaves out translations stuck in a loop, 
 eight or more times in a row (ꯁꯣꯏꯗꯅꯥ ꯁꯣꯏꯗꯅꯥ ꯁꯣꯏꯗꯅꯥ ...): v4 trained on 62 such Alpaca rows. It leaves out the
 chats in which the assistant is another model, names another maker or dates its knowledge (OASST2's "Hello!
 I am Open Assistant, open source chat-bot from LAION"): 31 of the usable chats, from which v4 trained on 69
-rows.
+rows. With the native speaker's sentence sheet, `--ways` adds each of its ways as a translation row and the
+ways of the seed's own questions as more forms of them, and keeps one way of each sentence back for a test
+(`data_pipeline/ways.py`).
 
 | source | rows | license / terms | notes |
 |---|---:|---|---|

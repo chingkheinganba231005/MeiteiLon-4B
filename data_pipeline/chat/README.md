@@ -47,6 +47,12 @@ Pool conversations whose question matches a MayekQA general or Manipur question
 (`bench/mayekqa.jsonl`) are not used, and neither is any row sharing a word 8-gram with an
 evaluation set.
 
+## From the native speaker's sheets
+
+When the filled sheets are back, `native_checks.json` (`sheets/ingest_checks.py`) and `native_ways.json`
+(`sheets/ingest_ways.py`) go in this folder. `build_chat.py --native` and `--ways` read them
+(`sheets/README.md`).
+
 ## Needs a native speaker
 
 * The identity answers and the creator's name in Mayek (`MAKER_MNI`) in `chat_seed.py`.

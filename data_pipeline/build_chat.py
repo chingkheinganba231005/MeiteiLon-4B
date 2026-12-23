@@ -97,6 +97,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from data_pipeline import chat_seed as CS  # noqa: E402
 from data_pipeline import phrases as PH  # noqa: E402
+from data_pipeline import ways as W  # noqa: E402
 from data_pipeline.build_math import BOXED_INSTR  # noqa: E402
 from data_pipeline.spelling import Speller, clean_counts  # noqa: E402
 from data_pipeline.build_corpus import eval_ngrams  # noqa: E402
@@ -756,6 +757,20 @@ def matches_heldout(en_question: str, heldout) -> bool:
     return False
 
 
+def ways_rows(ways: list[dict], reps: int, rng) -> list[dict]:
+    """The native speaker's sentence sheet as translation rows (data_pipeline/ways.py), `reps` times each,
+    each time with an instruction drawn from MT_WORDINGS."""
+    return [mt_row(f"ways-{id_}-{k}", "native_ways", SEED_LICENSE, task, src, tgt, rng)
+            for k in range(reps) for id_, task, src, tgt in W.train_pairs(ways)]
+
+
+def has_test_way(r: dict, forms: set[str]) -> bool:
+    """Whether a row's user text, the text it asks to translate, or its answer is a held-out native way."""
+    u = user_text(r["prompt"]).strip()
+    texts = (u, u.split("\n\n")[-1], r["completion"].replace(IM_END, ""))
+    return any(W.form(t) in forms for t in texts)
+
+
 # ----------------------------------------------------------------------------- main
 def drill_rows(bpcc_path: str, mayekqa_path: str, dose: int, stats) -> list[dict]:
     """The BPCC glossary's surer entries (6+ sentences, Dice >= 0.6), less misspelt ones and MayekQA's answer
@@ -806,6 +821,8 @@ def main():
     ap.add_argument("--history-rows", type=int, default=3000, help="questions asked after an unrelated earlier exchange")
     ap.add_argument("--val-frac", type=float, default=0.01)
     ap.add_argument("--native", help="the filled check sheets, read by sheets/ingest_checks.py (JSON)")
+    ap.add_argument("--ways", help="the filled sentence sheet, read by sheets/ingest_ways.py (JSON)")
+    ap.add_argument("--ways-reps", type=int, default=3, help="times each of the sentence sheet's translation pairs is trained")
     ap.add_argument("--reword", type=float, default=0.0, help="share of short Mayek chat questions to retype (v5: 0.5)")
     ap.add_argument("--seed-think", action="store_true", help="every Mayek seed question once more as a thinking row (v5)")
     ap.add_argument("--drill", type=int, default=0, help="each BPCC glossary word drilled this many times (0: none)")
@@ -813,6 +830,10 @@ def main():
     ap.add_argument("--casual", type=int, default=0, help="two-turn chats with small talk after its context (0: none)")
     args = ap.parse_args()
     native = load_native(args.native)
+    ways = W.load(args.ways)
+    for q, forms in W.seed_extra(ways).items():
+        have = native["extra"].setdefault(q, [])
+        have += [f for f in forms if f not in have]
     rng = random.Random(0)
     stats = collections.Counter()
 
@@ -824,6 +845,7 @@ def main():
         rows += extra_mt_rows(args.bpcc, set(args.extra_mt_sources.split(",")), bpcc, rng)
     it2 = json.load(open(os.path.join(args.chat, "seed_it2.json"), encoding="utf-8"))
     rows += seed_rows(it2, args.seed_reps, native, think=args.seed_think)
+    rows += ways_rows(ways, args.ways_reps, random.Random(5))
     if args.contrast:
         rows += contrast_rows(rows, args.contrast, random.Random(3))
     if args.casual:
@@ -855,11 +877,15 @@ def main():
 
     grams = eval_ngrams()
     heldout_mni = {q for _, q in heldout}
+    test_ways = W.test_forms(ways)
     kept, by_source = [], collections.Counter()
     for r in rows:
         w = S.mayek_words(r["prompt"] + " " + r["completion"])
         if any(" ".join(w[i:i + 8]) in grams for i in range(len(w) - 7)) or user_text(r["prompt"]).strip() in heldout_mni:
             stats["decontaminated"] += 1
+            continue
+        if test_ways and has_test_way(r, test_ways):
+            stats["decontaminated_native_ways"] += 1
             continue
         kept.append(r)
         by_source[r["source"]] += 1
