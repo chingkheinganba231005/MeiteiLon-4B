@@ -52,8 +52,8 @@ One resumable notebook on one A100 80GB. Estimated from the 2B run (about 10 h),
 | embedding stage | ~45 min |
 | continued pretraining | ~12 h |
 | SFT | ~3 h |
-| evaluation and GGUF | ~1.5 h |
-| **total** | **~17 h** |
+| evaluation and GGUF | ~2 h |
+| **total** | **~18 h** |
 
 A 40 GB card is too tight for full-parameter pretraining of the 4B: an estimated 36-38 GB even with 8-bit
 Adam.
