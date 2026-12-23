@@ -1,0 +1,13 @@
+{
+ "v4q5im": {
+  "knowledge (general+manipur)": 10.6,
+  "general": 11.2,
+  "manipur": 6.2,
+  "taught": 15.2,
+  "behaviour": 52.9,
+  "refusal_rate": 0.0,
+  "answers_in_mayek": 99.7,
+  "mean_answer_chars": 160,
+  "misspelt_per_1000_words": 3.6
+ }
+}

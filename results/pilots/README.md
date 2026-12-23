@@ -339,9 +339,9 @@ the dose test.
 * **The 8-bit file translates better.** It uses 166 of the 415 words in its translations of their sentences
   where the apps' file uses 146 (35 gained, 15 lost, p = 0.007), and scores 1.3 chrF++ higher on the 273
   distinct sentences (95% bootstrap interval +0.5 to +2.1, better on 158 and worse on 108).
-* **MayekQA hardly moves.** Of its 105 knowledge questions the apps' file gets 12 right, the 8-bit file 13
-  and the calibrated 4-bit file 14; reworded, 26, 29 and 26 of 255. No pair differs by more than chance
-  allows. v4's misses there are misread questions and facts it does not have in Mayek (see "Where thinking
+* **MayekQA hardly moves.** Of its 105 knowledge questions the apps' file gets 12 right, the 8-bit file 13,
+  the calibrated 4-bit file 14 and the calibrated 5-bit file 11; reworded, 26, 29, 26 and 27 of 255. No pair
+  differs by more than chance allows. v4's misses there are misread questions and facts it does not have in Mayek (see "Where thinking
   mode loses answers"), not spelling.
 * **But the calibrated file may lose taught answers.** On the reworded behaviour and taught questions it
   lost 6 answers that the apps' file gets right and gained 1 (p = 0.13); the 8-bit file lost 2 and gained 3.
@@ -349,7 +349,9 @@ the dose test.
   it said "your name is Neil", and a week came out as five days. Against the 8-bit file, which is the
   closest to the full weights, it lost 6 of these and gained none (p = 0.03). As written, the three files
   get 10, 11 and 10 of the 25 right; of the reworded versions of questions they get right as written, the
-  apps' and 8-bit files get 77% and 78% right, the calibrated file 55%.
+  apps' and 8-bit files get 77% and 78% right, the calibrated file 55%. The calibrated 5-bit file is in
+  between: 14 of the 50 reworded right against 17, 18 and 12 (against the apps' file 4 lost and 1 gained,
+  p = 0.38; against the 8-bit file 4 lost and none gained, p = 0.13).
 * **Greedy decoding loses words too.** Four beams find 26 more than greedy decoding on the same weights
   (79 to 105). The apps decode greedily, and llama.cpp's server has no beam search, so these are for
   training to win: a model sure enough of a word for greedy decoding to find it, as the drills of H to J try.
@@ -360,8 +362,10 @@ For the apps this means: the server app's 8-bit file is the safe one, never more
 the others on any test, and the best translator. The web and phone
 apps need a small file, and the calibrated 4-bit one writes the words but answers reworded identity
 questions worse, so they keep their file for now. A 5-bit file with the same matrix, 10% larger, keeps
-the words (76) and what v4 was taught (see the next section); it is being tested on reworded questions. Its calibration text holds few of the seed's conversations
-(about 1% of v4's held-out rows), which may be why; a matrix that also reads them is next. The 4B notebook
+the words (76) and more of what v4 was taught (see the next section), but it too answers some reworded
+identity questions worse than the apps' file, if by less. The matrix's calibration text holds few of the
+seed's conversations (about 1% of v4's held-out rows), which may be why; a matrix that also reads them is
+next. The 4B notebook
 makes an 8-bit and a calibrated 4-bit file and tests both against v4's two app files.
 
 ## What v4 kept of its seed
@@ -383,6 +387,13 @@ The 8-bit file is closest to what v4 was taught: 3.8 chrF++ above the apps' file
 halfway: 1.9 above the apps' file (0.4 to 3.3) and 1.9 below the 8-bit one (-3.5 to -0.5). The 5-bit file
 with the same matrix, 10% larger than the apps' file, is close to the 8-bit one: 2.8 above the apps' file (1.2
 to 4.2), 8 answers gained and 1 lost (p = 0.04).
+
+Reworded (`--reworded`: 261 of the questions in another form, as MayekQA-para rewords) the files come
+together and all of them drop: 5 or 6 answers close, and mean chrF++ 24.1 for the apps' file, 24.7 for the
+calibrated 4-bit one (0.5 above, -0.6 to 1.7), 25.5 for the calibrated 5-bit (1.4 above, 0.1 to 2.7) and
+26.3 for the 8-bit (2.2 above, 1.0 to 3.3). Most of what the files keep as written is tied to the wording v4
+trained on. On the 53 reworded identity questions the calibrated 4-bit file is the only one below the apps'
+file (-3.4, -5.2 to -1.7), as on MayekQA's reworded identity questions above.
 
 The totals are low partly because a right answer can use other words. But some misses are v4's own, the same
 in every file, on questions it trained on:
@@ -416,6 +427,7 @@ and E added). For v4's own files: `decoding_server_v4.json` and `decoding_hf_v4.
 each decoding setting), `probe_v4.json`, `quant_<type>.json` (the 415 words on each GGUF type, `-im` with
 the importance matrix `v4-imatrix.gguf`), `quant_speed.json`, `dose_v4q8.json` and `dose_v4q4im.json` (the
 8-bit and the calibrated 4-bit file on the dose test) with `dose_compare_*` and `dose_totals_*` against the
-apps' file, `mayekqa*_v4q8*` and `mayekqa*_v4q4im*` (MayekQA and its reworded set), and `paired_quant_*.json`
+apps' file, `mayekqa*_v4q8*`, `mayekqa*_v4q4im*` and `mayekqa*_v4q5im*` (MayekQA and its reworded set), and `paired_quant_*.json`
 (question by question; `_taught` is the behaviour and taught questions). `seed_<file>.json` is the seed test on
-each file and `seed_compare_<file>.json` compares it with the apps' file, question by question.
+each file and `seed_compare_<file>.json` compares it with the apps' file, question by question;
+`seedrw_<file>.json` and `seedrw_compare_<file>.json` are the same with the questions reworded.

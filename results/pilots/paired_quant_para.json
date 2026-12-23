@@ -15,6 +15,11 @@
    "reworded_right": 26,
    "right_as_written": 37,
    "kept_when_reworded": 0.51
+  },
+  "v4q5im": {
+   "reworded_right": 27,
+   "right_as_written": 29,
+   "kept_when_reworded": 0.66
   }
  },
  "pairs": {
@@ -28,10 +33,25 @@
    "only v4q4im": 8,
    "sign_test_p": 1.0
   },
+  "v4 vs v4q5im": {
+   "only v4": 6,
+   "only v4q5im": 7,
+   "sign_test_p": 1.0
+  },
   "v4q8 vs v4q4im": {
    "only v4q8": 8,
    "only v4q4im": 5,
    "sign_test_p": 0.581
+  },
+  "v4q8 vs v4q5im": {
+   "only v4q8": 7,
+   "only v4q5im": 5,
+   "sign_test_p": 0.774
+  },
+  "v4q4im vs v4q5im": {
+   "only v4q4im": 8,
+   "only v4q5im": 9,
+   "sign_test_p": 1.0
   }
  }
 }

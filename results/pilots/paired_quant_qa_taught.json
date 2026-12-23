@@ -10,6 +10,9 @@
   },
   "v4q4im": {
    "right": 10
+  },
+  "v4q5im": {
+   "right": 10
   }
  },
  "pairs": {
@@ -23,9 +26,24 @@
    "only v4q4im": 0,
    "sign_test_p": 1.0
   },
+  "v4 vs v4q5im": {
+   "only v4": 1,
+   "only v4q5im": 1,
+   "sign_test_p": 1.0
+  },
   "v4q8 vs v4q4im": {
    "only v4q8": 1,
    "only v4q4im": 0,
+   "sign_test_p": 1.0
+  },
+  "v4q8 vs v4q5im": {
+   "only v4q8": 1,
+   "only v4q5im": 0,
+   "sign_test_p": 1.0
+  },
+  "v4q4im vs v4q5im": {
+   "only v4q4im": 1,
+   "only v4q5im": 1,
    "sign_test_p": 1.0
   }
  }
