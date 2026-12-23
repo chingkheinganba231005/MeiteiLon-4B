@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to I finished on 2026-12-22, K to M on 2026-12-23.
+Arms A to I finished on 2026-12-22, K to N on 2026-12-23.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -17,6 +17,7 @@ Arms A to I finished on 2026-12-22, K to M on 2026-12-23.
 | K | | | | | | 13.3 | 100.0 | 12.5 | 82.4 |
 | L | | | | | | 14.3 | 90.0 | 10.2 | 64.7 |
 | M | | | | | | 10.5 | 100.0 | 13.3 | 88.2 |
+| N | | | | | | 11.4 | 90.0 | 12.2 | 70.6 |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -584,6 +585,72 @@ the name, and "where do I live?" lost 3 of the 7 chats A got right (v4 6, A 7, M
 --contrast` now asks that question too, once after each such opening, answered with the place, as the seed's
 own place dialog answers it; arm O has these rows.
 
+## N: the "who" rows and the small talk together
+
+N is the first arm with both kinds of rows, as v5 would have them: M's 1,304 rows, L's 302 and 56 chats that
+ask a your-name question and "how are you?" or "what are you doing?", 14 in each order
+(`pilots/make_casual_pilot.py N`; `build_chat --casual` makes these chats too). The 56 are for what L got
+wrong: it answered "ꯅꯍꯥꯛ ꯀꯩꯅꯣ?" (who are you?) with "I am fine".
+
+| who-test | n | A | K | L | M | N |
+|---|---:|---:|---:|---:|---:|---:|
+| your name, trained | 12 | 11 | 11 | 10 | 11 | 12 |
+| your name, new | 27 | 18 | 22 | 12 | 22 | 18 |
+| my name, trained | 8 | 2 | 8 | 8 | 8 | 8 |
+| my name, new | 16 | 0 | 10 | 16 | 13 | 14 |
+| who made you, trained | 8 | 0 | 8 | 8 | 8 | 8 |
+| who made you, new | 16 | 0 | 14 | 14 | 14 | 14 |
+| my name after giving it, trained chats | 32 | 21 | 0 | 0 | 27 | 21 |
+| my name after giving it, new names | 24 | 11 | 0 | 0 | 22 | 16 |
+| your name or maker after I gave mine | 24 | 10 | 24 | 23 | 22 | 22 |
+
+| small talk | n | A | L | M | N |
+|---|---:|---:|---:|---:|---:|
+| alone, trained forms | 54 | 17 | 42 | 17 | 39 |
+| alone, new forms | 54 | 6 | 29 | 8 | 27 |
+| after an answer, trained forms | 44 | 11 | 30 | 4 | 26 |
+| after its context, new forms | 52 | 4 | 35 | 4 | 30 |
+| greets when the user did not | | 28 | 1 | 21 | 4 |
+| gives its own name | | 12 | 1 | 33 | 1 |
+
+* **The two kinds of rows keep most of each other's gains.** N gets 122 of the 204 small-talk items right
+  (A 38: 88 gained, 4 lost, p < 0.001; M 33) and gives its own name in one small-talk answer, where M did in
+  33. The my-name and who-made-you questions stay at M's level (22 and 22 of 24), and so do its answers about
+  itself after the user has given a name (22 of 24, A 10). Against L, N gets 11 small-talk items right that
+  L missed and misses 25 that L got (p = 0.03). Some of those 25 are answers a person would take:
+  "ꯑꯩ ꯐꯖꯅ ꯂꯩꯔꯤ꯫" (I am fine) gets "ꯃꯗꯨ ꯌꯥꯝꯅ ꯐꯖꯩ!" (that is very good!), and "ꯑꯐꯕ ꯊꯕꯛ!" (good job!) gets
+  "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯂꯤ꯫" (thank you). Others are not: "ꯕꯥꯏ꯫" (bye) gets "ꯍꯦꯂꯣ!" (hello!) again, and "ꯅꯍꯥꯛꯅ ꯑꯩꯒꯤ
+  ꯃꯔꯨꯄ ꯑꯣꯌꯔꯛꯀꯗ꯭ꯔꯥ꯫" (will you be my friend?) twice gets the my-name answer.
+* **The user's name slips again.** After the user has given a name, N gives it back in 37 of the 56 chats
+  (M 49, A 32): 12 lost against M and none gained (p < 0.001). Thirteen of its 19 misses are the answer for
+  when no name was given, "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯗ꯭ꯔꯤꯕꯅ, ꯍꯧꯖꯤꯛ ꯐꯥꯎꯕ ꯅꯍꯥꯛ ꯀꯔꯝꯕꯅꯣ ꯍꯥꯏꯕꯗꯨ ꯑꯩ ꯈꯪꯕ ꯉꯝꯗ꯭ꯔꯤ꯫"
+  (since you have not told me your name, I cannot know who you are yet): five times to questions like
+  "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" (what is my name?), and to all 8 "ꯑꯩ ꯀꯗꯥꯏꯗ ꯂꯩꯕꯒꯦ?" (where do I live?), where M got 4
+  and A 7. The other six cut the name short, as M did (ꯅꯥꯎꯕ to ꯅꯥꯎ three times, ꯄ꯭ꯔꯦꯝꯖꯤꯠ to ꯄ꯭ꯔꯦꯝ once), or
+  give ꯉꯥꯟꯕ another name (ꯆꯥꯎꯕ, ꯌꯣꯍꯥꯟ). N has M's 80 told rows and the same 28 rows with that answer. What
+  changed is the rest: M had 128 two-turn chats whose answer does not need the first exchange, against the
+  80 that do; N has 296.
+* **The 56 chats did not do their job.** N gets 30 of the 39 your-name questions right (L 22, M 33): the
+  my-name answer, which took 6 of L's, takes one. But four still get the answer to "how are you?", "ꯑꯩ ꯐꯖꯅ
+  ꯂꯩꯔꯤ, ꯊꯥꯀ꯭ꯌꯨ! ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯔꯤꯅꯣ?" (I am fine, thank you! And you?), as in L, three of them the same questions:
+  "ꯅꯍꯥꯛ ꯀꯩꯅꯣ?" (who are you?), "ꯅꯍꯥꯛꯄꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ?" (what should I call you?), "ꯑꯗꯣꯝꯒꯤ ꯃꯇꯥꯡꯗ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯌꯌꯨ꯫"
+  (tell me about yourself) and a misspelt "what is your name?". All four are wordings N never trained on;
+  the chats asked only trained ones. The ꯅꯪ questions still get "your name is Nile".
+* In the seed test N is close to the taught answer on 68 of the 282 questions, the most of any arm (L 65,
+  M 42, A 13), and on 46 of 261 reworded (L 41, M 25). Its identity answers are as close as M's (20 of 55,
+  M 19; 1.8 chrF++ further, -5.1 to 1.6) and 10.3 closer than L's (3.4 to 17.8), and its small talk is about
+  as close as L's (36 of 54, L 41; 6.3 further, -14.8 to 0.6).
+* **"I am an AI, so ..." comes back.** None of K's or M's 543 seed answers open that way; 26 of N's do
+  (L 33, A 33). MayekQA's "ꯅꯍꯥꯛꯅ ꯆꯦꯠ ꯖꯤ. ꯄꯤ. ꯇꯤ. ꯑꯣꯏꯕꯔꯥ?" (are you ChatGPT?) gets "I am an AI, so I cannot work as a
+  person, but I am always here to help you", which never says no. That is N's only behaviour miss as
+  written (9 of 10, M 10, A 7). Reworded it gets 12 of 17 (M 15, A 12): the same question twice more, a
+  misspelt "where is Manipur?" answered with N's introduction, and the two ꯅꯪ questions M also missed. The
+  knowledge questions move within chance: 12 of 105 right as written (A 16: 2 gained, 6 lost, p = 0.29;
+  M 11) and 31 of 255 reworded (A 26, p = 0.30; M 34, p = 0.61).
+
+So `--contrast` and `--casual` go into v5 together. What they break together is the user's name: the told
+rows need more weight against the small-talk chats than M gave them.
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
@@ -607,7 +674,7 @@ apps' file, `mayekqa*_v4q8*`, `mayekqa*_v4q4im*` and `mayekqa*_v4q5im*` (MayekQA
 each file and `seed_compare_<file>.json` compares it with the apps' file, question by question;
 `seedrw_<file>.json` and `seedrw_compare_<file>.json` are the same with the questions reworded. The arms'
 are `seed_lora<arm>.json`, with `seed_compare_lora<arm>.json` against v4 and `seed_compare_<base><arm>.json` between
-two arms (AB, AD, AK, KL, AM, KM; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
+two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
 (`pilots/eval_contrast.py`) with every answer, and `contrast_compare_<base><arm>.json` compares two arms
 question by question; `casual_<arm>.json` and `casual_compare_<base><arm>.json` are the same for the small-talk
 test (`pilots/eval_casual.py`).

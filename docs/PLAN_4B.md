@@ -184,8 +184,11 @@ decided (`SFT_V5_ARGS`). What it does:
    9: K's rows had pulled small talk towards the "who" answers), as well on new forms and chats as on
    trained ones. But it answered ꯅꯍꯥꯛ ꯀꯔꯤꯅꯣ? (what are you?) as "how are you?" and lost 11 of K's 33 right
    your-name answers. N adds, on top of M, L's rows and 56 chats that ask a your-name question and "how are
-   you?" or "what are you doing?". `--casual` goes into `SFT_V5_ARGS` with `--contrast` only if N keeps
-   most of L's gain and M's who-test results. These arms all took their seed rows from v4's data, which
+   you?" or "what are you doing?". N kept most of both: 122 of the 204 small-talk items (L 136, M 33) and
+   M's my-name, who-made-you and after-a-name answers, so `--casual` goes into `SFT_V5_ARGS` with
+   `--contrast`. But it gave the user's name back in 37 of the 56 told chats (M 49), and answered all 8
+   "where do I live?" with "you have not told me your name": against the same 80 told rows it has 296
+   two-turn chats whose answer does not need the first exchange (M 128). These arms all took their seed rows from v4's data, which
    spells "your" only ꯅꯉ, and v4, A, K and L all answer ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ? (what is your name?),
    ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?, ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ? and ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ? wrongly, though they get v4's ꯅꯉꯒꯤ ꯃꯤꯡ
    ꯀꯔꯤꯅꯣ? right. v5's seed asks the first three among its native questions. O trains v5's own seed rows

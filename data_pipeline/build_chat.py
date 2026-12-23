@@ -81,8 +81,10 @@ you), "ꯑꯣꯛꯏ꯫" (okay) and "ꯇꯨꯡꯗ ꯎꯔꯒꯅꯤ꯫" (see you la
 (I feel very sad today) gets "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ" (I am very happy). Its 162 Mayek small-talk rows are 0.1%
 of v4's data, each asked alone. The rows reuse the seed's own. In pilot arm L they took small talk answered
 right from 38 of 204 to 136, as much on wordings and chats it had not seen as on trained ones, but "ꯅꯍꯥꯛ
-ꯀꯔꯤꯅꯣ?" (what are you?) then got "ꯑꯩ ꯐꯖꯅ ꯂꯩꯔꯤ" (I am fine) and the your-name questions lost 11 of 39; arm N
-tests the chats that ask both (results/pilots/README.md). A group the native speaker left out whole is
+ꯀꯔꯤꯅꯣ?" (what are you?) then got "ꯑꯩ ꯐꯖꯅ ꯂꯩꯔꯤ" (I am fine) and the your-name questions lost 11 of 39. Arm
+N, with --contrast and the chats that ask both, kept most of both fixes (122 of 204, and M's who-test), but
+four new wordings of the your-name question still got "I am fine", and it gave the user's name back in 37
+of 56 chats, against M's 49 (results/pilots/README.md). A group the native speaker left out whole is
 skipped.
 
 --fix-spelling (v5) corrects the Mayek of every row, questions and answers, not only alpaca_meiteilon's and
