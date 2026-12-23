@@ -227,7 +227,10 @@ the data. It is trained from the same continued-pretraining checkpoint. The coun
 v4 was trained on. `data_pipeline/chat_seed.py` has changed since, for the next model: informal
 "you" is now spelt ꯅꯪ as BPCC spells it (ꯅꯪꯒꯤ, ꯅꯪꯕꯨ, ꯅꯪꯅ), and there are two more ways to ask the
 assistant's name. `build_chat.py` also leaves out translations stuck in a loop, a phrase of up to five words
-eight or more times in a row (ꯁꯣꯏꯗꯅꯥ ꯁꯣꯏꯗꯅꯥ ꯁꯣꯏꯗꯅꯥ ...): v4 trained on 62 such Alpaca rows.
+eight or more times in a row (ꯁꯣꯏꯗꯅꯥ ꯁꯣꯏꯗꯅꯥ ꯁꯣꯏꯗꯅꯥ ...): v4 trained on 62 such Alpaca rows. It leaves out the
+chats in which the assistant is another model, names another maker or dates its knowledge (OASST2's "Hello!
+I am Open Assistant, open source chat-bot from LAION"): 31 of the usable chats, from which v4 trained on 69
+rows.
 
 | source | rows | license / terms | notes |
 |---|---:|---|---|

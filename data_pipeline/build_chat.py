@@ -21,7 +21,8 @@ v4 changes the data, not the recipe:
                     From v5, a turn that opens with "No," opens with ꯅꯠꯇꯦ (no), not IndicTrans2's
                     ꯅꯠꯇ꯭ꯔꯒ (or) or ꯂꯩꯇꯦ (there is not), and so do the seed's answers. With --native,
                     the stock phrases a native speaker fixed on the phrase sheet ("Sure!", "You're
-                    welcome!", "Of course, ...") change in every chat that has them (data_pipeline/phrases.py)
+                    welcome!", "Of course, ...") change in every chat that has them (data_pipeline/phrases.py).
+                    Also from v5, chats whose assistant is another model ("I am Open Assistant") are left out.
   chat_pivot        a share of those as "step by step" rows: the <think> block holds the question and
                     answer in English, then the answer follows in Meetei Mayek (--pivot-frac); half
                     carry the apps' \\boxed{} instruction, which the step-by-step button adds to any
@@ -486,9 +487,19 @@ def apply_chat_checks(pool: list[dict], checks: dict, stats) -> list[dict]:
     return out
 
 
+OTHER_SELF = re.compile(r"(?i)open ?assistant|\bLAION\b|\bOpenAI\b|ChatGPT|knowledge cutoff|\bmy creators?\b"
+                        r"|\bI was (?:created|made|developed|trained|built) by")
+
+
+def other_self(r) -> bool:
+    """An English answer that names another assistant or maker, or dates its knowledge, as OASST2's assistant
+    does ("Hello! I am Open Assistant, open source chat-bot from LAION"). This assistant is MeiteiLon AI."""
+    return any(m["role"] == "assistant" and OTHER_SELF.search(m["content"]) for m in r.get("messages", ()))
+
+
 def pool_ok(r) -> bool:
     return (bool(r.get("ok")) and not any(CS.has_other_script(m["content"]) for m in r["mni"])
-            and not any(looping(m["content"]) for m in r["mni"]))
+            and not any(looping(m["content"]) for m in r["mni"]) and not other_self(r))
 
 
 PIVOT_Q, PIVOT_A = "The question in English:", "The answer in English:"
@@ -827,6 +838,7 @@ def main():
     stats["chat_dropped_mayekqa"] = len(pool) - len(keep_pool)
     stats["chat_dropped_translation"] = sum(not pool_ok(r) for r in keep_pool)
     stats["chat_dropped_loop"] = sum(any(looping(m["content"]) for m in r["mni"]) for r in keep_pool)   # of those
+    stats["chat_dropped_other_self"] = sum(other_self(r) for r in keep_pool)                           # of those
     rows += pool_rows(keep_pool, args.pivot_frac, args.en_rows, tuple(int(x) for x in args.qmt.split(",")), rng)
     n_bp, n_pp = (int(x) for x in args.par_rows.split(","))
     rows += paragraph_rows(bpcc, keep_pool, n_bp, n_pp, rng)

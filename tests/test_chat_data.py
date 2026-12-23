@@ -431,3 +431,16 @@ def test_looping():
     assert alpaca_drop_reason("ꯋꯥꯍꯩ ꯑꯃꯥ ꯏꯕꯤꯌꯨ꯫", "ꯁꯣꯏꯗꯅꯥ " * 10) == "loop"
     chat = {"ok": True, "mni": [{"content": "ꯀꯔꯤꯅꯣ?"}, {"content": "꯫ " * 9}]}
     assert not pool_ok(chat) and pool_ok({**chat, "mni": chat["mni"][:1]})
+
+
+def test_other_self():
+    """Chats whose assistant is another model are left out (v4 trained on 69 rows made from 29 of them)."""
+    from data_pipeline.build_chat import pool_ok
+    chat = {"ok": True, "mni": [{"content": "ꯅꯍꯥꯛ ꯀꯅꯥꯅꯣ?"}, {"content": "ꯑꯩ ꯑꯦ.ꯑꯥꯏ. ꯑꯃꯅꯤ꯫"}],
+            "messages": [{"role": "user", "content": "Are you ChatGPT?"},
+                         {"role": "assistant", "content": "Hello! I am Open Assistant, open source chat-bot from LAION."}]}
+    assert not pool_ok(chat)
+    for said in ("I'm OpenAssistant.", "As of my knowledge cutoff of September 2021, ...", "I was created by OpenAI."):
+        assert not pool_ok({**chat, "messages": [chat["messages"][0], {"role": "assistant", "content": said}]})
+    # the user may name another assistant; only the assistant's own turns count
+    assert pool_ok({**chat, "messages": [chat["messages"][0], {"role": "assistant", "content": "I am an AI assistant."}]})
