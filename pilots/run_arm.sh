@@ -3,7 +3,7 @@
 # (greedy, repeat penalty 1.1, misspelt tokens blocked), then scoring.
 #   pilots/run_arm.sh v4                                  # v4 itself
 #   pilots/run_arm.sh loraA "$PILOT_OUT/train_A.jsonl"     # LoRA on train_A, then the tests
-# TESTS chooses the tests (default: t1 qa para think names; also: sound, write, glossary, dose, seed, contrast, casual). MAX_ROWS=16 trains on 16 rows (smoke test).
+# TESTS chooses the tests (default: t1 qa para think names; also: web, sound, write, glossary, dose, seed, contrast, casual). MAX_ROWS=16 trains on 16 rows (smoke test).
 set -eu
 . "$(dirname "$0")/env.sh"
 NAME=$1; TRAIN=${2:-}
@@ -32,6 +32,8 @@ for t in $TESTS; do
           --items bench/mayekqa.jsonl --out "$OUT/mayekqa_$NAME.jsonl" ;;
     para) $PY -m bench.mayekqa generate --backend llamacpp --url "$URL" --name "$NAME" --block \
           --items bench/mayekqa_para.jsonl --out "$OUT/mayekqa_para_$NAME.jsonl" ;;
+    web) $PY -m bench.mayekqa generate --backend llamacpp --url "$URL" --name "$NAME" --block \
+          --items bench/mayekqa_web.jsonl --out "$OUT/mayekqa_web_$NAME.jsonl" ;;
     think) $PY -m bench.mayekqa generate --backend llamacpp --url "$URL" --name "$NAME-think" --block --think \
           --max-new 500 --out "$OUT/think_$NAME.jsonl" ;;
     names) $PY pilots/eval_names.py "$URL" "$NAME" "$OUT/names_$NAME.json" ;;
@@ -54,6 +56,8 @@ for t in $TESTS; do
           --out "$OUT/mayekqa_scores_$NAME.json" ;;
     para) PYTHONPATH="$IT2PKGS" $PY -m bench.mayekqa score "$OUT/mayekqa_para_$NAME.jsonl" --items bench/mayekqa_para.jsonl \
           --out "$OUT/mayekqa_para_scores_$NAME.json" ;;
+    web) PYTHONPATH="$IT2PKGS" $PY -m bench.mayekqa score "$OUT/mayekqa_web_$NAME.jsonl" --items bench/mayekqa_web.jsonl \
+          --out "$OUT/mayekqa_web_scores_$NAME.json" ;;
     think) PYTHONPATH="$IT2PKGS" $PY -m bench.mayekqa score "$OUT/think_$NAME.jsonl" --out "$OUT/think_scores_$NAME.json"
           $PY pilots/reading_score.py "$OUT/think_$NAME.jsonl" > "$OUT/reading_$NAME.json" ;;
   esac

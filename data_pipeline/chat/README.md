@@ -8,6 +8,7 @@ with the cleaned v3 mixture. See `docs/DATA_CARD.md` §3 for the full mixture.
 | `chat_mni.jsonl.gz` | 14,429 conversations, 13,491 of them passing the checks | everyday questions and short chats from Dolly, no_robots and OASST2, translated to Meetei Mayek | per row: Dolly CC-BY-SA-3.0, no_robots CC-BY-NC-4.0, OASST2 Apache-2.0 |
 | `seed_it2.json` | 430 strings | IndicTrans2 translations of the hand-written seed conversations in `data_pipeline/chat_seed.py` | Apache-2.0 |
 | `wiki_qa.jsonl.gz` | 2,946 questions | "what is X / who is X / tell me about X", answered with the opening sentences of 1,473 Manipuri Wikipedia articles | CC-BY-SA-4.0 |
+| `web_spellings.json` | 1,491 words | each word with the form the Manipuri Wikipedia writes it in most often when that is not the standard spelling, and both counts | word counts from Wikipedia text (CC-BY-SA-4.0) |
 
 ## How they were made
 
@@ -41,10 +42,18 @@ from the Manipuri Wikipedia dump. An article is used only if its first sentence 
 Bot-made stubs that share one sentence pattern are capped at three articles per pattern. Each article
 gives two questions, worded for a person ("ꯀꯅꯥꯅꯣ?") or for a thing ("ꯀꯔꯤꯅꯣ?").
 
+**`web_spellings.json`.** Built by `python -m data_pipeline.paraphrase --web-lexicon mniwiki_pages.jsonl`
+from the same dump's 10,494 pages. Much of the Manipuri web writes the full letter for a lonsum letter
+inside a word (ꯅꯉꯒꯤ for ꯅꯪꯒꯤ, "your"), the long endings (ꯃꯇꯃꯗꯥ) and ꯌ for ꯏ after ꯥ/ꯣ. For each word
+the file keeps the commonest of its forms with one or more of these, if that comes at least 5 times and
+the word itself (with or without a long ending) at least 5 times: `[form, count of the word, count of the
+form]`. `build_chat --web-spelling` retypes chat questions with it (`data_pipeline/paraphrase.py`), and
+`bench/mayekqa_web.jsonl` is MayekQA's questions written with it.
+
 ## Held out
 
 Pool conversations whose question matches a MayekQA general or Manipur question
-(`bench/mayekqa.jsonl`) are not used, and neither is any row sharing a word 8-gram with an
+(`bench/mayekqa.jsonl`, or with `--web-spelling` its web spelling too) are not used, and neither is any row sharing a word 8-gram with an
 evaluation set.
 
 ## From the native speaker's sheets

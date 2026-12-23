@@ -2,7 +2,7 @@
 
 --set para (default), reworded MayekQA: for each arm, how many reworded questions it gets right, and how
 often a question it answers right as written stays right when reworded. --set qa and --set think: MayekQA
-as written, without and with thinking. --set read: the questions an arm read near-verbatim in its thinking
+as written, without and with thinking. --set web: MayekQA in the web spelling (bench/mayekqa_web.jsonl). --set read: the questions an arm read near-verbatim in its thinking
 (chrF++ >= 70 against the English original, as reading_score.py counts them). --set names: the names test's
 236 names, exact both ways (as eval_names.py counts them). For each pair of arms: the
 questions only one of them gets right, with a two-sided sign test on those. Totals of 10-15% on 105-255
@@ -41,7 +41,8 @@ def read_ok(r, chrf):
 
 
 def compare(arms, which):
-    files = {"qa": "mayekqa_{}.scored.jsonl", "think": "think_{}.scored.jsonl", "read": "think_{}.scored.jsonl"}
+    files = {"qa": "mayekqa_{}.scored.jsonl", "think": "think_{}.scored.jsonl", "read": "think_{}.scored.jsonl",
+             "web": "mayekqa_web_{}.scored.jsonl"}
     rows = {a: load(OUT / files[which].format(a)) for a in arms}
     ids = sorted(i for i, r in rows[arms[0]].items() if r["cat"] in KNOW)
     if which == "read":

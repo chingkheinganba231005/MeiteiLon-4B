@@ -649,10 +649,7 @@ wrong: it answered "ꯅꯍꯥꯛ ꯀꯩꯅꯣ?" (who are you?) with "I am fine".
   M 11) and 31 of 255 reworded (A 26, p = 0.30; M 34, p = 0.61).
 
 So `--contrast` and `--casual` go into v5 together. What they break together is the user's name: the told
-rows need more weight against the small-talk chats than M gave them. Arm P gives them that on top of O: each
-chat that asks for the user's name or place after the user gave it comes once more with small talk between the
-two, "how are you?", "what are you doing?" or "can you help me?" with the seed's answer (`build_chat
---told-talk`), so that the answer has to come from two exchanges back.
+rows need more weight against the small-talk chats than M gave them.
 
 ## Files
 

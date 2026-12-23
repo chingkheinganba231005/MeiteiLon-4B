@@ -53,8 +53,7 @@ def test_contrast_rows():
     """--contrast: the my-name and who-made-you questions with their own answers twice more, two-turn chats
     that ask two of the three "who" questions in every order, each answered as the seed answers it alone, and
     the same my-name questions after the user has given a name, answered with it, and "where do I live?" after
-    a name and a place, answered with the place; with `talk`, each of those last two once more with small talk
-    between the name and the question."""
+    a name and a place, answered with the place."""
     import random
 
     it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
@@ -106,19 +105,6 @@ def test_contrast_rows():
     assert not any(n in r["completion"] for r in where for n in CS.NAMES.values())
     assert B.contrast_rows(seed, 12, random.Random(3), told=False) == [r for r in out if r not in told + named + where]
     assert B.contrast_rows(seed, 12, random.Random(3), places=False) == [r for r in out if r not in where]
-    # with talk, each told and where row once more, after all the rest, with small talk before the question
-    def turns(r):
-        return re.findall(r"<\|im_start\|>(user|assistant)\n(.*?)<\|im_end\|>", r["prompt"], re.S)
-    talked = B.contrast_rows(seed, 12, random.Random(3), talk=True)
-    asked, twins, between = [r for r in out if r in told + where], talked[len(out):], B.talk_pairs(seed)
-    groups = [set(B.smalltalk_pairs(seed, g)) for g in B.TALK_BETWEEN]
-    assert talked[:len(out)] == out and len(twins) == len(asked) == len(told) + len(where) > len(groups)
-    assert all(groups) and all(between[k] in groups[k % len(groups)] for k in range(len(groups)))
-    for j, (r, t) in enumerate(zip(asked, twins)):
-        m = turns(t)
-        assert t["task"] == r["task"] + "_talk" and t["completion"] == r["completion"]
-        assert m[:2] + m[4:] == turns(r) and (m[2][1], m[3][1]) == between[j % len(between)]
-    assert B.contrast_rows(seed, 12, random.Random(3), told=False, talk=True) == B.contrast_rows(seed, 12, random.Random(3), told=False)
 
 
 def test_casual_rows():
@@ -477,6 +463,38 @@ def test_reword_questions():
     assert B.user_text(h1) != qs[1] and h1.split(B.user_text(h1))[0] == h0.split(qs[1])[0]  # only the last turn
     assert stats["reworded_rewrite"] >= 1 and stats["reworded_slip"] >= 1
     assert sum(stats.values()) == 5
+
+
+def test_web_spelling():
+    import random
+    from data_pipeline import paraphrase as PP
+    from data_pipeline.build_sft import row
+    assert PP.full_inside("ꯅꯪꯒꯤ") == "ꯅꯉꯒꯤ" and PP.full_inside("ꯃꯤꯡ") == "ꯃꯤꯡ"      # not at the end of a word
+    assert {"ꯃꯇꯃꯗꯥ", "ꯃꯇꯝꯗꯥ", "ꯃꯇꯃꯗ"} <= PP.web_forms("ꯃꯇꯝꯗ") and "ꯃꯇꯝꯗ" not in PP.web_forms("ꯃꯇꯝꯗ")
+    assert PP.web_forms("ꯍꯥꯏꯕ") >= {"ꯍꯥꯌꯕ", "ꯍꯥꯌꯕꯥ", "ꯍꯥꯏꯕꯥ"}
+    lex = PP.load_web_spellings()
+    assert lex["ꯅꯪꯒꯤ"] == "ꯅꯉꯒꯤ" and lex["ꯅꯪꯕꯨ"] == "ꯅꯉꯕꯨ" and "ꯃꯤꯡ" not in lex and "ꯀꯔꯤꯅꯣ" not in lex
+    full = json.load(open(PP.WEB_SPELLINGS, encoding="utf-8"))
+    assert all(n >= 5 and m >= 5 and f in PP.web_forms(w) for w, (f, n, m) in full.items())
+    assert PP.web_spelling("ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?", lex) == "ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    assert PP.web_spelling("ꯃꯤꯡ ꯀꯔꯤꯅꯣ? ꯱꯲", lex) == "ꯃꯤꯡ ꯀꯔꯤꯅꯣ? ꯱꯲"
+    qs = ["ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?", "ꯅꯪꯕꯨ ꯀꯅꯥꯅꯥ ꯁꯥꯈꯤꯕꯅꯣ?"]
+    rows = [row("s", "chat_seed", "x", "chat", [{"role": "user", "content": qs[0]}], "ꯅꯪꯒꯤ ꯃꯤꯡꯅꯤ꯫"),
+            row("c", "chat_contrast", "x", "chat", [{"role": "user", "content": qs[0]},
+                                                     {"role": "assistant", "content": "ꯑꯃꯅꯤ꯫"},
+                                                     {"role": "user", "content": qs[1]}], "ꯑꯃꯅꯤ꯫"),
+            row("mt", "bpcc_mt", "x", "mt", [{"role": "user", "content": qs[0]}], "ꯑꯃꯅꯤ꯫")]
+    before = [dict(r) for r in rows]
+    stats = collections.Counter()
+    B.web_questions(rows, 1.0, lex, random.Random(0), stats)
+    assert [r["prompt"] != b["prompt"] for r, b in zip(rows, before)] == [True, True, False]
+    assert all(r["completion"] == b["completion"] for r, b in zip(rows, before))      # answers never change
+    assert B.user_text(rows[0]["prompt"]) == "ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    assert rows[1]["prompt"].count(qs[0]) == 1 and B.user_text(rows[1]["prompt"]) == "ꯅꯉꯕꯨ ꯀꯅꯥꯅꯥ ꯁꯥꯈꯤꯕꯅꯣ?"
+    assert stats == {"web_spelt_chat_seed": 1, "web_spelt_chat_contrast": 1}
+    items = [json.loads(line) for line in open(os.path.join(ROOT, "bench", "mayekqa.jsonl"), encoding="utf-8")]
+    web = [json.loads(line) for line in open(os.path.join(ROOT, "bench", "mayekqa_web.jsonl"), encoding="utf-8")]
+    assert web == PP.web_bench_items(items, lex) and len(web) == 91
 
 
 def test_looping():

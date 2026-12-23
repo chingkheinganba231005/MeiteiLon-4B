@@ -21,8 +21,8 @@ own extra rows, for one pass, then answers the tests through llama-server with t
 | M | K + 112 rows: each of K's 80 rows that end in "who am I?" once more after the user has given a name, answered with it, and 32 chats asking the assistant's name or who made it after one (`make_contrast_pilot.py M`, `build_chat --contrast`) | K stopped giving the user's name back after the user had said it: do these rows bring that back and keep K's fix? |
 | L | K + 302 rows from the seed's own small talk: each Mayek question with its answers twice more, and 112 two-turn chats in which it follows its context, a greeting, "how are you?" or an answered question (`make_casual_pilot.py L`, `build_chat --casual`) | does it answer "thank you", "okay" and "bye" as such, not with "hello!"? |
 | N | M + L's 302 rows + 56 two-turn chats that ask the assistant's name and "how are you?" or "what are you doing?", both orders (`make_casual_pilot.py N`, `build_chat --casual`) | L answered "what are you?" with "I am fine": do the chats stop that, and do the small talk and the told-name fix hold together, as v5 would have them? |
-| O | A less its 28 v4 seed rows + v5's own: the chat_seed, seed_pivot, chat_contrast and chat_casual rows of a v5 build, 2,109 rows (`make_v5_pilot.py`) | the arms before trained v4's seed, which has none of the informal ꯅꯪ questions, and all of them answered "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?" (what is your name?) wrongly: does v5's seed, with its native questions, spelling fixes and K-N's kinds of rows, teach those and keep the rest? And with v5's "where do I live?" rows after a name and a place, does that question get the place back, as it did not from M? |
-| P | O + 95 rows: each of O's chats that asks for the user's name or place after the user gave it, once more with small talk between the two (`make_v5_pilot.py P`, `build_chat --told-talk`) | N, with the "who" rows and the small talk together, gave the user's name back in 37 of 56 chats (M 49) and answered every "where do I live?" with "you have not told me your name": with these rows, do those come back, and what do they cost? |
+| O | A less its 28 v4 seed rows + v5's own: the chat_seed, seed_pivot, chat_contrast and chat_casual rows of a v5 build, 2,109 rows (`make_v5_pilot.py O`) | the arms before trained v4's seed, which has none of the informal ꯅꯪ questions, and all of them answered "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?" (what is your name?) wrongly: does v5's seed, with its native questions, spelling fixes and K-N's kinds of rows, teach those and keep the rest? And with v5's "where do I live?" rows after a name and a place, does that question get the place back, as it did not from M? |
+| Q | O with one question in four retyped in the web spelling, the full letter for a lonsum letter inside a word, the long ending and ꯌ for ꯏ, word by word as the Manipuri Wikipedia writes each most often; 446 of its 3,081 questions change (`make_v5_pilot.py Q`, `build_chat --web-spelling`) | the spelling fix leaves no ꯅꯉ (your) in v5's seed, and O read ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ? (what is your name?) as "what is my name?", though the Manipuri Wikipedia writes ꯅꯉꯒꯤ more often than ꯅꯪꯒꯤ: does Q read questions written that way, and what does it cost? |
 
 Tests:
 
@@ -31,6 +31,7 @@ Tests:
 | T1 | 200 other trained questions, as written, reworded and mistyped; chrF++ against the trained answer, and against the arm's answer to the question as written ("same") |
 | MayekQA | `bench/mayekqa.jsonl` |
 | MayekQA-para | `bench/mayekqa_para.jsonl`, the same questions reworded |
+| MayekQA-web | `bench/mayekqa_web.jsonl`, the 91 of the same questions that the web spelling changes, written that way |
 | think | MayekQA with thinking on; `reading_score.py` scores the question it read against the English original |
 | names | 236 held-out names translated both ways, from `data/names_split.json` |
 | sound | the same 236 Mayek names written in Latin letters by sound, against `mayek/romanize.py` |
@@ -45,12 +46,12 @@ Tests:
 
 ```
 pilots/setup.sh            # llama.cpp, v4 weights and app file, BPCC, v4's SFT rows (~10 GB)
-pilots/make_data.sh        # test_T1 and train_A..O into $PILOT_OUT (same seeds, same files every time)
+pilots/make_data.sh        # test_T1 and train_A..Q into $PILOT_OUT (same seeds, same files every time)
 pilots/run_arm.sh v4
 pilots/run_arm.sh loraB "$PILOT_OUT/train_B.jsonl"
 python pilots/summarize.py
 python pilots/paired.py v4 loraA loraB   # reworded MayekQA question by question, with a sign test
-python pilots/paired.py --set think v4 loraA loraD   # also --set qa, --set read, --set names
+python pilots/paired.py --set think v4 loraA loraD   # also --set qa, --set read, --set names, --set web
 python pilots/writing_step.py v4 loraA loraD          # answers right in English but lost in Mayek
 # with the arm's llama-server up (after its think test is scored): translate those English answers
 python pilots/translate_step.py generate http://127.0.0.1:8090 loraD
@@ -94,10 +95,10 @@ python pilots/eval_casual.py compare $PILOT_OUT/casual_loraM.json $PILOT_OUT/cas
 python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $PILOT_OUT/sft_v5_O.jsonl \
   --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling
 python pilots/make_v5_pilot.py O
-# arm P: O's told chats again with small talk before the question (a second v5 build, with --told-talk)
-python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $PILOT_OUT/sft_v5_P.jsonl \
-  --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling --told-talk
-python pilots/make_v5_pilot.py P
+# arm Q: O with a quarter of its questions in the web spelling (a second v5 build, with --web-spelling 0.25)
+python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $PILOT_OUT/sft_v5_Q.jsonl \
+  --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling --web-spelling 0.25
+python pilots/make_v5_pilot.py Q
 # an importance matrix that also reads the seed's conversations
 python pilots/calib_text.py ${SFT_V4%.jsonl}.val.jsonl calib2.txt --seed-rows $SFT_V4
 ```

@@ -20,14 +20,28 @@ Not a rule: ꯅꯪꯒꯤ is "your", while ꯅꯪꯅꯤ is "you" with the suffix 
 Typing slips (TYPOS): a full consonant for a word-final lonsum letter (ꯃꯤꯡ → ꯃꯤꯉ), ꯌ for ꯏ after
 ꯥ/ꯣ (ꯍꯥꯏ → ꯍꯥꯌ), ꯡ for ꯪ (ꯅꯪ → ꯅꯡ).
 
+The web spelling (web_spelling, build_chat --web-spelling): much of what people write on the web, the
+Manipuri Wikipedia included, spells words another way than the standard the chat data follows. A consonant
+that closes a syllable inside a word gets its full letter (ꯅꯉꯒꯤ for ꯅꯪꯒꯤ, "your": 96 times there against
+25; ꯉꯃꯒꯅꯤ for ꯉꯝꯒꯅꯤ: 314 against 61), though hardly ever at the end of a word (ꯃꯤꯡ 721 times, ꯃꯤꯉ
+never); and the same text writes the long endings (ꯃꯇꯃꯗꯥ 1,282 times, ꯃꯇꯃꯗ 5) and ꯌ for ꯏ (ꯍꯥꯌꯕꯥ 557,
+ꯍꯥꯏꯕꯥ 10). How a word is written depends on the word (ꯀꯔꯃꯅꯥ 3 times against ꯀꯔꯝꯅꯥ 372), so each word
+goes to the form the Wikipedia writes it in most often among those with one or more of the three, if that
+comes at least 5 times (counts of whole words): data_pipeline/chat/web_spellings.json, made by `--web-lexicon`.
+
 `python -m data_pipeline.paraphrase --review` prints examples.
+`python -m data_pipeline.paraphrase --web-lexicon mniwiki_pages.jsonl` makes web_spellings.json from the
+Manipuri Wikipedia's pages (one JSON object with a "text" per line), and `--web-bench bench/mayekqa_web.jsonl`
+writes MayekQA's questions in the web spelling, those it changes.
 """
 from __future__ import annotations
 
 import argparse
+import collections
 import json
 import random
 import re
+from pathlib import Path
 
 PUNCT = "?!꯫.,\"'"
 # suffix-initial consonants are voiceless after ꯛ (ꯅꯍꯥꯛ) and voiced after ꯪ (ꯅꯪ)
@@ -117,6 +131,53 @@ def _long(words, i, rng, lex):
 
 
 REWRITES = [_formality, _wh, _what, _asi, _long]
+
+FULL_LETTER = dict(LONSUM_FULL, **{"ꯪ": "ꯉ"})
+WEB_SPELLINGS = Path(__file__).resolve().parent / "chat" / "web_spellings.json"
+_MAYEK_WORD = re.compile(r"[\uabc0-\uabea\uabec\uabed]+")    # letters and signs, not ꯫ or digits
+
+
+def full_inside(word: str) -> str:
+    """The word with each lonsum letter and ꯪ before its last letter written as the full letter."""
+    return "".join(FULL_LETTER.get(ch, ch) for ch in word[:-1]) + word[-1:]
+
+
+_LONGABLE = re.compile(r"(?<=[\uabc0-\uabdf\uabe1-\uabea])(ꯅ|ꯗ|ꯇ|ꯕ|ꯄ|ꯒ|ꯀ)$")    # an ending that can take ꯥ
+
+
+def web_forms(word: str) -> set[str]:
+    """The word with the full letters inside it, the long ending, ꯌ for ꯏ after ꯥ/ꯣ, or more than one."""
+    out = set()
+    for full in (False, True):
+        for y in (False, True):
+            w = full_inside(word) if full else word
+            w = re.sub(r"(?<=[ꯥꯣ])ꯏ", "ꯌ", w) if y else w
+            out |= {w, w + "ꯥ"} if _LONGABLE.search(w) else {w}
+    return out - {word}
+
+
+def web_lexicon(pages: str, min_count: int = 5) -> dict[str, list]:
+    """word -> [its web form, count of the word with and without a long ending, count of the web form]: the
+    commonest of web_forms(word) in the pages, for the words where it comes at least min_count times."""
+    c = collections.Counter()
+    for line in open(pages, encoding="utf-8"):
+        c.update(_MAYEK_WORD.findall(json.loads(line)["text"]))
+    out = {}
+    for w in sorted(c):
+        n = c[w] + (c[w + "ꯥ"] if _LONGABLE.search(w) else 0)
+        f = max(sorted(web_forms(w)), key=c.__getitem__, default=None)
+        if f and n >= min_count and c[f] >= min_count:
+            out[w] = [f, n, c[f]]
+    return out
+
+
+def load_web_spellings(path=WEB_SPELLINGS) -> dict[str, str]:
+    return {w: v[0] for w, v in json.load(open(path, encoding="utf-8")).items()}
+
+
+def web_spelling(text: str, lex: dict[str, str]) -> str:
+    """The text as many people write it on the web: each word of lex in its full-letter form."""
+    return _MAYEK_WORD.sub(lambda m: lex.get(m.group(0), m.group(0)), text)
 
 
 def _typo(words, i, rng, lex):
@@ -216,16 +277,37 @@ def bench_items(items: list[dict], lex: dict, seed: int = 0) -> list[dict]:
     return out
 
 
+def web_bench_items(items: list[dict], lex: dict[str, str]) -> list[dict]:
+    """MayekQA-web: each question in the web spelling, if that changes it, with the gold answer."""
+    return [{**x, "id": f"{x['id']}-web", "of": x["id"], "kind": "web", "q_mni": q}
+            for x in items if (q := web_spelling(x["q_mni"], lex)) != x["q_mni"]]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--review", action="store_true", help="print rewrites of the MayekQA questions for review")
     ap.add_argument("--bench", default=None, help="write MayekQA-para to this file")
+    ap.add_argument("--web-lexicon", default=None, help="make web_spellings.json from these Wikipedia pages")
+    ap.add_argument("--web-bench", default=None, help="write MayekQA-web to this file")
     ap.add_argument("--items", default="bench/mayekqa.jsonl")
     ap.add_argument("--n", type=int, default=3)
     a = ap.parse_args()
+    items = [json.loads(line) for line in open(a.items, encoding="utf-8")]
+    if a.web_lexicon:
+        web = web_lexicon(a.web_lexicon)
+        with open(WEB_SPELLINGS, "w", encoding="utf-8") as f:
+            json.dump(web, f, ensure_ascii=False, indent=0)
+        print(len(web), "words ->", WEB_SPELLINGS)
+    if a.web_bench:
+        rows = web_bench_items(items, load_web_spellings())
+        with open(a.web_bench, "w", encoding="utf-8") as f:
+            for r in rows:
+                f.write(json.dumps(r, ensure_ascii=False) + "\n")
+        print(len(rows), "of", len(items), "questions change ->", a.web_bench)
+    if not (a.bench or a.review):
+        return
     rng = random.Random(0)
     lex = lexicon()
-    items = [json.loads(line) for line in open(a.items, encoding="utf-8")]
     if a.bench:
         rows = bench_items(items, lex)
         with open(a.bench, "w", encoding="utf-8") as f:

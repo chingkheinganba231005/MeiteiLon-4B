@@ -1,5 +1,5 @@
 #!/bin/bash
-# The pilot's test set (T1) and training files A-P, into $PILOT_OUT. Deterministic (fixed seeds).
+# The pilot's test set (T1) and training files A-Q, into $PILOT_OUT. Deterministic (fixed seeds).
 set -eu
 . "$(dirname "$0")/env.sh"
 cd "$REPO"
@@ -20,7 +20,7 @@ $PY pilots/make_casual_pilot.py N # train_N: M + L's 302 + 56 chats asking the a
 [ -s "$PILOT_OUT/sft_v5_O.jsonl" ] || $PY -m data_pipeline.build_chat --base "$MM_DATA/sft/sft_v3_nollama.jsonl" \
   --out "$PILOT_OUT/sft_v5_O.jsonl" --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling
 $PY pilots/make_v5_pilot.py O
-# train_P: train_O + its told chats again with small talk before the question, from a v5 build with --told-talk
-[ -s "$PILOT_OUT/sft_v5_P.jsonl" ] || $PY -m data_pipeline.build_chat --base "$MM_DATA/sft/sft_v3_nollama.jsonl" \
-  --out "$PILOT_OUT/sft_v5_P.jsonl" --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling --told-talk
-$PY pilots/make_v5_pilot.py P
+# train_Q: train_O with a quarter of its questions in the web spelling, from a v5 build with --web-spelling 0.25
+[ -s "$PILOT_OUT/sft_v5_Q.jsonl" ] || $PY -m data_pipeline.build_chat --base "$MM_DATA/sft/sft_v3_nollama.jsonl" \
+  --out "$PILOT_OUT/sft_v5_Q.jsonl" --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling --web-spelling 0.25
+$PY pilots/make_v5_pilot.py Q
