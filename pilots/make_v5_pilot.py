@@ -1,4 +1,4 @@
-"""Arms O and Q: arm A's trained questions with v5's own seed rows in place of v4's.
+"""Arms O, Q and R: arm A's trained questions with v5's own seed rows in place of v4's.
 
 O   Every arm before O took its seed rows from v4's training data, so none of them trained the questions
     v5's seed adds, such as the informal ꯅꯪ ꯀꯅꯥꯅꯣ? and ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ? (chat_seed.NATIVE_Q), and every
@@ -14,12 +14,18 @@ Q   O with one chat question in four retyped in the web spelling, where that cha
     ꯅꯉ, read ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ? (what is your name?) as "what is my name?", though the Manipuri Wikipedia
     writes ꯅꯉꯒꯤ more often than ꯅꯪꯒꯤ. Does Q read questions written that way, MayekQA's among them
     (bench/mayekqa_web.jsonl), and what does it cost?
+R   O + each of its seed rows whose last question says "you", once more with that question in the other
+    register, ꯅꯪꯒꯤ for ꯅꯍꯥꯛꯀꯤ and back (build_chat --register-twins). 46 of the 61 seed questions in O that
+    say ꯅꯍꯥꯛ are never asked with ꯅꯪ, and O missed ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ? (what should I call you?) and ꯅꯪꯒꯤ
+    ꯁꯦꯝꯁꯥꯕ ꯑꯗꯨ ꯀꯔꯝꯕꯅꯣ? (who made you?). The twins are made here from O's own seed rows, so that R is O and
+    the twins and nothing else (a v5 build with the flag shuffles its rows anew).
 
   python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $PILOT_OUT/sft_v5_O.jsonl \\
       --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling
   python pilots/make_v5_pilot.py O     # train_O.jsonl from $PILOT_OUT/sft_v5_O.jsonl
   python -m data_pipeline.build_chat ... (the same) --out $PILOT_OUT/sft_v5_Q.jsonl --web-spelling 0.25
   python pilots/make_v5_pilot.py Q     # train_Q.jsonl from $PILOT_OUT/sft_v5_Q.jsonl
+  python pilots/make_v5_pilot.py R     # train_R.jsonl from $PILOT_OUT/sft_v5_O.jsonl
 """
 import collections
 import json
@@ -27,11 +33,12 @@ import random
 import sys
 
 from paths import OUT
-from data_pipeline.build_chat import web_questions
+from data_pipeline.build_chat import register_twins, web_questions
 from data_pipeline.paraphrase import load_web_spellings
 
 ARM = sys.argv[1] if len(sys.argv) > 1 else "O"
-WEB = {"O": 0.0, "Q": 0.25}[ARM]
+WEB = {"O": 0.0, "Q": 0.25, "R": 0.0}[ARM]
+BUILD = {"R": "O"}.get(ARM, ARM)
 SEED = ("chat_seed", "seed_pivot", "chat_contrast", "chat_casual")
 
 
@@ -45,7 +52,12 @@ if WEB:
     stats = collections.Counter()
     web_questions(base, WEB, load_web_spellings(), random.Random(6), stats)
     print("A's rows in the web spelling:", dict(stats))
-seed = [{k: r[k] for k in ("prompt", "completion", "source")} for r in load(OUT / f"sft_v5_{ARM}.jsonl") if r["source"] in SEED]
+v5 = [r for r in load(OUT / f"sft_v5_{BUILD}.jsonl") if r["source"] in SEED]
+if ARM == "R":
+    stats = collections.Counter()
+    v5 += register_twins(v5, stats)
+    print("register twins:", dict(stats))
+seed = [{k: r[k] for k in ("prompt", "completion", "source")} for r in v5]
 rows = base + seed
 with open(OUT / f"train_{ARM}.jsonl", "w", encoding="utf-8") as f:
     for r in rows:

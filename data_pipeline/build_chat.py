@@ -61,6 +61,12 @@ word, the long ending and ꯌ for ꯏ, word by word as the Manipuri Wikipedia wr
 and pilot arm O read ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ? (what is your name?) as "what is my name?", though the Wikipedia
 writes ꯅꯉꯒꯤ more often than ꯅꯪꯒꯤ. Arm Q tests it.
 
+--register-twins (a v5 candidate, off unless given) adds each seed row (chat_seed, seed_pivot, the contrast and
+small-talk chats) whose last question says "you" once more, with that question in the other register:
+informal ꯅꯪꯒꯤ for polite ꯅꯍꯥꯛꯀꯤ and back (paraphrase.py, swap_register). 46 of the 61 seed questions that
+say ꯅꯍꯥꯛ were never asked with ꯅꯪ in pilot arm O's data, which missed the informal ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ? (what
+should I call you?) and ꯅꯪꯒꯤ ꯁꯦꯝꯁꯥꯕ ꯑꯗꯨ ꯀꯔꯝꯕꯅꯣ? (who made you?). Arm R tests it.
+
 --seed-think (v5) adds the seed_pivot rows. With them and 1,000 more chat_pivot rows, pilot arm D kept
 thinking mode as good as v4's after an extra pass and read more questions correctly; the arms trained
 without them lost it. v5 raises --pivot-frac from 0.3 to 0.4, about the same 1,000 more rows.
@@ -114,6 +120,7 @@ Usage:
   python -m data_pipeline.build_chat --base ... --out ... --contrast 96           # with the "who" contrast
   python -m data_pipeline.build_chat --base ... --out ... --casual 112            # with small talk in chats
   python -m data_pipeline.build_chat --base ... --out ... --web-spelling 0.25     # with questions in the web spelling
+  python -m data_pipeline.build_chat --base ... --out ... --register-twins        # seed questions in both registers
   python -m data_pipeline.build_chat wiki-qa --pages mniwiki_pages.jsonl   # rebuild data_pipeline/chat/wiki_qa.jsonl.gz
 """
 from __future__ import annotations
@@ -541,6 +548,25 @@ def reword_questions(rows: list[dict], frac: float, lex: dict, rng, stats) -> No
 
 
 WEB_SOURCES = REWORD_SOURCES | {"chat_contrast", "chat_casual", "seed_pivot"}
+TWIN_SOURCES = {"chat_seed", "seed_pivot", "chat_contrast", "chat_casual"}
+
+
+def register_twins(rows: list[dict], stats) -> list[dict]:
+    """Each seed row (TWIN_SOURCES) whose last question says "you", once more with that question in the other
+    register (paraphrase.swap_register). Answers are never changed."""
+    from data_pipeline.paraphrase import swap_register
+    out = []
+    for r in rows:
+        p = r["prompt"]
+        if r["source"] not in TWIN_SOURCES or "<|im_start|>user\n" not in p:
+            continue
+        i = p.rfind("<|im_start|>user\n") + len("<|im_start|>user\n")
+        j = p.find("<|im_end|>", i)
+        q = swap_register(p[i:j])
+        if q:
+            out.append({**r, "id": r["id"] + "-reg", "prompt": p[:i] + q + p[j:]})
+            stats["register_twin_" + r["source"]] += 1
+    return out
 
 
 def web_questions(rows: list[dict], frac: float, lex: dict, rng, stats) -> None:
@@ -957,6 +983,8 @@ def main():
     ap.add_argument("--contrast", type=int, default=0, help="two-turn chats asking two of: the assistant's name, the user's, who made it (0: none)")
     ap.add_argument("--casual", type=int, default=0, help="two-turn chats with small talk after its context (0: none)")
     ap.add_argument("--fix-spelling", action="store_true", help="correct the Mayek of every source, NUNG rule included (v5)")
+    ap.add_argument("--register-twins", action="store_true",
+                    help="add each seed question that says \"you\" in the other register too (ꯅꯍꯥꯛ/ꯅꯪ)")
     ap.add_argument("--web-spelling", type=float, default=0.0,
                     help="retype this share of the chat questions in the web spelling (0: none)")
     args = ap.parse_args()
@@ -1007,6 +1035,8 @@ def main():
     if args.reword:
         from data_pipeline.paraphrase import lexicon
         reword_questions(rows, args.reword, lexicon(args.bpcc), random.Random(1), stats)
+    if args.register_twins:
+        rows += register_twins(rows, stats)
     web = {}
     if args.web_spelling:
         from data_pipeline.paraphrase import load_web_spellings

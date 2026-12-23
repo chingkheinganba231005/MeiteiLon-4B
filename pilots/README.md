@@ -23,6 +23,7 @@ own extra rows, for one pass, then answers the tests through llama-server with t
 | N | M + L's 302 rows + 56 two-turn chats that ask the assistant's name and "how are you?" or "what are you doing?", both orders (`make_casual_pilot.py N`, `build_chat --casual`) | L answered "what are you?" with "I am fine": do the chats stop that, and do the small talk and the told-name fix hold together, as v5 would have them? |
 | O | A less its 28 v4 seed rows + v5's own: the chat_seed, seed_pivot, chat_contrast and chat_casual rows of a v5 build, 2,109 rows (`make_v5_pilot.py O`) | the arms before trained v4's seed, which has none of the informal ꯅꯪ questions, and all of them answered "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?" (what is your name?) wrongly: does v5's seed, with its native questions, spelling fixes and K-N's kinds of rows, teach those and keep the rest? And with v5's "where do I live?" rows after a name and a place, does that question get the place back, as it did not from M? |
 | Q | O with one question in four retyped in the web spelling, the full letter for a lonsum letter inside a word, the long ending and ꯌ for ꯏ, word by word as the Manipuri Wikipedia writes each most often; 446 of its 3,081 questions change (`make_v5_pilot.py Q`, `build_chat --web-spelling`) | the spelling fix leaves no ꯅꯉ (your) in v5's seed, and O read ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ? (what is your name?) as "what is my name?", though the Manipuri Wikipedia writes ꯅꯉꯒꯤ more often than ꯅꯪꯒꯤ: does Q read questions written that way, and what does it cost? |
+| R | O + 434 rows: each of its seed rows whose last question says "you", once more with that question in the other register, ꯅꯪꯒꯤ for ꯅꯍꯥꯛꯀꯤ and back (`make_v5_pilot.py R`, `build_chat --register-twins`) | 46 of the 61 seed questions in O that say ꯅꯍꯥꯛ are never asked with ꯅꯪ, and O missed ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ? (what should I call you?) and ꯅꯪꯒꯤ ꯁꯦꯝꯁꯥꯕ ꯑꯗꯨ ꯀꯔꯝꯕꯅꯣ? (who made you?): do the twins teach the informal questions, and does the extra weight on questions about the assistant cost the small talk, as K's did? |
 
 Tests:
 
@@ -46,7 +47,7 @@ Tests:
 
 ```
 pilots/setup.sh            # llama.cpp, v4 weights and app file, BPCC, v4's SFT rows (~10 GB)
-pilots/make_data.sh        # test_T1 and train_A..Q into $PILOT_OUT (same seeds, same files every time)
+pilots/make_data.sh        # test_T1 and train_A..R into $PILOT_OUT (same seeds, same files every time)
 pilots/run_arm.sh v4
 pilots/run_arm.sh loraB "$PILOT_OUT/train_B.jsonl"
 python pilots/summarize.py
@@ -99,6 +100,8 @@ python pilots/make_v5_pilot.py O
 python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $PILOT_OUT/sft_v5_Q.jsonl \
   --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling --web-spelling 0.25
 python pilots/make_v5_pilot.py Q
+# arm R: O + its seed rows asked in the other register (made from O's own rows)
+python pilots/make_v5_pilot.py R
 # an importance matrix that also reads the seed's conversations
 python pilots/calib_text.py ${SFT_V4%.jsonl}.val.jsonl calib2.txt --seed-rows $SFT_V4
 ```

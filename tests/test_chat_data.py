@@ -497,6 +497,23 @@ def test_web_spelling():
     assert web == PP.web_bench_items(items, lex) and len(web) == 91
 
 
+def test_register_twins():
+    from data_pipeline import paraphrase as PP
+    from data_pipeline.build_sft import row
+    assert PP.swap_register("ꯅꯍꯥꯛꯀꯤ ꯁꯦꯝꯁꯥꯕ ꯑꯗꯨ ꯀꯔꯝꯕꯅꯣ?") == "ꯅꯪꯒꯤ ꯁꯦꯝꯁꯥꯕ ꯑꯗꯨ ꯀꯔꯝꯕꯅꯣ?"
+    assert PP.swap_register("ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ?") == "ꯅꯍꯥꯛꯄꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ?" and PP.swap_register("ꯅꯪ ꯀꯅꯥꯅꯣ?") == "ꯅꯍꯥꯛ ꯀꯅꯥꯅꯣ?"
+    assert PP.swap_register("ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?") is None
+    rows = [row("s", "chat_seed", "x", "chat", [{"role": "user", "content": "ꯅꯍꯥꯛꯀꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"}], "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ꯫"),
+            row("c", "chat_contrast", "x", "chat", [{"role": "user", "content": "ꯅꯍꯥꯛꯀꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"},
+                                                     {"role": "assistant", "content": "ꯑꯃꯅꯤ꯫"},
+                                                     {"role": "user", "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"}], "ꯑꯃꯅꯤ꯫"),
+            row("m", "chat_mni", "x", "chat", [{"role": "user", "content": "ꯅꯍꯥꯛꯀꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"}], "ꯑꯃꯅꯤ꯫")]
+    stats = collections.Counter()
+    twins = B.register_twins(rows, stats)
+    assert [t["id"] for t in twins] == ["s-reg"] and stats == {"register_twin_chat_seed": 1}   # only the last turn, seed rows
+    assert B.user_text(twins[0]["prompt"]) == "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" and twins[0]["completion"] == rows[0]["completion"]
+
+
 def test_looping():
     """Translations stuck in a loop are left out (v4 trained on 62 Alpaca rows like ꯁꯣꯏꯗꯅꯥ ꯁꯣꯏꯗꯅꯥ ...)."""
     from data_pipeline.build_chat import alpaca_drop_reason, looping, pool_ok

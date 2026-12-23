@@ -60,6 +60,22 @@ def _split(word: str) -> tuple[str, str]:
     return core, word[len(core):]
 
 
+def swap_register(text: str) -> str | None:
+    """The text with each "you" (ꯅꯍꯥꯛ or ꯅꯪ, with its case ending) in the other register: ꯅꯪꯒꯤ for ꯅꯍꯥꯛꯀꯤ and
+    back. None if the text has neither."""
+    changed = False
+
+    def sub(m):
+        nonlocal changed
+        core, p = _split(m.group(0))
+        w = FORMAL.get(core) or INFORMAL.get(core)
+        changed |= bool(w)
+        return w + p if w else m.group(0)
+
+    out = re.sub(r"\S+", sub, text)
+    return out if changed else None
+
+
 def _formality(words, i, rng, lex):
     core, p = _split(words[i])
     if core in FORMAL:

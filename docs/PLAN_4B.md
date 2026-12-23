@@ -112,6 +112,7 @@ decided (`SFT_V5_ARGS`). What it does:
    | N | M + L's 302 rows + 56 chats that ask the assistant's name and "how are you?" or "what are you doing?" |
    | O | A with v5's own seed rows in place of v4's: its native questions, spelling fixes and K-N's kinds of rows, with "where do I live?" after a name and a place |
    | Q | O with one question in four retyped in the web spelling (446 of 3,081 change): the full letter inside a word, the long ending and ꯌ for ꯏ, word by word as the Manipuri Wikipedia writes each |
+   | R | O + each of its seed questions that says "you" once more in the other register, ꯅꯪꯒꯤ for ꯅꯍꯥꯛꯀꯤ and back |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA
@@ -201,7 +202,9 @@ decided (`SFT_V5_ARGS`). What it does:
    Wikipedia writes ꯅꯉꯒꯤ 96 times and ꯅꯪꯒꯤ 25. Much of the web writes the full letter for a lonsum letter
    inside a word. Q retypes one in four of O's questions that way, word by word as the Wikipedia writes each
    (`build_chat --web-spelling`), and MayekQA-web (`bench/mayekqa_web.jsonl`) asks MayekQA's questions
-   written so.
+   written so. O's other misses are informal: 46 of the 61 seed questions in its data that say ꯅꯍꯥꯛ ("you",
+   polite) are never asked with ꯅꯪ. R adds each seed question that says "you" in the other register too
+   (`build_chat --register-twins`).
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of
