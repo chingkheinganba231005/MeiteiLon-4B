@@ -165,8 +165,10 @@ decided (`SFT_V5_ARGS`). What it does:
    and 22 of 24 right, from A's 2 and 0) and forgot exactly that: it said it did not know the user in 55
    of the 56 chats, where A gave the name in 32. M adds, for each of K's rows that ends in "who am I?", the
    same question after the user has given a name, answered with it, and 32 chats that ask the assistant's
-   name or who made it after one; the test gains 24 such chats. `--contrast` goes into `SFT_V5_ARGS` only
-   if M keeps K's fix and gives the name back at least as often as A.
+   name or who made it after one; the test gains 24 such chats. M kept K's fix (21 my-name and 22
+   who-made-you answers of 24 right, and 33 of 39 your-name answers) and gave the name back in 49 of the 56
+   chats (A 32). But like K it answers ꯅꯍꯥꯛ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ? (how are you?) with its own name, so `--contrast`
+   goes into `SFT_V5_ARGS` only with `--casual`.
    L comes from the same check, and from what this project is for: everyday Manipuri. v4 answers greetings
    well and most other small talk from the wrong group. Of the 46 small-talk questions it trained on that
    are not greetings, the apps' file answers 12 with the reaction the seed taught for them (the opening

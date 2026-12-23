@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to I finished on 2026-12-22, K and L on 2026-12-23.
+Arms A to I finished on 2026-12-22, K to M on 2026-12-23.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -16,6 +16,7 @@ Arms A to I finished on 2026-12-22, K and L on 2026-12-23.
 | H | | | | | | 16.2 | 70.0 | | |
 | K | | | | | | 13.3 | 100.0 | 12.5 | 82.4 |
 | L | | | | | | 14.3 | 90.0 | 10.2 | 64.7 |
+| M | | | | | | 10.5 | 100.0 | 13.3 | 88.2 |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -530,6 +531,56 @@ and adds 56 chats that ask a your-name question and "how are you?" or "what are 
 `build_chat --casual` now makes these chats. v5 would have the contrast and the small talk together, so N is
 also the first arm with both.
 
+## M: the user's name, once they have given it
+
+K stopped reading the chat: after "my name is Tomba", it answered "what is my name?" with "you have not told
+me". M keeps K's rows and adds, for each of the 80 that end in a my-name question, the same question after the
+user has given a name, answered with that name, and 32 chats that ask the assistant's name or who made it
+after the user has given theirs (`pilots/make_contrast_pilot.py M`, `build_chat --contrast`). That last kind
+is a new group in the who-test (`after_name`, 24 chats), and v4, A, K and L were asked it too.
+
+| group | n | v4 | A | K | L | M |
+|---|---:|---:|---:|---:|---:|---:|
+| your name, trained | 12 | 11 | 11 | 11 | 10 | 11 |
+| your name, new | 27 | 21 | 18 | 22 | 12 | 22 |
+| my name, trained | 8 | 1 | 2 | 8 | 8 | 8 |
+| my name, new | 16 | 0 | 0 | 10 | 16 | 13 |
+| who made you, trained | 8 | 0 | 0 | 8 | 8 | 8 |
+| who made you, new | 16 | 0 | 0 | 14 | 14 | 14 |
+| my name after giving it, trained chats | 32 | 14 | 21 | 0 | 0 | 27 |
+| my name after giving it, new names | 24 | 6 | 11 | 0 | 0 | 22 |
+| your name or maker after I gave mine | 24 | 11 | 10 | 24 | 23 | 22 |
+
+* **M gives the name back and keeps K's fix.** After the user has given a name, M answers "what is my name?"
+  with it in 49 of the 56 chats, against A's 32 and K's none (20 gained and 3 lost against A, p < 0.001), and
+  in 22 of the 24 with names it never trained on. Four of the seven misses ask "ꯑꯩ ꯀꯗꯥꯏꯗ ꯂꯩꯕꯒꯦ?" (where am
+  I?) after a name and a place: M gives the name three times and a wrong place once. The other three cut the
+  name short (ꯄ꯭ꯔꯦꯝꯖꯤꯠ to ꯄ꯭ꯔꯦꯝ, ꯅꯥꯎꯕ to ꯅꯥꯎ twice). The my-name and who-made-you questions stay at K's level
+  (21 and 22 of 24; K 18 and 22), and so do the your-name questions (33 of 39, as K). Asked its own name or
+  maker after the user has given theirs, M answers about itself in 22 of 24 chats (A 10): once it gives the
+  user's name instead, and once it introduces itself without naming its maker.
+* **The informal your-name questions still fail.** ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?, ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ? and ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ? get
+  "ꯅꯪꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯥꯏꯜꯅꯤ꯫" (your name is Nile), as they do from v4, A, K and L. ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ? gets the my-name
+  answer, and the two who-made-you questions with ꯅꯪ miss too. Those are 6 of M's 11 misses outside the told
+  chats, and MayekQA-para's only two behaviour misses are among them. v4's seed spells "you" only ꯅꯉ; arm O
+  trains v5's seed, which asks these questions.
+* **Small talk is still pulled towards "who".** M mends part of what K broke: 33 of the 204 small-talk items
+  right, against K's 9 (28 gained, 4 lost) and A's 38 (alone 25 of 108, A 23; in chats 8 of 96, A 15). But it
+  gives its own name in 33 answers (K 32, A 12): "ꯅꯍꯥꯛ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ?" (how are you?) and "ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯇꯧꯔꯤꯕꯅꯣ?"
+  (what are you doing?) get "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ꯫" (I am MeiteiLon AI) and the rest of its introduction. In the
+  seed test its small talk is close to the taught answer on 8 of 54 (A 7, L 41).
+* Its identity answers in the seed test are the closest of any arm: close to the taught answer on 19 of the
+  55 identity questions as written (K 16, A none) and on all 8 who-am-I questions, and it gives its name where
+  the taught answer does in 24 of 28 (A 18). Over all 282 questions its answers are 6.7 chrF++ closer to the
+  taught ones than A's (95% interval 4.1 to 9.8) and 1.5 closer than K's (-0.3 to 3.3); reworded, 6.3 closer
+  than A's (3.6 to 9.3).
+* MayekQA moves both ways: 11 of 105 right as written against A's 16 (1 gained, 6 lost, p = 0.13), the losses
+  unrelated facts (India's currency, 35 plus 47, the Land of the Rising Sun), and 34 of 255 reworded against
+  26 (9 gained, 1 lost, p = 0.02). All its behaviour answers as written are right (A 70%).
+
+So `--contrast` stays as M ran it, which is how `build_chat --contrast` now makes it, but it goes into v5 only
+with `--casual`: on its own it still answers "how are you?" with who it is. Arm N has both.
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
@@ -552,8 +603,8 @@ apps' file, `mayekqa*_v4q8*`, `mayekqa*_v4q4im*` and `mayekqa*_v4q5im*` (MayekQA
 (question by question; `_taught` is the behaviour and taught questions). `seed_<file>.json` is the seed test on
 each file and `seed_compare_<file>.json` compares it with the apps' file, question by question;
 `seedrw_<file>.json` and `seedrw_compare_<file>.json` are the same with the questions reworded. The arms'
-are `seed_lora<arm>.json`, with `seed_compare_lora<arm>.json` against v4 and `seed_compare_AB.json` and
-`seed_compare_AD.json` against A (`seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
+are `seed_lora<arm>.json`, with `seed_compare_lora<arm>.json` against v4 and `seed_compare_<base><arm>.json` between
+two arms (AB, AD, AK, KL, AM, KM; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
 (`pilots/eval_contrast.py`) with every answer, and `contrast_compare_<base><arm>.json` compares two arms
 question by question; `casual_<arm>.json` and `casual_compare_<base><arm>.json` are the same for the small-talk
 test (`pilots/eval_casual.py`).

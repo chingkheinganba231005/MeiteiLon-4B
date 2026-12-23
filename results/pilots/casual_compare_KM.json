@@ -1,0 +1,198 @@
+{
+ "alone_trained": {
+  "n": 54,
+  "greets": [
+   1,
+   4
+  ],
+  "right": {
+   "base": 4,
+   "other": 17,
+   "gained": 14,
+   "lost": 1,
+   "p": 0.001
+  },
+  "right_en": {
+   "base": 3,
+   "other": 14,
+   "gained": 12,
+   "lost": 1,
+   "p": 0.003
+  },
+  "either": {
+   "base": 5,
+   "other": 18,
+   "gained": 14,
+   "lost": 1,
+   "p": 0.001
+  }
+ },
+ "alone_new": {
+  "n": 54,
+  "greets": [
+   0,
+   3
+  ],
+  "right": {
+   "base": 2,
+   "other": 8,
+   "gained": 7,
+   "lost": 1,
+   "p": 0.07
+  },
+  "right_en": {
+   "base": 3,
+   "other": 9,
+   "gained": 6,
+   "lost": 0,
+   "p": 0.031
+  },
+  "either": {
+   "base": 5,
+   "other": 14,
+   "gained": 10,
+   "lost": 1,
+   "p": 0.012
+  }
+ },
+ "chat_trained": {
+  "n": 44,
+  "greets": [
+   4,
+   11
+  ],
+  "right": {
+   "base": 0,
+   "other": 4,
+   "gained": 4,
+   "lost": 0,
+   "p": 0.125
+  },
+  "right_en": {
+   "base": 2,
+   "other": 7,
+   "gained": 5,
+   "lost": 0,
+   "p": 0.062
+  },
+  "either": {
+   "base": 2,
+   "other": 8,
+   "gained": 6,
+   "lost": 0,
+   "p": 0.031
+  }
+ },
+ "chat_new": {
+  "n": 52,
+  "greets": [
+   0,
+   3
+  ],
+  "right": {
+   "base": 3,
+   "other": 4,
+   "gained": 3,
+   "lost": 2,
+   "p": 1.0
+  },
+  "right_en": {
+   "base": 4,
+   "other": 3,
+   "gained": 1,
+   "lost": 2,
+   "p": 1.0
+  },
+  "either": {
+   "base": 5,
+   "other": 6,
+   "gained": 3,
+   "lost": 2,
+   "p": 1.0
+  }
+ },
+ "alone": {
+  "n": 108,
+  "greets": [
+   1,
+   7
+  ],
+  "right": {
+   "base": 6,
+   "other": 25,
+   "gained": 21,
+   "lost": 2,
+   "p": 0.0
+  },
+  "right_en": {
+   "base": 6,
+   "other": 23,
+   "gained": 18,
+   "lost": 1,
+   "p": 0.0
+  },
+  "either": {
+   "base": 10,
+   "other": 32,
+   "gained": 24,
+   "lost": 2,
+   "p": 0.0
+  }
+ },
+ "chat": {
+  "n": 96,
+  "greets": [
+   4,
+   14
+  ],
+  "right": {
+   "base": 3,
+   "other": 8,
+   "gained": 7,
+   "lost": 2,
+   "p": 0.18
+  },
+  "right_en": {
+   "base": 6,
+   "other": 10,
+   "gained": 6,
+   "lost": 2,
+   "p": 0.289
+  },
+  "either": {
+   "base": 7,
+   "other": 14,
+   "gained": 9,
+   "lost": 2,
+   "p": 0.065
+  }
+ },
+ "all": {
+  "n": 204,
+  "greets": [
+   5,
+   21
+  ],
+  "right": {
+   "base": 9,
+   "other": 33,
+   "gained": 28,
+   "lost": 4,
+   "p": 0.0
+  },
+  "right_en": {
+   "base": 12,
+   "other": 33,
+   "gained": 24,
+   "lost": 3,
+   "p": 0.0
+  },
+  "either": {
+   "base": 17,
+   "other": 46,
+   "gained": 33,
+   "lost": 4,
+   "p": 0.0
+  }
+ }
+}

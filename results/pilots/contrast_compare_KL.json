@@ -64,11 +64,11 @@
   "p": 1.0
  },
  "after_name": {
-  "n": 0,
-  "base": 0,
-  "other": 0,
+  "n": 24,
+  "base": 24,
+  "other": 23,
   "gained": 0,
-  "lost": 0,
+  "lost": 1,
   "p": 1.0
  },
  "yours": {

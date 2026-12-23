@@ -68,8 +68,9 @@ I?), "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" (what is my name?) and "ꯅꯍꯥ
 it answers "who are you?": 68 of its Mayek seed rows answer with "ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ.", 24 ask about the user
 and 24 who made it. The rows reuse the seed's own questions and answers. In pilot arm K they fixed the
 my-name and who-made-you answers, but without the rows after a given name the model then answered "what is
-my name?" with "you have not told me" even right after the user had given one (0 of 56, from 32); arm M
-tests them with those rows (results/pilots/README.md).
+my name?" with "you have not told me" even right after the user had given one (0 of 56, from 32). With
+those rows (arm M) it gave the name back in 49 of the 56 and kept the fix, but still answered "how are you?"
+with its own name, so arm N adds --casual to them (results/pilots/README.md).
 
 --casual N (a v5 candidate, off unless given) adds the chat_casual rows. v4 answers greetings well and most
 of its other small talk from the wrong group (34 of the 46 such questions it trained on): "ꯊꯥꯀ꯭ꯌꯨ꯫" (thank

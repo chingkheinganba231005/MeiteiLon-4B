@@ -63,6 +63,14 @@
   "lost": 0,
   "p": 0.062
  },
+ "after_name": {
+  "n": 24,
+  "base": 11,
+  "other": 10,
+  "gained": 0,
+  "lost": 1,
+  "p": 1.0
+ },
  "yours": {
   "n": 39,
   "base": 32,
