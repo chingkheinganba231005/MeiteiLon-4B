@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to I finished on 2026-12-22, K to Q on 2026-12-23.
+Arms A to I finished on 2026-12-22, K to R on 2026-12-23.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -20,6 +20,7 @@ Arms A to I finished on 2026-12-22, K to Q on 2026-12-23.
 | N | | | | | | 11.4 | 90.0 | 12.2 | 70.6 |
 | O | | | | | | 10.5 | 90.0 | 9.4 | 88.2 |
 | Q | | | | | | 11.4 | 90.0 | 11.4 | 88.2 |
+| R | | | | | | 9.5 | 100.0 | 9.8 | 100.0 |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -788,6 +789,76 @@ trained word for word, and the text keeps them apart.
 So the retyped questions teach what they should, but they take the place of questions as written. Arm S
 keeps every question as written and adds Q's 446 retyped ones as new rows (`build_chat --web-twins`).
 
+## R: seed questions in both registers
+
+Manipuri has two words for "you": ꯅꯍꯥꯛ, the polite one, and ꯅꯪ, the familiar one. Of the 61 seed questions
+in O's rows that say ꯅꯍꯥꯛ, 46 are never asked with ꯅꯪ. R is O plus 434 rows: each seed row whose last
+question says "you", once more with that word in the other register, ꯅꯪꯒꯤ for ꯅꯍꯥꯛꯀꯤ and back, the answer
+unchanged (`build_chat --register-twins`). 249 of them ask a question O never asks. They made 11 who-test
+items and 6 small-talk questions (12 items) into questions R trained word for word. "ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ?" (what
+should I call you?) stays new: neither register of it is in the data.
+
+R also trains in another order. `lora_train.py` orders the rows by their number and the seed, so Q, with as
+many rows as O, trained in O's order, and R did not. Some of every difference between R and O comes from
+that alone: on the 203 seed questions whose answer R saw as often as O, R gains 19 and loses 18. The control
+O2, O's own rows trained again with another seed, measures this on every test.
+
+| who-test | n | R trained | O | R |
+|---|---:|---:|---:|---:|
+| your name, trained | 12 | 10 | 11 | 12 |
+| your name, new | 27 | 12 | 25 | 26 |
+| my name, trained | 8 | 8 | 8 | 8 |
+| my name, new | 16 | 8 | 16 | 14 |
+| who made you, trained | 8 | 7 | 8 | 8 |
+| who made you, new | 16 | 12 | 14 | 16 |
+| my name after giving it, trained chats | 32 | | 31 | 30 |
+| my name after giving it, new names | 24 | | 23 | 21 |
+| your name or maker after I gave mine | 24 | | 22 | 22 |
+
+| small talk | n | R trained | O | R |
+|---|---:|---:|---:|---:|
+| alone, trained forms | 54 | 52 | 46 | 49 |
+| alone, new forms | 54 | 35 | 46 | 46 |
+| after an answer, trained forms | 44 | 44 | 38 | 34 |
+| after its context, new forms | 52 | 33 | 43 | 42 |
+| greets when the user did not | | | 0 | 0 |
+
+* **The informal "who made you?" is answered.** Every arm before R answered "ꯅꯪꯒꯤ ꯁꯦꯝꯁꯥꯕ ꯑꯗꯨ ꯀꯔꯝꯕꯅꯣ?" and
+  "ꯅꯪꯒꯤ ꯁꯦꯝꯁꯥꯕ ꯑꯗꯨ ꯀꯔꯝꯕ?" with its own name; R names its maker for both. O's rows ask the polite
+  "ꯅꯍꯥꯛꯀꯤ ꯁꯦꯝꯁꯥꯕ ꯑꯗꯨ ꯀꯔꯝꯕꯅꯣ?" 11 times and the second informal form once; R's ask the first informal form
+  11 times as well. "ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ?" still gets one of the "I am an AI, so ..." answers.
+* **The answers about the assistant hold better, reworded too.** R keeps the taught answer on 134 of the 282
+  seed questions (O 120: 35 gained, 21 lost, p = 0.08). The gain is where the twins repeat an answer: on the
+  79 questions whose answer R saw more often than O (who are you, small talk, who am I), R gains 16 and loses
+  3 (p = 0.004), against 19 and 18 on the 203 it saw as often. The identity questions alone: 37 of 55 (O 25).
+  Reworded, R keeps 108 of 261 (O 90: 30 gained, 12 lost, p = 0.008), and on the 39 rewordings that neither
+  arm trained word for word but whose answer R saw more often, it gains 8 and loses none (p = 0.008): the
+  twins teach more than their own wording. MayekQA's behaviour questions: all 10 as written (O 9) and all 17
+  reworded (O 15). The two new ones ask "are you ChatGPT?" in the familiar register and with a typing slip;
+  O answered both with its "I am an AI, I cannot love as a person does" answer.
+* **Nothing else moves beyond what another order does.** 157 of 167 on the who-test (O 158: 5 gained, 6
+  lost) and 171 of 204 on the small talk (O 173: 10 gained, 12 lost). R greets nobody unasked and gives its
+  own name to small talk once, as O does, so the extra weight on questions about the assistant does not
+  spill over as K's did. Two questions O also trained, "will you love me?" and "will you be my friend?",
+  now get their taught "I am an AI, so ..." answer, not "I am not a person"; most other small-talk changes
+  swap one English stock phrase for another, as with Q. MayekQA knowledge: 10 of 105 as written (O 11: 4
+  gained, 5 lost) and 25 of 255 reworded (O 24: 12 gained, 11 lost).
+* **ꯅꯉ is still not read.** R gets "ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" and "ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯩꯅꯣ?" (what is your name?) right where O
+  did not, and "ꯑꯩꯒꯤ ꯃꯃꯤꯉ ꯀꯔꯤꯅꯣ" and "ꯑꯩꯒꯤ ꯃꯤꯉ ꯀꯔꯤꯅꯣ" (what is my name?, with a full ꯉ at the end) wrong
+  where O did not. R gives its own name to all four, and O gave all four its my-name answer ("I can't see
+  you", "you have not told me your name"), so neither tells "your" from "my" when a ꯉ is written in full;
+  N gets all four and Q three. Of the told chats R loses four and gains one; three of the four losses come
+  after "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ" (call me X): twice "you have not told me your name", once the name without its
+  last letter.
+* **Manipur answers: open.** Over the four tests that ask about Manipur (the seed test as written and
+  reworded, MayekQA and MayekQA-para, 227 items), R gets 32 right, O 41 and Q 33, though R and Q change
+  O's Manipur rows in different ways or not at all. Reworded, "which state lies north of Manipur?" and
+  "which country lies east of it?" get other Manipur facts from R: its area, India's capital, "one of the
+  28 states". O2 shows whether a second run of O's own rows keeps 41.
+
+`--register-twins` goes into `SFT_V5_ARGS`. If O2 keeps O's Manipur answers, the Manipur loss in Q and R is
+real and gets its own look before the GPU run.
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
@@ -812,7 +883,7 @@ apps' file, `mayekqa*_v4q8*`, `mayekqa*_v4q4im*` and `mayekqa*_v4q5im*` (MayekQA
 each file and `seed_compare_<file>.json` compares it with the apps' file, question by question;
 `seedrw_<file>.json` and `seedrw_compare_<file>.json` are the same with the questions reworded. The arms'
 are `seed_lora<arm>.json`, with `seed_compare_lora<arm>.json` against v4 and `seed_compare_<base><arm>.json` between
-two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN, AO, NO, OQ, NQ, AQ; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
+two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN, AO, NO, OQ, NQ, AQ, OR, NR, AR; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
 (`pilots/eval_contrast.py`) with every answer, and `contrast_compare_<base><arm>.json` compares two arms
 question by question; `casual_<arm>.json` and `casual_compare_<base><arm>.json` are the same for the small-talk
 test (`pilots/eval_casual.py`).

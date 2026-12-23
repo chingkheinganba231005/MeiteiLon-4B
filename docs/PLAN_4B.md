@@ -211,7 +211,12 @@ decided (`SFT_V5_ARGS`). What it does:
    112 of the 282 seed questions (O 120: 5 gained, 13 lost), mostly ones it saw fewer times as written, so S
    adds the retyped questions as new rows instead (`--web-twins`). O's other misses are informal: 46 of the
    61 seed questions in its data that say ꯅꯍꯥꯛ ("you", polite) are never asked with ꯅꯪ. R adds each seed
-   question that says "you" in the other register too (`build_chat --register-twins`).
+   question that says "you" in the other register too (`build_chat --register-twins`). It answers the
+   familiar "who made you?" that every arm before it missed and keeps more of the taught answers about the
+   assistant (the identity questions: 37 of 55, O 25), reworded ones it never trained among them, and moves
+   nothing else beyond what training in another order does, so `--register-twins` goes into `SFT_V5_ARGS`.
+   R and Q both get fewer Manipur answers right than O (32 and 33 of 227, O 41); O2, O's own rows trained
+   again with another seed, shows whether O's 41 holds.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

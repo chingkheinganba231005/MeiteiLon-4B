@@ -1,0 +1,19 @@
+{
+ "set": "qa",
+ "n": 105,
+ "arms": {
+  "loraO": {
+   "right": 11
+  },
+  "loraR": {
+   "right": 10
+  }
+ },
+ "pairs": {
+  "loraO vs loraR": {
+   "only loraO": 5,
+   "only loraR": 4,
+   "sign_test_p": 1.0
+  }
+ }
+}

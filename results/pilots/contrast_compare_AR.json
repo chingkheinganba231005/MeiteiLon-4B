@@ -1,0 +1,106 @@
+{
+ "yours_trained": {
+  "n": 12,
+  "base": 11,
+  "other": 12,
+  "gained": 1,
+  "lost": 0,
+  "p": 1.0
+ },
+ "yours_new": {
+  "n": 27,
+  "base": 18,
+  "other": 26,
+  "gained": 8,
+  "lost": 0,
+  "p": 0.008
+ },
+ "mine_trained": {
+  "n": 8,
+  "base": 2,
+  "other": 8,
+  "gained": 6,
+  "lost": 0,
+  "p": 0.031
+ },
+ "mine_new": {
+  "n": 16,
+  "base": 0,
+  "other": 14,
+  "gained": 14,
+  "lost": 0,
+  "p": 0.0
+ },
+ "maker_trained": {
+  "n": 8,
+  "base": 0,
+  "other": 8,
+  "gained": 8,
+  "lost": 0,
+  "p": 0.008
+ },
+ "maker_new": {
+  "n": 16,
+  "base": 0,
+  "other": 16,
+  "gained": 16,
+  "lost": 0,
+  "p": 0.0
+ },
+ "told_trained": {
+  "n": 32,
+  "base": 21,
+  "other": 30,
+  "gained": 10,
+  "lost": 1,
+  "p": 0.012
+ },
+ "told_new": {
+  "n": 24,
+  "base": 11,
+  "other": 21,
+  "gained": 10,
+  "lost": 0,
+  "p": 0.002
+ },
+ "after_name": {
+  "n": 24,
+  "base": 10,
+  "other": 22,
+  "gained": 14,
+  "lost": 2,
+  "p": 0.004
+ },
+ "yours": {
+  "n": 39,
+  "base": 29,
+  "other": 38,
+  "gained": 9,
+  "lost": 0,
+  "p": 0.004
+ },
+ "mine": {
+  "n": 24,
+  "base": 2,
+  "other": 22,
+  "gained": 20,
+  "lost": 0,
+  "p": 0.0
+ },
+ "maker": {
+  "n": 24,
+  "base": 0,
+  "other": 24,
+  "gained": 24,
+  "lost": 0,
+  "p": 0.0
+ },
+ "told": {
+  "n": 56,
+  "base": 32,
+  "other": 51,
+  "gained": 20,
+  "lost": 1,
+  "p": 0.0
+ }
+}
