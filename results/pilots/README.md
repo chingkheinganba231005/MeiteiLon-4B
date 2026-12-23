@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to I finished on 2026-12-22, K to N on 2026-12-23.
+Arms A to I finished on 2026-12-22, K to O on 2026-12-23.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -18,6 +18,7 @@ Arms A to I finished on 2026-12-22, K to N on 2026-12-23.
 | L | | | | | | 14.3 | 90.0 | 10.2 | 64.7 |
 | M | | | | | | 10.5 | 100.0 | 13.3 | 88.2 |
 | N | | | | | | 11.4 | 90.0 | 12.2 | 70.6 |
+| O | | | | | | 10.5 | 90.0 | 9.4 | 88.2 |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -651,6 +652,80 @@ wrong: it answered "ꯅꯍꯥꯛ ꯀꯩꯅꯣ?" (who are you?) with "I am fine".
 So `--contrast` and `--casual` go into v5 together. What they break together is the user's name: the told
 rows need more weight against the small-talk chats than M gave them.
 
+## O: v5's own seed
+
+Every arm before O took its seed rows from v4's training data, which has none of the informal ꯅꯪ questions
+that v5's seed adds (`chat_seed.NATIVE_Q`), and all of them answered ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ? (what is your
+name?) wrongly. O trains A's rows less its 28 v4 seed rows, plus every chat_seed, seed_pivot, chat_contrast
+and chat_casual row of a v5 build without the glossary drill (`pilots/make_v5_pilot.py O`): 3,081 rows, the
+seed as v5 has it, with its native questions, the spelling fix, its reworded questions, answers that open
+"No," with ꯅꯠꯇꯦ, and K-N's kinds of rows built from it. v5 rewords its questions with the same rules and word
+list as the tests' new forms, so O trained many test questions word for word. The tables give how many, and
+the text keeps them apart.
+
+| who-test | n | O trained | A | M | N | O |
+|---|---:|---:|---:|---:|---:|---:|
+| your name, trained | 12 | 10 | 11 | 11 | 12 | 11 |
+| your name, new | 27 | 7 | 18 | 22 | 18 | 25 |
+| my name, trained | 8 | 8 | 2 | 8 | 8 | 8 |
+| my name, new | 16 | 7 | 0 | 13 | 14 | 16 |
+| who made you, trained | 8 | 7 | 0 | 8 | 8 | 8 |
+| who made you, new | 16 | 7 | 0 | 14 | 14 | 14 |
+| my name after giving it, trained chats | 32 | | 21 | 27 | 21 | 31 |
+| my name after giving it, new names | 24 | | 11 | 22 | 16 | 23 |
+| your name or maker after I gave mine | 24 | | 10 | 22 | 22 | 22 |
+
+| small talk | n | O trained | A | L | N | O |
+|---|---:|---:|---:|---:|---:|---:|
+| alone, trained forms | 54 | 52 | 17 | 42 | 39 | 46 |
+| alone, new forms | 54 | 29 | 6 | 29 | 27 | 46 |
+| after an answer, trained forms | 44 | 44 | 11 | 30 | 26 | 38 |
+| after its context, new forms | 52 | 27 | 4 | 35 | 30 | 43 |
+| greets when the user did not | | | 28 | 1 | 4 | 0 |
+| gives its own name | | | 12 | 1 | 1 | 1 |
+
+* **v5's seed teaches the informal questions.** O answers ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?, ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ? and
+  ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ? with "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ꯫" (I am MeiteiLon AI). No arm before it got any of the
+  three, and v5's seed asks all three. On the 20 your-name questions it never trained it gets 18 (N 14, M 19,
+  v4 18). The one ꯅꯪ question it never saw, ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ? (what should I call you?), gets "I am an AI,
+  so I cannot love as a person, but I am always glad to talk with you and help you as a friend".
+* **The user's name comes back.** O gives the user's name back in 54 of the 56 told chats (N 37, M 49,
+  A 32): 19 gained on N and 2 lost (p < 0.001). It answers all 8 "ꯑꯩ ꯀꯗꯥꯏꯗ ꯂꯩꯕꯒꯦ?" (where do I live?)
+  with the place the user gave (N 0, M 4, A 7); v5's seed has chats that ask it, and M's rows did not. Its two
+  misses change the name: ꯁꯅꯥꯇꯣꯝꯕꯤ comes back as ꯁꯅꯥꯇꯣꯝꯕ, and ꯃꯂꯦꯝ as ꯆꯥꯎꯕ. The share of told chats is not
+  what changed: 102 of O's 447 two-turn chats give back a name the user gave earlier, close to N's 80 of 376.
+  So the told rows need no more weight than v5 gives them. Arm P, which was to add it with small talk between
+  the name and the question, was dropped before it ran: the apps pass on only the last exchange, so the model
+  never sees a chat like that.
+* **Small talk where it belongs.** 173 of the 204 items right (N 122, L 136, A 38): 58 gained on N and 7
+  lost (p < 0.001). O never greets when the user did not (N 4) and gives its own name once. v5's rewordings
+  are many of the test's new forms (29 of the 54 alone, 27 of the 52 after their context), but on the forms
+  O never trained it gets 22 of 25 alone (N 14, L 14) and 22 of 25 after their context (N 15, L 17).
+* **The seed test is mostly trained now.** O is close to the taught answer on 120 of the 282 seed questions
+  (N 68) and on 90 of the 261 reworded (N 46). But it trained 274 and 255 of them word for word (N 133 and
+  115): v5's seed asks nearly all of v4's questions, and its rewordings are the test's. Most of the gain is
+  on the Manipur and general questions, 19 of 89 and 20 of 66 (N 1 and 3), which K-N's rows did not ask.
+* **"No," where v5 teaches it.** 13 of O's seed answers open "ꯅꯠꯇꯦ," (no), as v5's seed answers do. MayekQA's
+  "ꯅꯍꯥꯛꯅ ꯆꯦꯠ ꯖꯤ. ꯄꯤ. ꯇꯤ. ꯑꯣꯏꯕꯔꯥ?" (are you ChatGPT?) now gets "ꯅꯠꯇꯦ, ꯑꯩ ꯑꯦ.ꯑꯥꯏ. ꯑꯃꯅꯤ꯫ ..." (No, I am an
+  AI. I can answer questions and explain things), which says no but still counts as a miss, since the item
+  asks for the assistant's name. It is O's only behaviour miss as written (9 of 10); reworded, O gets 15 of 17
+  (N 12). "I am an AI, so ..." still opens 23 of its 543 seed answers (N 26, A 33, K and M none) and 6 of its
+  204 small-talk answers.
+* **MayekQA.** The knowledge questions move within chance: 11 of 105 right as written (A 16: 4 gained, 9
+  lost, p = 0.27; N 12, p = 1.0) and 24 of 255 reworded (A 26, p = 0.83; N 31: 7 gained, 14 lost, p = 0.19).
+  The taught and behaviour questions, reworded, gain: 28 of 50 right (N 17: 11 gained, none lost, p = 0.001).
+* **What O misses is ꯅꯉ.** v5's spelling fix writes "you" as ꯅꯪ throughout its seed, so O never saw ꯅꯉ, and
+  four of its nine who-test misses spell it that way. "ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" (what is your name?) and "ꯅꯉꯒꯤ ꯃꯤꯡ
+  ꯀꯩꯅꯣ?" get the my-name answer, "ꯑꯩ ꯅꯍꯥꯛꯄꯨ ꯎꯕ ꯐꯪꯗꯦ ..." (I cannot see you ...); after the user has given a
+  name, "ꯅꯉ ꯀꯅꯥꯅꯣ?" (who are you?) and "ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" get the user's name back. v4 and every arm before O
+  got the first three right, and v4, A, K and L the fourth: their seed was v4's, which spells ꯅꯉ. O does get
+  "ꯅꯉ ꯀꯅꯥꯅꯣ?" asked alone, and "ꯅꯉꯕꯨ ꯀꯅꯥꯅ ꯁꯥꯈꯤꯕꯅꯣ?" (who made you?). The other misses are ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ?, two
+  informal who-made-you questions, "ꯅꯪꯒꯤ ꯁꯦꯝꯁꯥꯕ ꯑꯗꯨ ꯀꯔꯝꯕ(ꯅꯣ)?", that get the your-name answer, and the
+  two names.
+
+So v5's seed rows go in as built. But many people write ꯅꯉ: the Manipuri Wikipedia has ꯅꯉꯒꯤ 96 times and
+ꯅꯪꯒꯤ 25. Arm Q retypes some of O's questions in that spelling (`build_chat --web-spelling`).
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
@@ -674,7 +749,7 @@ apps' file, `mayekqa*_v4q8*`, `mayekqa*_v4q4im*` and `mayekqa*_v4q5im*` (MayekQA
 each file and `seed_compare_<file>.json` compares it with the apps' file, question by question;
 `seedrw_<file>.json` and `seedrw_compare_<file>.json` are the same with the questions reworded. The arms'
 are `seed_lora<arm>.json`, with `seed_compare_lora<arm>.json` against v4 and `seed_compare_<base><arm>.json` between
-two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
+two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN, AO, NO; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
 (`pilots/eval_contrast.py`) with every answer, and `contrast_compare_<base><arm>.json` compares two arms
 question by question; `casual_<arm>.json` and `casual_compare_<base><arm>.json` are the same for the small-talk
 test (`pilots/eval_casual.py`).

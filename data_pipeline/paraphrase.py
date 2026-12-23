@@ -295,8 +295,9 @@ def main():
     items = [json.loads(line) for line in open(a.items, encoding="utf-8")]
     if a.web_lexicon:
         web = web_lexicon(a.web_lexicon)
-        with open(WEB_SPELLINGS, "w", encoding="utf-8") as f:
-            json.dump(web, f, ensure_ascii=False, indent=0)
+        with open(WEB_SPELLINGS, "w", encoding="utf-8") as f:     # one word to a line
+            f.write("{\n" + ",\n".join(f"{json.dumps(w, ensure_ascii=False)}: {json.dumps(v, ensure_ascii=False)}"
+                                       for w, v in web.items()) + "\n}\n")
         print(len(web), "words ->", WEB_SPELLINGS)
     if a.web_bench:
         rows = web_bench_items(items, load_web_spellings())

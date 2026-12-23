@@ -193,11 +193,15 @@ decided (`SFT_V5_ARGS`). What it does:
    spells "your" only ꯅꯉ, and v4, A, K and L all answer ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ? (what is your name?),
    ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?, ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ? and ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ? wrongly, though they get v4's ꯅꯉꯒꯤ ꯃꯤꯡ
    ꯀꯔꯤꯅꯣ? right. v5's seed asks the first three among its native questions. O trains v5's own seed rows
-   in place of v4's, to see that they teach these questions and keep what K-N found. The spelling fix
-   leaves no ꯅꯉ in v5's seed, though the Manipuri Wikipedia writes ꯅꯉꯒꯤ 96 times and ꯅꯪꯒꯤ 25: much of the
-   web writes the full letter for a lonsum letter inside a word. Q retypes one in four of O's questions that
-   way, word by word as the Wikipedia writes each (`build_chat --web-spelling`), and MayekQA-web
-   (`bench/mayekqa_web.jsonl`) asks MayekQA's questions written so.
+   in place of v4's. It answers those three, gives the user's name back in 54 of the 56 told chats (N 37)
+   and the place in all 8 "where do I live?", and gets 173 of the 204 small-talk items (N 122), with the
+   knowledge questions within chance. So v5's seed rows go in as built, and the told rows need no more
+   weight; arm P, which was to give them more, was dropped. But the spelling fix leaves no ꯅꯉ in v5's seed,
+   and four of O's nine who-test misses spell "you" ꯅꯉ, which every arm before it got right; the Manipuri
+   Wikipedia writes ꯅꯉꯒꯤ 96 times and ꯅꯪꯒꯤ 25. Much of the web writes the full letter for a lonsum letter
+   inside a word. Q retypes one in four of O's questions that way, word by word as the Wikipedia writes each
+   (`build_chat --web-spelling`), and MayekQA-web (`bench/mayekqa_web.jsonl`) asks MayekQA's questions
+   written so.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of
