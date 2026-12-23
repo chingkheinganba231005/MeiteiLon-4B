@@ -66,7 +66,8 @@ decided (`SFT_V5_ARGS`). What it does:
   complete checkpoint; one cut off mid-save is skipped.
 * At the end it tests the 4B and v4 side by side the way the apps run them, in llama.cpp with misspelt
   tokens blocked, file for file: Q8_0 (the server app's) and Q4_K_M (the web and phone apps'), on MayekQA,
-  MayekQA-para, the pilots' 415 words and, on Q8_0, the app-style translation tests. The 4B's Q4_K_M is
+  MayekQA-para, MayekQA-web, the pilots' 415 words, the who-test and the small-talk test and, on Q8_0, the
+  app-style translation tests. The 4B's Q4_K_M is
   made with an importance matrix from the v5 chat data: v4's plain Q4_K_M writes 56 of the 415 words right
   where its full weights write 78, and a Q4_K_M with an importance matrix 78 (`results/pilots/README.md`).
   That calibrated file answered reworded identity and taught questions worse than v4's other files, though,
