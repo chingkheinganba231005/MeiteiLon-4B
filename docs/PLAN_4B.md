@@ -211,6 +211,8 @@ decided (`SFT_V5_ARGS`). What it does:
    964 more of the slips the spelling fixer corrects there (full consonants for lonsum letters, ꯌ for ꯏ).
    `build_chat --fix-spelling` corrects both in every source, before the reworded questions get their
    typing slips, and never changes a word the native speaker wrote; v5's answers then have neither.
+   The gain is small: v4 breaks the rule in only 7 of the 27,960 words of its pilot test answers, having
+   learnt it from the transliterated pretraining text, which follows it.
    It goes into `SFT_V5_ARGS` without a pilot: it changes spelling only, MayekQA's answers are English,
    and the only breaks in MayekQA-para are in 13 of its typing-slip questions, where they belong.
 4. **Many ways of asking.** The sentence-structure sheet: native ways of saying each sentence, casual and
