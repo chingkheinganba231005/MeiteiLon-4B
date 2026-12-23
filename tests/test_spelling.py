@@ -74,3 +74,18 @@ def test_misspelt_tokens():
     noisy = collections.Counter({"ꯉꯃꯍꯜꯂꯤ": 30, "ꯃꯍꯥꯛꯅ": 50})
     found = [s for _, s in misspelt_tokens(_Tok(vocab), sp, noisy)]
     assert found == [" ꯍꯥꯌ", " ꯃꯈꯣꯌꯒꯤ", " ꯉꯃꯍ"]   # a piece only misspelt words use; 'ꯜꯂꯤ' is in ꯉꯝꯍꯜꯂꯤ too
+
+
+def test_nung_rule():
+    """With nung, a final ng is ꯪ after a bare letter and ꯡ after a vowel sign, also when a swap makes it."""
+    from data_pipeline.spelling import nung
+    assert nung("ꯈꯡꯕ") == "ꯈꯪꯕ" and nung("ꯑꯏꯡ") == "ꯑꯏꯪ" and nung("ꯃꯤꯪ") == "ꯃꯤꯡ"
+    for w in ("ꯈꯪꯕ", "ꯅꯪꯒꯤ", "ꯃꯤꯡ", "ꯌꯨꯡ", "ꯑꯧꯔꯡ꯭ꯒꯖꯦꯕ", "ꯃꯥꯎꯡ", "ꯎꯪꯕ"):   # right, a cluster, or after ꯎ
+        assert nung(w) == w
+    counts = collections.Counter({"ꯈꯪꯅꯩ": 965, "ꯈꯡꯅꯩ": 189})
+    assert Speller(counts).fix_word("ꯈꯉꯅꯩ") == "ꯈꯡꯅꯩ"              # off by default: as before
+    assert Speller(counts).fix_word("ꯈꯡꯅꯩ") is None
+    sp = Speller(counts, nung=True)
+    assert sp.fix_word("ꯈꯉꯅꯩ") == "ꯈꯪꯅꯩ" and sp.fix_word("ꯈꯡꯅꯩ") == "ꯈꯪꯅꯩ" and sp.fix_word("ꯈꯪꯅꯩ") is None
+    sp.keep(["ꯈꯡꯅꯩ"])                                               # a native speaker's spelling stays
+    assert sp.fix_word("ꯈꯡꯅꯩ") is None and sp.fix_text("ꯑꯩꯅ ꯈꯡꯅꯩ꯫") == ("ꯑꯩꯅ ꯈꯡꯅꯩ꯫", 0)

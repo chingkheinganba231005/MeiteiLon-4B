@@ -198,6 +198,14 @@ decided (`SFT_V5_ARGS`). What it does:
    ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ (however) in 30 and "Sure, ..." with ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ or ꯆꯥꯟꯕꯤꯗꯨꯅ (please) in 71. The phrase
    sheet has 110 rows, one for each way the machine wrote such a phrase; 2,429 of the 14,429 chats have one,
    and a version written there goes into every chat with that phrase (`data_pipeline/phrases.py`).
+   Spelling is the third. Native Mayek writes a final ng as ꯪ after a bare letter and as ꯡ after a vowel
+   sign in over 99% of words, and IndicTrans2 breaks that in common verbs: ꯈꯡꯅꯩ for ꯈꯪꯅꯩ (I know), ꯐꯡꯈꯤ
+   for ꯐꯪꯈꯤ (got). v5's answers break it 4,234 times, and outside alpaca_meiteilon and wiki_qa they have
+   964 more of the slips the spelling fixer corrects there (full consonants for lonsum letters, ꯌ for ꯏ).
+   `build_chat --fix-spelling` corrects both in every source, before the reworded questions get their
+   typing slips, and never changes a word the native speaker wrote; v5's answers then have neither.
+   It goes into `SFT_V5_ARGS` without a pilot: it changes spelling only, MayekQA's answers are English,
+   and the only breaks in MayekQA-para are in 13 of its typing-slip questions, where they belong.
 4. **Many ways of asking.** The sentence-structure sheet: native ways of saying each sentence, casual and
    formal. Its T rows stay test-only.
 5. **More native Meitei Mayek text.** Only about 14M characters are written directly in Mayek, against about

@@ -2,6 +2,11 @@
 or ꯌ where ꯏ belongs. ꯉꯃꯍꯜꯂꯤ for ꯉꯝꯍꯜꯂꯤ, ꯑꯗꯣꯃꯒꯤ for ꯑꯗꯣꯝꯒꯤ, ꯑꯩꯈꯣꯌ for ꯑꯩꯈꯣꯏ: the word sounds almost right,
 because a bare consonant is read with a short "a", but it is wrong.
 
+With `nung`, a final ng is also written by the NUNG/NGOU LONSUM rule: ꯪ after a bare letter (ꯈꯪꯕ, ꯅꯪ, ꯑꯏꯪ),
+ꯡ after a vowel sign (ꯃꯤꯡ, ꯌꯨꯡ). Native Mayek follows it in 19,273 of 19,423 and 212,906 of 213,056 cases
+(docs/PLAN_REVIEW_2B.md), BPCC in 99.5% of its words; IndicTrans2 breaks it in common verbs (ꯈꯡꯅꯩ for ꯈꯪꯅꯩ,
+ꯐꯡꯈꯤ for ꯐꯪꯈꯤ). It is off by default, so the benchmarks' error counts stay as they were.
+
 A word is corrected when swapping some of those letters gives a word that is common in clean text
 and at least 20 times as common as the word itself. The ratio matters: clean text has a few of
 these misspellings too (BPCC writes ꯃꯈꯣꯌꯒꯤ 39 times and ꯃꯈꯣꯏꯒꯤ 3,441 times), and correct rare words,
@@ -51,11 +56,30 @@ def clean_counts(bpcc: str, chat_mni: str | None = None) -> collections.Counter:
 
 
 _ONSET = set("ꯀꯁꯂꯃꯄꯅꯆꯇꯈꯉꯊꯋꯍꯎꯏꯐꯑꯒꯓꯕꯖꯗꯘꯙꯚ")   # full consonants that start a syllable (not ꯔ or ꯌ)
+_SIGNS = set("ꯣꯤꯥꯦꯧꯨꯩ")                 # vowel signs
+# What a bare letter is not: a lonsum letter, the nung, the apun, a sign, or ꯎ, after which BPCC writes
+# ꯡ 31 times and ꯪ 28 (after ꯏ it writes ꯪ 15,417 times and ꯡ 68, after ꯑ ꯪ 164 times and ꯡ 33).
+_NOT_BARE = set("ꯛꯜꯝꯞꯟꯠꯡꯢꯪ꯭ꯎ") | _SIGNS
+
+
+def nung(w: str) -> str:
+    """w with each final ng written by the NUNG/NGOU LONSUM rule: ꯪ after a bare letter, ꯡ after a vowel
+    sign. An ng before the apun (a cluster) or after ꯎ is left as it is."""
+    out = list(w)
+    for i in range(1, len(w)):
+        if i + 1 < len(w) and w[i + 1] == "꯭":
+            continue
+        if w[i] == "ꯡ" and w[i - 1] not in _NOT_BARE:
+            out[i] = "ꯪ"
+        elif w[i] == "ꯪ" and w[i - 1] in _SIGNS:
+            out[i] = "ꯡ"
+    return "".join(out)
 
 
 class Speller:
-    def __init__(self, counts: collections.Counter, ratio: int = 20, common: int = 20, max_swaps: int = 3):
-        self.counts, self.ratio, self.common, self.max_swaps = counts, ratio, common, max_swaps
+    def __init__(self, counts: collections.Counter, ratio: int = 20, common: int = 20, max_swaps: int = 3,
+                 nung: bool = False):
+        self.counts, self.ratio, self.common, self.max_swaps, self.nung = counts, ratio, common, max_swaps, nung
         self._cache: dict[str, str | None] = {}
         # Stems ending in ꯥꯏ/ꯣꯏ or in a bare ꯥꯌ/ꯣꯌ (no vowel sign after the ꯌ), counted over all words.
         self._stems = collections.Counter()
@@ -80,12 +104,13 @@ class Speller:
         """The corrected word, or None when w is not this kind of misspelling."""
         if w in self._cache:
             return self._cache[w]
-        y = self._yang(w)
+        y = nung(self._yang(w)) if self.nung else self._yang(w)
         best, floor = None, max(self.common, self.ratio * self.counts[y])
         pos = [i for i, ch in enumerate(y) if ch in FULL2LON and (i == len(y) - 1 or y[i + 1] not in _AFTER)]
         for k in range(1, min(self.max_swaps, len(pos)) + 1):
             for swap in itertools.combinations(pos, k):
                 v = "".join(FULL2LON[ch] if i in swap else ch for i, ch in enumerate(y))
+                v = nung(v) if self.nung else v     # ꯉ after a bare letter ends as ꯪ, not ꯡ (ꯈꯉꯅꯩ: ꯈꯪꯅꯩ)
                 if self.counts[v] >= floor and (best is None or self.counts[v] > self.counts[best]):
                     best = v
             if best:
@@ -93,6 +118,11 @@ class Speller:
         best = best or (y if y != w else None)
         self._cache[w] = best
         return best
+
+    def keep(self, words) -> None:
+        """Never change these words (the native speaker's own spellings)."""
+        for w in words:
+            self._cache[w] = None
 
     def fix_text(self, text: str) -> tuple[str, int]:
         n = 0

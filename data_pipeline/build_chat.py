@@ -9,7 +9,8 @@ v4 changes the data, not the recipe:
                     haiku tasks, no rows that are mostly Latin script, none where the translation is stuck
                     in a loop (v5; also dropped from chat_mni); then sampled (--alpaca-rows), and
                     misspellings corrected: full consonants written for lonsum letters, ꯌ for ꯏ
-                    (data_pipeline/spelling.py; the v3 model copied them)
+                    (data_pipeline/spelling.py; the v3 model copied them); from v5 (--fix-spelling) in
+                    every source but the native speaker's sentence sheet, with the NUNG rule as well
   bpcc_mt           all of it, each row with an instruction drawn from several wordings, the apps' own
                     wording first (v3 used one fixed sentence); gsm8k_translated kept as it is
   bpcc_extra_mt     BPCC pairs v3 did not train on: the everyday set (short requests and questions)
@@ -80,6 +81,13 @@ right from 38 of 204 to 136, as much on wordings and chats it had not seen as on
 tests the chats that ask both (results/pilots/README.md). A group the native speaker left out whole is
 skipped.
 
+--fix-spelling (v5) corrects the Mayek of every row, questions and answers, not only alpaca_meiteilon's and
+wiki_qa's, before --reword adds its typing slips, and adds the NUNG rule (ꯪ after a bare letter, ꯡ after a
+vowel sign; data_pipeline/spelling.py). Without it the v5 mixture's answers break that rule 4,234 times,
+mostly in common verbs (ꯈꯡꯅꯩ for ꯈꯪꯅꯩ, I know), and have 964 misspelt words of the other kinds outside
+alpaca_meiteilon and wiki_qa; with it they have none of either. A word the native speaker wrote on a sheet
+is never changed, and the sentence-sheet rows are left as written.
+
 Rows sharing a word 8-gram with an evaluation set are dropped, and so are chat rows whose question
 matches a MayekQA general or Manipur question (bench/mayekqa.jsonl).
 
@@ -109,7 +117,7 @@ from data_pipeline import chat_seed as CS  # noqa: E402
 from data_pipeline import phrases as PH  # noqa: E402
 from data_pipeline import ways as W  # noqa: E402
 from data_pipeline.build_math import BOXED_INSTR  # noqa: E402
-from data_pipeline.spelling import Speller, clean_counts  # noqa: E402
+from data_pipeline.spelling import WORD, Speller, clean_counts  # noqa: E402
 from data_pipeline.build_corpus import eval_ngrams  # noqa: E402
 from data_pipeline.build_sft import MT_EN2MNI, MT_MNI2EN, row  # noqa: E402
 from mayek import script as S  # noqa: E402
@@ -221,6 +229,15 @@ def load_native(path: str | None) -> dict:
     return {"replace": d.get("seed", {}).get("replace", {}), "extra": dict(extra),
             "chat": {x["pool_id"]: x for x in d.get("chat", {}).get("rows", [])},
             "phrases": d.get("phrases", {}).get("fixes", [])}
+
+
+def native_texts(native: dict, ways: list[dict]) -> list[str]:
+    """Every Mayek text the native speaker wrote: the check sheets' versions, the sentence sheet's ways and
+    chat_seed.NATIVE_Q."""
+    out = [v for v in native["replace"].values() if v] + [m for ms in native["extra"].values() for m in ms]
+    out += [x[k] for x in native["chat"].values() for k in ("q_native", "a_native") if x.get(k)]
+    out += [t for f in native["phrases"] for t in f.get("to") or []] + [w["text"] for x in ways for w in x["ways"]]
+    return out + [m for ms in CS.NATIVE_Q.values() for m in ms]
 
 
 def seed_rows(it2: dict, reps: int = 3, native: dict | None = None, think: bool = False) -> list[dict]:
@@ -893,6 +910,7 @@ def main():
     ap.add_argument("--drill", type=int, default=0, help="each BPCC glossary word drilled this many times (0: none)")
     ap.add_argument("--contrast", type=int, default=0, help="two-turn chats asking two of: the assistant's name, the user's, who made it (0: none)")
     ap.add_argument("--casual", type=int, default=0, help="two-turn chats with small talk after its context (0: none)")
+    ap.add_argument("--fix-spelling", action="store_true", help="correct the Mayek of every source, NUNG rule included (v5)")
     args = ap.parse_args()
     native = load_native(args.native)
     ways = W.load(args.ways)
@@ -903,7 +921,9 @@ def main():
     stats = collections.Counter()
 
     rows, bpcc = load_base(args.base, args.alpaca_rows, args.mt_rows, rng, stats)
-    speller = Speller(clean_counts(args.bpcc, os.path.join(args.chat, "chat_mni.jsonl.gz")))
+    speller = Speller(clean_counts(args.bpcc, os.path.join(args.chat, "chat_mni.jsonl.gz")), nung=args.fix_spelling)
+    if args.fix_spelling:
+        speller.keep(w for t in native_texts(native, ways) for w in WORD.findall(t))
     fix_spelling(rows, speller, {"alpaca_meiteilon"}, stats)
     rows += reword_mt(bpcc, rng)
     if args.extra_mt_sources:
@@ -934,11 +954,16 @@ def main():
         rows += wiki_rows(wiki)
         fix_spelling(rows, speller, {"wiki_qa"}, stats)
     rows += history_rows(rows, args.history_rows, rng)
+    if args.fix_spelling:
+        fix_spelling(rows, speller, {r["source"] for r in rows} - {"alpaca_meiteilon", "wiki_qa", "native_ways"}, stats)
     if args.reword:
         from data_pipeline.paraphrase import lexicon
         reword_questions(rows, args.reword, lexicon(args.bpcc), random.Random(1), stats)
     if args.drill:
-        rows += drill_rows(args.bpcc, args.mayekqa, args.drill, stats)
+        drill = drill_rows(args.bpcc, args.mayekqa, args.drill, stats)
+        if args.fix_spelling:
+            fix_spelling(drill, speller, {"glossary_drill"}, stats)
+        rows += drill
 
     grams = eval_ngrams()
     heldout_mni = {q for _, q in heldout}
