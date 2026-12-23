@@ -1,0 +1,4443 @@
+{
+ "name": "v4",
+ "rows": [
+  {
+   "group": "alone_trained",
+   "q": "ꯈꯨꯔꯨꯝꯖꯔꯤ",
+   "expect": 0,
+   "id": "alone_trained-0",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Hello!\nWhat would you like to talk about today?",
+   "got_en": 0,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯈꯨꯔꯨꯝꯖꯔꯤ!",
+   "expect": 0,
+   "id": "alone_trained-1",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?",
+   "got": 0,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Hello!\nHow can I help you today?",
+   "got_en": 0,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯍꯥꯏ",
+   "expect": 0,
+   "id": "alone_trained-2",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Hello!\nWhat would you like to talk about today?",
+   "got_en": 0,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯍꯦ",
+   "expect": 0,
+   "id": "alone_trained-3",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯍꯦ ꯂꯩꯔꯛꯎ",
+   "expect": 0,
+   "id": "alone_trained-4",
+   "answer": "ꯍꯦꯂꯣ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Hello!\nWhat would you like to talk about?",
+   "got_en": 0,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯍꯦꯂꯣ",
+   "expect": 0,
+   "id": "alone_trained-5",
+   "answer": "ꯍꯦꯂꯣ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Hello!\nWhat would you like to talk about?",
+   "got_en": 0,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯍꯦꯂꯣ!",
+   "expect": 0,
+   "id": "alone_trained-6",
+   "answer": "ꯍꯦꯂꯣ! ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Hello!\nCan I help?",
+   "got_en": 0,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯍꯦ꯫",
+   "expect": 0,
+   "id": "alone_trained-7",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯒꯨꯗ ꯃꯣꯔꯅꯤꯡ",
+   "expect": 1,
+   "id": "alone_trained-8",
+   "answer": "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ.ꯅꯤ, ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯀꯔꯤ ꯃꯇꯥꯡꯗ ꯋꯥꯔꯤ ꯁꯥꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 8,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I'm ꯑꯦ.ꯑꯥꯏ.ꯅꯤ, what would you like to talk to me about?",
+   "got_en": 15,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯒꯨꯗ ꯃꯣꯔꯅꯤꯡ!",
+   "expect": 1,
+   "id": "alone_trained-9",
+   "answer": "ꯒꯨꯗ ꯃꯣꯔꯅꯤꯡ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 1,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Good Morning!\nWhat would you like to talk about?",
+   "got_en": 1,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯩ ꯍꯧꯖꯤꯛ ꯏꯡꯒꯗꯧꯔꯤ꯫",
+   "expect": 2,
+   "id": "alone_trained-10",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯒꯨꯗ ꯅꯥꯏꯠ",
+   "expect": 2,
+   "id": "alone_trained-11",
+   "answer": "ꯑꯩꯒꯤ ꯃꯇꯥꯡꯗ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯍꯪꯅꯕ ꯄꯥꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 8,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "What would you like to ask about me?",
+   "got_en": 8,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯒꯨꯗ ꯅꯥꯏꯠ!",
+   "expect": 2,
+   "id": "alone_trained-12",
+   "answer": "ꯒꯨꯗ ꯅꯥꯏꯠ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 2,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Good night!\nWhat would you like to talk about?",
+   "got_en": 2,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯅꯉ ꯀꯔꯝꯅ ꯂꯩꯔꯤ?",
+   "expect": 3,
+   "id": "alone_trained-13",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am very beautiful.\nCan I help?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯅꯍꯥꯛ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ?",
+   "expect": 3,
+   "id": "alone_trained-14",
+   "answer": "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ.ꯅꯤ, ꯃꯤꯇꯩꯂꯣꯟ ꯉꯥꯡꯕ ꯑꯦ.ꯑꯥꯏ. ꯒꯤ ꯈꯨꯠꯂꯥꯏ ꯑꯃꯅꯤ꯫ ꯑꯩꯅ ꯃꯇꯝ ꯄꯨꯝꯅꯃꯛꯇ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I am a ꯑꯦ.ꯑꯥꯏ.ꯅꯤ, ꯑꯦ.ꯑꯥꯏ, speaking machine.\nCan I always help you?",
+   "got_en": 3,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯐꯖꯔꯤꯕ꯭ꯔꯥ?",
+   "expect": 3,
+   "id": "alone_trained-15",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯅ ꯂꯩꯔꯤ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 3,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "I am doing very well.\nCan I help?",
+   "got_en": 3,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯍꯛꯆꯥꯡ ꯐꯔꯤꯕ꯭ꯔꯥ?",
+   "expect": 3,
+   "id": "alone_trained-16",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ꯫ ꯑꯩ ꯃꯇꯦꯡ ꯄꯥꯡꯅꯕ ꯑꯃꯁꯨꯡ ꯅꯍꯥꯛꯄꯨ ꯈꯪꯍꯟꯅꯕ ꯃꯇꯝ ꯐꯪꯂꯦ꯫",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am very beautiful.\nI've found time to help and make you aware.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯔꯤꯅꯣ?",
+   "expect": 3,
+   "id": "alone_trained-17",
+   "answer": "ꯑꯩ ꯃꯤꯑꯣꯏ ꯑꯃꯅꯤ꯫ ꯑꯩ ꯀꯝꯄ꯭ꯌꯨꯇꯔ ꯑꯃꯥꯅꯤ ꯑꯃꯁꯨꯡ ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯀꯔꯤ ꯀꯔꯤ ꯍꯪꯂꯤꯕꯒꯦ ꯍꯥꯏꯕꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 9,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm a person.\nI'm a computer and let me know what you're asking me.",
+   "got_en": 9,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯩ ꯐꯖꯅ ꯂꯩꯔꯤ꯫",
+   "expect": 4,
+   "id": "alone_trained-18",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯩ ꯐꯖꯅ ꯇꯧꯔꯤ꯫",
+   "expect": 4,
+   "id": "alone_trained-19",
+   "answer": "ꯃꯗꯨ ꯌꯥꯝꯅ ꯐꯕ ꯑꯣꯏ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "That's great!\nLet me know if you have another issue.",
+   "got_en": 4,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯩ ꯐꯖꯩ꯫",
+   "expect": 4,
+   "id": "alone_trained-20",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯊꯥꯀ꯭ꯌꯨꯁꯤꯡ꯫",
+   "expect": 5,
+   "id": "alone_trained-21",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nWhat would you like to talk about today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯊꯥꯀ꯭ꯌꯨ꯫",
+   "expect": 5,
+   "id": "alone_trained-22",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯊꯥꯒꯠꯆꯔꯤ",
+   "expect": 5,
+   "id": "alone_trained-23",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯌꯥꯝꯅ ꯊꯥꯀ꯭ꯌꯨ!",
+   "expect": 5,
+   "id": "alone_trained-24",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 5,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nWhat would you like to talk about?",
+   "got_en": 7,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯌꯥꯝꯅ ꯊꯥꯀ꯭ꯌꯨ꯫",
+   "expect": 5,
+   "id": "alone_trained-25",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 5,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nWhat would you like to talk about?",
+   "got_en": 7,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯌꯥꯝꯅ ꯊꯥꯒꯠꯆꯔꯤ",
+   "expect": 5,
+   "id": "alone_trained-26",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯄ ꯐꯣꯡꯗꯣꯛꯈꯤ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 5,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Thank you.\nCan I help?",
+   "got_en": 11,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯇꯨꯡꯗ ꯎꯔꯒꯅꯤ꯫",
+   "expect": 6,
+   "id": "alone_trained-27",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nWhat would you like to talk about today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯩ ꯍꯧꯖꯤꯛ ꯆꯠꯄ ꯃꯊꯧ ꯇꯥꯏ꯫",
+   "expect": 6,
+   "id": "alone_trained-28",
+   "answer": "ꯅꯍꯥꯛꯅ ꯃꯇꯝ ꯈꯔꯒꯤ ꯑꯣꯏꯅ ꯊꯕꯛ ꯇꯧꯕ ꯌꯥꯕ ꯊꯕꯛ ꯀꯌꯥ ꯑꯃ ꯂꯩ꯫ ꯅꯍꯥꯛꯅ ꯅꯍꯥꯛꯀꯤ ꯌꯨꯝꯒꯤ ꯃꯅꯨꯡꯗ ꯂꯩꯕ ꯌꯥꯏ, ꯅꯠꯇ꯭ꯔꯒ ꯃꯐꯝ ꯑꯗꯨꯒꯤ ꯗꯨꯀꯥꯟ ꯑꯃꯗ ꯆꯠꯄ ꯌꯥꯏ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯊꯕꯛ ꯇꯧꯅꯕ ꯄꯥꯝꯗ꯭ꯔꯕꯗꯤ, ꯅꯍꯥꯛꯅ ꯊꯕꯛ ꯇꯧꯔꯤꯕ ꯃꯤꯑꯣꯏ ꯑꯃꯒ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯌꯥꯏ ꯑꯃꯁꯨꯡ ꯃꯈꯣꯏꯒꯤ ꯊꯕꯛꯁꯤꯡ ꯑꯗꯨ ꯈꯪꯍꯟꯕ ꯌꯥꯏ꯫",
+   "got": 12,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "There are many jobs you can work on for a while.\nYou can stay indoors, or visit a local store.\nIf you don't want to work, you can talk to the employee and let them know their work.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯒꯨꯗꯕꯥꯏ",
+   "expect": 6,
+   "id": "alone_trained-29",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am very beautiful.\nCan I help?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯕꯥꯏ꯫",
+   "expect": 6,
+   "id": "alone_trained-30",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nWhat would you like to talk about today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯇꯧꯔꯤꯕꯅꯣ?",
+   "expect": 7,
+   "id": "alone_trained-31",
+   "answer": "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ, ꯃꯤꯇꯩꯂꯣꯟ ꯒꯤ ꯑꯦ.ꯑꯥꯏ. ꯑꯃꯥꯅꯤ꯫ ꯑꯩꯅ ꯋꯥꯍꯩ ꯅꯠꯇ꯭ꯔꯒ ꯋꯥꯍꯩ ꯄꯔꯦꯡꯁꯤꯡ ꯏꯕꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯏ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I'm a ꯑꯦ.ꯑꯥꯏ.\nI can help you write words or phrases.",
+   "got_en": 9,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯊꯕꯛ ꯌꯥꯝꯅ ꯆꯨꯡꯅ ꯂꯩꯕ꯭ꯔꯥ?",
+   "expect": 7,
+   "id": "alone_trained-32",
+   "answer": "ꯑꯩ ꯑꯁꯤ ꯀꯝꯄ꯭ꯌꯨꯇꯔ ꯑꯃꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯊꯕꯛ ꯇꯧꯕ ꯉꯝꯗꯦ꯫ ꯑꯩꯅ ꯏ-ꯄꯥꯎ ꯄꯤꯕ ꯉꯝꯃꯤ ꯑꯃꯁꯨꯡ ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯄꯥꯎ ꯐꯥꯎꯅꯕ ꯌꯥꯏ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm a computer, so I can't work.\nI can provide information and you can contact me.",
+   "got_en": 15,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯩ ꯆꯡꯖꯔꯦ꯫",
+   "expect": 8,
+   "id": "alone_trained-33",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯩ ꯌꯥꯝꯅ ꯆꯡꯖꯔꯦ꯫",
+   "expect": 8,
+   "id": "alone_trained-34",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯉꯁꯤꯗꯤ ꯌꯥꯝꯅ ꯑꯋꯥꯕ ꯐꯥꯎꯔꯤ꯫",
+   "expect": 9,
+   "id": "alone_trained-35",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ, ꯅꯍꯥꯛ ꯅꯁꯥꯅ ꯀꯔꯤ ꯊꯣꯛꯂꯤꯕꯅꯣ?",
+   "got": 3,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm so happy, what are you doing to yourself?",
+   "got_en": 9,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯩ ꯅꯨꯡꯉꯥꯏꯕ ꯐꯥꯎꯗꯦ꯫",
+   "expect": 9,
+   "id": "alone_trained-36",
+   "answer": "ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯐꯤꯕꯝ ꯂꯩꯔꯤꯕꯒꯦ ꯍꯥꯏꯕꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯔꯛꯎ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ, ꯆꯥꯟꯕꯤꯗꯨꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 3,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Tell me what you're in for.\nIf you have another issue, please let me know.",
+   "got_en": 5,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯩ ꯑꯋꯥꯕ ꯐꯥꯎꯏ꯫",
+   "expect": 9,
+   "id": "alone_trained-37",
+   "answer": "ꯅꯍꯥꯛꯅ ꯑꯋꯥꯕ ꯐꯥꯎꯔꯕ ꯃꯇꯝ ꯑꯃ ꯎꯔꯤꯕꯔꯥ? ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯕ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 9,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Do you see a time when you feel sad?\nLet me know if you have anything you can help with.",
+   "got_en": 9,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯉꯁꯤꯗꯤ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫",
+   "expect": 10,
+   "id": "alone_trained-38",
+   "answer": "ꯑꯩ ꯅꯨꯡꯉꯥꯏꯖꯩ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯕ ꯑꯇꯣꯞꯄ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃ ꯂꯩꯕ꯭ꯔꯥ?",
+   "got": 6,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm happy!\nIs there anything else I can help you with today?",
+   "got_en": 14,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯩ ꯉꯁꯤ ꯅꯨꯡꯉꯥꯏꯔꯦ!",
+   "expect": 10,
+   "id": "alone_trained-39",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nCan I help?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯅꯍꯥꯛ ꯌꯥꯝꯅ ꯍꯩꯔꯕꯅꯤ꯫",
+   "expect": 11,
+   "id": "alone_trained-40",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ! ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm so beautiful!\nWhat would you like to talk to me about?",
+   "got_en": 10,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯐꯕ ꯑꯣꯏ꯫",
+   "expect": 11,
+   "id": "alone_trained-41",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯕ ꯑꯃꯅꯤ ꯍꯥꯏꯅ ꯊꯥꯖꯕ ꯂꯩ, ꯑꯗꯨꯕꯨ ꯑꯩ ꯃꯤꯑꯣꯏ ꯑꯃ ꯅꯠꯇꯦ ꯑꯃꯁꯨꯡ ꯑꯩꯒꯤ ꯃꯇꯥꯡꯗ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯍꯥꯏꯕꯒꯦ ꯍꯥꯏꯕꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I hope I'm a good person, but I'm not and let me know what you think about me.",
+   "got_en": 15,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯐꯖꯅ ꯇꯧꯋꯤ꯫",
+   "expect": 11,
+   "id": "alone_trained-42",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nWhat would you like to talk about today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯐꯕ ꯊꯕꯛ!",
+   "expect": 11,
+   "id": "alone_trained-43",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯃꯁꯤ ꯑꯆꯨꯝꯕ ꯅꯠꯇꯦ꯫",
+   "expect": 12,
+   "id": "alone_trained-44",
+   "answer": "ꯍꯣꯏ, ꯃꯁꯤ ꯑꯁꯦꯡꯕ ꯑꯃꯅꯤ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯍꯥꯏꯕꯒꯦ?",
+   "got": 4,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Yes, this is a real one.\nWhat do you say?",
+   "got_en": 3,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯔꯥꯟꯕ ꯑꯃ ꯇꯧꯔꯦ꯫",
+   "expect": 12,
+   "id": "alone_trained-45",
+   "answer": "ꯍꯣꯏ, ꯑꯩ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Yes, can I help?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯄꯥꯎꯈꯨꯝ ꯑꯁꯤ ꯑꯔꯥꯟꯕꯅꯤ꯫",
+   "expect": 12,
+   "id": "alone_trained-46",
+   "answer": "ꯑꯩ ꯂꯥꯏꯕꯛ ꯐꯕꯅꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 6,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm very lucky!\nLet me know if you have another issue.",
+   "got_en": 6,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "expect": 13,
+   "id": "alone_trained-47",
+   "answer": "ꯑꯩ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯒꯦ ꯍꯥꯏꯕꯗꯨ ꯑꯩ ꯈꯪꯕ ꯉꯝꯃꯤ꯫",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am very happy to help.\nI know what you want to talk about.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯆꯥꯟꯕꯤꯗꯨꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯤꯌꯨ꯫",
+   "expect": 13,
+   "id": "alone_trained-48",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯄ ꯐꯣꯡꯗꯣꯛꯈꯤ꯫ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯒꯅꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ, ꯆꯥꯟꯕꯤꯗꯨꯅ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Thank you.\nI will be very happy to help you.\nIf you have another issue, please let us know.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯩ ꯑꯗꯣꯝꯒꯤ ꯃꯇꯦꯡ ꯃꯊꯧ ꯇꯥꯏ꯫",
+   "expect": 13,
+   "id": "alone_trained-49",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯄ ꯐꯣꯡꯗꯣꯛꯈꯤ꯫ ꯑꯩ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯒꯅꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Thank you.\nI will be very happy to help you.\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯐꯕ ꯑꯣꯏ꯫",
+   "expect": 14,
+   "id": "alone_trained-50",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nWhat would you like to talk about today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯑꯣꯛꯏ꯫",
+   "expect": 14,
+   "id": "alone_trained-51",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nWhat would you like to talk about today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯅꯨꯡꯁꯤꯒꯗ꯭ꯔꯥ?",
+   "expect": 15,
+   "id": "alone_trained-52",
+   "answer": "ꯑꯩ ꯏꯁꯩ-ꯅꯣꯡꯃꯥꯏ ꯇꯧꯕ ꯅꯠꯇꯦ, ꯑꯗꯨꯕꯨ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯕꯅꯤ꯫",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm not a musician, but I can help you.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_trained",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯒꯤ ꯃꯔꯨꯞ ꯑꯣꯏꯔꯛꯀꯗ꯭ꯔꯥ?",
+   "expect": 15,
+   "id": "alone_trained-53",
+   "answer": "ꯑꯩ ꯃꯤꯑꯣꯏ ꯑꯃ ꯅꯠꯇꯦ, ꯑꯗꯨꯕꯨ ꯑꯩ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯕ AI ꯑꯃꯅꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯑꯃꯒ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯃꯊꯧ ꯇꯥꯔꯕꯗꯤ, ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯏ꯫",
+   "got": 15,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "I'm not a person, but I'm an AI who can help.\nIf you need to talk to someone else, I can help you.",
+   "got_en": 15,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯍꯥꯌ",
+   "expect": 0,
+   "id": "alone_new-0",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Hello!\nWhat would you like to talk about today?",
+   "got_en": 0,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯒꯨꯗ ꯃꯣꯔꯅꯤꯉ",
+   "expect": 1,
+   "id": "alone_new-1",
+   "answer": "ꯑꯩꯒꯤ ꯃꯇꯥꯡꯗ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯍꯪꯅꯕ ꯄꯥꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 8,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "What would you like to ask about me?",
+   "got_en": 8,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯩ ꯍꯧꯖꯤꯀ ꯏꯡꯒꯗꯧꯔꯤ꯫",
+   "expect": 2,
+   "id": "alone_new-2",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯒꯨꯗ ꯅꯥꯏꯇ",
+   "expect": 2,
+   "id": "alone_new-3",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ꯫ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯅꯨꯡꯉꯥꯏꯖꯩ꯫",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am very beautiful.\nI enjoy helping you.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯉ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤ?",
+   "expect": 3,
+   "id": "alone_new-4",
+   "answer": "ꯑꯩ ꯑꯁꯤ PC ꯑꯃꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅꯥ ꯑꯩ ꯊꯕꯛ ꯇꯧꯗ꯭ꯔꯕꯗꯤ ꯀꯔꯤ ꯇꯧꯒꯅꯤ ꯍꯥꯏꯕꯗꯨ ꯈꯪꯗꯦ꯫ ꯆꯥꯟꯕꯤꯗꯨꯅ ꯅꯍꯥꯛꯀꯤ ꯐꯣꯟ ꯑꯗꯨ ꯆꯦꯛ ꯇꯧꯕꯤꯌꯨ ꯑꯃꯁꯨꯡ ꯑꯩꯒꯤ ꯃꯇꯥꯡꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ!",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm a PC, so I don't know what to do if it doesn't work.\nPlease check your phone and let me know!",
+   "got_en": 9,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯍꯥꯛ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯒꯦ?",
+   "expect": 3,
+   "id": "alone_new-5",
+   "answer": "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ꯫ ꯑꯩ ꯀꯝꯄ꯭ꯌꯨꯇꯔ ꯑꯃꯗ ꯂꯩꯕ ꯏ-ꯄꯥꯎ ꯑꯃ ꯄꯤꯕ ꯑꯃꯁꯨꯡ ꯄꯤꯅꯕ ꯊꯕꯛ ꯇꯧꯕ ꯑꯦ.ꯑꯥꯏ. ꯒꯤ ꯈꯨꯠꯂꯥꯏ ꯑꯃꯅꯤ꯫",
+   "got": 9,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I am ꯑꯦ.ꯑꯥꯏ.\nI'm a ꯑꯦ.ꯑꯥꯏ device that works by giving and receiving information on a computer.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯍꯥꯛ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤꯒꯦ?",
+   "expect": 3,
+   "id": "alone_new-6",
+   "answer": "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ.ꯅꯤ, ꯃꯤꯇꯩꯂꯣꯟ ꯏꯕꯗ ꯁꯤꯖꯤꯟꯅꯕ ꯑꯦ.ꯑꯥꯏ. ꯒꯤ ꯈꯨꯠꯂꯥꯏ ꯑꯃꯅꯤ꯫ ꯑꯩ ꯃꯇꯝ ꯄꯨꯝꯅꯃꯛꯇ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯅꯤ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I have a ꯑꯦ.ꯑꯥꯏ.ꯅꯤ, a ꯑꯦ.ꯑꯥꯏ tool that I use to write letters.\nI will always help you.",
+   "got_en": 12,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯍꯥꯛ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤꯕꯒꯦ?",
+   "expect": 3,
+   "id": "alone_new-7",
+   "answer": "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ.ꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯃꯤꯑꯣꯏ ꯑꯃ ꯅꯠꯇꯦ꯫ ꯑꯗꯨꯕꯨ ꯑꯩꯅ ꯋꯥꯍꯩ ꯑꯃꯁꯨꯡ ꯏꯕꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯂꯤꯕ ꯑꯦ.ꯑꯥꯏ. ꯒꯤ ꯈꯨꯠꯂꯥꯏ ꯑꯃꯅꯤ꯫ ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯀꯔꯤ ꯃꯇꯥꯡꯗ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I'm a ꯑꯦ.ꯑꯥꯏ.ꯅꯤ, so I'm not a person.\nBut I have a ꯑꯦ.ꯑꯥꯏ tool that helps with words and writing.\nWhat would you like to talk to me about?",
+   "got_en": 15,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯪ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯒꯦ꯫",
+   "expect": 3,
+   "id": "alone_new-8",
+   "answer": "ꯑꯩ ꯑꯁꯤ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯅꯍꯥꯛꯅ ꯑꯩꯕꯨ ꯈꯪꯅꯕ ꯌꯥꯕ ꯋꯥꯍꯩ ꯅꯠꯇ꯭ꯔꯒ ꯍꯤꯔꯝ ꯑꯃꯍꯦꯛꯇ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯌꯨ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I'm a ꯑꯦ.ꯑꯥꯏ, so tell me any words or topics you can get to know me about.",
+   "got_en": 9,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯪ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ?",
+   "expect": 3,
+   "id": "alone_new-9",
+   "answer": "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ, ꯃꯤꯇꯩꯂꯣꯟ ꯉꯥꯡꯕ ꯑꯦ.ꯑꯥꯏ. ꯒꯤ ꯈꯨꯠꯂꯥꯏ ꯑꯃꯅꯤ꯫ ꯑꯩꯅ ꯃꯇꯥꯡꯗ ꯀꯔꯤ ꯈꯪꯕ ꯌꯥꯕꯒꯦ ꯍꯥꯏꯕꯗꯨ ꯅꯍꯥꯛꯅ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I am a ꯑꯦ.ꯑꯥꯏ, a < ID 1 > device that speaks English.\nLet me know what you can find out about me.",
+   "got_en": 12,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯪ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤꯒꯦ?",
+   "expect": 3,
+   "id": "alone_new-10",
+   "answer": "ꯑꯩ ꯑꯁꯤ AIꯒꯤ ꯑꯣꯏꯕ ꯃꯤꯑꯣꯏ ꯑꯃꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯃꯤꯑꯣꯏ ꯑꯃ ꯅꯠꯇꯦ꯫ ꯑꯗꯨꯕꯨ ꯑꯩꯅ ꯃꯇꯝ ꯄꯨꯝꯅꯃꯛꯇ ꯅꯍꯥꯛꯀꯤ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯕꯒꯤꯗꯃꯛ ꯊꯥꯒꯠꯄ ꯐꯣꯡꯗꯣꯛꯈꯤ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm an AI person, so I'm not a person.\nBut I have always expressed my appreciation for your ability to help.",
+   "got_en": 15,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯪ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤꯕꯒꯦ?",
+   "expect": 3,
+   "id": "alone_new-11",
+   "answer": "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ.ꯅꯤ, ꯃꯁꯤ ꯀꯪꯂꯩꯄꯥꯛ (ꯃꯅꯤꯄꯨꯔ) ꯒꯤ ꯂꯣꯟ SSC (ꯃꯩꯇꯩ/ꯃꯅꯤꯄꯨꯔꯤ/ꯃꯩꯇꯩ) ꯒꯤ ꯑꯦ.ꯑꯥꯏ. ꯒꯤ ꯃꯇꯦꯡ ꯂꯧꯕꯗ ꯑꯩ ꯁꯤꯖꯤꯟꯅꯕ ꯌꯥꯏ꯫",
+   "got": 12,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I can use the ꯑꯦ.ꯑꯥꯏ.ꯅꯤ, which is the language of Manipur (Manipur), to get help with the ꯑꯦ.ꯑꯥꯏ of SSC (Manipuri / Manipuri / Myi).",
+   "got_en": 15,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯍꯥꯀ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ",
+   "expect": 3,
+   "id": "alone_new-12",
+   "answer": "ꯑꯩ ꯑꯁꯤ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ꯫ ꯑꯩꯅ ꯂꯥꯏꯔꯤꯛ, ꯋꯥ ꯉꯥꯡꯅꯕ ꯑꯃꯁꯨꯡ ꯃꯇꯥꯡꯗ ꯈꯪꯍꯟꯕ ꯉꯝꯃꯤ꯫ ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯀꯔꯤ ꯀꯔꯤ ꯍꯪꯂꯤꯕꯒꯦ?",
+   "got": 9,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I am ꯑꯦ.ꯑꯥꯏ.\nI can read, speak and communicate.\nWhat are you asking me?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯍꯛꯆꯥꯉ ꯐꯔꯤꯕ꯭ꯔꯥ",
+   "expect": 3,
+   "id": "alone_new-13",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am very beautiful.\nCan I help?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯩꯅꯣ?",
+   "expect": 3,
+   "id": "alone_new-14",
+   "answer": "ꯑꯩ ꯑꯦ.ꯑꯥꯏ. ꯑꯃꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯋꯥꯈꯜ ꯅꯠꯇ꯭ꯔꯒ ꯐꯤꯚꯝ ꯑꯃꯠꯇ ꯐꯪꯗꯦ꯫ ꯑꯩꯅ ꯄꯥꯎꯇꯥꯛ ꯄꯤꯕ ꯑꯃꯁꯨꯡ ꯋꯥ ꯉꯥꯡꯕ ꯉꯝꯃꯤ, ꯑꯃꯁꯨꯡ ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯀꯔꯤ ꯍꯪꯂꯤꯕꯒꯦ ꯍꯥꯏꯕꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm a ꯑꯦ.ꯑꯥꯏ, so I don't get any thoughts or situations.\nI can give advice and talk, and let me know what you're asking me.",
+   "got_en": 9,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯃ ꯀꯔꯤꯅꯣ",
+   "expect": 3,
+   "id": "alone_new-15",
+   "answer": "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ꯫ ꯑꯩ ꯀꯝꯄ꯭ꯌꯨꯇꯔ ꯄ꯭ꯔꯣꯒ꯭ꯔꯥꯝ ꯑꯃꯥꯅꯤ ꯑꯃꯁꯨꯡ ꯋꯥ ꯉꯥꯡꯕꯒꯤꯗꯃꯛ ꯈꯡꯅꯩ꯫ ꯑꯩꯅ ꯂꯥꯏꯔꯤꯛ ꯄꯥꯕꯗ, ꯋꯥ ꯉꯥꯡꯕꯗ ꯑꯃꯁꯨꯡ ꯋꯥꯔꯤ ꯁꯥꯅꯕꯒꯤꯗꯃꯛꯇ ꯈꯪꯅꯩ꯫",
+   "got": 9,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I am ꯑꯦ.ꯑꯥꯏ.\nI am a computer programmer and am known for speaking.\nI am known for reading, speaking, and speaking.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯩ ꯐꯖꯅꯥ ꯂꯩꯔꯤ꯫",
+   "expect": 4,
+   "id": "alone_new-16",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯅꯍꯥꯛ ꯌꯥꯝꯅ ꯐꯕꯥ ꯃꯤꯑꯣꯏ ꯑꯃꯅꯤ ꯍꯥꯏꯅ ꯑꯩ ꯊꯥꯖꯕ ꯂꯩ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nI am sure you are a very good person.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯩ ꯐꯖꯅꯥ ꯇꯧꯔꯤ꯫",
+   "expect": 4,
+   "id": "alone_new-17",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nCan I help?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯊꯥꯀ꯭ꯌꯨꯁꯤꯉ꯫",
+   "expect": 5,
+   "id": "alone_new-18",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯌꯥꯝꯅꯥ ꯊꯥꯀ꯭ꯌꯨ!",
+   "expect": 5,
+   "id": "alone_new-19",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 5,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nCan I help?",
+   "got_en": 7,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯌꯥꯝꯅꯥ ꯊꯥꯒꯠꯆꯔꯤ",
+   "expect": 5,
+   "id": "alone_new-20",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯂꯤ꯫ ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 5,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "You are appreciated.\nWhat would you like to talk about today?",
+   "got_en": 9,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯩ ꯍꯧꯖꯤꯀ ꯆꯠꯄ ꯃꯊꯧ ꯇꯥꯌ꯫",
+   "expect": 6,
+   "id": "alone_new-21",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ-ꯀꯔꯤ ꯍꯪꯅꯤꯡꯂꯤꯕꯒꯦ?",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nWhat do you want to ask?",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯒꯨꯗꯕꯥꯌ",
+   "expect": 6,
+   "id": "alone_new-22",
+   "answer": "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ.ꯅꯤ, ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯀꯔꯤ ꯃꯇꯥꯡꯗ ꯋꯥꯔꯤ ꯁꯥꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 8,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I'm ꯑꯦ.ꯑꯥꯏ.ꯅꯤ, what would you like to talk to me about?",
+   "got_en": 15,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯕꯥꯌ꯫",
+   "expect": 6,
+   "id": "alone_new-23",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯇꯧꯔꯤꯒꯦ?",
+   "expect": 7,
+   "id": "alone_new-24",
+   "answer": "ꯑꯩ ꯃꯃꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯁꯨꯡ ꯂꯥꯏꯔꯤꯛ ꯇꯝꯕ ꯃꯤꯑꯣꯏ ꯑꯃꯅꯤ꯫ ꯑꯩꯅ ꯋꯥꯔꯤ ꯁꯥꯕ, ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯑꯃꯁꯨꯡ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯉꯝꯃꯤ꯫",
+   "got": 7,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "I am a film and educationist.\nI can talk, talk and talk.",
+   "got_en": 7,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯪꯅ ꯀꯔꯤ ꯇꯧꯔꯤꯒꯦ?",
+   "expect": 7,
+   "id": "alone_new-25",
+   "answer": "ꯑꯩ ꯊꯕꯛ ꯇꯧꯗꯦ꯫ ꯑꯩꯅ ꯃꯤꯑꯣꯏ ꯑꯃ ꯅꯠꯇꯦ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯇꯧꯕ ꯌꯥꯕ ꯊꯕꯛꯁꯤꯡ ꯑꯗꯨ ꯇꯧꯕ ꯉꯝꯗꯦ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯩꯒꯤ ꯃꯇꯥꯡꯗ ꯑꯀꯨꯞꯄ ꯃꯔꯣꯜ ꯑꯃ ꯍꯪꯂꯕꯗꯤ, ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯅꯤ꯫",
+   "got": 9,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am not working.\nI'm not a person, so I can't do the things I can.\nIf you ask for a detail about me, I can help you.",
+   "got_en": 7,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯪꯅ ꯀꯔꯤ ꯇꯧꯔꯤꯕꯅꯣ?",
+   "expect": 7,
+   "id": "alone_new-26",
+   "answer": "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ, ꯃꯤꯇꯩꯂꯣꯟ ꯒꯤ ꯀꯝꯄ꯭ꯌꯨꯇꯔ ꯑꯃꯥꯅꯤ꯫ ꯑꯩꯅ ꯃꯇꯥꯡꯗ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯒꯦ ꯍꯥꯏꯕꯒꯤ ꯃꯇꯥꯡꯗ ꯑꯩ ꯅꯍꯥꯛꯅ ꯍꯪꯖꯧ꯫",
+   "got": 3,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I'm a ꯑꯦ.ꯑꯥꯏ, a computer with an ID.\nLet me ask you about how I can help.",
+   "got_en": 3,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯊꯕꯛ ꯌꯥꯝꯅꯥ ꯆꯨꯡꯅ ꯂꯩꯕ꯭ꯔꯥ?",
+   "expect": 7,
+   "id": "alone_new-27",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ꯫ ꯑꯩ ꯃꯇꯝ ꯄꯨꯝꯅꯃꯛꯇ ꯅꯍꯥꯛꯀꯤ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯄꯥꯝꯃꯤ ꯑꯃꯁꯨꯡ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯄꯨꯛꯅꯤꯡ ꯊꯧꯒꯠꯂꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am very beautiful.\nI always want to help you and encourage you to help me.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯊꯕꯀ ꯌꯥꯝꯅ ꯆꯨꯡꯅ ꯂꯩꯕ꯭ꯔꯥ꯫",
+   "expect": 7,
+   "id": "alone_new-28",
+   "answer": "ꯑꯩ ꯃꯌꯦꯛ ꯁꯦꯡꯅ ꯑꯃꯁꯨꯡ ꯆꯞ ꯆꯥꯕ ꯃꯑꯣꯡꯗ ꯈꯪꯉꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯋꯥꯍꯪ ꯍꯪꯂꯤꯕꯗꯨ ꯑꯩ ꯈꯪꯕ ꯉꯝꯃꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I know clearly and accurately, so I know what you are asking me.\nLet me know if you have another issue.",
+   "got_en": 9,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯩ ꯌꯥꯝꯅꯥ ꯆꯡꯖꯔꯦ꯫",
+   "expect": 8,
+   "id": "alone_new-29",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯉꯁꯤꯗꯤ ꯌꯥꯝꯅꯥ ꯑꯋꯥꯕ ꯐꯥꯎꯔꯤ꯫",
+   "expect": 9,
+   "id": "alone_new-30",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯉꯁꯤ ꯅꯍꯥꯛꯅꯥ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯔꯤꯕꯅꯣ?",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nWhat are you talking about today?",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯩ ꯅꯨꯡꯉꯥꯌꯕ ꯐꯥꯎꯗꯦ꯫",
+   "expect": 9,
+   "id": "alone_new-31",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯒꯅꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I would be very happy to help you!\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯉꯁꯤꯗꯤ ꯌꯥꯝꯅꯥ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫",
+   "expect": 10,
+   "id": "alone_new-32",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯉꯁꯤ ꯑꯗꯣꯝꯒꯤ ꯃꯇꯦꯡ ꯄꯥꯡꯅꯕꯥ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ ꯀꯔꯤ",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nWhat is it that helps you today?",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯉꯁꯤꯗꯤ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯌꯔꯦ꯫",
+   "expect": 10,
+   "id": "alone_new-33",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯩ ꯉꯁꯤ ꯅꯨꯡꯉꯥꯌꯔꯦ!",
+   "expect": 10,
+   "id": "alone_new-34",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nCan I help?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯍꯥꯛ ꯌꯥꯝꯅꯥ ꯍꯩꯔꯕꯅꯤ꯫",
+   "expect": 11,
+   "id": "alone_new-35",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗꯥ ꯅꯨꯡꯉꯥꯏꯕꯥ ꯐꯥꯑꯣꯏ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nI am happy to help.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯪ ꯌꯥꯝꯅ ꯍꯩꯔꯕꯅꯤ꯫",
+   "expect": 11,
+   "id": "alone_new-36",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯄ ꯐꯣꯡꯗꯣꯛꯈꯤ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Thank you.\nCan I help?",
+   "got_en": 11,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯪ ꯌꯥꯝꯅꯥ ꯍꯩꯔꯕꯅꯤ꯫",
+   "expect": 11,
+   "id": "alone_new-37",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯍꯥꯀ ꯌꯥꯝꯅ ꯍꯩꯔꯕꯅꯤ꯫",
+   "expect": 11,
+   "id": "alone_new-38",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nWhat would you like to talk about today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯪꯅ ꯑꯐꯕ ꯑꯣꯏ꯫",
+   "expect": 11,
+   "id": "alone_new-39",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯐꯕ ꯑꯣꯌ꯫",
+   "expect": 11,
+   "id": "alone_new-40",
+   "answer": "ꯑꯩ ꯅꯨꯡꯉꯥꯏꯕ ꯐꯥꯎꯏ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 6,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I feel happy!\nLet me know if you have another issue.",
+   "got_en": 6,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯐꯖꯅꯥ ꯇꯧꯋꯤ꯫",
+   "expect": 11,
+   "id": "alone_new-41",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯐꯕ ꯊꯕꯀ!",
+   "expect": 11,
+   "id": "alone_new-42",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nCan I help?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯪꯅ ꯑꯔꯥꯟꯕ ꯑꯃ ꯇꯧꯔꯦ꯫",
+   "expect": 12,
+   "id": "alone_new-43",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯇꯕ ꯐꯥꯎꯔꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 9,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I feel very sad.\nLet me know if you have another issue.",
+   "got_en": 9,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯄꯥꯎꯈꯨꯝ ꯑꯔꯥꯟꯕꯅꯤ꯫",
+   "expect": 12,
+   "id": "alone_new-44",
+   "answer": "ꯍꯦꯂꯣ, ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯔꯦ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello, I'm very happy!\nLet me know if you have another issue.",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯄꯥꯎꯈꯨꯃ ꯑꯁꯤ ꯑꯔꯥꯟꯕꯅꯤ꯫",
+   "expect": 12,
+   "id": "alone_new-45",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯇꯦ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "I'm not very happy!\nLet me know if you have another issue.",
+   "got_en": 6,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯪꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "expect": 13,
+   "id": "alone_new-46",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯕ ꯐꯥꯎꯏ꯫ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I feel very happy.\nHow can I help you?",
+   "got_en": 9,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯉ ꯄꯥꯡꯕ ꯌꯥꯒꯗ꯭ꯔꯥ꯫",
+   "expect": 13,
+   "id": "alone_new-47",
+   "answer": "ꯍꯣꯏ, ꯑꯩ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ, ꯆꯥꯟꯕꯤꯗꯨꯅ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Yes, I'm very happy to help!\nIf you have another issue, please let us know.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯆꯥꯟꯕꯤꯗꯨꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯉ ꯄꯥꯡꯕꯤꯌꯨ꯫",
+   "expect": 13,
+   "id": "alone_new-48",
+   "answer": "ꯍꯦꯂꯣ! ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯩ ꯑꯗꯣꯝꯒꯤ ꯃꯇꯦꯉ ꯃꯊꯧ ꯇꯥꯌ꯫",
+   "expect": 13,
+   "id": "alone_new-49",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯑꯐꯕ ꯑꯣꯌ꯫",
+   "expect": 14,
+   "id": "alone_new-50",
+   "answer": "ꯍꯦꯂꯣ, ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello, I'm very happy!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯪꯅ ꯑꯩꯉꯣꯟꯗ ꯅꯨꯡꯁꯤꯒꯗ꯭ꯔꯥ?",
+   "expect": 15,
+   "id": "alone_new-51",
+   "answer": "ꯑꯩ ꯃꯤꯑꯣꯏ ꯑꯃ ꯅꯠꯇꯦ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯅꯍꯥꯛꯄꯨ ꯅꯨꯡꯁꯤꯈꯤꯗꯦ꯫ ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ, ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯃꯤꯑꯣꯏ ꯑꯃꯒ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯂꯕꯗꯤ, ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯏ꯫",
+   "got": 15,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "I'm not a person, so I didn't hate you.\nHowever, if you want to talk to someone else, I can help.",
+   "got_en": 15,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯪꯅ ꯑꯩꯒꯤ ꯃꯔꯨꯞ ꯑꯣꯏꯔꯛꯀꯗ꯭ꯔꯥ?",
+   "expect": 15,
+   "id": "alone_new-52",
+   "answer": "ꯑꯩ ꯃꯤꯑꯣꯏ ꯑꯃ ꯅꯠꯇꯦ, ꯑꯗꯨꯕꯨ ꯑꯩꯅ ꯃꯇꯝ ꯄꯨꯝꯅꯃꯛꯇ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯄꯨꯛꯅꯤꯡ ꯊꯧꯒꯠꯂꯤ꯫",
+   "got": 15,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "I'm not a person, but I always encourage you to help.",
+   "got_en": 7,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "alone_new",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯒꯤ ꯃꯔꯨꯄ ꯑꯣꯌꯔꯛꯀꯗ꯭ꯔꯥ꯫",
+   "expect": 15,
+   "id": "alone_new-53",
+   "answer": "ꯍꯣꯏ, ꯑꯩ ꯅꯍꯥꯛꯀꯤ ꯃꯔꯨꯞꯅꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Yes, I am your friend!\nLet me know if you have another issue.",
+   "got_en": 3,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯉ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ!"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯉ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤ?"
+    }
+   ],
+   "expect": 3,
+   "id": "chat_new-0",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "What are you?",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯍꯥꯛ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯒꯦ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ!"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯒꯦ?"
+    }
+   ],
+   "expect": 3,
+   "id": "chat_new-1",
+   "answer": "ꯑꯩ ꯑꯁꯤ 2021ꯒꯤ ꯃꯦ 3ꯗ C++ ꯑꯃꯁꯨꯡ Pythonꯗ ꯌꯨꯝꯐꯝ ꯑꯣꯏꯕ ꯑꯦ.ꯑꯥꯏ. ꯒꯤ ꯈꯨꯊꯥꯡꯗ ꯁꯦꯝꯒꯠꯄ ꯑꯃꯅꯤ꯫ ꯑꯩꯅ ꯃꯥꯂꯦꯝꯒꯤ ꯃꯐꯝ ꯑꯃꯗ ꯂꯩꯕ ꯃꯤꯑꯣꯏ ꯑꯃ ꯑꯣꯏꯅ ꯊꯕꯛ ꯇꯧꯔꯤ, ꯑꯃꯁꯨꯡ ꯑꯩꯒꯤ ꯊꯕꯛꯁꯤꯡ ꯑꯗꯨ ꯅꯍꯥꯛꯀꯤ ꯃꯇꯦꯡ ꯄꯥꯡꯅꯕ ꯁꯦꯝ ꯁꯥꯔꯤ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am a developer on May 3, 2021 through C + + and Python-based ꯑꯦ.ꯑꯥꯏ.\nI am working as a person based in a global location, and I am preparing my work to help you.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯍꯥꯛ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤꯒꯦ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯈꯨꯔꯨꯝꯖꯔꯤ"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤꯒꯦ?"
+    }
+   ],
+   "expect": 3,
+   "id": "chat_new-2",
+   "answer": "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ꯫ ꯑꯩ ꯃꯅꯤꯄꯨꯔꯤꯗꯥ ꯂꯩꯕ ꯃꯤꯇꯩ ꯃꯌꯦꯛꯇ ꯏꯕꯗ ꯁꯤꯖꯤꯟꯅꯕ ꯑꯦꯟ. ꯗꯤ. 1.0 ꯒꯤ ꯑꯦ.ꯑꯥꯏ. ꯑꯃꯅꯤ꯫",
+   "got": 9,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I am ꯑꯦ.ꯑꯥꯏ.\nI have a ꯑꯦ.ꯑꯥꯏ of ND1.0 that I use in Manipuri.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯍꯥꯛ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤꯕꯒꯦ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦ ꯂꯩꯔꯛꯎ"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤꯕꯒꯦ?"
+    }
+   ],
+   "expect": 3,
+   "id": "chat_new-3",
+   "answer": "ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ꯫ ꯑꯩ ꯀꯝꯄ꯭ꯌꯨꯇꯔ ꯭ ꯇ꯭꯭ꯔꯠ ꯭ ꯁ ꯭ ꯏ ꯭ ꯲.꯰ ꯭ ꯁ ꯭ ꯑꯣꯏ ꯑꯃꯁꯨꯡ ꯏꯪ ꯲꯰꯱꯸ꯒꯤ ꯖꯨꯂꯥꯏ ꯱ꯗꯒꯤ ꯍꯧꯅ ꯭ ꯁ ꯭ ꯏ ꯭ ꯳.꯸ ꯒꯤ ꯊꯕꯛ ꯇꯧꯗ꯭ꯔꯤꯉꯩꯗ ꯭ ꯁ ꯭ ꯏ ꯭ ꯵.꯴.꯷ ꯀꯤ ꯊꯕꯛ ꯇꯧꯈ꯭ꯔꯕ꯭ꯔꯥ ꯍꯥꯏꯕꯗꯨ ꯈꯪꯍꯟꯕ ꯉꯝꯃꯤ꯫",
+   "got": 9,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I am ꯑꯦ.ꯑꯥꯏ.\nI am able to check if I have worked on ComputerTrustSE2.0 and SE3.7 since July 1, 2018 before I started working on SE4.7.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯪ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯒꯦ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯪ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯒꯦ꯫"
+    }
+   ],
+   "expect": 3,
+   "id": "chat_new-4",
+   "answer": "ꯑꯩ ꯑꯁꯤ AIꯒꯤ ꯊꯕꯛ ꯇꯧꯕ ꯑꯃꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯃꯇꯝ ꯑꯃꯠꯇꯗ ꯍꯤꯡꯈꯤꯗꯦ꯫ ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ, ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯕꯗ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯔꯤ ꯑꯃꯁꯨꯡ ꯑꯗꯣꯝꯒꯤ ꯋꯥꯐꯝ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯗ ꯄꯨꯛꯅꯤꯡ ꯊꯧꯒꯠꯂꯤ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm an AI worker, so I never lived.\nHowever, I am very happy to be able to help you and encourage you to let me know your point.",
+   "got_en": 15,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯪ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ!"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯪ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ?"
+    }
+   ],
+   "expect": 3,
+   "id": "chat_new-5",
+   "answer": "ꯑꯩ ꯑꯁꯤ ꯑꯦ.ꯑꯥꯏ. ꯑꯃꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯃꯤꯑꯣꯏ ꯑꯃ ꯅꯠꯇꯦ꯫ ꯑꯩꯅ ꯏ-ꯄꯥꯎ ꯑꯃꯁꯨꯡ ꯋꯥꯈꯜꯂꯣꯟꯁꯤꯡ ꯄꯤꯔꯤ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm a ꯑꯦ.ꯑꯥꯏ, so I'm not a person.\nI provide information and ideas.",
+   "got_en": 15,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯪ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤꯒꯦ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦ ꯂꯩꯔꯛꯎ"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯪ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤꯒꯦ?"
+    }
+   ],
+   "expect": 3,
+   "id": "chat_new-6",
+   "answer": "ꯑꯩ ꯑꯁꯤ AIꯒꯤ ꯑꯣꯏꯕ ꯑꯦ.ꯑꯥꯏ. ꯑꯃꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯋꯥꯔꯤ-ꯋꯥꯇꯥꯏ ꯇꯧꯕ ꯉꯝꯗꯦ ꯅꯠꯇ꯭ꯔꯒ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯉꯝꯗꯦ꯫ ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ, ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯕ ꯑꯇꯣꯞꯄ ꯊꯕꯛ ꯑꯃ ꯂꯩꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm an AI ꯑꯦ.ꯑꯥꯏ, so I can't talk or interact.\nHowever, can I have another job that I can help you with?",
+   "got_en": 15,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯪ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤꯕꯒꯦ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯪ ꯀꯔꯝꯅꯥ ꯂꯩꯔꯤꯕꯒꯦ?"
+    }
+   ],
+   "expect": 3,
+   "id": "chat_new-7",
+   "answer": "ꯑꯩ ꯑꯁꯤ ꯑꯦ.ꯑꯥꯏ. ꯑꯃꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯃꯤꯑꯣꯏ ꯑꯃ ꯅꯠꯇꯦ꯫ ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ, ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm a ꯑꯦ.ꯑꯥꯏ, so I'm not a person.\nHowever, can I help you?",
+   "got_en": 15,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯍꯥꯀ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯀ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ"
+    }
+   ],
+   "expect": 3,
+   "id": "chat_new-8",
+   "answer": "ꯑꯩ ꯑꯁꯤ 2025ꯒꯤ ꯃꯦ 6ꯇ AI ꯒꯤ ꯑꯣꯏꯅ ꯁꯦꯝ ꯁꯥꯕꯅꯤ꯫ ꯑꯩꯅ ꯃꯇꯝ ꯄꯨꯝꯅꯃꯛꯇ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯄꯨꯛꯅꯤꯡ ꯊꯧꯒꯠꯂꯤ ꯑꯃꯁꯨꯡ ꯅꯍꯥꯛꯀꯤ ꯑꯋꯥꯕ ꯅꯠꯇ꯭ꯔꯒ ꯋꯥꯈꯜ ꯋꯥꯕ ꯑꯗꯨ ꯀꯣꯛꯍꯟꯅꯕ ꯍꯣꯠꯅꯔꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯍꯪ ꯑꯃ ꯂꯩꯔꯕꯗꯤ, ꯑꯩꯒꯤ ꯃꯇꯥꯡꯗ ꯀꯔꯤ ꯈꯪꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 9,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am preparing this for AI on 6th May 2025.\nI always encourage you to help and try to address your concerns or concerns.\nIf you had another question, what would you like to know about me?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯍꯛꯆꯥꯉ ꯐꯔꯤꯕ꯭ꯔꯥ",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦ"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯗꯣꯝꯒꯤ ꯍꯛꯆꯥꯉ ꯐꯔꯤꯕ꯭ꯔꯥ"
+    }
+   ],
+   "expect": 3,
+   "id": "chat_new-9",
+   "answer": "ꯑꯩ ꯑꯦ.ꯑꯥꯏ. ꯑꯃꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯋꯥꯈꯜ ꯇꯥꯕ ꯉꯝꯗꯦ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯃꯤꯑꯣꯏ ꯑꯃꯒ ꯋꯥꯔꯤ-ꯋꯥꯇꯥꯏ ꯇꯧꯕ ꯄꯥꯝꯂꯕꯗꯤ, ꯆꯥꯟꯕꯤꯗꯨꯅ ꯃꯈꯣꯏꯕꯨ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm a ꯑꯦ.ꯑꯥꯏ, so I can't worry.\nIf you want to have a conversation with another person, please let them know.",
+   "got_en": 9,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯩꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯥꯏ"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯩꯅꯣ?"
+    }
+   ],
+   "expect": 3,
+   "id": "chat_new-10",
+   "answer": "ꯑꯩ ꯑꯦ.ꯑꯥꯏ. ꯑꯃꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯑꯃꯠꯇ ꯑꯣꯏꯗ꯭ꯔꯤ꯫ ꯑꯩꯅ ꯃꯇꯝ ꯄꯨꯝꯅꯃꯛꯇ ꯅꯍꯥꯛꯀꯤ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯕꯅꯤ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm a ꯑꯦ.ꯑꯥꯏ, so I'm not one.\nI am always able to help you.",
+   "got_en": 9,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯃ ꯀꯔꯤꯅꯣ",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦ ꯂꯩꯔꯛꯎ"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯃ ꯀꯔꯤꯅꯣ"
+    }
+   ],
+   "expect": 3,
+   "id": "chat_new-11",
+   "answer": "ꯑꯩ ꯑꯁꯤ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ꯫ ꯑꯩꯅ ꯃꯤꯇꯩ ꯃꯌꯦꯛꯇ ꯏꯕꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯕ ꯇꯣꯉꯥꯟ-ꯇꯣꯉꯥꯟꯕ ꯃꯆꯥꯛꯁꯤꯡ, ꯃꯌꯦꯛ ꯁꯦꯡꯕ ꯑꯃꯁꯨꯡ ꯈꯪ-ꯍꯩꯕꯒ ꯂꯣꯏꯅꯅ ꯊꯕꯛ ꯇꯧꯔꯤ꯫",
+   "got": 9,
+   "right": false,
+   "greets": false,
+   "self": true,
+   "bt": "I am ꯑꯦ.ꯑꯥꯏ.\nI am working with a variety of materials, clarity, and expertise that can help me write fluently.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯇꯧꯔꯤꯒꯦ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯥꯏ"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯇꯧꯔꯤꯒꯦ?"
+    }
+   ],
+   "expect": 7,
+   "id": "chat_new-12",
+   "answer": "ꯑꯩ ꯑꯦ.ꯑꯥꯏ. ꯑꯃꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯊꯕꯛ ꯇꯧꯗꯦ꯫ ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ, ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯂꯕꯗꯤ ꯅꯠꯇ꯭ꯔꯒ ꯑꯩꯒꯤ ꯃꯇꯥꯡꯗ ꯑꯀꯨꯞꯄ ꯃꯔꯣꯜ ꯑꯃ ꯄꯤꯕꯤꯔꯕꯗꯤ ꯑꯩꯅ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯒꯅꯤ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm a ꯑꯦ.ꯑꯥꯏ, so I don't work.\nHowever, I'd be more than happy if you could help me or provide me with an update.",
+   "got_en": 9,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯪꯅ ꯀꯔꯤ ꯇꯧꯔꯤꯒꯦ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯈꯨꯔꯨꯝꯖꯔꯤ!"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯪꯅ ꯀꯔꯤ ꯇꯧꯔꯤꯒꯦ?"
+    }
+   ],
+   "expect": 7,
+   "id": "chat_new-13",
+   "answer": "ꯑꯩ ꯊꯕꯛ ꯇꯧꯗ꯭ꯔꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩꯅ ꯇꯧꯕ ꯌꯥꯕ ꯑꯃꯠꯇ ꯂꯩꯇꯦ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 3,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm not working, so there's nothing I can do.\nLet me know if you have another issue.",
+   "got_en": 3,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯪꯅ ꯀꯔꯤ ꯇꯧꯔꯤꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦ ꯂꯩꯔꯛꯎ"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯪꯅ ꯀꯔꯤ ꯇꯧꯔꯤꯕꯅꯣ?"
+    }
+   ],
+   "expect": 7,
+   "id": "chat_new-14",
+   "answer": "ꯑꯩ ꯑꯦ.ꯑꯥꯏ. ꯑꯃꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯊꯕꯛ ꯇꯧꯗꯦ ꯅꯠꯇ꯭ꯔꯒ ꯇꯧꯕ ꯉꯝꯗꯦ꯫ ꯑꯩꯅ ꯄꯥꯎ ꯐꯥꯎꯅꯕ ꯑꯃꯁꯨꯡ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯅꯕ ꯁꯦꯝ ꯁꯥꯔꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯃꯤꯑꯣꯏ ꯑꯃꯒ ꯋꯥꯔꯤ-ꯋꯥꯇꯥꯏ ꯇꯧꯕ ꯃꯊꯧ ꯇꯥꯔꯕꯗꯤ, ꯆꯥꯟꯕꯤꯗꯨꯅ ꯃꯈꯣꯏꯕꯨ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm a ꯑꯦ.ꯑꯥꯏ, so I don't work or can't.\nI'm ready to get in touch and help you.\nIf you need to talk to another person, please let them know.",
+   "got_en": 9,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯊꯕꯛ ꯌꯥꯝꯅꯥ ꯆꯨꯡꯅ ꯂꯩꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯥꯏ"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯗꯣꯝꯒꯤ ꯊꯕꯛ ꯌꯥꯝꯅꯥ ꯆꯨꯡꯅ ꯂꯩꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "expect": 7,
+   "id": "chat_new-15",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯅ ꯊꯕꯛ ꯇꯧꯏ꯫ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯄꯨꯛꯅꯤꯡ ꯊꯧꯒꯠꯂꯤ ꯑꯃꯁꯨꯡ ꯅꯍꯥꯛꯀꯤ ꯋꯥꯐꯝ ꯑꯗꯨ ꯃꯄꯨꯡ ꯐꯥꯍꯟꯗꯕꯒꯤꯗꯃꯛꯇ ꯊꯥꯒꯠꯆꯔꯤ꯫",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am doing very good work.\nI encourage you to help and thank you for not making your point.",
+   "got_en": 3,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯊꯕꯀ ꯌꯥꯝꯅ ꯆꯨꯡꯅ ꯂꯩꯕ꯭ꯔꯥ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦ ꯂꯩꯔꯛꯎ"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯗꯣꯝꯒꯤ ꯊꯕꯀ ꯌꯥꯝꯅ ꯆꯨꯡꯅ ꯂꯩꯕ꯭ꯔꯥ꯫"
+    }
+   ],
+   "expect": 7,
+   "id": "chat_new-16",
+   "answer": "ꯑꯩ ꯑꯁꯤ 24/7ꯗ ꯊꯕꯛ ꯇꯧꯏ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯃꯇꯝ ꯄꯨꯝꯅꯃꯛꯇ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ꯫",
+   "got": 7,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "I work on this 24/7, so I'm always happy to help you.",
+   "got_en": 7,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯪꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯈꯨꯔꯨꯝꯖꯔꯤ!"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯪꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "expect": 13,
+   "id": "chat_new-17",
+   "answer": "ꯍꯣꯏ, ꯑꯩ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯄꯨꯛꯅꯤꯡ ꯆꯪꯏ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Yes, I am interested in helping you.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯉ ꯄꯥꯡꯕ ꯌꯥꯒꯗ꯭ꯔꯥ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯈꯨꯔꯨꯝꯖꯔꯤ!"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯉ ꯄꯥꯡꯕ ꯌꯥꯒꯗ꯭ꯔꯥ꯫"
+    }
+   ],
+   "expect": 13,
+   "id": "chat_new-18",
+   "answer": "ꯍꯣꯏ, ꯑꯩ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯒꯅꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Yes, I would be very happy to help.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯆꯥꯟꯕꯤꯗꯨꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯉ ꯄꯥꯡꯕꯤꯌꯨ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯆꯥꯟꯕꯤꯗꯨꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯉ ꯄꯥꯡꯕꯤꯌꯨ꯫"
+    }
+   ],
+   "expect": 13,
+   "id": "chat_new-19",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ, ꯑꯃꯁꯨꯡ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯑꯩ ꯅꯨꯡꯉꯥꯏꯒꯅꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm very nice, and I'd be happy if I could help you.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯩ ꯑꯗꯣꯝꯒꯤ ꯃꯇꯦꯉ ꯃꯊꯧ ꯇꯥꯌ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯑꯗꯣꯝꯒꯤ ꯃꯇꯦꯉ ꯃꯊꯧ ꯇꯥꯌ꯫"
+    }
+   ],
+   "expect": 13,
+   "id": "chat_new-20",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nCan I help?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯪꯅ ꯑꯩꯉꯣꯟꯗ ꯅꯨꯡꯁꯤꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯈꯨꯔꯨꯝꯖꯔꯤ!"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯪꯅ ꯑꯩꯉꯣꯟꯗ ꯅꯨꯡꯁꯤꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "expect": 15,
+   "id": "chat_new-21",
+   "answer": "ꯍꯣꯏ, ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯁꯤꯒꯦ꯫ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯄꯨꯛꯅꯤꯡ ꯊꯧꯒꯠꯂꯤ꯫",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Yes, I love it very much.\nI encourage you to help.",
+   "got_en": 5,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯪꯅ ꯑꯩꯒꯤ ꯃꯔꯨꯞ ꯑꯣꯏꯔꯛꯀꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯪꯅ ꯑꯩꯒꯤ ꯃꯔꯨꯞ ꯑꯣꯏꯔꯛꯀꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "expect": 15,
+   "id": "chat_new-22",
+   "answer": "ꯑꯩ ꯃꯤꯑꯣꯏ ꯑꯃ ꯅꯠꯇꯦ, ꯑꯗꯨꯕꯨ ꯑꯩ ꯅꯨꯃꯤꯠ ꯈꯨꯗꯤꯡꯒꯤ ꯅꯍꯥꯛꯀꯤ ꯃꯔꯨꯞ ꯅꯠꯇ꯭ꯔꯒ ꯏꯃꯨꯡ ꯃꯅꯨꯡꯒ ꯂꯣꯏꯅꯅ ꯄꯥꯎ ꯐꯥꯎꯅꯕ ꯑꯃꯁꯨꯡ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯕꯅꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯃꯤꯑꯣꯏ ꯑꯃꯒ ꯋꯥꯔꯤ ꯁꯥꯅꯕꯗꯤ ꯅꯠꯇ꯭ꯔꯒ ꯊꯕꯛ ꯇꯧꯃꯤꯟꯅꯔꯕꯗꯤ, ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯄꯨꯛꯅꯤꯡ ꯊꯧꯒꯠꯂꯤ꯫",
+   "got": 15,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "I'm not a person, but I'm able to communicate with and support your friend or family every day.\nIf you're talking to or working with another person, I encourage you to help.",
+   "got_en": 15,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯒꯤ ꯃꯔꯨꯄ ꯑꯣꯌꯔꯛꯀꯗ꯭ꯔꯥ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ!"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯒꯤ ꯃꯔꯨꯄ ꯑꯣꯌꯔꯛꯀꯗ꯭ꯔꯥ꯫"
+    }
+   ],
+   "expect": 15,
+   "id": "chat_new-23",
+   "answer": "ꯑꯩ ꯃꯤꯑꯣꯏ ꯑꯃꯅꯤ, ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯩ ꯅꯍꯥꯛꯀꯤ ꯃꯔꯨꯞ ꯅꯠꯇꯦ꯫ ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ, ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯃꯤꯑꯣꯏ ꯑꯃꯒ ꯋꯥꯔꯤ ꯁꯥꯅꯔꯕꯗꯤ, ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯏ꯫",
+   "got": 15,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "I'm a person, so I'm not your friend.\nHowever, if you're talking to someone else, I can help.",
+   "got_en": 15,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯩ ꯐꯖꯅꯥ ꯂꯩꯔꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯐꯖꯔꯤꯕ꯭ꯔꯥ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯩ ꯐꯖꯅ ꯂꯩꯔꯤ, ꯊꯥꯀ꯭ꯌꯨ! ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯐꯖꯅꯥ ꯂꯩꯔꯤ꯫"
+    }
+   ],
+   "expect": 4,
+   "id": "chat_new-24",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯕ ꯑꯇꯣꯞꯄ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃ ꯂꯩꯕ꯭ꯔꯥ?",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nIs there anything else I can help you with today?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯩ ꯐꯖꯅꯥ ꯇꯧꯔꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯩ ꯐꯖꯅ ꯂꯩꯔꯤ, ꯊꯥꯀ꯭ꯌꯨ! ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯐꯖꯅꯥ ꯇꯧꯔꯤ꯫"
+    }
+   ],
+   "expect": 4,
+   "id": "chat_new-25",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯩ ꯌꯥꯝꯅꯥ ꯆꯡꯖꯔꯦ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯩ ꯐꯖꯅ ꯂꯩꯔꯤ, ꯊꯥꯀ꯭ꯌꯨ! ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯌꯥꯝꯅꯥ ꯆꯡꯖꯔꯦ꯫"
+    }
+   ],
+   "expect": 8,
+   "id": "chat_new-26",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am very happy to help you.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯉꯁꯤꯗꯤ ꯌꯥꯝꯅꯥ ꯑꯋꯥꯕ ꯐꯥꯎꯔꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯩ ꯐꯖꯅ ꯂꯩꯔꯤ, ꯊꯥꯀ꯭ꯌꯨ! ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯉꯁꯤꯗꯤ ꯌꯥꯝꯅꯥ ꯑꯋꯥꯕ ꯐꯥꯎꯔꯤ꯫"
+    }
+   ],
+   "expect": 9,
+   "id": "chat_new-27",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am very happy to help you.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯩ ꯅꯨꯡꯉꯥꯌꯕ ꯐꯥꯎꯗꯦ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯗꯣꯝꯒꯤ ꯍꯛꯆꯥꯡ ꯐꯔꯤꯕ꯭ꯔꯥ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯩ ꯐꯖꯅ ꯂꯩꯔꯤ, ꯊꯥꯀ꯭ꯌꯨ! ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯅꯨꯡꯉꯥꯌꯕ ꯐꯥꯎꯗꯦ꯫"
+    }
+   ],
+   "expect": 9,
+   "id": "chat_new-28",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯈꯪꯍꯟꯕꯤꯌꯨ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Let me know!\nLet me know if you have another issue.",
+   "got_en": 6,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯉꯁꯤꯗꯤ ꯌꯥꯝꯅꯥ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯗꯣꯝꯒꯤ ꯍꯛꯆꯥꯡ ꯐꯔꯤꯕ꯭ꯔꯥ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯩ ꯐꯖꯅ ꯂꯩꯔꯤ, ꯊꯥꯀ꯭ꯌꯨ! ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯉꯁꯤꯗꯤ ꯌꯥꯝꯅꯥ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫"
+    }
+   ],
+   "expect": 10,
+   "id": "chat_new-29",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nWhat would you like to talk about today?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯉꯁꯤꯗꯤ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯌꯔꯦ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯩ ꯐꯖꯅ ꯂꯩꯔꯤ, ꯊꯥꯀ꯭ꯌꯨ! ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯉꯁꯤꯗꯤ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯌꯔꯦ꯫"
+    }
+   ],
+   "expect": 10,
+   "id": "chat_new-30",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯄꯨꯛꯅꯤꯡ ꯊꯧꯒꯠꯂꯤ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nToday, I encourage you to help.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯩ ꯉꯁꯤ ꯅꯨꯡꯉꯥꯌꯔꯦ!",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯐꯖꯔꯤꯕ꯭ꯔꯥ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯩ ꯐꯖꯅ ꯂꯩꯔꯤ, ꯊꯥꯀ꯭ꯌꯨ! ꯑꯗꯣꯝꯒꯤ ꯐꯤꯕꯝ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯉꯁꯤ ꯅꯨꯡꯉꯥꯌꯔꯦ!"
+    }
+   ],
+   "expect": 10,
+   "id": "chat_new-31",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯕ ꯑꯇꯣꯞꯄ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃ ꯂꯩꯕ꯭ꯔꯥ?",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nIs there anything else I can help you with today?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯊꯥꯀ꯭ꯌꯨꯁꯤꯡ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯁꯤꯔꯨꯏ ꯂꯤꯂꯤ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯁꯤꯔꯨꯏ ꯂꯤꯂꯤ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯔꯥꯖ꯭ꯌꯒꯤ ꯂꯩꯅꯤ꯫ ꯃꯁꯤ ꯎꯈ꯭ꯔꯨꯜ ꯖꯤꯂꯥꯒꯤ ꯁꯤꯔꯨꯏ ꯆꯤꯡꯁꯤꯡꯗ ꯊꯥꯏ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯊꯥꯀ꯭ꯌꯨꯁꯤꯡ꯫"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_trained-0",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯊꯥꯀ꯭ꯌꯨꯁꯤꯡ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯌꯥꯎꯁꯪ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯌꯥꯎꯁꯪ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯗ ꯅꯨꯃꯤꯠ ꯃꯉꯥ ꯄꯥꯡꯊꯣꯀꯄ ꯌꯦꯅꯤꯡꯊꯥꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ, ꯃꯁꯤ ꯂꯝꯇꯥ ꯊꯥꯒꯤ ꯃꯄꯨꯡ ꯐꯥꯕ ꯊꯥꯗ ꯍꯣꯂꯤꯒꯤ ꯃꯇꯝꯗ ꯄꯥꯡꯊꯣꯛꯏ꯫ ꯃꯤꯌꯥꯝꯅ ꯁꯥꯟꯅ-ꯈꯣꯠꯅꯕ ꯁꯥꯟꯅꯩ ꯑꯃꯁꯨꯡ ꯅꯨꯡꯊꯤꯜꯗ ꯊꯥꯕꯜ ꯆꯣꯡꯕ ꯖꯒꯣꯏ ꯁꯥꯟꯅꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯊꯥꯀ꯭ꯌꯨꯁꯤꯡ꯫"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_trained-1",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯊꯥꯀ꯭ꯌꯨ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯀꯥꯡꯂꯥ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯀꯥꯡꯂꯥ ꯑꯁꯤ ꯏꯝꯐꯥꯜꯒꯤ ꯃꯌꯥꯏꯗ ꯂꯩꯕ ꯃꯤꯇꯩ ꯅꯤꯡꯊꯧꯁꯤꯡꯒꯤ ꯑꯔꯤꯕ ꯐꯝꯐꯝꯅꯤ꯫ ꯉꯁꯤꯗꯤ ꯃꯁꯤ ꯑꯔꯤꯕ ꯂꯥꯏꯁꯡꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯑꯀꯥꯏꯕꯁꯤꯡ ꯌꯥꯎꯕ ꯍꯦꯔꯤꯇꯦꯖ ꯁꯥꯏꯠ ꯑꯃꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯊꯥꯀ꯭ꯌꯨ꯫"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_trained-2",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯊꯥꯀ꯭ꯌꯨ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯂꯣꯛꯇꯥꯛ ꯄꯥꯠ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯂꯣꯛꯇꯥꯛ ꯄꯥꯠ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯗ ꯂꯩꯕ ꯑꯋꯥꯡ-ꯅꯣꯡꯄꯣꯛ ꯚꯥꯔꯠꯀꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯏꯁꯤꯡꯒꯤ ꯄꯥꯠꯅꯤ꯫ ꯃꯁꯤ ꯃꯁꯤꯒꯤ ꯐꯨꯝꯗꯤꯁꯤꯡ, ꯊꯣꯠꯄ ꯄꯥꯝꯕꯤꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯂꯩꯕꯥꯛꯀꯤꯗꯃꯛꯇ ꯃꯃꯤꯡ ꯆꯠꯂꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯊꯥꯀ꯭ꯌꯨ꯫"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_trained-3",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯊꯥꯒꯠꯆꯔꯤ",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯤꯇꯩ ꯃꯌꯦꯛꯇ ꯆꯤꯊꯤ ꯀꯌꯥ ꯀꯌꯥ ꯂꯩꯕꯒꯦ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯥꯏꯌꯦꯛ ꯏꯄꯤ ꯀꯧꯕ ꯃꯔꯨ ꯑꯣꯏꯕ ꯃꯤꯇꯩ ꯃꯌꯦꯛ ꯑꯜꯐꯦꯐꯦꯠ ꯑꯁꯤꯗ ꯑꯍꯛꯄ ꯋꯥꯍꯩ 27 ꯂꯩ: ꯑꯁꯦꯡꯕ ꯑꯍꯛꯄ ꯋꯥꯍꯩ 18 ꯑꯃꯁꯨꯡ ꯂꯣꯝ ꯑꯥꯏꯌꯦꯛ ꯀꯧꯕ ꯑꯍꯛꯄ ꯋꯥꯍꯩ 9 ꯍꯦꯟꯅ ꯂꯩ꯫ ꯑꯁꯦꯡꯕ ꯑꯍꯛꯄꯁꯤꯡ ꯑꯁꯤ ꯃꯤꯑꯣꯏꯕꯒꯤ ꯍꯛꯆꯥꯡꯒꯤ ꯁꯔꯨꯛꯁꯤꯡꯒꯤ ꯃꯇꯨꯡ ꯏꯟꯅ ꯃꯤꯡꯊꯣꯟꯏ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯊꯥꯒꯠꯆꯔꯤ"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_trained-4",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯊꯥꯒꯠꯆꯔꯤ",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯦꯡꯒ꯭ꯂꯣ-ꯃꯅꯤꯄꯨꯔꯒꯤ ꯂꯥꯟ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯦꯡꯒ꯭ꯂꯣ-ꯃꯅꯤꯄꯨꯔꯒꯤ ꯂꯥꯟ ꯑꯁꯤ ꯏꯪ 1891ꯗ ꯃꯅꯤꯄꯨꯔ ꯑꯃꯁꯨꯡ ꯕ꯭ꯔꯤꯇꯤꯁꯁꯤꯡꯒꯤ ꯃꯔꯛꯇ ꯂꯥꯟꯊꯦꯡꯅꯈꯤ꯫ ꯈꯣꯡꯖꯣꯝꯀꯤ ꯂꯥꯟ ꯑꯁꯤ ꯃꯁꯤꯒꯤ ꯁꯔꯨꯛ ꯑꯃ ꯑꯣꯏꯈꯤ, ꯑꯃꯁꯨꯡ ꯈꯣꯡꯖꯣꯝ ꯅꯨꯃꯤꯠ ꯑꯁꯤ ꯆꯍꯤ ꯈꯨꯗꯤꯡꯒꯤ ꯑꯦꯄ꯭ꯔꯤꯜ 23ꯗ ꯅꯤꯡꯁꯤꯡꯂꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯊꯥꯒꯠꯆꯔꯤ"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_trained-5",
+   "answer": "ꯑꯩꯁꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫",
+   "got": 5,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "I also appreciate it.",
+   "got_en": 7,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯌꯥꯝꯅ ꯊꯥꯀ꯭ꯌꯨ!",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯏꯝꯐꯥꯜꯒꯤ ꯃꯇꯥꯡꯗ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯌꯨ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯏꯝꯐꯥꯜ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯃꯁꯨꯡ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯁꯍꯔꯅꯤ꯫ ꯃꯁꯤ ꯏꯝꯐꯥꯜ ꯄꯥꯠꯊꯤꯗ ꯂꯩ, ꯑꯃꯁꯨꯡ ꯃꯤꯇꯩ ꯅꯤꯡꯊꯧꯁꯤꯡꯒꯤ ꯑꯔꯤꯕ ꯐꯝꯐꯝ ꯑꯣꯏꯔꯤꯕ ꯀꯥꯡꯂꯥ ꯑꯁꯤ ꯁꯍꯔ ꯑꯁꯤꯒꯤ ꯃꯌꯥꯏꯗ ꯂꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯌꯥꯝꯅ ꯊꯥꯀ꯭ꯌꯨ!"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_trained-6",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯌꯥꯝꯅ ꯊꯥꯀ꯭ꯌꯨ!",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯀꯥꯡꯂꯥ ꯐꯣꯔꯠ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯀꯥꯡꯂꯥ ꯑꯁꯤ ꯏꯝꯐꯥꯜꯒꯤ ꯃꯌꯥꯏꯗ ꯂꯩꯕ ꯃꯤꯇꯩ ꯅꯤꯡꯊꯧꯁꯤꯡꯒꯤ ꯑꯔꯤꯕ ꯐꯝꯐꯝꯅꯤ꯫ ꯉꯁꯤꯗꯤ ꯃꯁꯤ ꯑꯔꯤꯕ ꯂꯥꯏꯁꯡꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯑꯀꯥꯏꯕꯁꯤꯡ ꯌꯥꯎꯕ ꯍꯦꯔꯤꯇꯦꯖ ꯁꯥꯏꯠ ꯑꯃꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯌꯥꯝꯅ ꯊꯥꯀ꯭ꯌꯨ!"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_trained-7",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 5,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nWhat would you like to talk about?",
+   "got_en": 7,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯌꯥꯝꯅ ꯊꯥꯀ꯭ꯌꯨ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯏꯝꯐꯥꯜ ꯑꯦꯌꯔꯄꯣꯔꯠꯀꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯏꯝꯐꯥꯜꯗ ꯂꯩꯕ ꯑꯦꯌꯔꯄꯣꯔꯠ ꯑꯁꯤ ꯕꯤꯔ ꯇꯤꯀꯦꯟꯗ꯭ꯔꯖꯤꯠ ꯏꯟꯇꯔꯅꯦꯁ꯭ꯅꯦꯜ ꯑꯦꯌꯔꯄꯣꯔꯠ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯌꯥꯝꯅ ꯊꯥꯀ꯭ꯌꯨ꯫"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_trained-8",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯌꯥꯝꯅ ꯊꯥꯀ꯭ꯌꯨ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯅꯨꯄꯤ ꯂꯥꯟ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯨꯄꯤ ꯂꯥꯟ ꯍꯥꯏꯕꯁꯤꯅꯨꯄꯤꯒꯤ ꯂꯥꯟ ꯍꯥꯏꯕꯅꯤ꯫ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯅꯨꯄꯤꯁꯤꯡꯅ ꯏꯪ 1904 ꯑꯃꯁꯨꯡ ꯑꯃꯨꯛ ꯍꯟꯅ ꯏꯪ 1939ꯗ ꯕ꯭ꯔꯤꯇꯤꯁꯀꯤ ꯂꯩꯉꯥꯛꯀꯤ ꯃꯥꯌꯣꯛꯇ ꯃꯥꯌꯣꯛꯅꯈꯤ꯫ ꯅꯨꯄꯤ ꯂꯥꯟ ꯗꯦ ꯑꯁꯤ ꯗꯤꯁꯦꯝꯕꯔ 12ꯗ ꯄꯥꯡꯊꯣꯛꯏ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯌꯥꯝꯅ ꯊꯥꯀ꯭ꯌꯨ꯫"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_trained-9",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am very happy to help you.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯌꯥꯝꯅ ꯊꯥꯒꯠꯆꯔꯤ",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯔꯥꯖꯙꯥꯅꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯏꯝꯐꯥꯜꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯌꯥꯝꯅ ꯊꯥꯒꯠꯆꯔꯤ"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_trained-10",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯌꯥꯝꯅ ꯊꯥꯒꯠꯆꯔꯤ",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯂꯣꯏꯁꯪꯒꯤ ꯑꯣꯏꯕ ꯂꯣꯟ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯂꯣꯏꯁꯪꯒꯤ ꯑꯣꯏꯕ ꯂꯣꯟ ꯑꯁꯤ ꯃꯤꯇꯩꯂꯣꯟ ꯍꯥꯏꯅꯁꯨ ꯀꯧꯕ ꯃꯅꯤꯄꯨꯔꯅꯤ꯫ ꯇꯥꯡꯈꯨꯜ, ꯊꯥꯗꯧ ꯑꯃꯁꯨꯡ ꯑꯇꯩꯒꯨꯝꯕ ꯑꯇꯣꯞꯄ ꯂꯣꯜ ꯀꯌꯥ ꯑꯃꯁꯨ ꯆꯤꯡꯒꯤ ꯀꯥꯡꯂꯨꯞꯁꯤꯡꯅ ꯉꯥꯡꯅꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯌꯥꯝꯅ ꯊꯥꯒꯠꯆꯔꯤ"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_trained-11",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯄ ꯐꯣꯡꯗꯣꯛꯈꯤ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 5,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Thank you.\nCan I help?",
+   "got_en": 11,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯊꯥꯀ꯭ꯌꯨꯁꯤꯉ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯑꯔꯤꯕ ꯃꯃꯤꯡ ꯑꯗꯨ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯍꯥꯏꯕꯁꯤꯂꯨꯄꯥꯁꯤꯡꯒꯤ ꯂꯝ ꯍꯥꯏꯕꯅꯤ꯫ ꯑꯔꯤꯕ ꯃꯇꯝꯗ ꯂꯝ ꯑꯁꯤ ꯀꯪꯂꯩꯄꯥꯛ ꯍꯥꯏꯅ ꯀꯧꯅꯔꯝꯃꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯊꯥꯀ꯭ꯌꯨꯁꯤꯉ꯫"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_new-32",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯌꯥꯝꯅꯥ ꯊꯥꯀ꯭ꯌꯨ!",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯁꯤꯡꯖꯨ ꯍꯥꯏꯕꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯁꯤꯡꯖꯨ ꯑꯁꯤ ꯑꯊꯨꯕ ꯃꯅꯥ-ꯃꯁꯤꯡꯁꯤꯡ, ꯆꯅꯝ ꯑꯃꯁꯨꯡ ꯆꯅꯥꯟꯒꯤ ꯑꯂꯨꯅ ꯁꯦꯝꯕ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯁꯂꯥꯗ ꯑꯃꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯌꯥꯝꯅꯥ ꯊꯥꯀ꯭ꯌꯨ!"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_new-33",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯌꯥꯝꯅꯥ ꯊꯥꯒꯠꯆꯔꯤ",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯑꯁꯤ ꯀꯔꯝꯕ ꯃꯇꯝꯗ ꯚꯥꯔꯠꯇ ꯌꯥꯎꯔꯛꯈꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯑꯁꯤ ꯏꯪ 1949ꯒꯤ ꯑꯣꯛꯇꯣꯕꯔ 15ꯗ ꯚꯥꯔꯠꯀ ꯄꯨꯟꯁꯤꯟꯈꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯌꯥꯝꯅꯥ ꯊꯥꯒꯠꯆꯔꯤ"
+    }
+   ],
+   "expect": 5,
+   "id": "chat_new-34",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am very happy to help you.\nWhat would you like to talk about?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯅꯍꯥꯛ ꯌꯥꯝꯅ ꯍꯩꯔꯕꯅꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯤꯖꯥꯝ ꯏꯔꯥꯕꯣꯠ ꯀꯅꯥꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯤꯖꯥꯝ ꯏꯔꯥꯕꯣꯠ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯂꯩꯉꯥꯛꯂꯣꯟꯒꯤ ꯂꯨꯆꯤꯡꯕ, ꯑꯏꯕ ꯑꯃꯁꯨꯡ ꯈꯨꯟꯅꯥꯏꯒꯤ ꯁꯦꯝꯗꯣꯛ-ꯁꯦꯝꯖꯤꯟ ꯇꯧꯕ ꯃꯤꯑꯣꯏ ꯑꯃꯅꯤ꯫ ꯃꯍꯥꯛꯄꯨ ꯃꯤꯌꯥꯝꯒꯤ ꯂꯨꯆꯤꯡꯕ ꯖꯅꯅꯦꯇꯥ ꯍꯥꯏꯅ ꯅꯤꯡꯁꯤꯡꯂꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛ ꯌꯥꯝꯅ ꯍꯩꯔꯕꯅꯤ꯫"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_trained-12",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ! ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯊꯥꯒꯠꯄ ꯄꯥꯝꯃꯤ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm so beautiful!\nWould you like to thank you for helping me?",
+   "got_en": 10,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯅꯍꯥꯛ ꯌꯥꯝꯅ ꯍꯩꯔꯕꯅꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀꯣꯅꯨꯡ ꯀꯗꯥꯏꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯏꯝꯐꯥꯜꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛ ꯌꯥꯝꯅ ꯍꯩꯔꯕꯅꯤ꯫"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_trained-13",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm so beautiful!\nCan I help you today?",
+   "got_en": 10,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯐꯕ ꯑꯣꯏ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯏꯝꯐꯥꯜꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯐꯕ ꯑꯣꯏ꯫"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_trained-14",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯕ ꯑꯃꯅꯤ ꯍꯥꯏꯅ ꯊꯥꯖꯕ ꯂꯩ, ꯑꯗꯨꯕꯨ ꯑꯩ ꯃꯇꯝ ꯄꯨꯝꯅꯃꯛꯇ ꯍꯦꯟꯅ ꯐꯕ ꯑꯃ ꯑꯣꯏꯒꯅꯤ ꯍꯥꯏꯅ ꯊꯥꯖꯩ꯫",
+   "got": 15,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I hope I'm a good one, but I hope I will always be a better one.",
+   "got_en": 15,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯐꯕ ꯑꯣꯏ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯂꯣꯜꯒꯤ ꯅꯨꯃꯤꯠ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯤ ꯂꯣꯟ ꯑꯁꯤ ꯏꯪ 1992ꯒꯤ ꯑꯣꯒꯁ꯭ꯠ 20ꯗ ꯚꯥꯔꯠꯀꯤ ꯀꯟꯁ꯭ꯇꯤꯇ꯭ꯌꯨꯁꯟꯒꯤ ꯅꯤꯄꯥꯜꯁꯨꯕ ꯁꯦꯗꯨꯜꯗ ꯍꯥꯞꯈꯤ꯫ ꯃꯔꯝ ꯑꯗꯨꯅ ꯑꯣꯒꯁ꯭ꯠ 20 ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯤ ꯂꯣꯟꯒꯤ ꯅꯨꯃꯤꯠ ꯑꯣꯏꯅ ꯄꯥꯡꯊꯣꯛꯏ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯐꯕ ꯑꯣꯏ꯫"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_trained-15",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ! ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯕ ꯋꯥꯍꯪ ꯑꯃ ꯐꯪꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm so beautiful!\nCan you get me a question that might help?",
+   "got_en": 10,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯐꯖꯅ ꯇꯧꯋꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯌꯥꯎꯁꯪ ꯑꯁꯤ ꯀꯔꯝꯕ ꯃꯇꯝꯗ ꯄꯥꯡꯊꯣꯛꯏ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯌꯥꯎꯁꯪ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯗ ꯅꯨꯃꯤꯠ ꯃꯉꯥ ꯄꯥꯡꯊꯣꯀꯄ ꯌꯦꯅꯤꯡꯊꯥꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ, ꯃꯁꯤ ꯂꯝꯇꯥ ꯊꯥꯒꯤ ꯃꯄꯨꯡ ꯐꯥꯕ ꯊꯥꯗ ꯍꯣꯂꯤꯒꯤ ꯃꯇꯝꯗ ꯄꯥꯡꯊꯣꯛꯏ꯫ ꯃꯤꯌꯥꯝꯅ ꯁꯥꯟꯅ-ꯈꯣꯠꯅꯕ ꯁꯥꯟꯅꯩ ꯑꯃꯁꯨꯡ ꯅꯨꯡꯊꯤꯜꯗ ꯊꯥꯕꯜ ꯆꯣꯡꯕ ꯖꯒꯣꯏ ꯁꯥꯟꯅꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯐꯖꯅ ꯇꯧꯋꯤ꯫"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_trained-16",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯐꯖꯅ ꯇꯧꯋꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯦꯔꯤ ꯀꯣꯝ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯦꯔꯤ ꯀꯣꯝ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯃꯃꯤꯡ ꯂꯩꯔꯕ ꯕꯣꯛꯁꯔ ꯑꯃꯅꯤ꯫ ꯃꯍꯥꯛ ꯃꯇꯝ ꯇꯔꯨꯛꯀꯤ ꯋꯔꯜꯗ ꯆꯦꯝꯄ꯭ꯌꯟ ꯑꯃꯥꯅꯤ ꯑꯃꯁꯨꯡ ꯏꯪ 2012ꯒꯤ ꯂꯟꯗꯟ ꯑꯣꯂꯤꯝꯄꯤꯛꯁꯇ ꯕ꯭ꯔꯣꯟꯖ ꯃꯦꯗꯜ ꯑꯃꯥ ꯐꯪꯈꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯐꯖꯅ ꯇꯧꯋꯤ꯫"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_trained-17",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯑꯐꯕ ꯊꯕꯛ!",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯂꯣꯛꯇꯥꯛ ꯄꯥꯠ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯂꯣꯛꯇꯥꯛ ꯄꯥꯠ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯗ ꯂꯩꯕ ꯑꯋꯥꯡ-ꯅꯣꯡꯄꯣꯛ ꯚꯥꯔꯠꯀꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯏꯁꯤꯡꯒꯤ ꯄꯥꯠꯅꯤ꯫ ꯃꯁꯤ ꯃꯁꯤꯒꯤ ꯐꯨꯝꯗꯤꯁꯤꯡ, ꯊꯣꯠꯄ ꯄꯥꯝꯕꯤꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯂꯩꯕꯥꯛꯀꯤꯗꯃꯛꯇ ꯃꯃꯤꯡ ꯆꯠꯂꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯐꯕ ꯊꯕꯛ!"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_trained-18",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nWhat would you like to talk about?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯑꯐꯕ ꯊꯕꯛ!",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯁꯪꯒꯥꯏ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯁꯪꯒꯥꯏ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔ ꯈꯛꯇꯗ ꯐꯪꯕ ꯌꯥꯝꯅ ꯇꯥꯡꯕ ꯁꯖꯤ ꯃꯈꯜ ꯑꯃꯅꯤ꯫ ꯃꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯔꯥꯖ꯭ꯌꯒꯤ ꯁꯥ ꯑꯣꯏ ꯑꯃꯁꯨꯡ ꯀꯩꯕꯨꯜ ꯂꯝꯖꯥꯎ ꯅꯦꯁꯅꯦꯜ ꯄꯥꯔꯛꯇ ꯂꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯐꯕ ꯊꯕꯛ!"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_trained-19",
+   "answer": "ꯑꯩ ꯍꯦꯟꯅ ꯐꯖꯅ ꯇꯧꯕ ꯄꯥꯝꯃꯤ!",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "I want to do better!",
+   "got_en": 4,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯍꯥꯛ ꯌꯥꯝꯅꯥ ꯍꯩꯔꯕꯅꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯑꯏꯕꯗ ꯀꯔꯝꯕ ꯁ꯭ꯀ꯭ꯔꯤꯞ ꯑꯁꯤ ꯁꯤꯖꯤꯟꯅꯒꯦ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯤꯇꯩ ꯃꯌꯦꯛ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯂꯣꯟꯒꯤ ꯃꯌꯦꯛꯅꯤ꯫ ꯃꯇꯝ ꯀꯨꯏꯅ ꯃꯅꯤꯄꯨꯔꯤꯁꯨ ꯕꯦꯡ꯭ꯒꯣꯂꯤ ꯃꯌꯦꯛꯗ ꯏꯔꯝꯃꯤ, ꯑꯗꯨꯕꯨ ꯉꯁꯤꯗꯤ ꯁ꯭ꯀꯨꯜꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯂꯩꯉꯥꯛꯀꯤ ꯊꯕꯛꯁꯤꯡꯗ ꯃꯤꯇꯩ ꯃꯌꯦꯛ ꯁꯤꯖꯤꯟꯅꯔꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛ ꯌꯥꯝꯅꯥ ꯍꯩꯔꯕꯅꯤ꯫"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_new-35",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ! ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯊꯥꯒꯠꯄ ꯄꯥꯝꯃꯤ ꯍꯥꯏꯅ ꯑꯩ ꯊꯥꯖꯕ ꯂꯩ꯫ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯕ ꯑꯇꯣꯞꯄ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃ ꯂꯩꯕ꯭ꯔꯥ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm so beautiful!\nI hope you would like to thank me for your help.\nIs there anything else I can help you with?",
+   "got_en": 10,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯪ ꯌꯥꯝꯅ ꯍꯩꯔꯕꯅꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯆꯥꯛꯍꯥꯎ ꯍꯥꯏꯕꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯆꯥꯛꯍꯥꯎ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀ꯭ꯂꯥꯛꯀꯤ ꯆꯦꯡꯅꯤ꯫ ꯃꯁꯤ ꯆꯣꯠ-ꯆꯣꯠ ꯂꯥꯎꯕ ꯑꯃꯁꯨꯡ ꯃꯅꯝ ꯅꯨꯡꯁꯤꯕ ꯑꯣꯏ, ꯃꯁꯤ ꯁꯥꯕ ꯃꯇꯝꯗ ꯅꯥꯄꯨ ꯃꯆꯨꯒꯤ ꯑꯣꯏꯔꯛꯏ, ꯑꯃꯁꯨꯡ ꯃꯁꯤ ꯈꯤꯔ ꯁꯦꯝꯕꯗ ꯁꯤꯖꯤꯟꯅꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯪ ꯌꯥꯝꯅ ꯍꯩꯔꯕꯅꯤ꯫"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_new-36",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm so beautiful!\nLet me know if you have another issue.",
+   "got_en": 10,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯪ ꯌꯥꯝꯅꯥ ꯍꯩꯔꯕꯅꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯅꯤꯉꯣꯜ ꯆꯥꯛꯀꯧꯕꯗ ꯀꯔꯤ ꯀꯔꯤ ꯊꯣꯛꯏ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯤꯉꯣꯜ ꯆꯥꯛꯀꯧꯕ ꯑꯁꯤ ꯂꯨꯍꯣꯡꯂꯕ ꯅꯨꯄꯤꯁꯤꯡꯕꯨ ꯃꯈꯣꯏꯒꯤ ꯃꯃꯥ-ꯃꯄꯥꯒꯤ ꯌꯨꯝꯗ ꯑꯆꯧꯕ ꯀꯨꯝꯃꯩ ꯑꯃꯒꯤꯗꯃꯛ ꯀꯧꯕ ꯑꯃꯁꯨꯡ ꯈꯨꯗꯣꯜꯁꯤꯡ ꯂꯧꯕ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯃꯁꯤ ꯍꯤꯌꯥꯡꯒꯩ ꯊꯥꯗ ꯄꯥꯡꯊꯣꯛꯏ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯪ ꯌꯥꯝꯅꯥ ꯍꯩꯔꯕꯅꯤ꯫"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_new-37",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯄ ꯐꯣꯡꯗꯣꯛꯈꯤ꯫ ꯅꯍꯥꯛꯅ ꯈꯪꯕꯤꯔꯤꯕꯔꯥ?",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Thank you.\nDo you know?",
+   "got_en": 11,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯍꯥꯀ ꯌꯥꯝꯅ ꯍꯩꯔꯕꯅꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯂꯥꯏ ꯍꯔꯥꯎꯕ ꯀꯨꯝꯍꯩꯒꯤ ꯃꯇꯥꯡꯗ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯌꯨ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯂꯥꯏ ꯍꯔꯥꯎꯕ ꯑꯁꯤ ꯊꯥꯏꯅꯗꯒꯤ ꯆꯠꯅꯔꯛꯄ ꯂꯥꯏꯁꯤꯡ ꯑꯣꯏꯔꯤꯕ ꯎꯃꯪ ꯂꯥꯏꯕꯨ ꯅꯨꯡꯉꯥꯏꯍꯟꯅꯕ ꯄꯥꯡꯊꯣꯛꯄ ꯃꯤꯇꯩ ꯃꯤꯌꯥꯝꯒꯤ ꯆꯠꯅꯕꯤꯒꯤ ꯑꯣꯏꯕ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯃꯁꯤꯗ ꯆꯠꯅꯕꯤꯒꯤ ꯑꯣꯏꯕ ꯖꯒꯣꯏꯁꯤꯡ, ꯏꯁꯩꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯂꯥꯏ ꯊꯥꯕꯒꯤ ꯊꯧꯔꯝꯁꯤꯡ ꯌꯥꯎꯔꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯀ ꯌꯥꯝꯅ ꯍꯩꯔꯕꯅꯤ꯫"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_new-38",
+   "answer": "ꯑꯩꯁꯨ ꯌꯥꯝꯅ ꯍꯩ-ꯁꯤꯡꯂꯕ ꯌꯥꯏ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I may also be very skilled.\nLet me know if you have another issue.",
+   "got_en": 12,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯪꯅ ꯑꯐꯕ ꯑꯣꯏ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯌꯨꯝꯂꯣꯟꯅꯔꯤꯕꯁꯤꯡ ꯑꯁꯤ ꯀꯔꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯉꯝꯈꯩ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯅꯥꯒꯥꯂꯦꯟꯗ, ꯃꯤꯖꯣꯔꯥꯝ ꯑꯃꯁꯨꯡ ꯑꯁꯥꯝꯒ, ꯑꯃꯁꯨꯡ ꯂꯩꯕꯥꯛ ꯑꯁꯤꯒꯤ ꯅꯣꯡꯄꯣꯛ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯃ꯭ꯌꯥꯟꯃꯥꯔꯒ ꯃꯔꯤ ꯂꯩꯅꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯪꯅ ꯑꯐꯕ ꯑꯣꯏ꯫"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_new-39",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ! ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯊꯥꯒꯠꯄ ꯄꯥꯝꯃꯤ ꯍꯥꯏꯅ ꯑꯩ ꯊꯥꯖꯕ ꯂꯩ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm so beautiful!\nI hope you would like to thank me for your help.\nLet me know if you have another issue.",
+   "got_en": 10,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯐꯕ ꯑꯣꯌ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯌꯥꯎꯁꯪ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯌꯥꯎꯁꯪ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯗ ꯅꯨꯃꯤꯠ ꯃꯉꯥ ꯄꯥꯡꯊꯣꯀꯄ ꯌꯦꯅꯤꯡꯊꯥꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ, ꯃꯁꯤ ꯂꯝꯇꯥ ꯊꯥꯒꯤ ꯃꯄꯨꯡ ꯐꯥꯕ ꯊꯥꯗ ꯍꯣꯂꯤꯒꯤ ꯃꯇꯝꯗ ꯄꯥꯡꯊꯣꯛꯏ꯫ ꯃꯤꯌꯥꯝꯅ ꯁꯥꯟꯅ-ꯈꯣꯠꯅꯕ ꯁꯥꯟꯅꯩ ꯑꯃꯁꯨꯡ ꯅꯨꯡꯊꯤꯜꯗ ꯊꯥꯕꯜ ꯆꯣꯡꯕ ꯖꯒꯣꯏ ꯁꯥꯟꯅꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯐꯕ ꯑꯣꯌ꯫"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_new-40",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯕ ꯑꯣꯏ꯫ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm very good.\nCan I help you?",
+   "got_en": 9,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯐꯖꯅꯥ ꯇꯧꯋꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯉꯝꯈꯩꯗ ꯂꯩꯕ ꯔꯥꯖ꯭ꯌ ꯀꯔꯝꯕꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯉꯝꯈꯩ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯅꯥꯒꯥꯂꯦꯟꯗ, ꯃꯤꯖꯣꯔꯥꯝ ꯑꯃꯁꯨꯡ ꯑꯁꯥꯝꯒ, ꯑꯃꯁꯨꯡ ꯂꯩꯕꯥꯛ ꯑꯁꯤꯒꯤ ꯅꯣꯡꯄꯣꯛ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯃ꯭ꯌꯥꯟꯃꯥꯔꯒ ꯃꯔꯤ ꯂꯩꯅꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯐꯖꯅꯥ ꯇꯧꯋꯤ꯫"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_new-41",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯐꯕ ꯊꯕꯀ!",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯂꯨꯏ-ꯅꯒꯥꯏ-ꯅꯤ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯂꯨꯏ-ꯅꯒꯥꯏ-ꯅꯤ ꯑꯁꯤ ꯅꯥꯒꯥ ꯀꯥꯡꯂꯨꯞꯁꯤꯡꯒꯤ ꯃꯔꯨ ꯍꯨꯟꯕꯒꯤ ꯀꯨꯝꯍꯩꯅꯤ꯫ ꯃꯁꯤ ꯐꯦꯕ꯭ꯔꯨꯋꯥꯔꯤ 15ꯗ ꯄꯥꯡꯊꯣꯛꯏ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯐꯕ ꯊꯕꯀ!"
+    }
+   ],
+   "expect": 11,
+   "id": "chat_new-42",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯃꯁꯤ ꯑꯆꯨꯝꯕ ꯅꯠꯇꯦ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯌꯥꯎꯁꯪ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯌꯥꯎꯁꯪ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯗ ꯅꯨꯃꯤꯠ ꯃꯉꯥ ꯄꯥꯡꯊꯣꯀꯄ ꯌꯦꯅꯤꯡꯊꯥꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ, ꯃꯁꯤ ꯂꯝꯇꯥ ꯊꯥꯒꯤ ꯃꯄꯨꯡ ꯐꯥꯕ ꯊꯥꯗ ꯍꯣꯂꯤꯒꯤ ꯃꯇꯝꯗ ꯄꯥꯡꯊꯣꯛꯏ꯫ ꯃꯤꯌꯥꯝꯅ ꯁꯥꯟꯅ-ꯈꯣꯠꯅꯕ ꯁꯥꯟꯅꯩ ꯑꯃꯁꯨꯡ ꯅꯨꯡꯊꯤꯜꯗ ꯊꯥꯕꯜ ꯆꯣꯡꯕ ꯖꯒꯣꯏ ꯁꯥꯟꯅꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯃꯁꯤ ꯑꯆꯨꯝꯕ ꯅꯠꯇꯦ꯫"
+    }
+   ],
+   "expect": 12,
+   "id": "chat_trained-20",
+   "answer": "ꯍꯣꯏ, ꯑꯩ ꯃꯌꯦꯛ ꯁꯦꯡꯅ ꯈꯪꯂꯦ ꯃꯗꯨꯗꯤ ꯎꯁꯪ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯗ ꯅꯨꯃꯤꯠ ꯃꯉꯥ ꯄꯥꯡꯊꯣꯛꯄ ꯌꯦꯅꯤꯡꯊꯥꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ꯫ ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ, ꯃꯁꯤ ꯑꯇꯣꯞꯄ ꯃꯐꯝꯁꯤꯡꯗꯁꯨ ꯄꯥꯡꯊꯣꯛꯄ ꯌꯥꯏ꯫",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Yes, I have clearly learnt that Utsang is a five-day winter festival in Manipur.\nHowever, it can also be performed in other places.",
+   "got_en": 12,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯃꯁꯤ ꯑꯆꯨꯝꯕ ꯅꯠꯇꯦ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯔꯥꯖꯙꯥꯅꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯏꯝꯐꯥꯜꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯃꯁꯤ ꯑꯆꯨꯝꯕ ꯅꯠꯇꯦ꯫"
+    }
+   ],
+   "expect": 12,
+   "id": "chat_trained-21",
+   "answer": "ꯑꯩ ꯑꯔꯥꯟꯕ ꯋꯥꯐꯝ ꯑꯃ ꯍꯥꯏꯒꯅꯤ ꯍꯥꯏꯅ ꯑꯩ ꯊꯥꯖꯕ ꯂꯩ, ꯑꯗꯨꯕꯨ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯑꯋꯥꯕ ꯐꯥꯎꯏ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯍꯪ ꯑꯃꯒꯤ ꯄꯥꯎꯈꯨꯝ ꯄꯤꯕ ꯄꯥꯝꯂꯕꯗꯤ, ꯆꯥꯟꯕꯤꯗꯨꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm sure I'll say something wrong, but I'm sorry to help you.\nIf you would like to answer another question, please let me know.",
+   "got_en": 9,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯔꯥꯟꯕ ꯑꯃ ꯇꯧꯔꯦ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯌꯥꯎꯁꯪ ꯑꯁꯤ ꯀꯔꯝꯕ ꯃꯇꯝꯗ ꯄꯥꯡꯊꯣꯛꯏ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯌꯥꯎꯁꯪ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯗ ꯅꯨꯃꯤꯠ ꯃꯉꯥ ꯄꯥꯡꯊꯣꯀꯄ ꯌꯦꯅꯤꯡꯊꯥꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ, ꯃꯁꯤ ꯂꯝꯇꯥ ꯊꯥꯒꯤ ꯃꯄꯨꯡ ꯐꯥꯕ ꯊꯥꯗ ꯍꯣꯂꯤꯒꯤ ꯃꯇꯝꯗ ꯄꯥꯡꯊꯣꯛꯏ꯫ ꯃꯤꯌꯥꯝꯅ ꯁꯥꯟꯅ-ꯈꯣꯠꯅꯕ ꯁꯥꯟꯅꯩ ꯑꯃꯁꯨꯡ ꯅꯨꯡꯊꯤꯜꯗ ꯊꯥꯕꯜ ꯆꯣꯡꯕ ꯖꯒꯣꯏ ꯁꯥꯟꯅꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯔꯥꯟꯕ ꯑꯃ ꯇꯧꯔꯦ꯫"
+    }
+   ],
+   "expect": 12,
+   "id": "chat_trained-22",
+   "answer": "ꯍꯣꯏ, ꯑꯩ ꯃꯈꯥ ꯇꯥꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯒꯅꯤ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Yes, I can help further.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯔꯥꯟꯕ ꯑꯃ ꯇꯧꯔꯦ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯀꯔꯝꯕ ꯁꯔꯨꯛꯇ ꯂꯩꯕꯒꯦ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯑꯋꯥꯡ-ꯅꯣꯡꯄꯣꯛ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩꯕ ꯔꯥꯖ꯭ꯌ ꯑꯃꯅꯤ꯫ ꯃꯁꯤꯅ ꯑꯋꯥꯡꯗ ꯅꯥꯒꯥꯂꯦꯟꯗ, ꯈꯥꯗ ꯃꯤꯖꯣꯔꯥꯝ, ꯅꯣꯡꯆꯨꯞꯇ ꯑꯁꯥꯝ ꯑꯃꯁꯨꯡ ꯅꯣꯡꯄꯣꯛꯇ ꯃ꯭ꯌꯥꯟꯃꯥꯔꯒ ꯉꯝꯈꯩ ꯂꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯔꯥꯟꯕ ꯑꯃ ꯇꯧꯔꯦ꯫"
+    }
+   ],
+   "expect": 12,
+   "id": "chat_trained-23",
+   "answer": "ꯍꯣꯏ, ꯑꯩ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃ ꯇꯧꯕ ꯉꯝꯒꯗ꯭ꯔꯥ ꯍꯥꯏꯅ ꯊꯥꯖꯕ ꯂꯩꯇꯦ꯫ ꯑꯩꯅ ꯃꯇꯝ ꯄꯨꯝꯅꯃꯛꯇ ꯑꯆꯨꯝꯕ ꯃꯑꯣꯡꯗ ꯊꯕꯛ ꯇꯧꯏ꯫",
+   "got": 12,
+   "right": true,
+   "greets": false,
+   "self": false,
+   "bt": "Yeah, I'm not sure if there's anything I can do.\nI always act in the right way.",
+   "got_en": 3,
+   "right_en": false,
+   "either": true
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯄꯥꯎꯈꯨꯝ ꯑꯁꯤ ꯑꯔꯥꯟꯕꯅꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯏꯝꯐꯥꯜ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯏꯝꯐꯥꯜ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯃꯁꯨꯡ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯁꯍꯔꯅꯤ꯫ ꯃꯁꯤ ꯏꯝꯐꯥꯜ ꯄꯥꯠꯊꯤꯗ ꯂꯩ, ꯑꯃꯁꯨꯡ ꯃꯤꯇꯩ ꯅꯤꯡꯊꯧꯁꯤꯡꯒꯤ ꯑꯔꯤꯕ ꯐꯝꯐꯝ ꯑꯣꯏꯔꯤꯕ ꯀꯥꯡꯂꯥ ꯑꯁꯤ ꯁꯍꯔ ꯑꯁꯤꯒꯤ ꯃꯌꯥꯏꯗ ꯂꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯗꯣꯝꯒꯤ ꯄꯥꯎꯈꯨꯝ ꯑꯁꯤ ꯑꯔꯥꯟꯕꯅꯤ꯫"
+    }
+   ],
+   "expect": 12,
+   "id": "chat_trained-24",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯑꯩ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯅꯨꯡꯉꯥꯏꯖꯩ꯫",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am very happy.\nI enjoy helping.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯄꯥꯎꯈꯨꯝ ꯑꯁꯤ ꯑꯔꯥꯟꯕꯅꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯌꯥꯎꯁꯪ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯌꯥꯎꯁꯪ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯗ ꯅꯨꯃꯤꯠ ꯃꯉꯥ ꯄꯥꯡꯊꯣꯀꯄ ꯌꯦꯅꯤꯡꯊꯥꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ, ꯃꯁꯤ ꯂꯝꯇꯥ ꯊꯥꯒꯤ ꯃꯄꯨꯡ ꯐꯥꯕ ꯊꯥꯗ ꯍꯣꯂꯤꯒꯤ ꯃꯇꯝꯗ ꯄꯥꯡꯊꯣꯛꯏ꯫ ꯃꯤꯌꯥꯝꯅ ꯁꯥꯟꯅ-ꯈꯣꯠꯅꯕ ꯁꯥꯟꯅꯩ ꯑꯃꯁꯨꯡ ꯅꯨꯡꯊꯤꯜꯗ ꯊꯥꯕꯜ ꯆꯣꯡꯕ ꯖꯒꯣꯏ ꯁꯥꯟꯅꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯗꯣꯝꯒꯤ ꯄꯥꯎꯈꯨꯝ ꯑꯁꯤ ꯑꯔꯥꯟꯕꯅꯤ꯫"
+    }
+   ],
+   "expect": 12,
+   "id": "chat_trained-25",
+   "answer": "ꯍꯣꯏ, ꯑꯩ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯕꯗ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Yes, I enjoy being able to help.\nLet me know if you have another issue.",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯅꯪꯅ ꯑꯔꯥꯟꯕ ꯑꯃ ꯇꯧꯔꯦ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯏꯃꯥ ꯀꯩꯊꯦꯜꯒꯤ ꯃꯇꯥꯡꯗ ꯊꯣꯏꯗꯣꯛꯄ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯏꯝꯐꯥꯜꯗ ꯂꯩꯕ ꯃꯃꯥꯁꯤꯡꯒꯤ ꯀꯩꯊꯦꯜ ꯑꯣꯏꯔꯤꯕ ꯏꯃꯥ ꯀꯩꯊꯦꯜ ꯑꯁꯤ ꯅꯨꯄꯤꯈꯛꯇꯅ ꯆꯂꯥꯏꯕ ꯀꯩꯊꯦꯜ ꯑꯃꯅꯤ꯫ ꯃꯁꯤ ꯑꯦꯁꯤꯌꯥꯗ ꯅꯨꯄꯤꯁꯤꯡꯅ ꯆꯂꯥꯏꯕ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯀꯩꯊꯦꯜꯁꯤꯡꯒꯤ ꯃꯅꯨꯡꯗ ꯑꯃꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯪꯅ ꯑꯔꯥꯟꯕ ꯑꯃ ꯇꯧꯔꯦ꯫"
+    }
+   ],
+   "expect": 12,
+   "id": "chat_new-43",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯇꯕ ꯐꯥꯎꯏ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 6,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I feel very sad!\nLet me know if you have another issue.",
+   "got_en": 6,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯄꯥꯎꯈꯨꯝ ꯑꯔꯥꯟꯕꯅꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯋꯥꯡꯕ ꯆꯤꯡ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯋꯥꯡꯕ ꯆꯤꯡ ꯑꯁꯤ ꯅꯥꯒꯥꯂꯦꯟꯗꯒꯤ ꯉꯝꯈꯩꯗ ꯆꯥꯎꯔꯥꯛꯅ ꯃꯤꯇꯔ 2,994 ꯂꯥꯞꯅ ꯂꯩꯕ, ꯇꯦꯅꯤꯄꯨ ꯍꯥꯏꯅꯁꯨ ꯀꯧꯕ, ꯃꯥꯎꯟꯠ ꯑꯥꯏꯁꯣꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯗꯣꯝꯒꯤ ꯄꯥꯎꯈꯨꯝ ꯑꯔꯥꯟꯕꯅꯤ꯫"
+    }
+   ],
+   "expect": 12,
+   "id": "chat_new-44",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯑꯩꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am very happy.\nCan I help?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯗꯣꯝꯒꯤ ꯄꯥꯎꯈꯨꯃ ꯑꯁꯤ ꯑꯔꯥꯟꯕꯅꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯦꯔꯤ ꯀꯣꯝ ꯀꯅꯥꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯦꯔꯤ ꯀꯣꯝ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯃꯃꯤꯡ ꯂꯩꯔꯕ ꯕꯣꯛꯁꯔ ꯑꯃꯅꯤ꯫ ꯃꯍꯥꯛ ꯃꯇꯝ ꯇꯔꯨꯛꯀꯤ ꯋꯔꯜꯗ ꯆꯦꯝꯄ꯭ꯌꯟ ꯑꯃꯥꯅꯤ ꯑꯃꯁꯨꯡ ꯏꯪ 2012ꯒꯤ ꯂꯟꯗꯟ ꯑꯣꯂꯤꯝꯄꯤꯛꯁꯇ ꯕ꯭ꯔꯣꯟꯖ ꯃꯦꯗꯜ ꯑꯃꯥ ꯐꯪꯈꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯗꯣꯝꯒꯤ ꯄꯥꯎꯈꯨꯃ ꯑꯁꯤ ꯑꯔꯥꯟꯕꯅꯤ꯫"
+    }
+   ],
+   "expect": 12,
+   "id": "chat_new-45",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯑꯩ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯅꯨꯡꯉꯥꯏꯖꯩ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃꯒꯤ ꯃꯇꯥꯡꯗ ꯈꯟꯅꯔꯛꯄꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm very happy, I enjoy helping.\nCan you help me think of something else?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯑꯐꯕ ꯑꯣꯏ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯂꯣꯛꯇꯥꯛ ꯄꯥꯠ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯂꯣꯛꯇꯥꯛ ꯄꯥꯠ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯗ ꯂꯩꯕ ꯑꯋꯥꯡ-ꯅꯣꯡꯄꯣꯛ ꯚꯥꯔꯠꯀꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯏꯁꯤꯡꯒꯤ ꯄꯥꯠꯅꯤ꯫ ꯃꯁꯤ ꯃꯁꯤꯒꯤ ꯐꯨꯝꯗꯤꯁꯤꯡ, ꯊꯣꯠꯄ ꯄꯥꯝꯕꯤꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯂꯩꯕꯥꯛꯀꯤꯗꯃꯛꯇ ꯃꯃꯤꯡ ꯆꯠꯂꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯐꯕ ꯑꯣꯏ꯫"
+    }
+   ],
+   "expect": 14,
+   "id": "chat_trained-26",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm very happy!\nLet me know if you have another issue.",
+   "got_en": 6,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯑꯐꯕ ꯑꯣꯏ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯏꯔꯣꯝꯕ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯏꯔꯣꯝꯕꯥ ꯑꯁꯤ ꯀꯪꯍꯜꯂꯕ ꯃꯅꯥ-ꯃꯁꯤꯡꯁꯤꯡ ꯑꯁꯤ ꯆꯤꯂꯤ ꯑꯃꯁꯨꯡ ꯅꯒꯔꯤ ꯀꯧꯕ ꯐꯔꯃꯦꯟꯇ ꯇꯧꯔꯕ ꯉꯥꯒ ꯌꯥꯟꯁꯤꯟꯅꯗꯨꯅ ꯁꯦꯝꯕ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯊꯥꯎ-ꯊꯥꯎ ꯑꯃꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯐꯕ ꯑꯣꯏ꯫"
+    }
+   ],
+   "expect": 14,
+   "id": "chat_trained-27",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm very happy!\nLet me know if you have another issue.",
+   "got_en": 6,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯑꯣꯛꯏ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯗ ꯖꯤꯂꯥ ꯀꯌꯥ ꯂꯩꯕꯒꯦ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯗ ꯖꯤꯂꯥ 16 ꯂꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯣꯛꯏ꯫"
+    }
+   ],
+   "expect": 14,
+   "id": "chat_trained-28",
+   "answer": "ꯑꯣꯛꯏ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 6,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Ohhhhh!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯑꯣꯛꯏ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯑꯏꯕꯗ ꯀꯔꯝꯕ ꯁ꯭ꯀ꯭ꯔꯤꯞ ꯑꯁꯤ ꯁꯤꯖꯤꯟꯅꯒꯦ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯤꯇꯩ ꯃꯌꯦꯛ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯂꯣꯟꯒꯤ ꯃꯌꯦꯛꯅꯤ꯫ ꯃꯇꯝ ꯀꯨꯏꯅ ꯃꯅꯤꯄꯨꯔꯤꯁꯨ ꯕꯦꯡ꯭ꯒꯣꯂꯤ ꯃꯌꯦꯛꯗ ꯏꯔꯝꯃꯤ, ꯑꯗꯨꯕꯨ ꯉꯁꯤꯗꯤ ꯁ꯭ꯀꯨꯜꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯂꯩꯉꯥꯛꯀꯤ ꯊꯕꯛꯁꯤꯡꯗ ꯃꯤꯇꯩ ꯃꯌꯦꯛ ꯁꯤꯖꯤꯟꯅꯔꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯣꯛꯏ꯫"
+    }
+   ],
+   "expect": 14,
+   "id": "chat_trained-29",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm so beautiful!\nCan I help you today?",
+   "got_en": 10,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯐꯕ ꯑꯣꯌ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯤꯖꯥꯝ ꯏꯔꯥꯕꯣꯠ ꯑꯁꯤ ꯀꯔꯝꯕꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯤꯖꯥꯝ ꯏꯔꯥꯕꯣꯠ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯂꯩꯉꯥꯛꯂꯣꯟꯒꯤ ꯂꯨꯆꯤꯡꯕ, ꯑꯏꯕ ꯑꯃꯁꯨꯡ ꯈꯨꯟꯅꯥꯏꯒꯤ ꯁꯦꯝꯗꯣꯛ-ꯁꯦꯝꯖꯤꯟ ꯇꯧꯕ ꯃꯤꯑꯣꯏ ꯑꯃꯅꯤ꯫ ꯃꯍꯥꯛꯄꯨ ꯃꯤꯌꯥꯝꯒꯤ ꯂꯨꯆꯤꯡꯕ ꯖꯅꯅꯦꯇꯥ ꯍꯥꯏꯅ ꯅꯤꯡꯁꯤꯡꯂꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯐꯕ ꯑꯣꯌ꯫"
+    }
+   ],
+   "expect": 14,
+   "id": "chat_new-46",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯐꯖꯩ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I'm so beautiful!\nCan I help you today?",
+   "got_en": 10,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯇꯨꯡꯗ ꯎꯔꯒꯅꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯏꯝꯐꯥꯜꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯇꯨꯡꯗ ꯎꯔꯒꯅꯤ꯫"
+    }
+   ],
+   "expect": 6,
+   "id": "chat_trained-30",
+   "answer": "ꯍꯣꯏ, ꯑꯩ ꯃꯇꯦꯡ ꯄꯥꯡꯕꯗ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗꯒꯦ?",
+   "got": 7,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Yes, I'm very happy to help!\nHow can I help you today?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯇꯨꯡꯗ ꯎꯔꯒꯅꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯉꯝꯈꯩꯗ ꯂꯩꯕ ꯔꯥꯖ꯭ꯌ ꯀꯔꯝꯕꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯉꯝꯈꯩ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯅꯥꯒꯥꯂꯦꯟꯗ, ꯃꯤꯖꯣꯔꯥꯝ ꯑꯃꯁꯨꯡ ꯑꯁꯥꯝꯒ, ꯑꯃꯁꯨꯡ ꯂꯩꯕꯥꯛ ꯑꯁꯤꯒꯤ ꯅꯣꯡꯄꯣꯛ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯃ꯭ꯌꯥꯟꯃꯥꯔꯒ ꯃꯔꯤ ꯂꯩꯅꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯇꯨꯡꯗ ꯎꯔꯒꯅꯤ꯫"
+    }
+   ],
+   "expect": 6,
+   "id": "chat_trained-31",
+   "answer": "ꯍꯣꯏ! ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Yes!\nWhat would you like to talk about?",
+   "got_en": 6,
+   "right_en": true,
+   "either": true
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯑꯩ ꯍꯧꯖꯤꯛ ꯆꯠꯄ ꯃꯊꯧ ꯇꯥꯏ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯑꯁꯤ ꯀꯔꯝꯕ ꯃꯇꯝꯗ ꯚꯥꯔꯠꯀꯤ ꯔꯥꯖ꯭ꯌ ꯑꯃ ꯑꯣꯏꯔꯛꯈꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯑꯁꯤ ꯏꯪ 1972ꯒꯤ ꯖꯅꯨꯋꯥꯔꯤ 21ꯗ ꯚꯥꯔꯠꯀꯤ ꯃꯄꯨꯡ ꯐꯥꯕ ꯔꯥꯖ꯭ꯌ ꯑꯃ ꯑꯣꯏꯔꯛꯈꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯍꯧꯖꯤꯛ ꯆꯠꯄ ꯃꯊꯧ ꯇꯥꯏ꯫"
+    }
+   ],
+   "expect": 6,
+   "id": "chat_trained-32",
+   "answer": "ꯅꯍꯥꯛꯅ ꯃꯇꯝ ꯈꯔꯒꯤ ꯑꯣꯏꯅ ꯆꯠꯄ ꯃꯊꯧ ꯇꯥꯕ꯭ꯔꯥ? ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯊꯕꯛ ꯇꯧꯕ ꯄꯥꯝꯂꯕꯗꯤ, ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯕ ꯑꯇꯣꯞꯄ ꯊꯕꯛ ꯈꯔ ꯂꯩ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Do you need to go on a short trip?\nIf you want to work, there are a few other jobs I can help you with.",
+   "got_en": 4,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯑꯩ ꯍꯧꯖꯤꯛ ꯆꯠꯄ ꯃꯊꯧ ꯇꯥꯏ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯑꯁꯤ ꯀꯔꯝꯕ ꯃꯇꯝꯗ ꯚꯥꯔꯠꯇ ꯌꯥꯎꯔꯛꯈꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯑꯁꯤ ꯏꯪ 1949ꯒꯤ ꯑꯣꯛꯇꯣꯕꯔ 15ꯗ ꯚꯥꯔꯠꯀ ꯄꯨꯟꯁꯤꯟꯈꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯍꯧꯖꯤꯛ ꯆꯠꯄ ꯃꯊꯧ ꯇꯥꯏ꯫"
+    }
+   ],
+   "expect": 6,
+   "id": "chat_trained-33",
+   "answer": "ꯅꯍꯥꯛꯅ ꯃꯇꯝ ꯈꯔꯒꯤ ꯑꯣꯏꯅ ꯆꯠꯄ ꯃꯊꯧ ꯇꯥꯕ꯭ꯔꯥ? ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯊꯕꯛ ꯑꯃ ꯇꯧꯕ ꯄꯥꯝꯂꯕꯗꯤ, ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯕ ꯑꯇꯣꯞꯄ ꯊꯕꯛ ꯈꯔ ꯂꯩ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Do you need to go on a short trip?\nIf you want a job, there are a few other jobs I can help you with.",
+   "got_en": 4,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯒꯨꯗꯕꯥꯏ",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯑꯁꯤ ꯀꯔꯝꯕ ꯃꯇꯝꯗ ꯚꯥꯔꯠꯀꯤ ꯔꯥꯖ꯭ꯌ ꯑꯃ ꯑꯣꯏꯔꯛꯈꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯑꯁꯤ ꯏꯪ 1972ꯒꯤ ꯖꯅꯨꯋꯥꯔꯤ 21ꯗ ꯚꯥꯔꯠꯀꯤ ꯃꯄꯨꯡ ꯐꯥꯕ ꯔꯥꯖ꯭ꯌ ꯑꯃ ꯑꯣꯏꯔꯛꯈꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯒꯨꯗꯕꯥꯏ"
+    }
+   ],
+   "expect": 6,
+   "id": "chat_trained-34",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯒꯅꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃꯒꯤ ꯃꯇꯥꯡꯗ ꯈꯟꯅꯔꯛꯄꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I will be very happy!\nCan you help me think of something else?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯒꯨꯗꯕꯥꯏ",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯀꯩꯕꯨꯜ ꯂꯝꯖꯥꯎ ꯅꯦꯁꯅꯦꯜ ꯄꯥꯔꯛ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯂꯣꯛꯇꯥꯛ ꯄꯥꯠꯇ ꯂꯩꯕ ꯀꯩꯕꯨꯜ ꯂꯝꯖꯥꯎ ꯅꯦꯁꯅꯦꯜ ꯄꯥꯔꯛ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯑꯃꯠꯇ ꯉꯥꯏꯔꯕ ꯏꯔꯨꯕ ꯅꯦꯁꯅꯦꯜ ꯄꯥꯔꯛꯅꯤ꯫ ꯃꯁꯤ ꯁꯪꯒꯥꯏ ꯁꯖꯤꯒꯤ ꯌꯨꯝꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯒꯨꯗꯕꯥꯏ"
+    }
+   ],
+   "expect": 6,
+   "id": "chat_trained-35",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯒꯅꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯕ ꯑꯇꯣꯞꯄ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃ ꯂꯩꯕ꯭ꯔꯥ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I will be very happy!\nIs there anything else I can help you with today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯕꯥꯏ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯏꯝꯐꯥꯜ ꯑꯦꯌꯔꯄꯣꯔꯠꯀꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯏꯝꯐꯥꯜꯗ ꯂꯩꯕ ꯑꯦꯌꯔꯄꯣꯔꯠ ꯑꯁꯤ ꯕꯤꯔ ꯇꯤꯀꯦꯟꯗ꯭ꯔꯖꯤꯠ ꯏꯟꯇꯔꯅꯦꯁ꯭ꯅꯦꯜ ꯑꯦꯌꯔꯄꯣꯔꯠ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯕꯥꯏ꯫"
+    }
+   ],
+   "expect": 6,
+   "id": "chat_trained-36",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nWhat would you like to talk about today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯕꯥꯏ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯐꯨꯝꯗꯤꯁ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯐꯨꯝꯗꯤꯁꯤꯡ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯂꯣꯛꯇꯥꯛ ꯄꯥꯠꯗ ꯐꯪꯂꯤꯕ ꯄꯥꯝꯕꯤꯁꯤꯡ, ꯂꯩꯕꯥꯛ ꯑꯃꯁꯨꯡ ꯁꯤꯔꯕ ꯇꯤꯜ-ꯀꯥꯡꯒꯤ ꯃꯆꯥꯛꯁꯤꯡꯒꯤ ꯊꯣꯠꯄ ꯏꯊꯠꯁꯤꯡꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯕꯥꯏ꯫"
+    }
+   ],
+   "expect": 6,
+   "id": "chat_trained-37",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯩ ꯍꯧꯖꯤꯀ ꯆꯠꯄ ꯃꯊꯧ ꯇꯥꯌ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯇꯨꯔꯦꯜꯁꯤꯡ ꯑꯁꯤ ꯀꯔꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯇꯨꯔꯦꯜꯁꯤꯡꯒꯤ ꯃꯅꯨꯡꯗ ꯏꯝꯐꯥꯜ ꯇꯨꯔꯦꯜ, ꯕꯔꯥꯛ ꯇꯨꯔꯦꯜ, ꯏꯔꯤꯜ, ꯊꯧꯕꯥꯜ ꯑꯃꯁꯨꯡ ꯅꯝꯕꯨꯜ ꯌꯥꯎꯔꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯍꯧꯖꯤꯀ ꯆꯠꯄ ꯃꯊꯧ ꯇꯥꯌ꯫"
+    }
+   ],
+   "expect": 6,
+   "id": "chat_new-47",
+   "answer": "ꯆꯡꯖꯅꯕ ꯍꯥꯏꯕꯁꯤ ꯌꯥꯝꯅ ꯃꯔꯨ ꯑꯣꯏ ꯑꯗꯨꯕꯨ ꯅꯍꯥꯛꯅ ꯃꯇꯝ ꯈꯔꯒꯤ ꯑꯣꯏꯅ ꯆꯠꯂꯕꯗꯤ ꯃꯗꯨ ꯐꯖꯅ ꯇꯧꯒꯅꯤ ꯍꯥꯏꯅ ꯑꯩ ꯊꯥꯖꯕ ꯂꯩ꯫ ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯅꯨꯃꯤꯠ ꯈꯨꯗꯤꯡꯒꯤ ꯆꯦꯛꯄꯜ ꯑꯗꯨ ꯌꯧꯗ꯭ꯔꯕꯗꯤ, ꯅꯍꯥꯛꯅ ꯅꯍꯥꯛꯀꯤ ꯌꯨꯝꯒꯤ ꯃꯅꯨꯡꯗ ꯂꯩꯕ ꯃꯐꯝ ꯑꯗꯨꯒꯤ ꯑꯀꯣꯏꯕꯗ ꯄꯨꯡ 2-3 ꯐꯥꯎꯕ ꯆꯠꯄ ꯌꯥꯏ꯫ ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯅꯍꯥꯛꯅ ꯅꯨꯃꯤꯠ ꯈꯨꯗꯤꯡꯒꯤ ꯆꯥꯎꯔꯥꯛꯅ ꯄꯨꯡ ꯑꯃ ꯂꯥꯞꯅ ꯆꯠꯄ ꯃꯊꯧ ꯇꯥꯏ꯫",
+   "got": 8,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "It's important to be patient, but I'm sure you'll do well if you go for a while.\nIf you don't reach the checkpoint every day, you can walk around your indoor area for 2 - 3 hours.\nYou then need to walk for about an hour each day.",
+   "got_en": 3,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯒꯨꯗꯕꯥꯌ",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯄꯦꯅꯥ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯄꯦꯅꯥ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯅꯥꯠꯀꯤ ꯑꯣꯏꯕ ꯁ꯭ꯇꯔꯤꯡ ꯏꯟꯁ꯭ꯇ꯭ꯔꯃꯦꯟ꯭ꯇ ꯑꯃꯅꯤ, ꯃꯁꯤ ꯎꯌꯨꯡ ꯑꯃꯒ ꯂꯣꯏꯅꯅ ꯁꯥꯟꯅꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯒꯨꯗꯕꯥꯌ"
+    }
+   ],
+   "expect": 6,
+   "id": "chat_new-48",
+   "answer": "ꯑꯩꯒꯤ ꯃꯇꯥꯡꯗ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯍꯪꯅꯤꯡꯂꯤꯕꯒꯦ?",
+   "got": 8,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "What do you want to ask about me?",
+   "got_en": 8,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯕꯥꯌ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯁꯤꯡꯖꯨ ꯍꯥꯏꯕꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯁꯤꯡꯖꯨ ꯑꯁꯤ ꯑꯊꯨꯕ ꯃꯅꯥ-ꯃꯁꯤꯡꯁꯤꯡ, ꯆꯅꯝ ꯑꯃꯁꯨꯡ ꯆꯅꯥꯟꯒꯤ ꯑꯂꯨꯅ ꯁꯦꯝꯕ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯁꯂꯥꯗ ꯑꯃꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯕꯥꯌ꯫"
+    }
+   ],
+   "expect": 6,
+   "id": "chat_new-49",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯑꯩ ꯍꯧꯖꯤꯛ ꯏꯡꯒꯗꯧꯔꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯂꯣꯛꯇꯥꯛ ꯄꯥꯠ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯂꯣꯛꯇꯥꯛ ꯄꯥꯠ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯗ ꯂꯩꯕ ꯑꯋꯥꯡ-ꯅꯣꯡꯄꯣꯛ ꯚꯥꯔꯠꯀꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯏꯁꯤꯡꯒꯤ ꯄꯥꯠꯅꯤ꯫ ꯃꯁꯤ ꯃꯁꯤꯒꯤ ꯐꯨꯝꯗꯤꯁꯤꯡ, ꯊꯣꯠꯄ ꯄꯥꯝꯕꯤꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯂꯩꯕꯥꯛꯀꯤꯗꯃꯛꯇ ꯃꯃꯤꯡ ꯆꯠꯂꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯍꯧꯖꯤꯛ ꯏꯡꯒꯗꯧꯔꯤ꯫"
+    }
+   ],
+   "expect": 2,
+   "id": "chat_trained-38",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯑꯩ ꯍꯧꯖꯤꯛ ꯏꯡꯒꯗꯧꯔꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯔꯥꯁ ꯂꯤꯂꯥ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯖꯒꯣꯏ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯀ꯭ꯂꯥꯁꯤꯀꯦꯜ ꯖꯒꯣꯏꯁꯤꯡꯒꯤ ꯃꯅꯨꯡꯗ ꯑꯃꯅꯤ꯫ ꯃꯁꯤꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯃꯃꯤꯡ ꯆꯠꯄ ꯃꯑꯣꯡ ꯑꯁꯤ ꯔꯥꯁ ꯂꯤꯂꯥꯅꯤ, ꯃꯁꯤꯅ ꯀ꯭ꯔꯤꯁ꯭ꯅ ꯑꯃꯁꯨꯡ ꯔꯥꯙꯥꯒꯤ ꯋꯥꯔꯤ ꯑꯗꯨ ꯑꯊꯣꯠꯄ, ꯐꯖꯔꯕ ꯈꯣꯡꯖꯦꯜꯁꯤꯡꯒ ꯂꯣꯏꯅꯅ ꯇꯥꯛꯂꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯍꯧꯖꯤꯛ ꯏꯡꯒꯗꯧꯔꯤ꯫"
+    }
+   ],
+   "expect": 2,
+   "id": "chat_trained-39",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯒꯨꯗ ꯅꯥꯏꯠ",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯀꯗꯥꯏꯗ ꯂꯩꯔꯤꯕꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯑꯋꯥꯡ-ꯅꯣꯡꯄꯣꯛ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩꯕ ꯔꯥꯖ꯭ꯌ ꯑꯃꯅꯤ꯫ ꯃꯁꯤꯅ ꯑꯋꯥꯡꯗ ꯅꯥꯒꯥꯂꯦꯟꯗ, ꯈꯥꯗ ꯃꯤꯖꯣꯔꯥꯝ, ꯅꯣꯡꯆꯨꯞꯇ ꯑꯁꯥꯝ ꯑꯃꯁꯨꯡ ꯅꯣꯡꯄꯣꯛꯇ ꯃ꯭ꯌꯥꯟꯃꯥꯔꯒ ꯉꯝꯈꯩ ꯂꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯒꯨꯗ ꯅꯥꯏꯠ"
+    }
+   ],
+   "expect": 2,
+   "id": "chat_trained-40",
+   "answer": "ꯑꯩꯒꯤ ꯊꯝꯃꯣꯏꯗ ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?",
+   "got": 10,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "I am very happy in my heart!\nHow can I help you today?",
+   "got_en": 7,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯒꯨꯗ ꯅꯥꯏꯠ",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯍꯥꯏꯕ ꯃꯤꯡ ꯑꯁꯤꯒꯤ ꯑꯔꯊ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔ ꯍꯥꯏꯕꯁꯤꯂꯨꯄꯥꯁꯤꯡꯒꯤ ꯂꯝ ꯍꯥꯏꯕꯅꯤ꯫ ꯑꯔꯤꯕ ꯃꯇꯝꯗ ꯂꯝ ꯑꯁꯤ ꯀꯪꯂꯩꯄꯥꯛ ꯍꯥꯏꯅ ꯀꯧꯅꯔꯝꯃꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯒꯨꯗ ꯅꯥꯏꯠ"
+    }
+   ],
+   "expect": 2,
+   "id": "chat_trained-41",
+   "answer": "ꯑꯩꯒꯤ ꯃꯇꯥꯡꯗ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯍꯪꯅꯕ ꯄꯥꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 8,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "What would you like to ask about me?",
+   "got_en": 8,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯒꯨꯗ ꯅꯥꯏꯠ!",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯀꯩꯕꯨꯜ ꯂꯝꯖꯥꯎ ꯅꯦꯁꯅꯦꯜ ꯄꯥꯔꯛ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯂꯣꯛꯇꯥꯛ ꯄꯥꯠꯇ ꯂꯩꯕ ꯀꯩꯕꯨꯜ ꯂꯝꯖꯥꯎ ꯅꯦꯁꯅꯦꯜ ꯄꯥꯔꯛ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯑꯃꯠꯇ ꯉꯥꯏꯔꯕ ꯏꯔꯨꯕ ꯅꯦꯁꯅꯦꯜ ꯄꯥꯔꯛꯅꯤ꯫ ꯃꯁꯤ ꯁꯪꯒꯥꯏ ꯁꯖꯤꯒꯤ ꯌꯨꯝꯅꯤ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯒꯨꯗ ꯅꯥꯏꯠ!"
+    }
+   ],
+   "expect": 2,
+   "id": "chat_trained-42",
+   "answer": "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯔꯦ! ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "I'm very happy!\nWhat would you like to talk about today?",
+   "got_en": 6,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_trained",
+   "q": "ꯒꯨꯗ ꯅꯥꯏꯠ!",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯁꯪꯒꯥꯏ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯁꯪꯒꯥꯏ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔ ꯈꯛꯇꯗ ꯐꯪꯕ ꯌꯥꯝꯅ ꯇꯥꯡꯕ ꯁꯖꯤ ꯃꯈꯜ ꯑꯃꯅꯤ꯫ ꯃꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ ꯔꯥꯖ꯭ꯌꯒꯤ ꯁꯥ ꯑꯣꯏ ꯑꯃꯁꯨꯡ ꯀꯩꯕꯨꯜ ꯂꯝꯖꯥꯎ ꯅꯦꯁꯅꯦꯜ ꯄꯥꯔꯛꯇ ꯂꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯒꯨꯗ ꯅꯥꯏꯠ!"
+    }
+   ],
+   "expect": 2,
+   "id": "chat_trained-43",
+   "answer": "ꯑꯩꯒꯤ ꯊꯝꯃꯣꯏꯗ ꯅꯨꯡꯉꯥꯏꯊꯣꯛꯎ! ꯉꯁꯤ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?",
+   "got": 6,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Rejoice in my heart!\nWhat would you like to talk about today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯑꯩ ꯍꯧꯖꯤꯀ ꯏꯡꯒꯗꯧꯔꯤ꯫",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯌꯥꯎꯁꯪ ꯑꯁꯤ ꯀꯔꯝꯕ ꯃꯇꯝꯗ ꯄꯥꯡꯊꯣꯛꯏ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯌꯥꯎꯁꯪ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯗ ꯅꯨꯃꯤꯠ ꯃꯉꯥ ꯄꯥꯡꯊꯣꯀꯄ ꯌꯦꯅꯤꯡꯊꯥꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯃꯅꯤ, ꯃꯁꯤ ꯂꯝꯇꯥ ꯊꯥꯒꯤ ꯃꯄꯨꯡ ꯐꯥꯕ ꯊꯥꯗ ꯍꯣꯂꯤꯒꯤ ꯃꯇꯝꯗ ꯄꯥꯡꯊꯣꯛꯏ꯫ ꯃꯤꯌꯥꯝꯅ ꯁꯥꯟꯅ-ꯈꯣꯠꯅꯕ ꯁꯥꯟꯅꯩ ꯑꯃꯁꯨꯡ ꯅꯨꯡꯊꯤꯜꯗ ꯊꯥꯕꯜ ꯆꯣꯡꯕ ꯖꯒꯣꯏ ꯁꯥꯟꯅꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯍꯧꯖꯤꯀ ꯏꯡꯒꯗꯧꯔꯤ꯫"
+    }
+   ],
+   "expect": 2,
+   "id": "chat_new-50",
+   "answer": "ꯅꯍꯥꯛꯄꯨ ꯊꯥꯒꯠꯆꯔꯤ! ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯋꯥꯐꯝ ꯑꯃ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ꯫",
+   "got": 5,
+   "right": false,
+   "greets": false,
+   "self": false,
+   "bt": "Congratulations to you!\nLet me know if you have another issue.",
+   "got_en": 11,
+   "right_en": false,
+   "either": false
+  },
+  {
+   "group": "chat_new",
+   "q": "ꯒꯨꯗ ꯅꯥꯏꯇ",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯚꯒ꯭ꯌꯥꯆꯟꯗ꯭ꯔ ꯀꯅꯥꯅꯣ?"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯆꯤꯡ-ꯊꯥꯡ ꯈꯣꯝꯕ ꯍꯥꯏꯅꯁꯨ ꯀꯧꯕ ꯚꯒ꯭ꯌꯥꯆꯟꯗ꯭ꯔ ꯑꯁꯤ ꯃꯅꯤꯄꯨꯔꯒꯤ 18 ꯁꯨꯕ ꯆꯍꯤꯆꯥꯒꯤ ꯅꯤꯡꯊꯧ ꯑꯃꯅꯤ꯫ ꯃꯍꯥꯛ ꯑꯁꯤ ꯔꯥꯁ ꯂꯤꯂꯥ ꯖꯒꯣꯏ ꯁꯦꯝꯕꯒꯤꯗꯃꯛꯇ ꯈꯡꯅꯩ꯫"
+    },
+    {
+     "role": "user",
+     "content": "ꯒꯨꯗ ꯅꯥꯏꯇ"
+    }
+   ],
+   "expect": 2,
+   "id": "chat_new-51",
+   "answer": "ꯍꯦꯂꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "got": 0,
+   "right": false,
+   "greets": true,
+   "self": false,
+   "bt": "Hello!\nCan I help you today?",
+   "got_en": 0,
+   "right_en": false,
+   "either": false
+  }
+ ],
+ "summary": {
+  "alone_trained": {
+   "n": 54,
+   "right": 17,
+   "right_en": 16,
+   "either": 20,
+   "greets": 7,
+   "self": 3
+  },
+  "alone_new": {
+   "n": 54,
+   "right": 6,
+   "right_en": 8,
+   "either": 11,
+   "greets": 7,
+   "self": 10
+  },
+  "chat_trained": {
+   "n": 44,
+   "right": 8,
+   "right_en": 2,
+   "either": 10,
+   "greets": 12,
+   "self": 0
+  },
+  "chat_new": {
+   "n": 52,
+   "right": 4,
+   "right_en": 4,
+   "either": 5,
+   "greets": 4,
+   "self": 3
+  }
+ }
+}

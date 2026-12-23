@@ -19,7 +19,8 @@ own extra rows, for one pass, then answers the tests through llama-server with t
 | J | A + the whole glossary, 3,539 words, each drilled 8 times, with answers in Mayek only (`make_drill_pilot.py`) | does drilling as often as I says it takes reach the answers, and what does it cost? |
 | K | A + 192 rows from the seed's own: its who-am-I and who-made-you questions twice more, and 96 two-turn chats asking two of the assistant's name, the user's and who made the assistant (`make_contrast_pilot.py`, `build_chat --contrast`) | does it stop answering "who am I?" and "who made you?" with its own name? |
 | M | K + 112 rows: each of K's 80 rows that end in "who am I?" once more after the user has given a name, answered with it, and 32 chats asking the assistant's name or who made it after one (`make_contrast_pilot.py M`, `build_chat --contrast`) | K stopped giving the user's name back after the user had said it: do these rows bring that back and keep K's fix? |
-| L | K + 302 rows from the seed's own small talk: each Mayek question with its answers twice more, and 112 two-turn chats in which it follows its context, a greeting, "how are you?" or an answered question (`make_casual_pilot.py`, `build_chat --casual`) | does it answer "thank you", "okay" and "bye" as such, not with "hello!"? |
+| L | K + 302 rows from the seed's own small talk: each Mayek question with its answers twice more, and 112 two-turn chats in which it follows its context, a greeting, "how are you?" or an answered question (`make_casual_pilot.py L`, `build_chat --casual`) | does it answer "thank you", "okay" and "bye" as such, not with "hello!"? |
+| N | M + L's 302 rows + 56 two-turn chats that ask the assistant's name and "how are you?" or "what are you doing?", both orders (`make_casual_pilot.py N`, `build_chat --casual`) | L answered "what are you?" with "I am fine": do the chats stop that, and do the small talk and the told-name fix hold together, as v5 would have them? |
 
 Tests:
 
@@ -42,7 +43,7 @@ Tests:
 
 ```
 pilots/setup.sh            # llama.cpp, v4 weights and app file, BPCC, v4's SFT rows (~10 GB)
-pilots/make_data.sh        # test_T1 and train_A..M into $PILOT_OUT (same seeds, same files every time)
+pilots/make_data.sh        # test_T1 and train_A..N into $PILOT_OUT (same seeds, same files every time)
 pilots/run_arm.sh v4
 pilots/run_arm.sh loraB "$PILOT_OUT/train_B.jsonl"
 python pilots/summarize.py
@@ -81,10 +82,12 @@ python pilots/make_contrast_pilot.py K
 python pilots/make_contrast_pilot.py M
 python pilots/eval_contrast.py http://127.0.0.1:8090 loraM $PILOT_OUT/contrast_loraM.json
 python pilots/eval_contrast.py compare $PILOT_OUT/contrast_loraK.json $PILOT_OUT/contrast_loraM.json
-# arm L: small talk told apart (train_L.jsonl, from train_K), and its test (server up, any adapter)
-python pilots/make_casual_pilot.py
-python pilots/eval_casual.py http://127.0.0.1:8090 loraL $PILOT_OUT/casual_loraL.json
-python pilots/eval_casual.py compare $PILOT_OUT/casual_loraK.json $PILOT_OUT/casual_loraL.json
+# arms L and N: small talk told apart (train_L.jsonl from train_K, train_N from train_M), and its test (server up,
+# any adapter)
+python pilots/make_casual_pilot.py L
+python pilots/make_casual_pilot.py N
+python pilots/eval_casual.py http://127.0.0.1:8090 loraN $PILOT_OUT/casual_loraN.json
+python pilots/eval_casual.py compare $PILOT_OUT/casual_loraM.json $PILOT_OUT/casual_loraN.json
 # an importance matrix that also reads the seed's conversations
 python pilots/calib_text.py ${SFT_V4%.jsonl}.val.jsonl calib2.txt --seed-rows $SFT_V4
 ```

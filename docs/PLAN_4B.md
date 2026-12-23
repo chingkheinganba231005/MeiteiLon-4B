@@ -173,7 +173,12 @@ decided (`SFT_V5_ARGS`). What it does:
    them twice more on top of K, and 112 two-turn chats in which small talk comes where people say it:
    after a greeting, after "how are you?", or after an answered question (`build_chat --casual 112`). It is
    tested on 204 items: the trained forms alone and after an answered Manipur question, and 106 rewordings
-   and slips of them, alone and in chats (`pilots/eval_casual.py`).
+   and slips of them, alone and in chats (`pilots/eval_casual.py`). L got 136 right, from A's 38 (and K's
+   9: K's rows had pulled small talk towards the "who" answers), as well on new forms and chats as on
+   trained ones. But it answered ꯅꯍꯥꯛ ꯀꯔꯤꯅꯣ? (what are you?) as "how are you?" and lost 11 of K's 33 right
+   your-name answers. N adds, on top of M, L's rows and 56 chats that ask a your-name question and "how are
+   you?" or "what are you doing?". `--casual` goes into `SFT_V5_ARGS` with `--contrast` only if N keeps
+   most of L's gain and M's who-test results.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

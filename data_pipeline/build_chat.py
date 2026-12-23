@@ -44,7 +44,8 @@ v4 changes the data, not the recipe:
                     that ask the assistant's name or who made it after one
   chat_casual       (--casual N) small talk told apart: the seed's Mayek small talk twice more, and N
                     two-turn chats where it comes where people say it: after a greeting, after "how are
-                    you?", or after an answered question ("thank you", "that's wrong", "bye")
+                    you?", or after an answered question ("thank you", "that's wrong", "bye"), and N/2
+                    that ask the assistant's name and "how are you?" or "what are you doing?"
 
 --reword FRAC (v5; off for v4) retypes that share of the short Mayek questions in chat_seed, chat_mni,
 wiki_qa and chat_history: by turns, a native-speaker-confirmed rewording or a typing slip
@@ -73,7 +74,11 @@ tests them with those rows (results/pilots/README.md).
 of its other small talk from the wrong group (34 of the 46 such questions it trained on): "ꯊꯥꯀ꯭ꯌꯨ꯫" (thank
 you), "ꯑꯣꯛꯏ꯫" (okay) and "ꯇꯨꯡꯗ ꯎꯔꯒꯅꯤ꯫" (see you later) get "ꯍꯦꯂꯣ!" (hello!), and "ꯉꯁꯤꯗꯤ ꯌꯥꯝꯅ ꯑꯋꯥꯕ ꯐꯥꯎꯔꯤ꯫"
 (I feel very sad today) gets "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ" (I am very happy). Its 162 Mayek small-talk rows are 0.1%
-of v4's data, each asked alone. The rows reuse the seed's own; pilot arm L tests them.
+of v4's data, each asked alone. The rows reuse the seed's own. In pilot arm L they took small talk answered
+right from 38 of 204 to 136, as much on wordings and chats it had not seen as on trained ones, but "ꯅꯍꯥꯛ
+ꯀꯔꯤꯅꯣ?" (what are you?) then got "ꯑꯩ ꯐꯖꯅ ꯂꯩꯔꯤ" (I am fine) and the your-name questions lost 11 of 39; arm N
+tests the chats that ask both (results/pilots/README.md). A group the native speaker left out whole is
+skipped.
 
 Rows sharing a word 8-gram with an evaluation set are dropped, and so are chat rows whose question
 matches a MayekQA general or Manipur question (bench/mayekqa.jsonl).
@@ -329,6 +334,12 @@ TOLD_FORMS = (("3", lambda q: q.rstrip("?꯫!. ").endswith("ꯔꯥ")), ("0", lam
               ("1", lambda q: True))
 
 
+def prefix_pairs(rows: list[dict], prefix: str) -> list[tuple[str, str]]:
+    """The distinct (question, answer) pairs of the one-turn rows whose id starts with `prefix`."""
+    return sorted({(user_text(r["prompt"]), r["completion"][:-len(IM_END)]) for r in rows
+                   if r.get("id", "").startswith(prefix) and r["prompt"].count("<|im_start|>user") == 1})
+
+
 def told_parts(rows: list[dict]) -> tuple[list, dict]:
     """The seed's Mayek name dialogs as built: each first exchange (the user gives a name) with the name's
     Mayek form, and each dialog's answer to its own question with the name left as {NAME}."""
@@ -353,11 +364,7 @@ def contrast_rows(rows: list[dict], n: int, rng, reps: int = 2, told: bool = Tru
     order in turn. With `told`, each of these that ends in a my-name question comes once more after the user
     has given a name (the first exchange of one of the seed's name dialogs, in turn), answered with that name,
     and n // 3 chats ask the assistant's name or who made it after one, answered as the seed answers them."""
-    def pairs(prefix):
-        return sorted({(user_text(r["prompt"]), r["completion"][:-len(IM_END)]) for r in rows
-                       if r.get("id", "").startswith(prefix) and r["prompt"].count("<|im_start|>user") == 1})
-
-    pool = {k: pairs(prefix) for k, prefix, _ in CONTRAST}
+    pool = {k: prefix_pairs(rows, prefix) for k, prefix, _ in CONTRAST}
     if not all(pool.values()):
         return []
     out = [row(f"contrast-{k}-{i}-{j}", "chat_contrast", SEED_LICENSE, f"contrast_{k}",
@@ -395,6 +402,10 @@ CASUAL_FLOWS = (("Hello", ("How are you?", "What are you doing?", "Can you help 
                 ("How are you?", ("I am fine.", "I am bored.", "I am sad.", "I am happy today!")),
                 (None, ("Thank you", "You are very smart.", "Your answer is wrong.", "Okay", "Bye", "Good night")))
 SMALLTALK_GROUP = {qs[0]: gi for gi, (qs, _) in enumerate(CS.SMALLTALK)}
+# Small talk worded like the assistant's-name question: arm L answered "ꯅꯍꯥꯛ ꯀꯔꯤꯅꯣ?" (what are you?) and
+# "ꯅꯍꯥꯛ ꯀꯩꯅꯣ?" (who are you?) as it answers "ꯅꯍꯥꯛ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ?" (how are you?), so each of these is asked
+# in a chat with a your-name question, in both orders.
+CASUAL_WHO = ("How are you?", "What are you doing?")
 
 
 def seed_pairs(rows: list[dict], pattern: str) -> list[tuple[str, str]]:
@@ -408,23 +419,32 @@ def smalltalk_pairs(rows: list[dict], first_q: str) -> list[tuple[str, str]]:
     return seed_pairs(rows, rf"seed-smalltalk-{SMALLTALK_GROUP[first_q]}-m\d+-\d+")
 
 
-def casual_rows(rows: list[dict], n: int, rng, reps: int = 2) -> list[dict]:
+def casual_rows(rows: list[dict], n: int, rng, reps: int = 2, who: bool = True) -> list[dict]:
     """Small talk told apart, from the seed rows already built: each Mayek small-talk question with each of
     its answers `reps` times more, and `n` two-turn chats in which a small-talk question follows its context
-    (CASUAL_FLOWS), every pair of context and follow-up in turn."""
-    groups = {q: smalltalk_pairs(rows, q) for q in SMALLTALK_GROUP}
+    (CASUAL_FLOWS), every pair of context and follow-up in turn. With `who`, n // 2 chats ask a your-name
+    question and one of the CASUAL_WHO groups, every order in turn. A group the native speaker left out
+    whole (no Mayek rows) is skipped, with the chats that need it."""
+    groups = {q: p for q in SMALLTALK_GROUP if (p := smalltalk_pairs(rows, q))}
     answered = seed_pairs(rows, r"seed-general-\d+-m\d+-\d+")
-    if not all(groups.values()) or not answered:
+    if not groups or not answered:
         return []
     out = [row(f"casual-{SMALLTALK_GROUP[g]}-{i}-{j}", "chat_casual", SEED_LICENSE, "casual_alone",
                [{"role": "user", "content": q}], a)
-           for g in SMALLTALK_GROUP for j in range(reps) for i, (q, a) in enumerate(groups[g])]
-    steps = [(ctx, f) for ctx, follow in CASUAL_FLOWS for f in follow]
-    for i in range(n):
+           for g in groups for j in range(reps) for i, (q, a) in enumerate(groups[g])]
+    steps = [(ctx, f) for ctx, follow in CASUAL_FLOWS for f in follow if f in groups and (ctx is None or ctx in groups)]
+    for i in range(n if steps else 0):
         ctx, f = steps[i % len(steps)]
         (q1, a1), (q2, a2) = rng.choice(groups[ctx] if ctx else answered), rng.choice(groups[f])
         msgs = [{"role": "user", "content": q1}, {"role": "assistant", "content": a1}, {"role": "user", "content": q2}]
         out.append(row(f"casual-chat-{i}", "chat_casual", SEED_LICENSE, "casual_chat", msgs, a2))
+    pool = dict(groups, yours=prefix_pairs(rows, CONTRAST[0][1]) if who else [])
+    orders = [o for g in CASUAL_WHO if g in groups for o in ((g, "yours"), ("yours", g))]
+    for i in range(n // 2 if pool["yours"] and orders else 0):
+        x, y = orders[i % len(orders)]
+        (q1, a1), (q2, a2) = rng.choice(pool[x]), rng.choice(pool[y])
+        msgs = [{"role": "user", "content": q1}, {"role": "assistant", "content": a1}, {"role": "user", "content": q2}]
+        out.append(row(f"casual-who-{i}", "chat_casual", SEED_LICENSE, "casual_who", msgs, a2))
     return out
 
 

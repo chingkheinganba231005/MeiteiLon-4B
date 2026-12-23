@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to I finished on 2026-12-22, K on 2026-12-23.
+Arms A to I finished on 2026-12-22, K and L on 2026-12-23.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -15,6 +15,7 @@ Arms A to I finished on 2026-12-22, K on 2026-12-23.
 | G | | | | | | 7.6 | 80.0 | | |
 | H | | | | | | 16.2 | 70.0 | | |
 | K | | | | | | 13.3 | 100.0 | 12.5 | 82.4 |
+| L | | | | | | 14.3 | 90.0 | 10.2 | 64.7 |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -489,6 +490,46 @@ name dialogs, in turn), answered with that name as those dialogs answer, and 32 
 assistant's name or who made it after a name was given; `build_chat --contrast` now makes these rows. The
 who-test gains a group for that last case (`after_name`: 24 chats with names v4 never saw in them).
 
+## L: small talk where it belongs
+
+v4 answers much of its small talk from the wrong group: "ꯊꯥꯀ꯭ꯌꯨ꯫" (thank you), "ꯑꯣꯛꯏ꯫" (okay) and "ꯕꯥꯏ꯫" (bye) get
+"ꯍꯦꯂꯣ!" (hello!). L adds to K's rows the seed's own Mayek small talk twice more (190 rows) and 112 two-turn chats
+in which it comes after its context: a greeting, "how are you?" or an answered general-knowledge question
+(`pilots/make_casual_pilot.py L`). `pilots/eval_casual.py` asks 204 items. An answer is right when its first
+sentence is closest to the openings taught for the group of what the user said.
+
+| group | n | v4 | A | K | L |
+|---|---:|---:|---:|---:|---:|
+| alone, trained forms | 54 | 17 | 17 | 4 | 42 |
+| alone, new forms | 54 | 6 | 6 | 2 | 29 |
+| after an answer, trained forms | 44 | 8 | 11 | 0 | 30 |
+| after its context, new forms | 52 | 4 | 4 | 3 | 35 |
+| greets when the user did not | | 30 | 28 | 5 | 1 |
+| gives its own name | | 16 | 12 | 32 | 1 |
+
+* **Small talk is fixed, on forms and chats L never saw too.** Against A, L gets 102 more of the 204 right and
+  4 fewer (p < 0.001): 29 of the 54 new forms asked alone (A 6) and 35 of the 52 new chats (A 4). Read through
+  an English back-translation instead, the count is 117 against A's 33. It no longer greets a user who did
+  not greet it (1 answer against A's 28).
+* **K had broken small talk, and L mends it.** K's rows pull every short question towards the "who"
+  answers: K gives its own name in 32 small-talk answers and gets 9 right. That is a reason not to use
+  `--contrast` without `--casual`.
+* **The your-name questions pay for it.** L gets 22 of the 39 right, against K's 33 (11 lost, none gained,
+  p = 0.001). Four of the lost answers are L's answer to "how are you?": "ꯅꯍꯥꯛ ꯀꯔꯤꯅꯣ?" (what are you?),
+  "ꯅꯍꯥꯛ ꯀꯩꯅꯣ?" (who are you?) and two others get "ꯑꯩ ꯐꯖꯅ ꯂꯩꯔꯤ, ꯊꯥꯀ꯭ꯌꯨ!" (I am fine, thank you!). Six get the
+  my-name answer, that it does not know who the user is; L gets all 16 new my-name questions right (K 10),
+  so the line between the two moved rather than sharpened. In the seed test, L is close to the taught answer
+  on 10 of the 55 identity questions as written, against K's 16, 9.9 chrF++ further (-15.4 to -4.8); small
+  talk comes close on 41 of 54 (K 2), 52.7 closer (40.9 to 63.5), and 20 of 38 reworded (K 1).
+* MayekQA moves within chance against K: 15 of 105 right against 14 (p = 1.0), and 26 of 255 reworded against
+  32 (2 gained, 8 lost, p = 0.11). L does not lean on "I am an AI, so ...": 33 of its 543 seed answers open
+  that way, as A's do.
+
+So `--casual` is not used as L ran it either. Arm N takes M's rows (K's with the told-name fix), adds L's,
+and adds 56 chats that ask a your-name question and "how are you?" or "what are you doing?", 14 in each order;
+`build_chat --casual` now makes these chats. v5 would have the contrast and the small talk together, so N is
+also the first arm with both.
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
@@ -514,4 +555,5 @@ each file and `seed_compare_<file>.json` compares it with the apps' file, questi
 are `seed_lora<arm>.json`, with `seed_compare_lora<arm>.json` against v4 and `seed_compare_AB.json` and
 `seed_compare_AD.json` against A (`seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
 (`pilots/eval_contrast.py`) with every answer, and `contrast_compare_<base><arm>.json` compares two arms
-question by question.
+question by question; `casual_<arm>.json` and `casual_compare_<base><arm>.json` are the same for the small-talk
+test (`pilots/eval_casual.py`).

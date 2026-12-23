@@ -1,0 +1,22 @@
+{
+ "n": 255,
+ "arms": {
+  "loraK": {
+   "reworded_right": 32,
+   "right_as_written": 33,
+   "kept_when_reworded": 0.7
+  },
+  "loraL": {
+   "reworded_right": 26,
+   "right_as_written": 38,
+   "kept_when_reworded": 0.63
+  }
+ },
+ "pairs": {
+  "loraK vs loraL": {
+   "only loraK": 8,
+   "only loraL": 2,
+   "sign_test_p": 0.109
+  }
+ }
+}

@@ -1,5 +1,5 @@
 #!/bin/bash
-# The pilot's test set (T1) and training files A-M, into $PILOT_OUT. Deterministic (fixed seeds).
+# The pilot's test set (T1) and training files A-N, into $PILOT_OUT. Deterministic (fixed seeds).
 set -eu
 . "$(dirname "$0")/env.sh"
 cd "$REPO"
@@ -14,4 +14,5 @@ $PY pilots/make_dose_pilot.py     # train_I: 312 glossary rows at four doses + 3
 $PY pilots/make_drill_pilot.py    # train_J: A + 3,539 glossary words drilled 8 times; drill_words.json
 $PY pilots/make_contrast_pilot.py K  # train_K: A + 192 rows telling apart the assistant's name, the user's and who made the assistant
 $PY pilots/make_contrast_pilot.py M  # train_M: K + 112 rows, the my-name questions after the user gave a name among them
-$PY pilots/make_casual_pilot.py   # train_L: K + 302 rows of small talk, alone and after its context
+$PY pilots/make_casual_pilot.py L # train_L: K + 302 rows of small talk, alone and after its context
+$PY pilots/make_casual_pilot.py N # train_N: M + L's 302 + 56 chats asking the assistant's name and "how are you?"

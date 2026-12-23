@@ -97,8 +97,9 @@ def test_contrast_rows():
 
 
 def test_casual_rows():
-    """--casual: the seed's Mayek small talk with its own answers twice more, and two-turn chats in which each
-    follow-up of CASUAL_FLOWS comes after its context, in turn, answered as the seed answers it alone."""
+    """--casual: the seed's Mayek small talk with its own answers twice more, two-turn chats in which each
+    follow-up of CASUAL_FLOWS comes after its context, in turn, answered as the seed answers it alone, and
+    chats that ask the assistant's name and a CASUAL_WHO group, every order in turn."""
     import random
 
     it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
@@ -120,7 +121,20 @@ def test_casual_rows():
         (_, q1), (_, a1), (_, q2) = re.findall(r"<\|im_start\|>(user|assistant)\n(.*?)<\|im_end\|>", r["prompt"], re.S)
         ctx, f = steps[i % len(steps)]
         assert (q1, a1) in (group_qa[ctx] if ctx else general) and pair(r) in group_qa[f] and q2 == pair(r)[0]
+    who = [r for r in out if r["task"] == "casual_who"]
+    yours = set(B.prefix_pairs(seed, B.CONTRAST[0][1]))
+    orders = [o for g in B.CASUAL_WHO for o in ((g, None), (None, g))]
+    assert yours and len(who) == 14 and len(out) == len(single) + len(chats) + len(who)
+    for i, r in enumerate(who):
+        (_, q1), (_, a1), (_, q2) = re.findall(r"<\|im_start\|>(user|assistant)\n(.*?)<\|im_end\|>", r["prompt"], re.S)
+        x, y = orders[i % len(orders)]
+        assert (q1, a1) in (group_qa[x] if x else yours) and pair(r) in (group_qa[y] if y else yours) and q2 == pair(r)[0]
     assert out == B.casual_rows(seed, 28, random.Random(4)) and B.casual_rows([], 28, random.Random(4)) == []
+    assert B.casual_rows(seed, 28, random.Random(4), who=False) == out[:len(out) - len(who)]
+    # a group the native speaker left out whole goes, with the chats that need it; the rest stays
+    gone = f"seed-smalltalk-{B.SMALLTALK_GROUP['Good night']}-"
+    part = B.casual_rows([r for r in seed if not r["id"].startswith(gone)], 28, random.Random(4))
+    assert len(part) == len(out) - 2 * len(group_qa["Good night"]) and not {pair(r) for r in part} & group_qa["Good night"]
 
 
 def test_fix_no():
