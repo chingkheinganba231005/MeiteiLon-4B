@@ -1,0 +1,13 @@
+{
+ "loraO2": {
+  "knowledge (general+manipur)": 14.3,
+  "general": 14.9,
+  "manipur": 11.1,
+  "taught": 40.0,
+  "behaviour": 100.0,
+  "refusal_rate": 0.0,
+  "answers_in_mayek": 100.0,
+  "mean_answer_chars": 92,
+  "misspelt_per_1000_words": 1.0
+ }
+}

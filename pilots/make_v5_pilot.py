@@ -25,7 +25,8 @@ S   O + Q's 446 retyped questions as new rows (build_chat --web-spelling 0.25 --
     the first without the second? Its rows are O's and Q's own, so that S is O and Q's retyped rows and
     nothing else.
 T   O + R's twins + S's twins, the two together as SFT v5 would have them (a full build also retypes a
-    quarter of the register twins). Do both keep their gains side by side?
+    quarter of the register twins). Do both keep their gains side by side, and do S's rows, 27 of which
+    repeat a taught Manipur answer, make up for the Manipur answers R lost (32 of 227, O 41, O2 45)?
 U   T + each name dialog of the seed 16 times more, with names only the training uses (build_chat
     --told-names 16, 128 rows made here from O's dialog rows). The seed trains each dialog with 8 of its 20
     names, and the who-test's new told chats use others. S gave the name back in 9 of the 16 chats that

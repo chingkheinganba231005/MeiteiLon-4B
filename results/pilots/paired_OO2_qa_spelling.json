@@ -1,0 +1,30 @@
+{
+ "set": "qa",
+ "n": 130,
+ "arms": {
+  "loraO": {
+   "words": 2355,
+   "misspelt": 0,
+   "answers_with_one": 0,
+   "commonest": []
+  },
+  "loraO2": {
+   "words": 2030,
+   "misspelt": 2,
+   "answers_with_one": 1,
+   "commonest": [
+    [
+     "ꯒ꯭ꯔꯤꯅ",
+     2
+    ]
+   ]
+  }
+ },
+ "pairs": {
+  "loraO vs loraO2": {
+   "clean only in loraO": 1,
+   "clean only in loraO2": 0,
+   "sign_test_p": 1.0
+  }
+ }
+}

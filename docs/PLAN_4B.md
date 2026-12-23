@@ -215,18 +215,22 @@ decided (`SFT_V5_ARGS`). What it does:
    61 seed questions in its data that say ꯅꯍꯥꯛ ("you", polite) are never asked with ꯅꯪ. R adds each seed
    question that says "you" in the other register too (`build_chat --register-twins`). It answers the
    familiar "who made you?" that every arm before it missed and keeps more of the taught answers about the
-   assistant (the identity questions: 37 of 55, O 25), reworded ones it never trained among them, and moves
-   nothing else beyond what training in another order does, so `--register-twins` goes into `SFT_V5_ARGS`.
-   R and Q both get fewer Manipur answers right than O (32 and 33 of 227, O 41); O2, O's own rows trained
-   again with another seed, shows whether O's 41 holds. S keeps every question as written and adds Q's
+   assistant (the identity questions: 37 of 55, O 25). S keeps every question as written and adds Q's
    retyped ones as new rows (`--web-twins`). It answers web-spelt questions in the standard spelling as Q
-   does (a misspelt word in 2 of the 91 answers, O 9), keeps more of the taught answers than O (138 of 282,
-   O 120, p = 0.006), Manipur's among them (51 of 227), and is the first arm to answer ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ?
-   (what should I call you?). It gives the user's name back in 49 of the 56 told chats (O 54), and all 7
-   misses come after "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X): told that way, the arms since M give the name back in 9
-   to 15 of 16 chats, and told any other way O, Q, R and S miss 1 of 160. So `--web-spelling 0.25
-   --web-twins` goes into `SFT_V5_ARGS` if T, R's and S's new rows together, keeps both gains, and U adds
-   each name dialog 16 times more with names the tests never use (`--told-names 16`).
+   does (a misspelt word in 2 of the 91 answers, O 9) and keeps more of the taught answers than O (138 of
+   282, O 120). R and S also train in another order than O, so O2, O's own rows trained again with another
+   seed, measures what the order alone moves. It moves the who-test, the small talk and MayekQA as far as
+   R and S did, gives some single answers R and S were credited with, such as ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ? (what
+   should I call you?), and has S's dip in the told chats: it too gives the name back in 49 of the 56, all
+   7 misses after "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X), and told any other way O, O2, Q, R and S miss 1 of 200.
+   Against O2, R's and S's gains on the taught answers as written hold where their new rows repeat an
+   answer (p < 0.001 and 0.001), and their gains on the reworded ones do not. O2 keeps O's Manipur answers
+   (45 of 227, O 41), so Q's and R's drops there (33 and 32) look like their own (p = 0.029 and 0.047
+   against O2); S has none (51). So `--web-spelling 0.25 --web-twins` goes into `SFT_V5_ARGS` if T, R's and
+   S's new rows together, keeps both gains, `--register-twins` too if T also keeps the Manipur answers, and
+   U adds each name dialog 16 times more with names the tests never use (`--told-names 16`). The told-name
+   test (`pilots/eval_told.py`) gives a name in each of the three ways 50 times, with 25 names no training
+   row tells.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

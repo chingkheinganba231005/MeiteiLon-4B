@@ -1,0 +1,19 @@
+{
+ "set": "web",
+ "n": 71,
+ "arms": {
+  "loraO": {
+   "right": 6
+  },
+  "loraO2": {
+   "right": 10
+  }
+ },
+ "pairs": {
+  "loraO vs loraO2": {
+   "only loraO": 0,
+   "only loraO2": 4,
+   "sign_test_p": 0.125
+  }
+ }
+}

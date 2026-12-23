@@ -1,0 +1,55 @@
+{
+ "set": "web",
+ "n": 91,
+ "arms": {
+  "loraO": {
+   "words": 1835,
+   "misspelt": 11,
+   "answers_with_one": 9,
+   "commonest": [
+    [
+     "ꯚꯥꯔꯇꯀꯤ",
+     5
+    ],
+    [
+     "ꯂꯃꯒꯤ",
+     3
+    ],
+    [
+     "ꯁꯦꯂ",
+     2
+    ],
+    [
+     "ꯍꯦꯅꯕ",
+     1
+    ]
+   ]
+  },
+  "loraO2": {
+   "words": 1665,
+   "misspelt": 9,
+   "answers_with_one": 8,
+   "commonest": [
+    [
+     "ꯚꯥꯔꯇꯀꯤ",
+     5
+    ],
+    [
+     "ꯂꯃꯒꯤ",
+     2
+    ],
+    [
+     "ꯁꯦꯂ",
+     2
+    ]
+   ]
+  }
+ },
+ "pairs": {
+  "loraO vs loraO2": {
+   "clean only in loraO": 1,
+   "clean only in loraO2": 2,
+   "sign_test_p": 1.0
+  }
+ }
+}
