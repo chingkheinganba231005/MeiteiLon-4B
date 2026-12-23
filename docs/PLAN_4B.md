@@ -180,7 +180,11 @@ decided (`SFT_V5_ARGS`). What it does:
    and test data. One systematic error is fixed already: IndicTrans2 writes the "No," that opens an answer
    as ꯅꯠꯇ꯭ꯔꯒ ("or") or ꯂꯩꯇꯦ ("there is not"), in 82 of 83 chat answers and in four of the seed's five, so
    v4 was taught to say "no" as "or". v5 writes ꯅꯠꯇꯦ there (`chat_seed.fix_no`) unless the native speaker
-   gave another version.
+   gave another version. The same happens to other stock phrases, because IndicTrans2 writes a phrase the same
+   way each time: "You're welcome!" starts ꯅꯍꯥꯛꯄꯨ ꯍꯌꯦꯡ (you, tomorrow) in 35 chats, "Of course, ..." opens with
+   ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ (however) in 30 and "Sure, ..." with ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ or ꯆꯥꯟꯕꯤꯗꯨꯅ (please) in 71. The phrase
+   sheet has 110 rows, one for each way the machine wrote such a phrase; 2,429 of the 14,429 chats have one,
+   and a version written there goes into every chat with that phrase (`data_pipeline/phrases.py`).
 4. **Many ways of asking.** The sentence-structure sheet: native ways of saying each sentence, casual and
    formal. Its T rows stay test-only.
 5. **More native Meitei Mayek text.** Only about 14M characters are written directly in Mayek, against about
@@ -190,7 +194,7 @@ decided (`SFT_V5_ARGS`). What it does:
 
 1. Finish the pilots and choose the SFT v5 mix from them.
 2. Read in the filled sheets (`sheets/ingest_ways.py` for the sentences; `sheets/ingest_checks.py` for the
-   seed, chat and spelling checks, which `build_chat --native` applies) and fix the transliteration if the
-   spelling ruling asks for it.
+   seed, chat, phrase and spelling checks, which `build_chat --native` applies) and fix the transliteration if
+   the spelling ruling asks for it.
 3. Rebuild the data, set the notebook's v5 options and rehearse it.
 4. One GPU run.

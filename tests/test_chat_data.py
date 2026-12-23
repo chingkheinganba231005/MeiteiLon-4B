@@ -128,6 +128,89 @@ def test_fix_no():
     assert B.fix_no_turns(pool) == 1 and pool[0]["mni"][1]["content"] == "ꯅꯠꯇꯦ, ꯃꯁꯤ ꯑꯔꯥꯟꯕꯅꯤ꯫"
 
 
+
+def _turns(en, mni, i=0):
+    return {"id": f"p{i}", "ok": True, "messages": [{"role": "assistant", "content": en}],
+            "mni": [{"role": "assistant", "content": mni}]}
+
+
+def test_phrase_fixes():
+    """A stock phrase changes wherever the English and the Mayek line up: by itself, starting a sentence or as
+    a letter's line; a phrase left out leaves the rest, and a turn left empty drops its row."""
+    from data_pipeline import phrases as PH
+
+    rows = [{"no": "C1", "group": 0, "where": "whole", "en": ["Sure"], "mni": "ꯁꯣꯏꯗꯅꯅꯤ", "rating": "good",
+             "native": None, "another": "ꯍꯣꯏ"},
+            {"no": "C2", "group": 1, "where": "opener", "en": ["Sure"], "mni": "ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ", "rating": "wrong",
+             "native": None, "another": None},
+            {"no": "C3", "group": 1, "where": "opener", "en": ["Sure"], "mni": "ꯁꯣꯏꯗꯅ", "rating": "good",
+             "native": None, "another": None},
+            {"no": "C4", "group": 2, "where": "whole", "en": ["Of course"], "mni": "ꯑꯗꯨꯃꯛꯄꯨ", "rating": "wrong",
+             "native": "ꯀꯈꯒ!", "another": None},
+            {"no": "C5", "group": 3, "where": "opener", "en": ["Of course"], "mni": "ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ", "rating": "wrong",
+             "native": None, "another": None},
+            {"no": "C6", "group": 4, "where": "whole", "en": ["Good morning"], "mni": "ꯒꯨꯗ ꯃꯣꯔꯅꯤꯡ",
+             "rating": "not said in manipuri", "native": None, "another": None},
+            {"no": "C7", "group": 5, "where": "line", "en": ["Sincerely"], "mni": "ꯄꯨꯛꯅꯤꯡ ꯊꯧꯅ", "rating": "unnatural",
+             "native": "ꯉꯅꯈ", "another": None},
+            {"no": "L1", "group": 6, "where": "opener", "en": ["In fact"], "mni": "ꯃꯍꯧꯁꯥꯅ", "rating": "wrong",
+             "native": "ꯑꯆꯨꯝꯕꯗꯤ", "another": None},
+            {"no": "L2", "group": 7, "where": "opener", "en": ["In general"], "mni": "ꯃꯍꯧꯁꯥꯅ", "rating": "good",
+             "native": None, "another": None}]
+    fixes = {f["no"]: f["to"] for f in PH.fixes_from_checks(rows)}
+    assert fixes == {"C1": ["ꯁꯣꯏꯗꯅꯅꯤ", "ꯍꯣꯏ"], "C2": ["ꯁꯣꯏꯗꯅ"], "C4": ["ꯀꯈꯒ!"], "C5": ["ꯀꯈꯒ!"], "C6": [],
+                     "C7": ["ꯉꯅꯈ"], "L1": ["ꯑꯆꯨꯝꯕꯗꯤ"]}
+
+    pool = [_turns("Sure! Here are three.\nSure, the first is red.", "ꯁꯣꯏꯗꯅꯅꯤ! ꯃꯐꯝ ꯑꯁꯤꯗ ꯑꯍꯨꯝ ꯂꯩ꯫\nꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ, ꯑꯍꯥꯟꯕ ꯑꯗꯨ ꯑꯉꯥꯡꯕꯅꯤ꯫", 0),
+            _turns("Good morning! How are you?", "ꯒꯨꯗ ꯃꯣꯔꯅꯤꯡ! ꯅꯍꯥꯛ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ?", 1),
+            _turns("Good morning!", "ꯒꯨꯗ ꯃꯣꯔꯅꯤꯡ!", 2),
+            _turns("Thanks for the gift.\nSincerely,\nAmy", "ꯈꯨꯗꯣꯜꯒꯤꯗꯃꯛ ꯊꯥꯒꯠꯆꯔꯤ꯫\nꯄꯨꯛꯅꯤꯡ ꯊꯧꯅ,\nꯑꯦꯃꯤ", 3),
+            _turns("Sure! Here.", "ꯁꯣꯏꯗꯅꯅꯤ ꯃꯐꯝ ꯑꯁꯤꯗ꯫", 4),          # one Mayek sentence for two: left alone
+            _turns("Of course, it is.", "ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ, ꯃꯗꯨ ꯑꯣꯏ꯫", 5),
+            _turns("In fact, it is. In general, it is.", "ꯃꯍꯧꯁꯥꯅ, ꯃꯗꯨ ꯑꯣꯏ꯫ ꯃꯍꯧꯁꯥꯅ, ꯃꯗꯨ ꯑꯣꯏ꯫", 6)]
+    n = PH.apply(pool, PH.fixes_from_checks(rows))
+    got = [r["mni"][0]["content"] for r in pool]
+    first, second = got[0].split("\n")
+    assert first in ("ꯁꯣꯏꯗꯅꯅꯤ! ꯃꯐꯝ ꯑꯁꯤꯗ ꯑꯍꯨꯝ ꯂꯩ꯫", "ꯍꯣꯏ! ꯃꯐꯝ ꯑꯁꯤꯗ ꯑꯍꯨꯝ ꯂꯩ꯫") and second == "ꯁꯣꯏꯗꯅ, ꯑꯍꯥꯟꯕ ꯑꯗꯨ ꯑꯉꯥꯡꯕꯅꯤ꯫"
+    assert got[1] == "ꯅꯍꯥꯛ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ?" and pool[1]["phrase_dropped"] and pool[1]["ok"]
+    assert got[2] == "" and not pool[2]["ok"]
+    assert got[3] == "ꯈꯨꯗꯣꯜꯒꯤꯗꯃꯛ ꯊꯥꯒꯠꯆꯔꯤ꯫\nꯉꯅꯈ,\nꯑꯦꯃꯤ" and "phrase_dropped" not in pool[3]
+    assert got[4] == "ꯁꯣꯏꯗꯅꯅꯤ ꯃꯐꯝ ꯑꯁꯤꯗ꯫"
+    assert got[5] == "ꯀꯈꯒ, ꯃꯗꯨ ꯑꯣꯏ꯫"   # the version given for "Of course!" by itself, used where it starts a sentence
+    assert got[6] == "ꯑꯆꯨꯝꯕꯗꯤ, ꯃꯗꯨ ꯑꯣꯏ꯫ ꯃꯍꯧꯁꯥꯅ, ꯃꯗꯨ ꯑꯣꯏ꯫"   # the same Mayek for another English is left
+    assert n["dropped"] == 2 and n["rows_emptied"] == 1
+    before = [dict(r) for r in pool]
+    assert not PH.apply(pool, []) and pool == before
+
+
+def test_phrase_sheet_ingest(tmp_path):
+    """sheets/ingest_checks.py --phrases reads the filled phrase sheet by row number, and build_chat --native
+    takes its fixes."""
+    import subprocess
+    import sys
+
+    import pytest
+
+    openpyxl = pytest.importorskip("openpyxl")
+    key = {x["no"]: x for x in json.load(open(os.path.join(ROOT, "sheets", "phrase_key.json"), encoding="utf-8"))}
+    sure = next(n for n, x in key.items() if x["where"] == "opener" and x["en"] == ["Sure"] and x["mni"] == "ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ")
+    morning = next(n for n, x in key.items() if x["en"] == ["Good morning"])
+    wb = openpyxl.Workbook()
+    ws = wb.create_sheet(key[sure]["tab"])
+    ws.append(["No."])
+    ws.append(["Example", None, None, None, None, None, None, "wrong", "ꯅꯠꯇꯦ"])
+    ws.append([sure, None, None, None, None, None, None, "wrong", "ꯍꯣꯏ", "ꯁꯣꯏꯗꯅ", "x"])
+    ws.append([morning, None, None, None, None, None, None, "not said in Manipuri", None, None])
+    ws.append([next(iter(key)), None, None, None, None, None, None, "unnatural", "Sure!"])   # not Mayek: left out
+    wb.save(tmp_path / "phrases.xlsx")
+    out = tmp_path / "native.json"
+    subprocess.run([sys.executable, os.path.join(ROOT, "sheets", "ingest_checks.py"), str(out), "--phrases",
+                    str(tmp_path / "phrases.xlsx")], check=True, capture_output=True)
+    res = json.load(open(out, encoding="utf-8"))["phrases"]
+    assert {f["no"]: f["to"] for f in res["fixes"]} == {sure: ["ꯍꯣꯏ", "ꯁꯣꯏꯗꯅ"], morning: []}
+    assert res["not_mayek"] == ["Sure!"] and len(res["rows"]) == 3
+    assert B.load_native(str(out))["phrases"] == res["fixes"] and B.load_native(None)["phrases"] == []
+
 def test_native_fixes(tmp_path):
     """The filled check sheets (sheets/ingest_checks.py) replace, drop and add seed rows and fix chat rows."""
     it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))

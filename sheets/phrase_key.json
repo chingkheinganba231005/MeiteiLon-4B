@@ -1,0 +1,1257 @@
+[
+ {
+  "no": "C001",
+  "group": 0,
+  "where": "whole",
+  "en": [
+   "Sure"
+  ],
+  "mni": "ꯁꯣꯏꯗꯅꯅꯤ",
+  "chats": 138,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C002",
+  "group": 1,
+  "where": "whole",
+  "en": [
+   "Of course"
+  ],
+  "mni": "ꯑꯗꯨꯃꯛꯄꯨ",
+  "chats": 29,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C003",
+  "group": 1,
+  "where": "whole",
+  "en": [
+   "Of course"
+  ],
+  "mni": "ꯑꯆꯨꯝꯕꯅꯤ",
+  "chats": 3,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C004",
+  "group": 2,
+  "where": "whole",
+  "en": [
+   "Certainly",
+   "Absolutely"
+  ],
+  "mni": "ꯁꯣꯏꯗꯅ",
+  "chats": 37,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C005",
+  "group": 3,
+  "where": "whole",
+  "en": [
+   "Sure thing"
+  ],
+  "mni": "ꯑꯆꯨꯝꯕ ꯋꯥꯐꯝ",
+  "chats": 15,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C006",
+  "group": 4,
+  "where": "whole",
+  "en": [
+   "No problem"
+  ],
+  "mni": "ꯑꯋꯥꯕ ꯑꯃꯠꯇ ꯂꯩꯇꯦ",
+  "chats": 28,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C007",
+  "group": 5,
+  "where": "whole",
+  "en": [
+   "You're welcome"
+  ],
+  "mni": "ꯅꯍꯥꯛꯄꯨ ꯍꯌꯦꯡ",
+  "chats": 22,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C008",
+  "group": 5,
+  "where": "whole",
+  "en": [
+   "You're welcome",
+   "You are welcome"
+  ],
+  "mni": "ꯅꯍꯥꯛꯄꯨ ꯍꯌꯦꯡ ꯍꯥꯏꯔꯤ",
+  "chats": 13,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C009",
+  "group": 6,
+  "where": "whole",
+  "en": [
+   "Thank you",
+   "Thanks"
+  ],
+  "mni": "ꯊꯥꯀ꯭ꯌꯨ",
+  "chats": 62,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C010",
+  "group": 6,
+  "where": "whole",
+  "en": [
+   "Thanks"
+  ],
+  "mni": "ꯊꯥꯀ꯭ꯌꯨꯁ ꯊꯥꯀ꯭ꯌꯨꯛꯁ ꯊꯥꯀꯛ꯭ꯌꯨꯛ꯭ꯌꯨꯛ ꯊꯥꯀ꯭ꯌꯒꯤ ꯊꯥꯀ꯭ꯌꯨꯝꯁ",
+  "chats": 3,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C011",
+  "group": 7,
+  "where": "whole",
+  "en": [
+   "Hello",
+   "Hello there"
+  ],
+  "mni": "ꯍꯦꯂꯣ",
+  "chats": 34,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C012",
+  "group": 8,
+  "where": "whole",
+  "en": [
+   "Hi",
+   "Hey"
+  ],
+  "mni": "ꯍꯦ",
+  "chats": 20,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C013",
+  "group": 9,
+  "where": "whole",
+  "en": [
+   "Hi there"
+  ],
+  "mni": "ꯍꯦ ꯂꯩ",
+  "chats": 8,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C014",
+  "group": 10,
+  "where": "whole",
+  "en": [
+   "Good morning"
+  ],
+  "mni": "ꯒꯨꯗ ꯃꯣꯔꯅꯤꯡ",
+  "chats": 7,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C015",
+  "group": 11,
+  "where": "whole",
+  "en": [
+   "Good luck"
+  ],
+  "mni": "ꯑꯐꯕ ꯂꯥꯏ",
+  "chats": 14,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C016",
+  "group": 12,
+  "where": "whole",
+  "en": [
+   "Enjoy"
+  ],
+  "mni": "ꯅꯨꯡꯉꯥꯏꯊꯣꯛꯎ",
+  "chats": 10,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C017",
+  "group": 13,
+  "where": "whole",
+  "en": [
+   "Great"
+  ],
+  "mni": "ꯌꯥꯝꯅ ꯐꯕ",
+  "chats": 7,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C018",
+  "group": 18,
+  "where": "whole",
+  "en": [
+   "I hope this helps",
+   "I hope that helps"
+  ],
+  "mni": "ꯃꯁꯤꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯅꯤ ꯍꯥꯏꯅ ꯑꯩ ꯊꯥꯖꯕ ꯂꯩ",
+  "chats": 26,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C019",
+  "group": 19,
+  "where": "whole",
+  "en": [
+   "Is there anything else I can help you with"
+  ],
+  "mni": "ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯕ ꯑꯇꯣꯞꯄ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃ ꯂꯩꯕ꯭ꯔꯥ",
+  "chats": 9,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C020",
+  "group": 19,
+  "where": "whole",
+  "en": [
+   "Is there anything else I can help you with today"
+  ],
+  "mni": "ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯃꯇꯦꯡ ꯄꯥꯡꯕ ꯌꯥꯕ ꯑꯇꯣꯞꯄ ꯀꯔꯤꯒꯨꯝꯕ ꯑꯃ ꯂꯩꯕ꯭ꯔꯥ",
+  "chats": 4,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C021",
+  "group": 20,
+  "where": "whole",
+  "en": [
+   "Let me know if you have any other questions"
+  ],
+  "mni": "ꯀꯔꯤꯒꯨꯝꯕ ꯅꯍꯥꯛꯅ ꯑꯇꯣꯞꯄ ꯆꯤꯡꯅꯕ ꯑꯃꯍꯦꯛꯇ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ",
+  "chats": 9,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C022",
+  "group": 20,
+  "where": "whole",
+  "en": [
+   "Please let me know if you have any other questions"
+  ],
+  "mni": "ꯆꯥꯟꯕꯤꯗꯨꯅ ꯑꯗꯣꯝꯒꯤ ꯑꯇꯣꯞꯄ ꯆꯤꯡꯅꯕ ꯑꯃꯍꯦꯛꯇ ꯂꯩꯔꯕꯗꯤ ꯑꯩꯉꯣꯟꯗ ꯈꯪꯍꯟꯕꯤꯌꯨ",
+  "chats": 4,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C023",
+  "group": 21,
+  "where": "whole",
+  "en": [
+   "How can I assist you today"
+  ],
+  "mni": "ꯉꯁꯤ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ",
+  "chats": 4,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C024",
+  "group": 24,
+  "where": "whole",
+  "en": [
+   "I hope this email finds you well"
+  ],
+  "mni": "ꯃꯁꯤꯒꯤ ꯏꯃꯦꯜ ꯑꯁꯤꯅ ꯅꯍꯥꯛꯄꯨ ꯐꯖꯅ ꯈꯪꯍꯟꯒꯅꯤ ꯍꯥꯏꯅ ꯑꯩ ꯊꯥꯖꯕ ꯂꯩ",
+  "chats": 9,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C025",
+  "group": 25,
+  "where": "whole",
+  "en": [
+   "I hope you are doing well"
+  ],
+  "mni": "ꯅꯍꯥꯛꯅ ꯐꯖꯅ ꯇꯧꯋꯤ ꯍꯥꯏꯅ ꯑꯩ ꯊꯥꯖꯕ ꯂꯩ",
+  "chats": 5,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C026",
+  "group": 26,
+  "where": "whole",
+  "en": [
+   "Thank you for your time and consideration"
+  ],
+  "mni": "ꯅꯍꯥꯛꯀꯤ ꯃꯇꯝ ꯑꯃꯁꯨꯡ ꯈꯟꯕ ꯑꯗꯨꯒꯤꯗꯃꯛ ꯊꯥꯒꯠꯄ ꯐꯣꯡꯗꯣꯛꯈꯤ",
+  "chats": 5,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C027",
+  "group": 28,
+  "where": "opener",
+  "en": [
+   "Sure"
+  ],
+  "mni": "ꯆꯥꯟꯕꯤꯗꯨꯅ",
+  "chats": 42,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C028",
+  "group": 28,
+  "where": "opener",
+  "en": [
+   "Sure"
+  ],
+  "mni": "ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ",
+  "chats": 29,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C029",
+  "group": 28,
+  "where": "opener",
+  "en": [
+   "Sure"
+  ],
+  "mni": "ꯁꯣꯏꯗꯅ",
+  "chats": 17,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C030",
+  "group": 28,
+  "where": "opener",
+  "en": [
+   "Sure"
+  ],
+  "mni": "ꯍꯣꯏ",
+  "chats": 17,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C031",
+  "group": 29,
+  "where": "opener",
+  "en": [
+   "Of course"
+  ],
+  "mni": "ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ",
+  "chats": 30,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C032",
+  "group": 29,
+  "where": "opener",
+  "en": [
+   "Of course"
+  ],
+  "mni": "ꯑꯗꯨꯃꯛꯄꯨ",
+  "chats": 7,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C033",
+  "group": 30,
+  "where": "opener",
+  "en": [
+   "Certainly"
+  ],
+  "mni": "ꯁꯣꯏꯗꯅ",
+  "chats": 3,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C034",
+  "group": 31,
+  "where": "opener",
+  "en": [
+   "Sure thing"
+  ],
+  "mni": "ꯑꯆꯨꯝꯕ ꯋꯥꯐꯝꯗꯤ",
+  "chats": 7,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C035",
+  "group": 32,
+  "where": "opener",
+  "en": [
+   "No problem"
+  ],
+  "mni": "ꯑꯋꯥꯕ ꯑꯃꯠꯇ ꯂꯩꯇꯦ",
+  "chats": 11,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C036",
+  "group": 33,
+  "where": "opener",
+  "en": [
+   "Well"
+  ],
+  "mni": "ꯍꯣꯏ",
+  "chats": 26,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C037",
+  "group": 33,
+  "where": "opener",
+  "en": [
+   "Well"
+  ],
+  "mni": "ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ",
+  "chats": 4,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C038",
+  "group": 34,
+  "where": "opener",
+  "en": [
+   "Okay",
+   "Alright"
+  ],
+  "mni": "ꯑꯐꯕ",
+  "chats": 22,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C039",
+  "group": 34,
+  "where": "opener",
+  "en": [
+   "Ok"
+  ],
+  "mni": "ꯑꯣꯛ",
+  "chats": 8,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C040",
+  "group": 34,
+  "where": "opener",
+  "en": [
+   "Okay",
+   "Ok"
+  ],
+  "mni": "ꯍꯣꯏ",
+  "chats": 6,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C041",
+  "group": 35,
+  "where": "opener",
+  "en": [
+   "I'm sorry"
+  ],
+  "mni": "ꯑꯩ ꯅꯤꯡꯖꯔꯤ",
+  "chats": 9,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C042",
+  "group": 35,
+  "where": "opener",
+  "en": [
+   "I'm sorry"
+  ],
+  "mni": "ꯑꯩ ꯅꯤꯡꯖꯔꯤꯕꯅꯤ",
+  "chats": 7,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C043",
+  "group": 35,
+  "where": "opener",
+  "en": [
+   "Sorry"
+  ],
+  "mni": "ꯁꯣꯔꯦ",
+  "chats": 6,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C044",
+  "group": 36,
+  "where": "opener",
+  "en": [
+   "Thank you",
+   "Thanks"
+  ],
+  "mni": "ꯊꯥꯀ꯭ꯌꯨ",
+  "chats": 25,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C045",
+  "group": 37,
+  "where": "opener",
+  "en": [
+   "Hello"
+  ],
+  "mni": "ꯍꯦꯂꯣ",
+  "chats": 30,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C046",
+  "group": 38,
+  "where": "opener",
+  "en": [
+   "Hi",
+   "Hey"
+  ],
+  "mni": "ꯍꯦ",
+  "chats": 41,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C047",
+  "group": 39,
+  "where": "opener",
+  "en": [
+   "Oh"
+  ],
+  "mni": "ꯑꯣꯍ",
+  "chats": 18,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C048",
+  "group": 39,
+  "where": "opener",
+  "en": [
+   "Ah"
+  ],
+  "mni": "ꯑꯍ",
+  "chats": 7,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C049",
+  "group": 40,
+  "where": "opener",
+  "en": [
+   "Wow"
+  ],
+  "mni": "ꯋꯥꯎ",
+  "chats": 9,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C050",
+  "group": 41,
+  "where": "opener",
+  "en": [
+   "Please"
+  ],
+  "mni": "ꯆꯥꯟꯕꯤꯗꯨꯅ",
+  "chats": 7,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C051",
+  "group": 42,
+  "where": "opener",
+  "en": [
+   "Don't worry"
+  ],
+  "mni": "ꯆꯤꯡꯅꯕ ꯇꯧꯗ꯭ꯔ",
+  "chats": 3,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C052",
+  "group": 43,
+  "where": "opener",
+  "en": [
+   "Anyway"
+  ],
+  "mni": "ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ",
+  "chats": 7,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C053",
+  "group": 44,
+  "where": "opener",
+  "en": [
+   "Unfortunately"
+  ],
+  "mni": "ꯂꯥꯏꯔꯕ ꯑꯣꯏꯅ",
+  "chats": 33,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C054",
+  "group": 44,
+  "where": "opener",
+  "en": [
+   "Unfortunately"
+  ],
+  "mni": "ꯂꯥꯏꯔꯕꯅ",
+  "chats": 3,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C055",
+  "group": 45,
+  "where": "opener",
+  "en": [
+   "Remember"
+  ],
+  "mni": "ꯊꯝꯃꯨ",
+  "chats": 35,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C056",
+  "group": 46,
+  "where": "line",
+  "en": [
+   "Sincerely"
+  ],
+  "mni": "ꯄꯨꯛꯅꯤꯡ ꯊꯧꯅ",
+  "chats": 52,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C057",
+  "group": 46,
+  "where": "line",
+  "en": [
+   "Yours truly"
+  ],
+  "mni": "ꯅꯍꯥꯛꯀꯤ ꯑꯁꯦꯡꯕ",
+  "chats": 5,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C058",
+  "group": 47,
+  "where": "line",
+  "en": [
+   "Best regards",
+   "Best Regards"
+  ],
+  "mni": "ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯐꯕ ꯑꯣꯏꯅ",
+  "chats": 23,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C059",
+  "group": 47,
+  "where": "line",
+  "en": [
+   "Regards"
+  ],
+  "mni": "ꯏꯀꯥꯏꯈꯨꯝꯅꯕꯁꯤꯡ",
+  "chats": 12,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C060",
+  "group": 47,
+  "where": "line",
+  "en": [
+   "Best"
+  ],
+  "mni": "ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯐꯕ",
+  "chats": 5,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C061",
+  "group": 47,
+  "where": "line",
+  "en": [
+   "Kind regards"
+  ],
+  "mni": "ꯑꯐꯕ ꯃꯑꯣꯡꯗ ꯏꯀꯥꯏꯈꯨꯝꯅꯕ",
+  "chats": 4,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C062",
+  "group": 47,
+  "where": "line",
+  "en": [
+   "Best wishes"
+  ],
+  "mni": "ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯌꯥꯝꯅ ꯄꯥꯝꯖꯕꯁꯤꯡ",
+  "chats": 3,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C063",
+  "group": 48,
+  "where": "line",
+  "en": [
+   "Love"
+  ],
+  "mni": "ꯅꯨꯡꯁꯤꯖꯕ",
+  "chats": 15,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "C064",
+  "group": 49,
+  "where": "line",
+  "en": [
+   "Dear Diary"
+  ],
+  "mni": "ꯅꯨꯡꯁꯤꯔꯕ ꯗꯥꯏꯔꯤ",
+  "chats": 7,
+  "tab": "Casual phrases"
+ },
+ {
+  "no": "L001",
+  "group": 50,
+  "where": "opener",
+  "en": [
+   "However",
+   "Nevertheless",
+   "Nonetheless",
+   "Yet",
+   "Still"
+  ],
+  "mni": "ꯑꯗꯨꯝ ꯑꯣꯏꯅꯃꯛ",
+  "chats": 604,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L002",
+  "group": 51,
+  "where": "opener",
+  "en": [
+   "For example",
+   "For instance"
+  ],
+  "mni": "ꯈꯨꯗꯝ ꯑꯣꯏꯅ",
+  "chats": 227,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L003",
+  "group": 52,
+  "where": "opener",
+  "en": [
+   "Additionally",
+   "In addition",
+   "Furthermore",
+   "Moreover",
+   "Plus"
+  ],
+  "mni": "ꯃꯁꯤꯒꯤ ꯃꯊꯛꯇ",
+  "chats": 266,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L004",
+  "group": 52,
+  "where": "opener",
+  "en": [
+   "Plus"
+  ],
+  "mni": "ꯃꯁꯤꯒ ꯂꯣꯏꯅꯅ",
+  "chats": 3,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L005",
+  "group": 53,
+  "where": "opener",
+  "en": [
+   "Overall"
+  ],
+  "mni": "ꯑꯄꯨꯟꯕ ꯑꯣꯏꯅ",
+  "chats": 95,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L006",
+  "group": 54,
+  "where": "opener",
+  "en": [
+   "Finally",
+   "Lastly",
+   "Ultimately",
+   "Eventually",
+   "In the end"
+  ],
+  "mni": "ꯑꯔꯣꯏꯕꯗ",
+  "chats": 135,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L007",
+  "group": 54,
+  "where": "opener",
+  "en": [
+   "Finally",
+   "Lastly",
+   "Ultimately",
+   "Eventually",
+   "In the end"
+  ],
+  "mni": "ꯑꯔꯣꯏꯕꯗꯗꯤ",
+  "chats": 42,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L008",
+  "group": 55,
+  "where": "opener",
+  "en": [
+   "So",
+   "Therefore"
+  ],
+  "mni": "ꯃꯔꯝ ꯑꯁꯤꯅ",
+  "chats": 89,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L009",
+  "group": 55,
+  "where": "opener",
+  "en": [
+   "So",
+   "Therefore"
+  ],
+  "mni": "ꯃꯔꯝ ꯑꯗꯨꯅ",
+  "chats": 51,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L010",
+  "group": 55,
+  "where": "opener",
+  "en": [
+   "Thus",
+   "As such"
+  ],
+  "mni": "ꯑꯁꯨꯝꯅ",
+  "chats": 24,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L011",
+  "group": 55,
+  "where": "opener",
+  "en": [
+   "So"
+  ],
+  "mni": "ꯑꯗꯨꯅ",
+  "chats": 12,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L012",
+  "group": 56,
+  "where": "opener",
+  "en": [
+   "As a result"
+  ],
+  "mni": "ꯃꯁꯤꯒꯤ ꯃꯍꯩ ꯑꯣꯏꯅ",
+  "chats": 16,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L013",
+  "group": 57,
+  "where": "opener",
+  "en": [
+   "First",
+   "Firstly",
+   "At first"
+  ],
+  "mni": "ꯑꯍꯥꯟꯕꯗ",
+  "chats": 83,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L014",
+  "group": 58,
+  "where": "opener",
+  "en": [
+   "Second",
+   "Secondly"
+  ],
+  "mni": "ꯑꯅꯤ ꯁꯨꯕ ꯑꯣꯏꯅ",
+  "chats": 30,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L015",
+  "group": 58,
+  "where": "opener",
+  "en": [
+   "Second",
+   "Secondly"
+  ],
+  "mni": "ꯑꯅꯤꯁꯨꯕꯗ",
+  "chats": 9,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L016",
+  "group": 59,
+  "where": "opener",
+  "en": [
+   "Third"
+  ],
+  "mni": "ꯑꯍꯨꯝ ꯁꯨꯕ ꯑꯣꯏꯅ",
+  "chats": 15,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L017",
+  "group": 60,
+  "where": "opener",
+  "en": [
+   "Also"
+  ],
+  "mni": "ꯃꯁꯤꯒ ꯂꯣꯏꯅꯅ",
+  "chats": 30,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L018",
+  "group": 60,
+  "where": "opener",
+  "en": [
+   "Also"
+  ],
+  "mni": "ꯃꯁꯤꯗꯁꯨ ꯅꯠꯇꯅ",
+  "chats": 28,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L019",
+  "group": 61,
+  "where": "opener",
+  "en": [
+   "Then",
+   "Next"
+  ],
+  "mni": "ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ",
+  "chats": 47,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L020",
+  "group": 61,
+  "where": "opener",
+  "en": [
+   "Next"
+  ],
+  "mni": "ꯃꯊꯪꯗ",
+  "chats": 16,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L021",
+  "group": 62,
+  "where": "opener",
+  "en": [
+   "In general",
+   "Typically",
+   "Generally",
+   "Usually"
+  ],
+  "mni": "ꯃꯍꯧꯁꯥꯅ",
+  "chats": 67,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L022",
+  "group": 63,
+  "where": "opener",
+  "en": [
+   "Today"
+  ],
+  "mni": "ꯉꯁꯤꯗꯤ",
+  "chats": 24,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L023",
+  "group": 63,
+  "where": "opener",
+  "en": [
+   "Today"
+  ],
+  "mni": "ꯉꯁꯤ",
+  "chats": 4,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L024",
+  "group": 64,
+  "where": "opener",
+  "en": [
+   "In fact"
+  ],
+  "mni": "ꯑꯆꯨꯝꯕꯗꯤ",
+  "chats": 15,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L025",
+  "group": 64,
+  "where": "opener",
+  "en": [
+   "In fact"
+  ],
+  "mni": "ꯃꯍꯧꯁꯥꯅ",
+  "chats": 11,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L026",
+  "group": 64,
+  "where": "opener",
+  "en": [
+   "In fact"
+  ],
+  "mni": "ꯑꯆꯨꯝꯕꯗ",
+  "chats": 5,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L027",
+  "group": 65,
+  "where": "opener",
+  "en": [
+   "Instead",
+   "Rather"
+  ],
+  "mni": "ꯃꯗꯨꯒꯤ ꯃꯍꯨꯠꯇ",
+  "chats": 37,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L028",
+  "group": 66,
+  "where": "opener",
+  "en": [
+   "Now"
+  ],
+  "mni": "ꯍꯧꯖꯤꯛꯇꯤ",
+  "chats": 30,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L029",
+  "group": 66,
+  "where": "opener",
+  "en": [
+   "Now"
+  ],
+  "mni": "ꯍꯧꯖꯤꯛ",
+  "chats": 3,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L030",
+  "group": 67,
+  "where": "opener",
+  "en": [
+   "In summary",
+   "In short"
+  ],
+  "mni": "ꯑꯀꯨꯞꯄ ꯃꯔꯣꯜꯗ",
+  "chats": 33,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L031",
+  "group": 67,
+  "where": "opener",
+  "en": [
+   "In conclusion"
+  ],
+  "mni": "ꯂꯣꯏꯁꯤꯜꯂꯛꯄꯗ",
+  "chats": 26,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L032",
+  "group": 67,
+  "where": "opener",
+  "en": [
+   "In summary",
+   "In short"
+  ],
+  "mni": "ꯑꯀꯨꯞꯄ ꯃꯔꯥꯜꯗ",
+  "chats": 6,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L033",
+  "group": 68,
+  "where": "opener",
+  "en": [
+   "Alternatively"
+  ],
+  "mni": "ꯅꯠꯇ꯭ꯔꯒ",
+  "chats": 22,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L034",
+  "group": 69,
+  "where": "opener",
+  "en": [
+   "Similarly",
+   "Likewise"
+  ],
+  "mni": "ꯃꯇꯧ ꯑꯁꯨꯝꯅ",
+  "chats": 16,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L035",
+  "group": 70,
+  "where": "opener",
+  "en": [
+   "In other words"
+  ],
+  "mni": "ꯑꯇꯣꯞꯄ ꯋꯥꯍꯩꯗ ꯍꯥꯏꯔꯕꯗꯤ",
+  "chats": 16,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L036",
+  "group": 71,
+  "where": "opener",
+  "en": [
+   "In contrast",
+   "Conversely"
+  ],
+  "mni": "ꯃꯁꯤꯒꯤ ꯑꯣꯟꯅ-ꯇꯩꯅꯕꯗ",
+  "chats": 20,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L037",
+  "group": 72,
+  "where": "opener",
+  "en": [
+   "Meanwhile",
+   "In the meantime"
+  ],
+  "mni": "ꯃꯔꯛ ꯑꯁꯤꯗ",
+  "chats": 17,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L038",
+  "group": 73,
+  "where": "opener",
+  "en": [
+   "Sometimes"
+  ],
+  "mni": "ꯀꯔꯤꯒꯨꯝꯕ ꯃꯇꯝꯗ",
+  "chats": 11,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L039",
+  "group": 74,
+  "where": "opener",
+  "en": [
+   "If so"
+  ],
+  "mni": "ꯀꯔꯤꯒꯨꯝꯕ ꯑꯣꯏꯔꯕꯗꯤ",
+  "chats": 15,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L040",
+  "group": 74,
+  "where": "opener",
+  "en": [
+   "If so"
+  ],
+  "mni": "ꯀꯔꯤꯒꯨꯝꯕ ꯑꯁꯨꯝꯅ ꯑꯣꯏꯔꯕꯗꯤ",
+  "chats": 8,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L041",
+  "group": 75,
+  "where": "opener",
+  "en": [
+   "That being said"
+  ],
+  "mni": "ꯃꯁꯤ ꯍꯥꯏꯔꯕꯗ",
+  "chats": 8,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L042",
+  "group": 75,
+  "where": "opener",
+  "en": [
+   "That being said"
+  ],
+  "mni": "ꯍꯥꯏꯔꯕꯗ",
+  "chats": 6,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L043",
+  "group": 76,
+  "where": "opener",
+  "en": [
+   "In this case"
+  ],
+  "mni": "ꯃꯁꯤꯒꯤ ꯐꯤꯚꯝ ꯑꯁꯤꯗ",
+  "chats": 7,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L044",
+  "group": 76,
+  "where": "opener",
+  "en": [
+   "In this case"
+  ],
+  "mni": "ꯃꯁꯤꯒꯤ ꯊꯧꯗꯣꯛ ꯑꯁꯤꯗ",
+  "chats": 6,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L045",
+  "group": 77,
+  "where": "opener",
+  "en": [
+   "But"
+  ],
+  "mni": "ꯑꯗꯨꯕꯨ",
+  "chats": 14,
+  "tab": "Linking words"
+ },
+ {
+  "no": "L046",
+  "group": 78,
+  "where": "opener",
+  "en": [
+   "One day"
+  ],
+  "mni": "ꯅꯨꯃꯤꯠ ꯑꯃꯗ",
+  "chats": 16,
+  "tab": "Linking words"
+ }
+]

@@ -18,7 +18,9 @@ v4 changes the data, not the recipe:
   chat_mni          Dolly, no_robots and OASST2 conversations (short everyday questions and chats),
                     translated line by line with IndicTrans2 1B: data_pipeline/chat/chat_mni.jsonl.gz.
                     From v5, a turn that opens with "No," opens with ꯅꯠꯇꯦ (no), not IndicTrans2's
-                    ꯅꯠꯇ꯭ꯔꯒ (or) or ꯂꯩꯇꯦ (there is not), and so do the seed's answers
+                    ꯅꯠꯇ꯭ꯔꯒ (or) or ꯂꯩꯇꯦ (there is not), and so do the seed's answers. With --native,
+                    the stock phrases a native speaker fixed on the phrase sheet ("Sure!", "You're
+                    welcome!", "Of course, ...") change in every chat that has them (data_pipeline/phrases.py)
   chat_pivot        a share of those as "step by step" rows: the <think> block holds the question and
                     answer in English, then the answer follows in Meetei Mayek (--pivot-frac); half
                     carry the apps' \\boxed{} instruction, which the step-by-step button adds to any
@@ -71,7 +73,7 @@ matches a MayekQA general or Manipur question (bench/mayekqa.jsonl).
 
 Usage:
   python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $MM_DATA/sft/sft_v4.jsonl
-  python sheets/ingest_checks.py native.json --seed SEED.xlsx --chat CHAT.xlsx   # the filled check sheets, then
+  python sheets/ingest_checks.py native.json --seed SEED.xlsx --chat CHAT.xlsx --phrases PHRASES.xlsx   # then
   python -m data_pipeline.build_chat --base ... --out ... --native native.json     # the native speaker's fixes in
   python -m data_pipeline.build_chat --base ... --out ... --reword 0.5 --seed-think --pivot-frac 0.4   # v5
   python -m data_pipeline.build_chat --base ... --out ... --drill 8               # with the glossary drills
@@ -92,6 +94,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from data_pipeline import chat_seed as CS  # noqa: E402
+from data_pipeline import phrases as PH  # noqa: E402
 from data_pipeline.build_math import BOXED_INSTR  # noqa: E402
 from data_pipeline.spelling import Speller, clean_counts  # noqa: E402
 from data_pipeline.build_corpus import eval_ngrams  # noqa: E402
@@ -175,15 +178,17 @@ def _uniq(xs):
 def load_native(path: str | None) -> dict:
     """The native speaker's fixes from the filled check sheets (sheets/ingest_checks.py output): `replace` maps
     a trained Mayek text to the native version (None: marked wrong with no version, so left out), `extra` maps
-    an English seed string to the other ways it can be said, `chat` maps a chat_mni id to its checked row."""
+    an English seed string to the other ways it can be said, `chat` maps a chat_mni id to its checked row, and
+    `phrases` lists the stock-phrase fixes for the chats (data_pipeline/phrases.py)."""
     if not path:
-        return {"replace": {}, "extra": {}, "chat": {}}
+        return {"replace": {}, "extra": {}, "chat": {}, "phrases": []}
     d = json.load(open(path, encoding="utf-8"))
     extra = collections.defaultdict(list)
     for x in d.get("seed", {}).get("extra", []):
         extra[x["en"]].append(x["mni"])
     return {"replace": d.get("seed", {}).get("replace", {}), "extra": dict(extra),
-            "chat": {x["pool_id"]: x for x in d.get("chat", {}).get("rows", [])}}
+            "chat": {x["pool_id"]: x for x in d.get("chat", {}).get("rows", [])},
+            "phrases": d.get("phrases", {}).get("fixes", [])}
 
 
 def seed_rows(it2: dict, reps: int = 3, native: dict | None = None, think: bool = False) -> list[dict]:
@@ -488,7 +493,8 @@ def pool_rows(pool: list[dict], pivot_frac: float, en_rows: int, qmt: tuple[int,
     for r in rng.sample(pool, min(en_rows, len(pool))):
         m = r["messages"]
         out.append(row(f"chat-en-{r['id']}", "chat_en", r["license"], "chat_en", m[:-1], m[-1]["content"]))
-    qs = [r for r in single if "\n" not in r["messages"][0]["content"] and len(r["messages"][0]["content"].split()) <= 40]
+    qs = [r for r in single if "\n" not in r["messages"][0]["content"] and len(r["messages"][0]["content"].split()) <= 40
+          and not r.get("phrase_dropped")]   # a phrase left out of the Mayek: no longer a translation of the English
     rng.shuffle(qs)
     n_m2e, n_e2m = qmt
     for i, r in enumerate(qs[:n_m2e + n_e2m]):   # a question to translate must be translated, not answered
@@ -593,7 +599,7 @@ def paragraph_rows(bpcc: list[dict], pool: list[dict], n_bpcc: int, n_pool: int,
             out.append(mt_row(f"par-bpcc-{i}", "bpcc_paragraph", "cc-by-4.0", "mt_en2mni", en, mn, rng))
     answers = []
     for r in pool:
-        if not pool_ok(r):
+        if not pool_ok(r) or r.get("phrase_dropped"):
             continue
         for k, (m, t) in enumerate(zip(r["messages"], r["mni"])):
             if m["role"] == "assistant" and _several_sentences(m["content"]) and len(m["content"].split()) <= 150:
@@ -793,6 +799,7 @@ def main():
     with gzip.open(os.path.join(args.chat, "chat_mni.jsonl.gz"), "rt", encoding="utf-8") as f:
         pool = [json.loads(l) for l in f]
     stats["chat_fixed_no"] = fix_no_turns(pool)
+    stats.update({f"chat_phrases_{k}": v for k, v in PH.apply(pool, native["phrases"]).items()})
     pool = apply_chat_checks(pool, native["chat"], stats)
     heldout = load_heldout_questions(args.mayekqa)
     keep_pool = [r for r in pool if not matches_heldout(r["messages"][0]["content"], heldout)]
