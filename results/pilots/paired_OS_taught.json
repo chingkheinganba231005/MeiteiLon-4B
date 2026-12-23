@@ -1,0 +1,22 @@
+{
+ "n": 50,
+ "arms": {
+  "loraO": {
+   "reworded_right": 28,
+   "right_as_written": 28,
+   "kept_when_reworded": 0.96
+  },
+  "loraS": {
+   "reworded_right": 29,
+   "right_as_written": 30,
+   "kept_when_reworded": 0.97
+  }
+ },
+ "pairs": {
+  "loraO vs loraS": {
+   "only loraO": 1,
+   "only loraS": 2,
+   "sign_test_p": 1.0
+  }
+ }
+}

@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to I finished on 2026-12-22, K to R on 2026-12-23.
+Arms A to I finished on 2026-12-22, K to S on 2026-12-23.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -21,6 +21,7 @@ Arms A to I finished on 2026-12-22, K to R on 2026-12-23.
 | O | | | | | | 10.5 | 90.0 | 9.4 | 88.2 |
 | Q | | | | | | 11.4 | 90.0 | 11.4 | 88.2 |
 | R | | | | | | 9.5 | 100.0 | 9.8 | 100.0 |
+| S | | | | | | 11.4 | 100.0 | 8.6 | 100.0 |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -859,6 +860,74 @@ O2, O's own rows trained again with another seed, measures this on every test.
 `--register-twins` goes into `SFT_V5_ARGS`. If O2 keeps O's Manipur answers, the Manipur loss in Q and R is
 real and gets its own look before the GPU run.
 
+## S: web-spelt questions as new rows
+
+Q retyped one chat question in four in the web spelling in place of the question as written. It answered
+web-spelt questions in the standard spelling, but kept fewer of the seed's taught answers, mostly ones it
+saw fewer times as written. S keeps every question as written and adds Q's 446 retyped ones as new rows
+(`build_chat --web-spelling 0.25 --web-twins`), 3,527 rows in all, every one of them O's or Q's. The new
+rows train two who-test items word for word (ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?, alone and in a chat) and four small-talk
+items. S, like R, trains in another order than O.
+
+| who-test | n | S trained | O | S |
+|---|---:|---:|---:|---:|
+| your name, trained | 12 | 11 | 11 | 12 |
+| your name, new | 27 | 7 | 25 | 27 |
+| my name, trained | 8 | 8 | 8 | 8 |
+| my name, new | 16 | 7 | 16 | 15 |
+| who made you, trained | 8 | 7 | 8 | 8 |
+| who made you, new | 16 | 7 | 14 | 14 |
+| my name after giving it, trained chats | 32 | | 31 | 30 |
+| my name after giving it, new names | 24 | | 23 | 19 |
+| your name or maker after I gave mine | 24 | | 22 | 22 |
+
+| small talk | n | S trained | O | S |
+|---|---:|---:|---:|---:|
+| alone, trained forms | 54 | 52 | 46 | 49 |
+| alone, new forms | 54 | 31 | 46 | 41 |
+| after an answer, trained forms | 44 | 44 | 38 | 36 |
+| after its context, new forms | 52 | 29 | 43 | 42 |
+| greets when the user did not | | | 0 | 1 |
+
+* **Web-spelt questions get standard-spelt answers, as in Q.** Asked MayekQA's questions in the web
+  spelling, O put a misspelt word in 9 of the 91 answers, Q in 2 and S in 2 (8 clean only in S, 1 only in
+  O, p = 0.039); misspelt words per 1,000: O 6.0, Q 1.2, S 1.3. On the reworded set O has 7 such answers,
+  Q 4 and S 5, and none of the three has any on MayekQA as written. S answers "ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" (what is
+  your name?, which its new rows train) and "ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯩꯅꯣ?" (which they do not) asked alone; O missed both.
+  After an earlier exchange it still misses the first, as every arm since M does. It is also the first arm
+  to answer "ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ?" (what should I call you?), which no arm trains.
+* **More of the taught answers, Manipur's among them.** S keeps the taught answer on 138 of the 282 seed
+  questions (O 120: 29 gained, 11 lost, p = 0.006; Q 112, R 134) and on 105 of the 261 rewordings (O 90:
+  27 gained, 12 lost, p = 0.024). The gain is where the new rows repeat an answer: on the 158 questions S
+  asks as often as O but whose answer it sees more often, it gains 18 and loses 4 (p = 0.004), against 10
+  and 6 on the 116 where both are as often. Reworded, on the 98 that neither arm trained word for word but
+  whose answer S saw more often, it gains 15 and loses 4 (p = 0.019). Over the four tests that ask about
+  Manipur (227 items), S gets 51 right, O 41, Q 33 and R 32. On the Manipur answers the new rows repeat, S
+  gains 3 and loses none as written, 6 and none reworded; on the rest it gains as many as it loses (2 and 2,
+  1 and 1). MayekQA's behaviour questions: all 10 as written and all 17 reworded (O 9 and 15).
+* **The told chats dip, all after "call me X".** S gives the user's name back in 49 of the 56 told chats
+  (O 54: 1 gained, 6 lost). All 7 of its misses open "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X), as three of R's four
+  losses did: 3 give another name it trained (ꯆꯥꯎꯕ for ꯉꯥꯟꯕ and for ꯃꯂꯦꯝ, ꯉꯥꯟꯕ for ꯊꯣꯏꯕꯤ) and 4 cut the
+  name short (ꯊꯣꯏꯕ for ꯊꯣꯏꯕꯤ, ꯁꯅꯥꯇꯣꯝꯕ for ꯁꯅꯥꯇꯣꯝꯕꯤ, ꯂꯤꯟ for ꯂꯤꯟꯊꯣꯏ twice). Told "call me X", arms M to S
+  give the name back in 9 (S) to 15 (M) of 16 chats; told any other way, O, Q, R and S miss 1 of 160
+  between them. It is not the tokenizer: names it splits one way alone and another way before ꯅꯤ (ꯊꯣꯏ|ꯕꯤ
+  but ꯊ|ꯣꯏꯕ|ꯤꯅꯤ) fail no more often than names it splits the same way (ꯂꯤꯟ|ꯊꯣꯏ, ꯃꯂ|ꯦꯝ), and four of the
+  five names S gets wrong here come back right when the test gives them another way (the fifth it gives
+  only this way). Of O's told rows, this form opens the fewest (30, against 35 to 50 for the other three),
+  always with the seed's 8 names. Arm U adds each name dialog 16 times more with names the tests never use
+  (`build_chat --told-names 16`).
+* **Small talk dips a little, with more goodbyes.** 168 of 204 (O 173: 11 gained, 16 lost, p = 0.44);
+  alone, new forms 41 of 54 (O 46: 1 gained, 6 lost, p = 0.125). S answers 17 small-talk items that are
+  not a goodbye with "ꯒꯨꯗꯕꯥꯏ! ꯆꯦꯛꯁꯤꯟꯕꯤꯒꯗꯕꯅꯤ꯫" (goodbye! take care), among them "good morning", "I'm going to
+  sleep", "okay" and "you made a mistake", which O got right. O does it 7 times, R 6 and Q 15, though
+  every arm's data has that answer the same 18 times, after the same questions.
+* **Knowledge within chance.** MayekQA: 12 of 105 as written (O 11: 6 gained, 5 lost), 22 of 255 reworded
+  (O 24: 9 gained, 11 lost) and 6 of 71 in the web spelling (O 6, Q 7).
+
+`--web-spelling 0.25 --web-twins` goes into `SFT_V5_ARGS` in place of Q's retyping in place, if T, which
+trains R's and S's new rows together, keeps both gains. O2 shows how much of the told and small-talk dip
+another order alone gives.
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
@@ -883,7 +952,7 @@ apps' file, `mayekqa*_v4q8*`, `mayekqa*_v4q4im*` and `mayekqa*_v4q5im*` (MayekQA
 each file and `seed_compare_<file>.json` compares it with the apps' file, question by question;
 `seedrw_<file>.json` and `seedrw_compare_<file>.json` are the same with the questions reworded. The arms'
 are `seed_lora<arm>.json`, with `seed_compare_lora<arm>.json` against v4 and `seed_compare_<base><arm>.json` between
-two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN, AO, NO, OQ, NQ, AQ, OR, NR, AR; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
+two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN, AO, NO, OQ, NQ, AQ, OR, NR, AR, OS, QS, NS, AS; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
 (`pilots/eval_contrast.py`) with every answer, and `contrast_compare_<base><arm>.json` compares two arms
 question by question; `casual_<arm>.json` and `casual_compare_<base><arm>.json` are the same for the small-talk
 test (`pilots/eval_casual.py`).
