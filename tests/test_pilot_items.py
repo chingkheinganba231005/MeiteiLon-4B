@@ -21,10 +21,16 @@ def test_contrast_items():
     its, tr = eval_contrast.items()
     assert collections.Counter(x["group"] for x in its) == {
         "yours_trained": 12, "yours_new": 27, "mine_trained": 8, "mine_new": 16,
-        "maker_trained": 8, "maker_new": 16, "told_trained": 32, "told_new": 24}
+        "maker_trained": 8, "maker_new": 16, "told_trained": 32, "told_new": 24, "after_name": 24}
     for k, qa in tr.items():   # what run() checks before it asks anything
         assert all(eval_contrast.right(k, a) for answers in qa.values() for a in answers)
-    assert all(x["expect"] for x in its if x["group"].startswith("told"))
+    assert all(x["expect"] for x in its if x["group"].startswith("told") or x["group"] == "after_name")
+    told_new = [x for x in its if x["group"] == "told_new"]
+    after = [x for x in its if x["group"] == "after_name"]
+    assert [x["msgs"][:2] for x in after] == [x["msgs"][:2] for x in told_new]   # the same chats, other questions
+    assert collections.Counter(x["want"] for x in after) == {eval_contrast.SELF: 12, eval_contrast.MAKER: 12}
+    assert all(eval_contrast.right("after_name", a, x["expect"], x["want"]) for x in after
+               for kind in (("yours",) if x["want"] == eval_contrast.SELF else ("maker",)) for a in tr[kind][x["q"]])
 
 
 def test_casual_items():

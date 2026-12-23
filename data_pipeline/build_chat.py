@@ -39,7 +39,9 @@ v4 changes the data, not the recipe:
   seed_pivot        (v5, --seed-think) every Mayek seed question once more with thinking on, as chat_pivot
   chat_contrast     (--contrast N) three "who" questions told apart: the assistant's name, the user's and
                     who made the assistant. The seed's Mayek who-am-I and who-made-you questions twice
-                    more, and N two-turn chats that ask two of the three
+                    more, and N two-turn chats that ask two of the three. Each of these that ends in
+                    "who am I?" once more after the user gave a name, answered with it, and N/3 chats
+                    that ask the assistant's name or who made it after one
   chat_casual       (--casual N) small talk told apart: the seed's Mayek small talk twice more, and N
                     two-turn chats where it comes where people say it: after a greeting, after "how are
                     you?", or after an answered question ("thank you", "that's wrong", "bye")
@@ -62,7 +64,10 @@ sentences the model has never seen, and two do not; arm J drills the whole gloss
 --contrast N (a v5 candidate, off unless given) adds the chat_contrast rows. v4 answers "ꯑꯩ ꯀꯅꯥꯅꯣ?" (who am
 I?), "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" (what is my name?) and "ꯅꯍꯥꯛꯄꯨ ꯀꯅꯥꯅ ꯁꯦꯝꯈꯤꯕꯅꯣ?" (who made you?) with its own name, as
 it answers "who are you?": 68 of its Mayek seed rows answer with "ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ.", 24 ask about the user
-and 24 who made it. The rows reuse the seed's own questions and answers; pilot arm K tests them.
+and 24 who made it. The rows reuse the seed's own questions and answers. In pilot arm K they fixed the
+my-name and who-made-you answers, but without the rows after a given name the model then answered "what is
+my name?" with "you have not told me" even right after the user had given one (0 of 56, from 32); arm M
+tests them with those rows (results/pilots/README.md).
 
 --casual N (a v5 candidate, off unless given) adds the chat_casual rows. v4 answers greetings well and most
 of its other small talk from the wrong group (34 of the 46 such questions it trained on): "ꯊꯥꯀ꯭ꯌꯨ꯫" (thank
@@ -317,13 +322,37 @@ def dialog_rows(it2: dict, n_names: int = 8, replace: dict | None = None) -> lis
 # with its own name).
 CONTRAST = (("yours", "seed-identity-0-m", False), ("mine", "seed-who_am_i-0-m", True),
             ("maker", "seed-identity-1-m", True))
+# After the user has given a name, a my-name question gets the name back, worded as the seed's Mayek name
+# dialogs word it: a yes-or-no question (Mayek -ꯔꯥ?) as dialog 3 answers "do you remember my name?", one about
+# the name (ꯃꯤꯡ) as dialog 0 answers "what is my name?", and the rest as dialog 1 answers "who am I?".
+TOLD_FORMS = (("3", lambda q: q.rstrip("?꯫!. ").endswith("ꯔꯥ")), ("0", lambda q: "ꯃꯤꯡ" in q),
+              ("1", lambda q: True))
 
 
-def contrast_rows(rows: list[dict], n: int, rng, reps: int = 2) -> list[dict]:
+def told_parts(rows: list[dict]) -> tuple[list, dict]:
+    """The seed's Mayek name dialogs as built: each first exchange (the user gives a name) with the name's
+    Mayek form, and each dialog's answer to its own question with the name left as {NAME}."""
+    firsts, answers = [], {}
+    dialogs = sorted((r for r in rows if re.fullmatch(r"seed-dialog-\d+-\w+-m", r.get("id", ""))), key=lambda r: r["id"])
+    for r in dialogs:
+        _, _, di, name, _ = r["id"].split("-")
+        form = CS.NAMES[name]
+        msgs = re.findall(r"<\|im_start\|>(user|assistant)\n(.*?)<\|im_end\|>", r["prompt"], re.S)
+        if form in msgs[0][1]:
+            firsts.append(([{"role": a, "content": t} for a, t in msgs[:2]], form))
+        a = r["completion"][:-len(IM_END)]
+        if di not in answers and a.count(form) == 1:
+            answers[di] = a.replace(form, "{NAME}")
+    return firsts, answers
+
+
+def contrast_rows(rows: list[dict], n: int, rng, reps: int = 2, told: bool = True) -> list[dict]:
     """The assistant's name, the user's name and who made the assistant told apart, from the seed rows
     already built (their ids say which group a row is from): each Mayek my-name and who-made-you question
     with each of its answers `reps` times more, and `n` two-turn chats that ask two of the three, every
-    order in turn."""
+    order in turn. With `told`, each of these that ends in a my-name question comes once more after the user
+    has given a name (the first exchange of one of the seed's name dialogs, in turn), answered with that name,
+    and n // 3 chats ask the assistant's name or who made it after one, answered as the seed answers them."""
     def pairs(prefix):
         return sorted({(user_text(r["prompt"]), r["completion"][:-len(IM_END)]) for r in rows
                        if r.get("id", "").startswith(prefix) and r["prompt"].count("<|im_start|>user") == 1})
@@ -334,12 +363,28 @@ def contrast_rows(rows: list[dict], n: int, rng, reps: int = 2) -> list[dict]:
     out = [row(f"contrast-{k}-{i}-{j}", "chat_contrast", SEED_LICENSE, f"contrast_{k}",
                [{"role": "user", "content": q}], a)
            for k, _, again in CONTRAST if again for j in range(reps) for i, (q, a) in enumerate(pool[k])]
+    mine_last = [q for j in range(reps) for q, _ in pool["mine"]]   # the rows that end in a my-name question
     orders = [(x, y) for x in pool for y in pool if x != y]
     for i in range(n):
         x, y = orders[i % len(orders)]
         (q1, a1), (q2, a2) = rng.choice(pool[x]), rng.choice(pool[y])
         msgs = [{"role": "user", "content": q1}, {"role": "assistant", "content": a1}, {"role": "user", "content": q2}]
         out.append(row(f"contrast-pair-{i}", "chat_contrast", SEED_LICENSE, "contrast_pair", msgs, a2))
+        if y == "mine":
+            mine_last.append(q2)
+    firsts, answers = told_parts(rows) if told else ([], {})
+    if not (firsts and answers):
+        return out
+    for i, q in enumerate(mine_last):
+        ctx, form = firsts[i % len(firsts)]
+        a = next((answers[d] for d, fits in TOLD_FORMS if d in answers and fits(q)), None)
+        if a:
+            out.append(row(f"contrast-told-{i}", "chat_contrast", SEED_LICENSE, "contrast_told",
+                           ctx + [{"role": "user", "content": q}], a.replace("{NAME}", form)))
+    for i in range(n // 3):
+        (ctx, _), (q, a) = rng.choice(firsts), rng.choice(pool[("yours", "maker")[i % 2]])
+        out.append(row(f"contrast-named-{i}", "chat_contrast", SEED_LICENSE, "contrast_named",
+                       ctx + [{"role": "user", "content": q}], a))
     return out
 
 

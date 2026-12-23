@@ -18,6 +18,7 @@ own extra rows, for one pass, then answers the tests through llama-server with t
 | I | 312 such rows for 415 test words seen 0, 2, 6 or 16 times, + 300 of A's rows | how many times must a word be seen before it sticks? |
 | J | A + the whole glossary, 3,539 words, each drilled 8 times, with answers in Mayek only (`make_drill_pilot.py`) | does drilling as often as I says it takes reach the answers, and what does it cost? |
 | K | A + 192 rows from the seed's own: its who-am-I and who-made-you questions twice more, and 96 two-turn chats asking two of the assistant's name, the user's and who made the assistant (`make_contrast_pilot.py`, `build_chat --contrast`) | does it stop answering "who am I?" and "who made you?" with its own name? |
+| M | K + 112 rows: each of K's 80 rows that end in "who am I?" once more after the user has given a name, answered with it, and 32 chats asking the assistant's name or who made it after one (`make_contrast_pilot.py M`, `build_chat --contrast`) | K stopped giving the user's name back after the user had said it: do these rows bring that back and keep K's fix? |
 | L | K + 302 rows from the seed's own small talk: each Mayek question with its answers twice more, and 112 two-turn chats in which it follows its context, a greeting, "how are you?" or an answered question (`make_casual_pilot.py`, `build_chat --casual`) | does it answer "thank you", "okay" and "bye" as such, not with "hello!"? |
 
 Tests:
@@ -34,14 +35,14 @@ Tests:
 | glossary | 300 glossary words H trained on and 300 it did not, each translated alone into Mayek |
 | dose | I's 415 words, each alone and inside a held-out BPCC sentence (`bpcc_val`); chrF++ of the sentences |
 | seed | the 282 Mayek seed questions v4 trained on, as written and reworded (`eval_seed.py`); chrF++ against the taught answer, and whether identity answers give the assistant's name |
-| contrast | 143 questions: 39 ask the assistant's name, 24 the user's and 24 who made the assistant, and 56 ask for the name (or place) the user gave earlier in the chat; 83 of them are new to v4 (`eval_contrast.py`, items in `data/contrast_items.json`) |
+| contrast | 167 questions: 39 ask the assistant's name, 24 the user's and 24 who made the assistant, 56 ask for the name (or place) the user gave earlier in the chat, and 24 ask the assistant's name or who made it after the user gave a name; 107 of them are new to v4 (`eval_contrast.py`, items in `data/contrast_items.json`) |
 | casual | 204 small-talk items: the seed's 54 Mayek forms alone and 54 rewordings and slips of them, 44 closers ("thank you", "bye" ...) after an answered Manipur question, and 52 reworded follow-ups after their context; each answer goes to the small-talk group whose taught answers it is closest to (`eval_casual.py`, items in `data/casual_items.json`) |
 
 ## Running
 
 ```
 pilots/setup.sh            # llama.cpp, v4 weights and app file, BPCC, v4's SFT rows (~10 GB)
-pilots/make_data.sh        # test_T1 and train_A..K into $PILOT_OUT (same seeds, same files every time)
+pilots/make_data.sh        # test_T1 and train_A..M into $PILOT_OUT (same seeds, same files every time)
 pilots/run_arm.sh v4
 pilots/run_arm.sh loraB "$PILOT_OUT/train_B.jsonl"
 python pilots/summarize.py
@@ -74,10 +75,12 @@ python pilots/paired.py --cats behaviour,taught v4 v4q8 v4q4im   # MayekQA-para'
 python pilots/eval_seed.py http://127.0.0.1:8090 v4q8 $PILOT_OUT/seed_v4q8.json
 python pilots/eval_seed.py http://127.0.0.1:8090 v4q8 $PILOT_OUT/seedrw_v4q8.json --reworded
 python pilots/eval_seed.py compare $PILOT_OUT/seed_v4.json $PILOT_OUT/seed_v4q8.json
-# arm K: the user's name against the assistant's (train_K.jsonl), and its test (server up, any adapter)
-python pilots/make_contrast_pilot.py
-python pilots/eval_contrast.py http://127.0.0.1:8090 loraK $PILOT_OUT/contrast_loraK.json
-python pilots/eval_contrast.py compare $PILOT_OUT/contrast_loraA.json $PILOT_OUT/contrast_loraK.json
+# arms K and M: the user's name against the assistant's (train_K.jsonl, train_M.jsonl), and their test (server
+# up, any adapter; run again on an older results file, it asks only the questions the file lacks)
+python pilots/make_contrast_pilot.py K
+python pilots/make_contrast_pilot.py M
+python pilots/eval_contrast.py http://127.0.0.1:8090 loraM $PILOT_OUT/contrast_loraM.json
+python pilots/eval_contrast.py compare $PILOT_OUT/contrast_loraK.json $PILOT_OUT/contrast_loraM.json
 # arm L: small talk told apart (train_L.jsonl, from train_K), and its test (server up, any adapter)
 python pilots/make_casual_pilot.py
 python pilots/eval_casual.py http://127.0.0.1:8090 loraL $PILOT_OUT/casual_loraL.json

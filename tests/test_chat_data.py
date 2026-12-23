@@ -50,8 +50,9 @@ def test_seed_think_rows():
 
 
 def test_contrast_rows():
-    """--contrast: the my-name and who-made-you questions with their own answers twice more, and two-turn chats
-    that ask two of the three "who" questions in every order, each answered as the seed answers it alone."""
+    """--contrast: the my-name and who-made-you questions with their own answers twice more, two-turn chats
+    that ask two of the three "who" questions in every order, each answered as the seed answers it alone, and
+    the same my-name questions after the user has given a name, answered with it."""
     import random
 
     it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
@@ -76,6 +77,23 @@ def test_contrast_rows():
         orders.append(tuple(next(k for k, v in kind_q.items() if t in v) for t in turns))
     assert orders[:6] == orders[6:] and len(set(orders)) == 6 and all(x != y for x, y in orders)
     assert out == B.contrast_rows(seed, 12, random.Random(3)) and B.contrast_rows([], 12, random.Random(3)) == []
+    # each row that ends in a my-name question once more after the user gave a name, answered with that name
+    firsts = {re.findall(r"<\|im_start\|>user\n(.*?)<\|im_end\|>", r["prompt"], re.S)[0]: r["id"].split("-")[3]
+              for r in seed if re.fullmatch(r"seed-dialog-\d+-\w+-m", r["id"])}
+    told, named = [r for r in out if r["task"] == "contrast_told"], [r for r in out if r["task"] == "contrast_named"]
+    ends_mine = [B.user_text(r["prompt"]) for r in out if r["task"] in ("contrast_mine", "contrast_pair")
+                 and B.user_text(r["prompt"]) in kind_q["mine"]]
+    assert len(firsts) == 32 and sorted(B.user_text(r["prompt"]) for r in told) == sorted(ends_mine)
+    for r in told:
+        first = re.findall(r"<\|im_start\|>user\n(.*?)<\|im_end\|>", r["prompt"], re.S)[0]
+        name, answer = CS.NAMES[firsts[first]], r["completion"]
+        assert name in first and name in answer and "ꯃꯤꯇꯩꯂꯣꯟ" not in answer
+        assert answer.startswith("ꯍꯣꯏ, ") == B.user_text(r["prompt"]).rstrip("?").endswith("ꯔꯥ")
+    # and chats where a given name must not change the other two answers
+    assert len(named) == 4 and all(re.findall(r"<\|im_start\|>user\n(.*?)<\|im_end\|>", r["prompt"], re.S)[0] in firsts
+                                   and (B.user_text(r["prompt"]), r["completion"]) in kind_qa["yours"] | kind_qa["maker"]
+                                   for r in named)
+    assert B.contrast_rows(seed, 12, random.Random(3), told=False) == [r for r in out if r not in told + named]
 
 
 def test_casual_rows():

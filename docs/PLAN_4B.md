@@ -158,7 +158,12 @@ decided (`SFT_V5_ARGS`). What it does:
    made it. K adds the seed's who-am-I and who-made-you questions twice more and 96 two-turn chats that ask
    two of the three (`build_chat --contrast 96`). It is tested on 87 such questions, 59 of them new to v4,
    and on 56 chats where the user has given a name first, so "who am I?" has an answer that K's rows must
-   not teach it to forget (`pilots/eval_contrast.py`).
+   not teach it to forget (`pilots/eval_contrast.py`). K fixed the my-name and who-made-you answers (18
+   and 22 of 24 right, from A's 2 and 0) and forgot exactly that: it said it did not know the user in 55
+   of the 56 chats, where A gave the name in 32. M adds, for each of K's rows that ends in "who am I?", the
+   same question after the user has given a name, answered with it, and 32 chats that ask the assistant's
+   name or who made it after one; the test gains 24 such chats. `--contrast` goes into `SFT_V5_ARGS` only
+   if M keeps K's fix and gives the name back at least as often as A.
    L comes from the same check, and from what this project is for: everyday Manipuri. v4 answers greetings
    well and most other small talk from the wrong group. Of the 46 small-talk questions it trained on that
    are not greetings, the apps' file answers 12 with the reaction the seed taught for them (the opening

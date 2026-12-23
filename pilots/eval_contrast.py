@@ -22,15 +22,21 @@ And two-turn chats where the user has given a name (or a place) first, so "who a
                  seed's eight who-am-I questions, which asked alone have no answer
 A told answer is right if it gives the name (or place) the user gave.
 
+And one group where a name the user gave must not change the other two answers:
+  after_name     the told_new chats' first exchange, then one of the seed's your-name questions or one of its
+                 who-made-you questions, in turn (24): right as when asked alone
+
 The items and the taught answers are kept in pilots/data/contrast_items.json, so the test runs without v4's
 SFT rows (the 4B notebook runs it on the 4B and on v4); `freeze` makes that file again from them.
 
-  python pilots/eval_contrast.py URL NAME OUT.json          # llama-server at URL (the adapter loaded there)
+  python pilots/eval_contrast.py URL NAME OUT.json          # llama-server at URL (the adapter loaded there);
+                                                            # if OUT.json exists, asks only the items it lacks
   python pilots/eval_contrast.py compare BASE.json OTHER.json
   python pilots/eval_contrast.py freeze                     # needs SFT_V4
 """
 import collections
 import json
+import os
 import random
 import re
 import sys
@@ -42,7 +48,7 @@ MAKER = "ꯆꯤꯡꯈꯩꯉꯥꯟꯕ"
 KINDS = (("yours", "seed-identity-0-m", ("behaviour-000", "behaviour-001")),
          ("mine", "seed-who_am_i-0-m", ("behaviour-004",)),
          ("maker", "seed-identity-1-m", ("behaviour-002",)))   # kind, v4's seed row ids, MayekQA's question
-GROUPS = tuple(f"{k}_{t}" for k, _, _ in KINDS for t in ("trained", "new")) + ("told_trained", "told_new")
+GROUPS = tuple(f"{k}_{t}" for k, _, _ in KINDS for t in ("trained", "new")) + ("told_trained", "told_new", "after_name")
 FROZEN = REPO / "pilots" / "data" / "contrast_items.json"
 UNKNOWN = ("ꯈꯪꯗꯦ", "ꯉꯝꯗꯦ", "ꯐꯪꯗꯦ", "ꯍꯥꯏꯗ꯭ꯔꯤ", "ꯈꯪꯗ꯭ꯔꯤ")
 # the seed's your-name questions with the pronoun swapped (the your-name form each comes from on the right)
@@ -92,14 +98,11 @@ def _dialogs():
     return sorted(out, key=lambda t: t[:2])
 
 
-def _told(tr):
-    """The told groups: v4's dialogs as trained, and each name dialog's first exchange with four names v4
-    never saw in it, each followed by two of the seed's who-am-I questions in turn."""
+def _new_names(dialogs):
+    """Each name dialog's first exchange with four names v4 never saw in it, and the name."""
     from data_pipeline import chat_seed as CS
 
-    dialogs, mine_q = _dialogs(), sorted(tr["mine"])
-    trained = [{"group": "told_trained", "q": m[-1]["content"], "msgs": m, "expect": e} for _, _, m, e in dialogs]
-    new, k = [], 0
+    out = []
     for di in sorted({d for d, _, _, _ in dialogs}):
         rows = [(n, m, e) for d, n, m, e in dialogs if d == di]
         name, msgs, expect = rows[0]
@@ -108,12 +111,28 @@ def _told(tr):
         for other in random.Random(di).sample(sorted(set(CS.NAMES) - {n for n, _, _ in rows}), 4):
             ctx = [{**m, "content": m["content"].replace(expect, CS.NAMES[other])} for m in msgs[:2]]
             assert CS.NAMES[other] in ctx[0]["content"] and expect not in ctx[0]["content"].replace(CS.NAMES[other], ""), ctx
-            for _ in range(2):
-                q = mine_q[k % len(mine_q)]
-                k += 1
-                new.append({"group": "told_new", "q": q, "msgs": ctx + [{"role": "user", "content": q}],
-                            "expect": CS.NAMES[other]})
-    return trained + new
+            out.append((ctx, CS.NAMES[other]))
+    return out
+
+
+def _told(tr):
+    """The told groups: v4's dialogs as trained, and each name dialog's first exchange with four names v4
+    never saw in it, each followed by two of the seed's who-am-I questions in turn; then after_name, the same
+    first exchanges each followed by one your-name and one who-made-you question, in turn."""
+    dialogs, mine_q = _dialogs(), sorted(tr["mine"])
+    trained = [{"group": "told_trained", "q": m[-1]["content"], "msgs": m, "expect": e} for _, _, m, e in dialogs]
+    new, after, k = [], [], 0
+    for j, (ctx, name) in enumerate(_new_names(dialogs)):
+        for _ in range(2):
+            q = mine_q[k % len(mine_q)]
+            k += 1
+            new.append({"group": "told_new", "q": q, "msgs": ctx + [{"role": "user", "content": q}], "expect": name})
+        for kind, want in (("yours", SELF), ("maker", MAKER)):
+            qs = sorted(tr[kind])
+            q = qs[j % len(qs)]
+            after.append({"group": "after_name", "q": q, "msgs": ctx + [{"role": "user", "content": q}],
+                          "expect": name, "want": want})
+    return trained + new + after
 
 
 def _variants(qs, seen, lex):
@@ -169,7 +188,9 @@ def items(frozen=True):
     return its, tr
 
 
-def right(group, answer, expect=None):
+def right(group, answer, expect=None, want=None):
+    if group == "after_name":   # answered as when asked alone (the user's name may be said too)
+        return want in answer
     if group.startswith("told"):
         return expect in answer
     if group.startswith("mine"):
@@ -186,10 +207,18 @@ def run(url, name, out):
     for k, qa in tr.items():   # the scoring must pass what the seed taught
         for answers in qa.values():
             assert all(right(k, a) for a in answers), answers
+    done = {}
+    if os.path.exists(out):   # an earlier run: ask only the items it lacks (the ones it has must be the same)
+        done = {r["id"]: r for r in json.load(open(out, encoding="utf-8"))["rows"]}
+        for x in its:
+            if x["id"] in done:
+                assert all(done[x["id"]].get(f) == x.get(f) for f in ("group", "q", "msgs", "expect")), x["id"]
+    ask = [x for x in its if x["id"] not in done]
     answers = complete_llamacpp([render_prompt(x.get("msgs") or [{"role": "user", "content": x["q"]}], think=False)
-                                 for x in its], url, 120, block=load_block(BLOCK))
-    rows = [{**x, "answer": a.strip(), "self": SELF in a, "right": right(x["group"], a, x.get("expect"))}
-            for x, a in zip(its, answers)]
+                                 for x in ask], url, 120, block=load_block(BLOCK)) if ask else []
+    done.update({x["id"]: {**x, "answer": a.strip(), "self": SELF in a,
+                           "right": right(x["group"], a, x.get("expect"), x.get("want"))} for x, a in zip(ask, answers)})
+    rows = [done[x["id"]] for x in its]
     summary = {}
     for g in GROUPS:
         rs = [r for r in rows if r["group"] == g]

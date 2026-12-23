@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to I finished on 2026-12-22.
+Arms A to I finished on 2026-12-22, K on 2026-12-23.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -14,6 +14,7 @@ Arms A to I finished on 2026-12-22.
 | F | | | | | | 9.5 | 70.0 | | |
 | G | | | | | | 7.6 | 80.0 | | |
 | H | | | | | | 16.2 | 70.0 | | |
+| K | | | | | | 13.3 | 100.0 | 12.5 | 82.4 |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -444,6 +445,50 @@ This is a second reason for v5's `--seed-think`: more training on other rows pul
 seed (A, B), and the seed's questions as thinking rows hold them (D). v5 also rewords half of the seed's own
 rows (`--reword` covers `chat_seed`), so the taught answers come with reworded questions too.
 
+## K: telling the three "who" questions apart
+
+v4 answers "who am I?", "what is my name?" and "who made you?" with its own name (see "What v4 kept of its
+seed" above). K adds to A's 1,000 rows the seed's own who-am-I and who-made-you rows twice more (96 rows) and
+96 two-turn chats that ask two of the three "who" questions, 16 in each order (`pilots/make_contrast_pilot.py
+K`). `pilots/eval_contrast.py` asks the three kinds of question as v4 trained them and in forms it never saw
+(MayekQA-para's rewordings, rule rewordings, typing slips, and the your-name questions with the pronoun
+swapped), and "who am I?" in 56 two-turn chats where the user has given a name first, so it has an answer.
+
+| group | n | v4 | A | K |
+|---|---:|---:|---:|---:|
+| your name, trained | 12 | 11 | 11 | 11 |
+| your name, new | 27 | 21 | 18 | 22 |
+| my name, trained | 8 | 1 | 2 | 8 |
+| my name, new | 16 | 0 | 0 | 10 |
+| who made you, trained | 8 | 0 | 0 | 8 |
+| who made you, new | 16 | 0 | 0 | 14 |
+| my name after giving it, trained chats | 32 | 14 | 21 | 0 |
+| my name after giving it, new names | 24 | 6 | 11 | 0 |
+
+* **The my-name and who-made-you answers are fixed, on forms K never saw too.** Against A, K gets 16 more of
+  the 24 my-name questions right and 22 more of the 24 who-made-you questions, and loses none (p < 0.001
+  each). The your-name answers hold: 33 of 39 against 29, 4 gained and none lost. On 6 of the 16 new my-name
+  questions K still gives its own name.
+* **But K stopped reading the chat.** After the user has said "my name is Tomba", K answers "what is my
+  name?" with "you have not told me your name, so I do not know who you are", in 55 of the 56 chats (and its
+  own name in the other). A gave the name in 32 of them. K's rows say "I do not know you" 80 times and never
+  show the same question after a name was given.
+* The seed test shows the same fix: as written, K is close to the taught answer on 16 of the 55 identity
+  questions (A on none) and on all 8 who-am-I questions (A none), and it answers none of the 8 with its own
+  name (A 4). Over all 282 questions its answers are 5.2 chrF++ closer to the taught ones than A's (95%
+  bootstrap interval 2.3 to 8.1), and 6.7 reworded (4.2 to 9.7). Small talk moved the other way as written:
+  close on 2 of 54 against A's 7 (1 gained, 6 lost) and 7.0 points further (-15.1 to +0.2); reworded, no
+  change.
+* MayekQA moves within chance: 14 of 105 right against A's 16 (2 lost, none gained, p = 0.5), and 32 of 255
+  reworded against 26 (9 gained, 3 lost, p = 0.15). All of its behaviour questions, which include who made
+  it, are right (A 70%).
+
+So `--contrast` is not used as K ran it. Arm M keeps K's rows and adds, for each of the 80 that end in a
+my-name question, the same question after the user has given a name (the first exchange of one of v4's Mayek
+name dialogs, in turn), answered with that name as those dialogs answer, and 32 chats that ask the
+assistant's name or who made it after a name was given; `build_chat --contrast` now makes these rows. The
+who-test gains a group for that last case (`after_name`: 24 chats with names v4 never saw in them).
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
@@ -467,4 +512,6 @@ apps' file, `mayekqa*_v4q8*`, `mayekqa*_v4q4im*` and `mayekqa*_v4q5im*` (MayekQA
 each file and `seed_compare_<file>.json` compares it with the apps' file, question by question;
 `seedrw_<file>.json` and `seedrw_compare_<file>.json` are the same with the questions reworded. The arms'
 are `seed_lora<arm>.json`, with `seed_compare_lora<arm>.json` against v4 and `seed_compare_AB.json` and
-`seed_compare_AD.json` against A (`seedrw_` the same reworded).
+`seed_compare_AD.json` against A (`seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
+(`pilots/eval_contrast.py`) with every answer, and `contrast_compare_<base><arm>.json` compares two arms
+question by question.
