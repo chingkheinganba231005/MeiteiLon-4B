@@ -219,6 +219,8 @@ decided (`SFT_V5_ARGS`). What it does:
    formal. Its T rows stay test-only.
 5. **More native Meitei Mayek text.** Only about 14M characters are written directly in Mayek, against about
    26 times as much transliterated text. Any new native source is probably the largest single gain.
+   HPLT 3.0 has none: its Manipuri is in Bengali script only, about 17.5 MB compressed against the 5 MB of
+   the HPLT 2.0 file used now, and how much of it the other web sources already hold is not measured.
 
 ## Next steps
 
