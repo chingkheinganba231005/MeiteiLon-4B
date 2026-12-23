@@ -1,0 +1,32 @@
+{
+ "set": "web",
+ "n": 71,
+ "arms": {
+  "v4": {
+   "right": 6
+  },
+  "loraO": {
+   "right": 6
+  },
+  "loraQ": {
+   "right": 7
+  }
+ },
+ "pairs": {
+  "v4 vs loraO": {
+   "only v4": 2,
+   "only loraO": 2,
+   "sign_test_p": 1.0
+  },
+  "v4 vs loraQ": {
+   "only v4": 1,
+   "only loraQ": 2,
+   "sign_test_p": 1.0
+  },
+  "loraO vs loraQ": {
+   "only loraO": 0,
+   "only loraQ": 1,
+   "sign_test_p": 1.0
+  }
+ }
+}

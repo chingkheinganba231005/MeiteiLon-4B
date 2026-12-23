@@ -1,0 +1,13 @@
+{
+ "v4": {
+  "knowledge (general+manipur)": 8.5,
+  "general": 8.1,
+  "manipur": 11.1,
+  "taught": 20.0,
+  "behaviour": 60.0,
+  "refusal_rate": 1.2,
+  "answers_in_mayek": 100.0,
+  "mean_answer_chars": 160,
+  "misspelt_per_1000_words": 6.8
+ }
+}

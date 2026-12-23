@@ -113,6 +113,7 @@ decided (`SFT_V5_ARGS`). What it does:
    | O | A with v5's own seed rows in place of v4's: its native questions, spelling fixes and K-N's kinds of rows, with "where do I live?" after a name and a place |
    | Q | O with one question in four retyped in the web spelling (446 of 3,081 change): the full letter inside a word, the long ending and ꯌ for ꯏ, word by word as the Manipuri Wikipedia writes each |
    | R | O + each of its seed questions that says "you" once more in the other register, ꯅꯪꯒꯤ for ꯅꯍꯥꯛꯀꯤ and back |
+   | S | O + Q's 446 retyped questions as new rows, every question also as written |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA
@@ -202,9 +203,13 @@ decided (`SFT_V5_ARGS`). What it does:
    Wikipedia writes ꯅꯉꯒꯤ 96 times and ꯅꯪꯒꯤ 25. Much of the web writes the full letter for a lonsum letter
    inside a word. Q retypes one in four of O's questions that way, word by word as the Wikipedia writes each
    (`build_chat --web-spelling`), and MayekQA-web (`bench/mayekqa_web.jsonl`) asks MayekQA's questions
-   written so. O's other misses are informal: 46 of the 61 seed questions in its data that say ꯅꯍꯥꯛ ("you",
-   polite) are never asked with ꯅꯪ. R adds each seed question that says "you" in the other register too
-   (`build_chat --register-twins`).
+   written so. Q gets three of O's four ꯅꯉ misses, and asked in the web spelling it answers in the standard
+   spelling: O copied the question's spelling into 9 of the 91 answers, Q into 2 (7 clean only in Q, none
+   only in O, p = 0.016). The who-test, small talk and MayekQA do not move. But Q keeps the taught answer on
+   112 of the 282 seed questions (O 120: 5 gained, 13 lost), mostly ones it saw fewer times as written, so S
+   adds the retyped questions as new rows instead (`--web-twins`). O's other misses are informal: 46 of the
+   61 seed questions in its data that say ꯅꯍꯥꯛ ("you", polite) are never asked with ꯅꯪ. R adds each seed
+   question that says "you" in the other register too (`build_chat --register-twins`).
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

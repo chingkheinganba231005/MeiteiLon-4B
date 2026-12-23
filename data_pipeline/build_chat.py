@@ -59,7 +59,10 @@ the table holds, the way much of the Manipuri web writes: the full letter for a 
 word, the long ending and ꯌ for ꯏ, word by word as the Manipuri Wikipedia writes each most often
 (data_pipeline/paraphrase.py, web_spelling). The spelling fix leaves no ꯅꯉ (for ꯅꯪ, "you") in the seed,
 and pilot arm O read ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ? (what is your name?) as "what is my name?", though the Wikipedia
-writes ꯅꯉꯒꯤ more often than ꯅꯪꯒꯤ. Arm Q tests it.
+writes ꯅꯉꯒꯤ more often than ꯅꯪꯒꯤ. Arm Q tests it: Q answers questions written so in the standard spelling
+where O copied their web spellings, but kept fewer of the seed's Manipur answers, mostly those whose question
+it saw fewer times as written. --web-twins keeps every question as written and adds the retyped ones as new
+rows (the same picks); arm S tests it.
 
 --register-twins (a v5 candidate, off unless given) adds each seed row (chat_seed, seed_pivot, the contrast and
 small-talk chats) whose last question says "you" once more, with that question in the other register:
@@ -120,6 +123,7 @@ Usage:
   python -m data_pipeline.build_chat --base ... --out ... --contrast 96           # with the "who" contrast
   python -m data_pipeline.build_chat --base ... --out ... --casual 112            # with small talk in chats
   python -m data_pipeline.build_chat --base ... --out ... --web-spelling 0.25     # with questions in the web spelling
+  python -m data_pipeline.build_chat --base ... --out ... --web-spelling 0.25 --web-twins   # added, not swapped
   python -m data_pipeline.build_chat --base ... --out ... --register-twins        # seed questions in both registers
   python -m data_pipeline.build_chat wiki-qa --pages mniwiki_pages.jsonl   # rebuild data_pipeline/chat/wiki_qa.jsonl.gz
 """
@@ -569,10 +573,12 @@ def register_twins(rows: list[dict], stats) -> list[dict]:
     return out
 
 
-def web_questions(rows: list[dict], frac: float, lex: dict, rng, stats) -> None:
+def web_questions(rows: list[dict], frac: float, lex: dict, rng, stats, add: bool = False) -> list[dict]:
     """Retype the last question of a share of the chat rows in place in the web spelling (paraphrase.py),
-    where that changes it. Answers are never changed."""
+    where that changes it. With add, the rows keep their questions and the retyped ones come back as new rows
+    (the same picks either way). Answers are never changed."""
     from data_pipeline.paraphrase import web_spelling
+    out = []
     for r in rows:
         if r["source"] not in WEB_SOURCES or rng.random() >= frac:
             continue
@@ -582,9 +588,18 @@ def web_questions(rows: list[dict], frac: float, lex: dict, rng, stats) -> None:
         i = p.rfind("<|im_start|>user\n") + len("<|im_start|>user\n")
         j = p.find("<|im_end|>", i)
         q = web_spelling(p[i:j], lex)
-        if q != p[i:j]:
+        if q == p[i:j]:
+            continue
+        if add:
+            twin = {**r, "prompt": p[:i] + q + p[j:]}
+            if "id" in r:
+                twin["id"] = r["id"] + "-web"
+            out.append(twin)
+            stats["web_twin_" + r["source"]] += 1
+        else:
             r["prompt"] = p[:i] + q + p[j:]
             stats["web_spelt_" + r["source"]] += 1
+    return out
 
 
 def history_rows(rows: list[dict], n: int, rng, max_prev: int = 500) -> list[dict]:
@@ -987,6 +1002,8 @@ def main():
                     help="add each seed question that says \"you\" in the other register too (ꯅꯍꯥꯛ/ꯅꯪ)")
     ap.add_argument("--web-spelling", type=float, default=0.0,
                     help="retype this share of the chat questions in the web spelling (0: none)")
+    ap.add_argument("--web-twins", action="store_true",
+                    help="with --web-spelling, keep the questions as written and add the retyped ones as new rows")
     args = ap.parse_args()
     native = load_native(args.native)
     ways = W.load(args.ways)
@@ -1041,7 +1058,7 @@ def main():
     if args.web_spelling:
         from data_pipeline.paraphrase import load_web_spellings
         web = load_web_spellings()
-        web_questions(rows, args.web_spelling, web, random.Random(6), stats)
+        rows += web_questions(rows, args.web_spelling, web, random.Random(6), stats, add=args.web_twins)
     if args.drill:
         drill = drill_rows(args.bpcc, args.mayekqa, args.drill, stats)
         if args.fix_spelling:

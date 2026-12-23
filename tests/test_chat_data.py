@@ -486,7 +486,13 @@ def test_web_spelling():
             row("mt", "bpcc_mt", "x", "mt", [{"role": "user", "content": qs[0]}], "ꯑꯃꯅꯤ꯫")]
     before = [dict(r) for r in rows]
     stats = collections.Counter()
-    B.web_questions(rows, 1.0, lex, random.Random(0), stats)
+    twins = B.web_questions([dict(r) for r in rows], 0.5, lex, random.Random(1), stats, add=True)
+    swapped = [dict(r) for r in rows]
+    B.web_questions(swapped, 0.5, lex, random.Random(1), collections.Counter())
+    assert [t["prompt"] for t in twins] == [r["prompt"] for r, b in zip(swapped, before) if r != b]   # the same picks
+    assert [t["id"] for t in twins] == ["s-web"] and stats == {"web_twin_chat_seed": 1}
+    stats = collections.Counter()
+    assert B.web_questions(rows, 1.0, lex, random.Random(0), stats) == []
     assert [r["prompt"] != b["prompt"] for r, b in zip(rows, before)] == [True, True, False]
     assert all(r["completion"] == b["completion"] for r, b in zip(rows, before))      # answers never change
     assert B.user_text(rows[0]["prompt"]) == "ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"

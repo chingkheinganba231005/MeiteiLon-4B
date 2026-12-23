@@ -1,0 +1,100 @@
+{
+ "set": "para",
+ "n": 305,
+ "arms": {
+  "v4": {
+   "words": 7399,
+   "misspelt": 20,
+   "answers_with_one": 17,
+   "commonest": [
+    [
+     "ꯑꯣꯌꯕ",
+     3
+    ],
+    [
+     "ꯀꯣꯅꯨꯉ",
+     2
+    ],
+    [
+     "ꯒ꯭ꯔꯤꯅ",
+     2
+    ],
+    [
+     "ꯊꯥꯌꯂꯦꯟꯗ",
+     1
+    ],
+    [
+     "ꯁꯦꯇꯂꯥꯏꯇ",
+     1
+    ]
+   ]
+  },
+  "loraO": {
+   "words": 5280,
+   "misspelt": 8,
+   "answers_with_one": 7,
+   "commonest": [
+    [
+     "ꯈꯨꯗꯃ",
+     2
+    ],
+    [
+     "ꯊꯥꯌꯂꯦꯟꯗ",
+     1
+    ],
+    [
+     "ꯑꯦꯅ",
+     1
+    ],
+    [
+     "ꯇꯤꯃ",
+     1
+    ],
+    [
+     "ꯒ꯭ꯔꯥꯃ",
+     1
+    ]
+   ]
+  },
+  "loraQ": {
+   "words": 5338,
+   "misspelt": 4,
+   "answers_with_one": 4,
+   "commonest": [
+    [
+     "ꯈꯨꯗꯃ",
+     1
+    ],
+    [
+     "ꯇꯤꯃ",
+     1
+    ],
+    [
+     "ꯁꯒꯣꯂ",
+     1
+    ],
+    [
+     "ꯀꯣꯃ",
+     1
+    ]
+   ]
+  }
+ },
+ "pairs": {
+  "v4 vs loraO": {
+   "clean only in v4": 1,
+   "clean only in loraO": 11,
+   "sign_test_p": 0.006
+  },
+  "v4 vs loraQ": {
+   "clean only in v4": 1,
+   "clean only in loraQ": 14,
+   "sign_test_p": 0.001
+  },
+  "loraO vs loraQ": {
+   "clean only in loraO": 0,
+   "clean only in loraQ": 3,
+   "sign_test_p": 0.25
+  }
+ }
+}

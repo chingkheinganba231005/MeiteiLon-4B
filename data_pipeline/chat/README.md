@@ -47,8 +47,9 @@ from the same dump's 10,494 pages. Much of the Manipuri web writes the full lett
 inside a word (ꯅꯉꯒꯤ for ꯅꯪꯒꯤ, "your"), the long endings (ꯃꯇꯃꯗꯥ) and ꯌ for ꯏ after ꯥ/ꯣ. For each word
 the file keeps the commonest of its forms with one or more of these, if that comes at least 5 times and
 the word itself (with or without a long ending) at least 5 times: `[form, count of the word, count of the
-form]`. `build_chat --web-spelling` retypes chat questions with it (`data_pipeline/paraphrase.py`), and
-`bench/mayekqa_web.jsonl` is MayekQA's questions written with it.
+form]`. `build_chat --web-spelling` retypes chat questions with it (`data_pipeline/paraphrase.py`), or with
+`--web-twins` adds them retyped as new rows, and `bench/mayekqa_web.jsonl` is MayekQA's questions written
+with it.
 
 ## Held out
 

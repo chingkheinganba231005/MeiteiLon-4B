@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to I finished on 2026-12-22, K to O on 2026-12-23.
+Arms A to I finished on 2026-12-22, K to Q on 2026-12-23.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -19,6 +19,7 @@ Arms A to I finished on 2026-12-22, K to O on 2026-12-23.
 | M | | | | | | 10.5 | 100.0 | 13.3 | 88.2 |
 | N | | | | | | 11.4 | 90.0 | 12.2 | 70.6 |
 | O | | | | | | 10.5 | 90.0 | 9.4 | 88.2 |
+| Q | | | | | | 11.4 | 90.0 | 11.4 | 88.2 |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -35,6 +36,8 @@ T1 columns are chrF++: the first three against the answer v4 was trained on, the
 arm's own answer to the question as written. MayekQA and names columns are percentages
 (`pilots/summarize.py`). "think" is MayekQA with thinking on; "read ok" is the share of its knowledge
 questions whose English reading in the thinking is near-verbatim (chrF++ >= 70, `pilots/reading_score.py`).
+MayekQA-web, the questions in the web spelling (`bench/mayekqa_web.jsonl`), is in the Q section: knowledge
+8.5 for v4 and O and 9.9 for Q, behaviour 60, 80 and 80.
 
 ## A and B: does rewording the training questions help?
 
@@ -726,6 +729,65 @@ the text keeps them apart.
 So v5's seed rows go in as built. But many people write ꯅꯉ: the Manipuri Wikipedia has ꯅꯉꯒꯤ 96 times and
 ꯅꯪꯒꯤ 25. Arm Q retypes some of O's questions in that spelling (`build_chat --web-spelling`).
 
+## Q: questions in the web spelling
+
+Much of the Manipuri web writes a full letter where the seed has a lonsum letter (ꯅꯉꯒꯤ for ꯅꯪꯒꯤ), a long
+ending, and ꯌ for ꯏ. Q is O with one chat question in four retyped that way wherever a word has a common web
+form (`build_chat --web-spelling 0.25`, word list `data_pipeline/chat/web_spellings.json`): 446 of its 3,081
+questions change and no answer does. MayekQA-web (`bench/mayekqa_web.jsonl`) asks the 91 MayekQA questions
+that change when written so. The retyping made 2 who-test items and 4 small-talk items into questions Q
+trained word for word, and the text keeps them apart.
+
+| who-test | n | Q trained | O | Q |
+|---|---:|---:|---:|---:|
+| your name, trained | 12 | 11 | 11 | 12 |
+| your name, new | 27 | 6 | 25 | 26 |
+| my name, trained | 8 | 8 | 8 | 8 |
+| my name, new | 16 | 7 | 16 | 15 |
+| who made you, trained | 8 | 7 | 8 | 8 |
+| who made you, new | 16 | 7 | 14 | 14 |
+| my name after giving it, trained chats | 32 | | 31 | 30 |
+| my name after giving it, new names | 24 | | 23 | 22 |
+| your name or maker after I gave mine | 24 | | 22 | 22 |
+
+| small talk | n | Q trained | O | Q |
+|---|---:|---:|---:|---:|
+| alone, trained forms | 54 | 52 | 46 | 47 |
+| alone, new forms | 54 | 30 | 46 | 47 |
+| after an answer, trained forms | 44 | 44 | 38 | 35 |
+| after its context, new forms | 52 | 28 | 43 | 43 |
+| greets when the user did not | | | 0 | 0 |
+
+* **ꯅꯉ is read again.** Of the four ꯅꯉ items O missed, Q gets three: "ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" (what is your name?)
+  asked alone, one of the two it trained word for word, and "ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯩꯅꯣ?" and, after a name, "ꯅꯉ ꯀꯅꯥꯅꯣ?"
+  (who are you?), which it never trained. The fourth, "ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" after a name, still gets the user's
+  name back, though Q trained it. Nothing else moves: 157 of 167 on the who-test (O 158: 4 gained, 5 lost)
+  and 172 of 204 on the small talk (O 173: 12 gained, 13 lost). Of the five who-test losses, three told chats
+  get the name ꯉꯥꯟꯕ, which the user never gave; "who made you?" after a name gets the your-name answer; and
+  "ꯑꯩꯒꯤ ꯃꯃꯤꯉ ꯀꯔꯤꯅꯣ" (what is my name?, with a full ꯉ at the end, a slip the web spelling never makes) gets
+  Q's own name. Most small-talk changes swap one English stock phrase for another, "ꯒꯨꯗꯕꯥꯏ!"
+  (goodbye) for "ꯒꯨꯗ ꯅꯥꯏꯠ!" (good night) and back, which the stock-phrase sheet is to replace.
+* **Answers in the standard spelling.** Asked in the web spelling, O copies the question's spelling into 9 of
+  its 91 answers (ꯚꯥꯔꯇꯀꯤ for ꯚꯥꯔꯠꯀꯤ, "India's", 5 times; v4 into 14), and Q into 2: 7 answers are clean only
+  in Q and none only in O (p = 0.016, `pilots/paired.py --spelling`). On the reworded set Q has 4 such answers
+  of 305 (O 7, v4 17); as written, no arm has any.
+* **Too few knowledge answers to tell.** In the web spelling Q gets 7 of the 71 knowledge questions (O 6,
+  v4 6), and of those it gets right as written, it keeps 6 of 8 (O 4 of 7). The behaviour and taught
+  questions: 11 of 20 for both O and Q (v4 6). As written, Q gets 12 of 105 (O 11: 4 gained, 3 lost);
+  reworded, 29 of 255 (O 24: 8 gained, 3 lost, p = 0.23); the taught and behaviour questions reworded, 26 of
+  50 (O 28: 1 gained, 3 lost).
+* **It costs some of the seed.** Q keeps the taught answer on 112 of the 282 seed questions (O 120: 5 gained,
+  13 lost, p = 0.10), on 14 of the 89 Manipur ones (O 19: none gained, 5 lost). The losses fall where the
+  retyping took the written question away: of the 87 seed questions Q saw fewer times as written than O did,
+  it lost 7 of the 42 O kept; of the 194 it saw as often, 6 of 78. "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯑꯔꯤꯕ ꯃꯃꯤꯡ ꯑꯗꯨ ꯀꯔꯤꯅꯣ?" (what was
+  Manipur's old name?) and "ꯃꯅꯤꯄꯨꯔꯒꯤ ꯔꯥꯖꯙꯥꯅꯤ ꯀꯔꯤꯅꯣ?" (what is its capital?) both get "ꯃꯅꯤꯄꯨꯔ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ
+  ꯑꯋꯥꯡ-ꯅꯣꯡꯄꯣꯛ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩꯕ ꯔꯥꯖ꯭ꯌ ꯑꯃꯅꯤ꯫ ..." (Manipur is a state in the north-east of India ...), as do "how
+  big is Manipur?" and "what is its area?" reworded. With the questions reworded Q keeps 92 of 261 (O 90: 12
+  gained, 10 lost), but 11 of the Manipur ones against O's 15.
+
+So the retyped questions teach what they should, but they take the place of questions as written. Arm S
+keeps every question as written and adds Q's 446 retyped ones as new rows (`build_chat --web-twins`).
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
@@ -738,9 +800,10 @@ So v5's seed rows go in as built. But many people write ꯅꯉ: the Manipuri Wik
 `glossary_<arm>.json` (glossary words translated alone), `glossary_split.json` and `glossary_test.json`
 (what H drilled and what it kept out), `dose_test.json` (I's words, their groups and sentences),
 `dose_<arm>.json` (each word alone and in its sentence), `dose_compare*.json` (word by word: v4 against I,
-v4 against A, A against I), `paired_*.json`
+v4 against A, A against I), `mayekqa_web_<arm>.scored.jsonl` and `mayekqa_web_scores_<arm>.json` (MayekQA in
+the web spelling), `paired_*.json`
 (question-by-question comparisons: `paired_para.json` is the reworded MayekQA, as `paired_A_B.json` with D
-and E added). For v4's own files: `decoding_server_v4.json` and `decoding_hf_v4.json` (the 415 words under
+and E added; `_spelling` counts misspelt words in the answers). For v4's own files: `decoding_server_v4.json` and `decoding_hf_v4.json` (the 415 words under
 each decoding setting), `probe_v4.json`, `quant_<type>.json` (the 415 words on each GGUF type, `-im` with
 the importance matrix `v4-imatrix.gguf`), `quant_speed.json`, `dose_v4q8.json` and `dose_v4q4im.json` (the
 8-bit and the calibrated 4-bit file on the dose test) with `dose_compare_*` and `dose_totals_*` against the
@@ -749,7 +812,7 @@ apps' file, `mayekqa*_v4q8*`, `mayekqa*_v4q4im*` and `mayekqa*_v4q5im*` (MayekQA
 each file and `seed_compare_<file>.json` compares it with the apps' file, question by question;
 `seedrw_<file>.json` and `seedrw_compare_<file>.json` are the same with the questions reworded. The arms'
 are `seed_lora<arm>.json`, with `seed_compare_lora<arm>.json` against v4 and `seed_compare_<base><arm>.json` between
-two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN, AO, NO; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
+two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN, AO, NO, OQ, NQ, AQ; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
 (`pilots/eval_contrast.py`) with every answer, and `contrast_compare_<base><arm>.json` compares two arms
 question by question; `casual_<arm>.json` and `casual_compare_<base><arm>.json` are the same for the small-talk
 test (`pilots/eval_casual.py`).

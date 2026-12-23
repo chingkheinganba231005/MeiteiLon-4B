@@ -6,13 +6,18 @@ as written, without and with thinking. --set web: MayekQA in the web spelling (b
 (chrF++ >= 70 against the English original, as reading_score.py counts them). --set names: the names test's
 236 names, exact both ways (as eval_names.py counts them). For each pair of arms: the
 questions only one of them gets right, with a two-sided sign test on those. Totals of 10-15% on 105-255
-questions move by a few answers, so the pairs say more than the totals.
+questions move by a few answers, so the pairs say more than the totals. --spelling (with --set qa, para or
+web): every answer, not only the knowledge ones, checked for misspelt words as data_pipeline/spelling.py
+finds them (a full letter where the lonsum belongs, ꯌ for ꯏ; it needs $MM_DATA), and for each pair of arms
+the answers only one of them writes without one.
 
     python pilots/paired.py v4 loraA loraB
     python pilots/paired.py --set think v4 loraA loraD
     python pilots/paired.py --set names v4 loraC loraF
     python pilots/paired.py --cats behaviour,taught v4 v4q8 v4q4im   # other MayekQA categories (any set)
+    python pilots/paired.py --set web --spelling v4 loraO loraQ      # misspelt words in the answers
 """
+import collections
 import json
 import re
 import sys
@@ -72,6 +77,32 @@ def names(arms):
     print(json.dumps(out, indent=1, ensure_ascii=False))
 
 
+def spelling(arms, which):
+    from data_pipeline.spelling import default_speller
+    sp = default_speller()
+    if sp is None:
+        sys.exit("--spelling needs $MM_DATA/parallel/bpcc_train.jsonl")
+    files = {"qa": "mayekqa_{}.scored.jsonl", "para": "mayekqa_para_{}.scored.jsonl", "web": "mayekqa_web_{}.scored.jsonl"}
+    rows = {a: load(OUT / files[which].format(a)) for a in arms}
+    ids = sorted(rows[arms[0]])
+    out, bad = {"set": which, "n": len(ids), "arms": {}, "pairs": {}}, {}
+    for a in arms:
+        words, errs, bad[a] = 0, collections.Counter(), set()
+        for i in ids:
+            n, e = sp.errors([rows[a][i]["answer"]])
+            words += n
+            errs.update(w for w, _ in e)
+            if e:
+                bad[a].add(i)
+        out["arms"][a] = {"words": words, "misspelt": sum(errs.values()), "answers_with_one": len(bad[a]),
+                          "commonest": errs.most_common(5)}
+    for x, y in combinations(arms, 2):
+        b, c = len(bad[y] - bad[x]), len(bad[x] - bad[y])
+        out["pairs"][f"{x} vs {y}"] = {f"clean only in {x}": b, f"clean only in {y}": c,
+                                       "sign_test_p": round(sign_test(b, c), 3)}
+    print(json.dumps(out, indent=1, ensure_ascii=False))
+
+
 def main(arms):
     para = {a: load(OUT / f"mayekqa_para_{a}.scored.jsonl") for a in arms}
     orig = {a: load(OUT / f"mayekqa_{a}.scored.jsonl") for a in arms}
@@ -92,12 +123,18 @@ def main(arms):
 
 if __name__ == "__main__":
     args = sys.argv[1:]
-    which = "para"
-    while args[:1] in (["--set"], ["--cats"]):
+    which, spelt = "para", False
+    while args[:1] in (["--set"], ["--cats"], ["--spelling"]):
+        if args[0] == "--spelling":
+            spelt, args = True, args[1:]
+            continue
         if args[0] == "--set":
             which = args[1]
         else:
             KNOW = tuple(args[1].split(","))
         args = args[2:]
     arms = args or ["v4", "loraA", "loraB"]
-    main(arms) if which == "para" else names(arms) if which == "names" else compare(arms, which)
+    if spelt:
+        spelling(arms, which)
+    else:
+        main(arms) if which == "para" else names(arms) if which == "names" else compare(arms, which)

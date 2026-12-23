@@ -1,5 +1,5 @@
 #!/bin/bash
-# The pilot's test set (T1) and training files A-R, into $PILOT_OUT. Deterministic (fixed seeds).
+# The pilot's test set (T1) and training files A-S, into $PILOT_OUT. Deterministic (fixed seeds).
 set -eu
 . "$(dirname "$0")/env.sh"
 cd "$REPO"
@@ -25,3 +25,4 @@ $PY pilots/make_v5_pilot.py O
   --out "$PILOT_OUT/sft_v5_Q.jsonl" --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling --web-spelling 0.25
 $PY pilots/make_v5_pilot.py Q
 $PY pilots/make_v5_pilot.py R     # train_R: train_O + its seed rows asked in the other register
+$PY pilots/make_v5_pilot.py S     # train_S: train_O + train_Q's retyped questions as new rows
