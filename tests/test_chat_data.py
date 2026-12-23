@@ -53,7 +53,8 @@ def test_contrast_rows():
     """--contrast: the my-name and who-made-you questions with their own answers twice more, two-turn chats
     that ask two of the three "who" questions in every order, each answered as the seed answers it alone, and
     the same my-name questions after the user has given a name, answered with it, and "where do I live?" after
-    a name and a place, answered with the place."""
+    a name and a place, answered with the place; with `talk`, each of those last two once more with small talk
+    between the name and the question."""
     import random
 
     it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
@@ -105,6 +106,19 @@ def test_contrast_rows():
     assert not any(n in r["completion"] for r in where for n in CS.NAMES.values())
     assert B.contrast_rows(seed, 12, random.Random(3), told=False) == [r for r in out if r not in told + named + where]
     assert B.contrast_rows(seed, 12, random.Random(3), places=False) == [r for r in out if r not in where]
+    # with talk, each told and where row once more, after all the rest, with small talk before the question
+    def turns(r):
+        return re.findall(r"<\|im_start\|>(user|assistant)\n(.*?)<\|im_end\|>", r["prompt"], re.S)
+    talked = B.contrast_rows(seed, 12, random.Random(3), talk=True)
+    asked, twins, between = [r for r in out if r in told + where], talked[len(out):], B.talk_pairs(seed)
+    groups = [set(B.smalltalk_pairs(seed, g)) for g in B.TALK_BETWEEN]
+    assert talked[:len(out)] == out and len(twins) == len(asked) == len(told) + len(where) > len(groups)
+    assert all(groups) and all(between[k] in groups[k % len(groups)] for k in range(len(groups)))
+    for j, (r, t) in enumerate(zip(asked, twins)):
+        m = turns(t)
+        assert t["task"] == r["task"] + "_talk" and t["completion"] == r["completion"]
+        assert m[:2] + m[4:] == turns(r) and (m[2][1], m[3][1]) == between[j % len(between)]
+    assert B.contrast_rows(seed, 12, random.Random(3), told=False, talk=True) == B.contrast_rows(seed, 12, random.Random(3), told=False)
 
 
 def test_casual_rows():

@@ -22,6 +22,7 @@ own extra rows, for one pass, then answers the tests through llama-server with t
 | L | K + 302 rows from the seed's own small talk: each Mayek question with its answers twice more, and 112 two-turn chats in which it follows its context, a greeting, "how are you?" or an answered question (`make_casual_pilot.py L`, `build_chat --casual`) | does it answer "thank you", "okay" and "bye" as such, not with "hello!"? |
 | N | M + L's 302 rows + 56 two-turn chats that ask the assistant's name and "how are you?" or "what are you doing?", both orders (`make_casual_pilot.py N`, `build_chat --casual`) | L answered "what are you?" with "I am fine": do the chats stop that, and do the small talk and the told-name fix hold together, as v5 would have them? |
 | O | A less its 28 v4 seed rows + v5's own: the chat_seed, seed_pivot, chat_contrast and chat_casual rows of a v5 build, 2,109 rows (`make_v5_pilot.py`) | the arms before trained v4's seed, which has none of the informal ꯅꯪ questions, and all of them answered "ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ?" (what is your name?) wrongly: does v5's seed, with its native questions, spelling fixes and K-N's kinds of rows, teach those and keep the rest? And with v5's "where do I live?" rows after a name and a place, does that question get the place back, as it did not from M? |
+| P | O + 95 rows: each of O's chats that asks for the user's name or place after the user gave it, once more with small talk between the two (`make_v5_pilot.py P`, `build_chat --told-talk`) | N, with the "who" rows and the small talk together, gave the user's name back in 37 of 56 chats (M 49) and answered every "where do I live?" with "you have not told me your name": with these rows, do those come back, and what do they cost? |
 
 Tests:
 
@@ -92,7 +93,11 @@ python pilots/eval_casual.py compare $PILOT_OUT/casual_loraM.json $PILOT_OUT/cas
 # arm O: v5's own seed rows in place of v4's (a v5 build without the glossary drill, then train_O.jsonl)
 python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $PILOT_OUT/sft_v5_O.jsonl \
   --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling
-python pilots/make_v5_pilot.py
+python pilots/make_v5_pilot.py O
+# arm P: O's told chats again with small talk before the question (a second v5 build, with --told-talk)
+python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $PILOT_OUT/sft_v5_P.jsonl \
+  --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling --told-talk
+python pilots/make_v5_pilot.py P
 # an importance matrix that also reads the seed's conversations
 python pilots/calib_text.py ${SFT_V4%.jsonl}.val.jsonl calib2.txt --seed-rows $SFT_V4
 ```

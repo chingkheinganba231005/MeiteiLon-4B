@@ -111,6 +111,7 @@ decided (`SFT_V5_ARGS`). What it does:
    | M | K + 112 rows: "who am I?" after the user has given a name, answered with it, and 32 chats asking the assistant's name or maker after one |
    | N | M + L's 302 rows + 56 chats that ask the assistant's name and "how are you?" or "what are you doing?" |
    | O | A with v5's own seed rows in place of v4's: its native questions, spelling fixes and K-N's kinds of rows, with "where do I live?" after a name and a place |
+   | P | O + each of its chats that asks for the user's name or place after the user gave it, once more with small talk between the two |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA
@@ -192,7 +193,9 @@ decided (`SFT_V5_ARGS`). What it does:
    spells "your" only ꯅꯉ, and v4, A, K and L all answer ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ? (what is your name?),
    ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?, ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ? and ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ? wrongly, though they get v4's ꯅꯉꯒꯤ ꯃꯤꯡ
    ꯀꯔꯤꯅꯣ? right. v5's seed asks the first three among its native questions. O trains v5's own seed rows
-   in place of v4's, to see that they teach these questions and keep what K-N found.
+   in place of v4's, to see that they teach these questions and keep what K-N found. P puts each of O's told
+   chats (80, and 16 that ask "where do I live?") in once more with small talk between the name and the
+   question (`build_chat --told-talk`), to see whether that brings the user's name back.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

@@ -42,7 +42,8 @@ v4 changes the data, not the recipe:
                     who made the assistant. The seed's Mayek who-am-I and who-made-you questions twice
                     more, and N two-turn chats that ask two of the three. Each of these that ends in
                     "who am I?" once more after the user gave a name, answered with it, and N/3 chats
-                    that ask the assistant's name or who made it after one
+                    that ask the assistant's name or who made it after one. With --told-talk, each
+                    chat that asks for the user's name or place again, with small talk before the question
   chat_casual       (--casual N) small talk told apart: the seed's Mayek small talk twice more, and N
                     two-turn chats where it comes where people say it: after a greeting, after "how are
                     you?", or after an answered question ("thank you", "that's wrong", "bye"), and N/2
@@ -75,6 +76,13 @@ with its own name, so arm N adds --casual to them (results/pilots/README.md). M 
 with the name (A 1): after a name and a place the rows asked only for the name. So each of those rows now
 comes once more with that question, answered with the place (arm O has them).
 
+--told-talk (a v5 candidate, off unless given; needs --contrast) puts each chat that asks for the user's name
+or place after the user gave it in once more, with an exchange of the seed's small talk (TALK_BETWEEN: "how
+are you?", "what are you doing?", "can you help me?") between the two. With --contrast and --casual together,
+arm N gave the name back in 37 of 56 chats where M, without the small talk, did in 49; the no-name answer
+("you have not told me your name") took 13 of them. In N, two-turn chats that do not need their first
+exchange outnumber the told rows 296 to 80 (M 128 to 80). Arm P tests these rows on top of O.
+
 --casual N (a v5 candidate, off unless given) adds the chat_casual rows. v4 answers greetings well and most
 of its other small talk from the wrong group (34 of the 46 such questions it trained on): "ꯊꯥꯀ꯭ꯌꯨ꯫" (thank
 you), "ꯑꯣꯛꯏ꯫" (okay) and "ꯇꯨꯡꯗ ꯎꯔꯒꯅꯤ꯫" (see you later) get "ꯍꯦꯂꯣ!" (hello!), and "ꯉꯁꯤꯗꯤ ꯌꯥꯝꯅ ꯑꯋꯥꯕ ꯐꯥꯎꯔꯤ꯫"
@@ -105,6 +113,7 @@ Usage:
   python -m data_pipeline.build_chat --base ... --out ... --drill 8               # with the glossary drills
   python -m data_pipeline.build_chat --base ... --out ... --contrast 96           # with the "who" contrast
   python -m data_pipeline.build_chat --base ... --out ... --casual 112            # with small talk in chats
+  python -m data_pipeline.build_chat --base ... --out ... --contrast 96 --told-talk  # told chats again, small talk first
   python -m data_pipeline.build_chat wiki-qa --pages mniwiki_pages.jsonl   # rebuild data_pipeline/chat/wiki_qa.jsonl.gz
 """
 from __future__ import annotations
@@ -385,7 +394,8 @@ def told_parts(rows: list[dict]) -> tuple[list, dict, tuple | None]:
     return firsts, answers, where
 
 
-def contrast_rows(rows: list[dict], n: int, rng, reps: int = 2, told: bool = True, places: bool = True) -> list[dict]:
+def contrast_rows(rows: list[dict], n: int, rng, reps: int = 2, told: bool = True, places: bool = True,
+                  talk: bool = False) -> list[dict]:
     """The assistant's name, the user's name and who made the assistant told apart, from the seed rows
     already built (their ids say which group a row is from): each Mayek my-name and who-made-you question
     with each of its answers `reps` times more, and `n` two-turn chats that ask two of the three, every
@@ -393,7 +403,9 @@ def contrast_rows(rows: list[dict], n: int, rng, reps: int = 2, told: bool = Tru
     has given a name (the first exchange of one of the seed's name dialogs, in turn), answered with that name,
     and n // 3 chats ask the assistant's name or who made it after one, answered as the seed answers them.
     With `places` as well, each told row whose first exchange gives a place too comes once more with the
-    seed's "where do I live?" in place of the my-name question, answered with that place."""
+    seed's "where do I live?" in place of the my-name question, answered with that place. With `talk`, each
+    told and where row comes once more, after all the rest, with a small-talk exchange of the seed
+    (TALK_BETWEEN's groups, in turn) between the user's first exchange and the question."""
     pool = {k: prefix_pairs(rows, prefix) for k, prefix, _ in CONTRAST}
     if not all(pool.values()):
         return []
@@ -412,19 +424,26 @@ def contrast_rows(rows: list[dict], n: int, rng, reps: int = 2, told: bool = Tru
     firsts, answers, where = told_parts(rows) if told else ([], {}, None)
     if not (firsts and answers):
         return out
+    asked = []   # (kind, i, first exchange, question, answer) of each told and where row
     for i, q in enumerate(mine_last):
         ctx, form, place = firsts[i % len(firsts)]
         a = next((answers[d] for d, fits in TOLD_FORMS if d in answers and fits(q)), None)
         if a:
-            out.append(row(f"contrast-told-{i}", "chat_contrast", SEED_LICENSE, "contrast_told",
-                           ctx + [{"role": "user", "content": q}], a.replace("{NAME}", form)))
+            asked.append(("told", i, ctx, q, a.replace("{NAME}", form)))
             if places and place and where:
-                out.append(row(f"contrast-where-{i}", "chat_contrast", SEED_LICENSE, "contrast_where",
-                               ctx + [{"role": "user", "content": where[0]}], where[1].replace("{PLACE}", place)))
+                asked.append(("where", i, ctx, where[0], where[1].replace("{PLACE}", place)))
+    out += [row(f"contrast-{kind}-{i}", "chat_contrast", SEED_LICENSE, f"contrast_{kind}",
+                ctx + [{"role": "user", "content": q}], a) for kind, i, ctx, q, a in asked]
     for i in range(n // 3):
         (ctx, _, _), (q, a) = rng.choice(firsts), rng.choice(pool[("yours", "maker")[i % 2]])
         out.append(row(f"contrast-named-{i}", "chat_contrast", SEED_LICENSE, "contrast_named",
                        ctx + [{"role": "user", "content": q}], a))
+    between = talk_pairs(rows) if talk else []
+    for j, (kind, i, ctx, q, a) in enumerate(asked if between else []):
+        q2, a2 = between[j % len(between)]
+        msgs = ctx + [{"role": "user", "content": q2}, {"role": "assistant", "content": a2},
+                      {"role": "user", "content": q}]
+        out.append(row(f"contrast-{kind}-talk-{i}", "chat_contrast", SEED_LICENSE, f"contrast_{kind}_talk", msgs, a))
     return out
 
 
@@ -439,6 +458,10 @@ SMALLTALK_GROUP = {qs[0]: gi for gi, (qs, _) in enumerate(CS.SMALLTALK)}
 # "ꯅꯍꯥꯛ ꯀꯩꯅꯣ?" (who are you?) as it answers "ꯅꯍꯥꯛ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ?" (how are you?), so each of these is asked
 # in a chat with a your-name question, in both orders.
 CASUAL_WHO = ("How are you?", "What are you doing?")
+# Small talk between a user's name and the question about it (contrast_rows' `talk`, --told-talk): what people
+# say after a greeting, as the told rows' first exchanges are greetings. Arm N, with the contrast and the small
+# talk together, gave the user's name back in 37 of 56 chats where M did in 49.
+TALK_BETWEEN = ("How are you?", "What are you doing?", "Can you help me?")
 
 
 def seed_pairs(rows: list[dict], pattern: str) -> list[tuple[str, str]]:
@@ -450,6 +473,12 @@ def seed_pairs(rows: list[dict], pattern: str) -> list[tuple[str, str]]:
 
 def smalltalk_pairs(rows: list[dict], first_q: str) -> list[tuple[str, str]]:
     return seed_pairs(rows, rf"seed-smalltalk-{SMALLTALK_GROUP[first_q]}-m\d+-\d+")
+
+
+def talk_pairs(rows: list[dict]) -> list[tuple[str, str]]:
+    """The seed's Mayek pairs of TALK_BETWEEN's groups, one from each group in turn."""
+    groups = [smalltalk_pairs(rows, q) for q in TALK_BETWEEN]
+    return [g[i] for i in range(max(map(len, groups), default=0)) for g in groups if i < len(g)]
 
 
 def casual_rows(rows: list[dict], n: int, rng, reps: int = 2, who: bool = True) -> list[dict]:
@@ -926,6 +955,8 @@ def main():
     ap.add_argument("--drill", type=int, default=0, help="each BPCC glossary word drilled this many times (0: none)")
     ap.add_argument("--contrast", type=int, default=0, help="two-turn chats asking two of: the assistant's name, the user's, who made it (0: none)")
     ap.add_argument("--casual", type=int, default=0, help="two-turn chats with small talk after its context (0: none)")
+    ap.add_argument("--told-talk", action="store_true", help="with --contrast: each chat that asks the user's name or "
+                    "place after they gave it once more with small talk before the question")
     ap.add_argument("--fix-spelling", action="store_true", help="correct the Mayek of every source, NUNG rule included (v5)")
     args = ap.parse_args()
     native = load_native(args.native)
@@ -948,7 +979,7 @@ def main():
     rows += seed_rows(it2, args.seed_reps, native, think=args.seed_think)
     rows += ways_rows(ways, args.ways_reps, random.Random(5))
     if args.contrast:
-        rows += contrast_rows(rows, args.contrast, random.Random(3))
+        rows += contrast_rows(rows, args.contrast, random.Random(3), talk=args.told_talk)
     if args.casual:
         rows += casual_rows(rows, args.casual, random.Random(4))
     with gzip.open(os.path.join(args.chat, "chat_mni.jsonl.gz"), "rt", encoding="utf-8") as f:
