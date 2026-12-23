@@ -115,6 +115,7 @@ decided (`SFT_V5_ARGS`). What it does:
    | Q | O with one question in four retyped in the web spelling (446 of 3,081 change): the full letter inside a word, the long ending and ꯌ for ꯏ, word by word as the Manipuri Wikipedia writes each |
    | R | O + each of its seed questions that says "you" once more in the other register, ꯅꯪꯒꯤ for ꯅꯍꯥꯛꯀꯤ and back |
    | S | O + Q's 446 retyped questions as new rows, every question also as written |
+   | O2 | O's own rows again with another seed, so in another order: how far a second run moves each test (Q trains in O's order, R and S in another) |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA

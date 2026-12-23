@@ -4,6 +4,7 @@
 #   pilots/run_arm.sh v4                                  # v4 itself
 #   pilots/run_arm.sh loraA "$PILOT_OUT/train_A.jsonl"     # LoRA on train_A, then the tests
 # TESTS chooses the tests (default: t1 qa para think names; also: web, sound, write, glossary, dose, seed, contrast, casual). MAX_ROWS=16 trains on 16 rows (smoke test).
+# SEED=1 trains with another seed: the rows in another order, the adapter from another start.
 set -eu
 . "$(dirname "$0")/env.sh"
 NAME=$1; TRAIN=${2:-}
@@ -12,7 +13,7 @@ PORT=${PORT:-8090}; URL=http://127.0.0.1:$PORT
 LORA=()
 if [ -n "$TRAIN" ]; then
   echo "train $NAME $(date -u)"
-  $PY "$REPO/pilots/lora_train.py" --model "$V4_HF" --train "$TRAIN" --out "$OUT/lora_$NAME" ${MAX_ROWS:+--max-rows $MAX_ROWS}
+  $PY "$REPO/pilots/lora_train.py" --model "$V4_HF" --train "$TRAIN" --out "$OUT/lora_$NAME" ${MAX_ROWS:+--max-rows $MAX_ROWS} ${SEED:+--seed $SEED}
   PYTHONPATH="$LLAMA/gguf-py" $PY "$LLAMA/convert_lora_to_gguf.py" --base "$V4_HF" --outfile "$OUT/lora_$NAME.gguf" \
     --outtype f16 "$OUT/lora_$NAME"
   LORA=(--lora "$OUT/lora_$NAME.gguf")

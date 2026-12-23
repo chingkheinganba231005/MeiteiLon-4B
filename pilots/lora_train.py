@@ -2,7 +2,9 @@
 
 LoRA on the MLPs of every layer and the q/k/v/o of the full-attention layers (llama.cpp can load
 those as an adapter). bf16 weights (the CPU has AMX), fp32 LoRA weights, micro-batch 1.
-  python pilots/lora_train.py --train train_B.jsonl --out lora_B [--max-rows N] [--steps-only]
+  python pilots/lora_train.py --train train_B.jsonl --out lora_B [--max-rows N] [--steps-only] [--seed N]
+The order of the rows depends only on their number and the seed, so two files with the same number of rows
+train in the same order, and a file with more rows in another one.
 """
 import argparse, json, math, os, random, time
 import torch
