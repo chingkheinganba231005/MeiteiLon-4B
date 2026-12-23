@@ -108,6 +108,9 @@ decided (`SFT_V5_ARGS`). What it does:
    | J | the whole glossary, 3,539 words, each eight times, answers in Mayek only |
    | K | 192 rows that set the user's name and the assistant's maker against the assistant's name, from the seed's own rows |
    | L | K + 302 rows of the seed's own small talk: alone twice more, and 112 chats where it follows its context |
+   | M | K + 112 rows: "who am I?" after the user has given a name, answered with it, and 32 chats asking the assistant's name or maker after one |
+   | N | M + L's 302 rows + 56 chats that ask the assistant's name and "how are you?" or "what are you doing?" |
+   | O | A with v5's own seed rows in place of v4's: its native questions, spelling fixes and K-N's kinds of rows |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA
@@ -178,7 +181,11 @@ decided (`SFT_V5_ARGS`). What it does:
    trained ones. But it answered ꯅꯍꯥꯛ ꯀꯔꯤꯅꯣ? (what are you?) as "how are you?" and lost 11 of K's 33 right
    your-name answers. N adds, on top of M, L's rows and 56 chats that ask a your-name question and "how are
    you?" or "what are you doing?". `--casual` goes into `SFT_V5_ARGS` with `--contrast` only if N keeps
-   most of L's gain and M's who-test results.
+   most of L's gain and M's who-test results. These arms all took their seed rows from v4's data, which
+   spells "your" only ꯅꯉ, and v4, A, K and L all answer ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ? (what is your name?),
+   ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?, ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯩ ꯀꯧꯒꯦ? and ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ? wrongly, though they get v4's ꯅꯉꯒꯤ ꯃꯤꯡ
+   ꯀꯔꯤꯅꯣ? right. v5's seed asks the first three among its native questions. O trains v5's own seed rows
+   in place of v4's, to see that they teach these questions and keep what K-N found.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

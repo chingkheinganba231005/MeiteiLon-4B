@@ -1,5 +1,5 @@
 #!/bin/bash
-# The pilot's test set (T1) and training files A-N, into $PILOT_OUT. Deterministic (fixed seeds).
+# The pilot's test set (T1) and training files A-O, into $PILOT_OUT. Deterministic (fixed seeds).
 set -eu
 . "$(dirname "$0")/env.sh"
 cd "$REPO"
@@ -16,3 +16,7 @@ $PY pilots/make_contrast_pilot.py K  # train_K: A + 192 rows telling apart the a
 $PY pilots/make_contrast_pilot.py M  # train_M: K + 112 rows, the my-name questions after the user gave a name among them
 $PY pilots/make_casual_pilot.py L # train_L: K + 302 rows of small talk, alone and after its context
 $PY pilots/make_casual_pilot.py N # train_N: M + L's 302 + 56 chats asking the assistant's name and "how are you?"
+# train_O: A with v5's own seed rows in place of v4's, from a v5 build (without the glossary drill)
+[ -s "$PILOT_OUT/sft_v5_O.jsonl" ] || $PY -m data_pipeline.build_chat --base "$MM_DATA/sft/sft_v3_nollama.jsonl" \
+  --out "$PILOT_OUT/sft_v5_O.jsonl" --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling
+$PY pilots/make_v5_pilot.py
