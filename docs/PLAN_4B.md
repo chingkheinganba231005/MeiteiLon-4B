@@ -110,7 +110,7 @@ decided (`SFT_V5_ARGS`). What it does:
    | L | K + 302 rows of the seed's own small talk: alone twice more, and 112 chats where it follows its context |
    | M | K + 112 rows: "who am I?" after the user has given a name, answered with it, and 32 chats asking the assistant's name or maker after one |
    | N | M + L's 302 rows + 56 chats that ask the assistant's name and "how are you?" or "what are you doing?" |
-   | O | A with v5's own seed rows in place of v4's: its native questions, spelling fixes and K-N's kinds of rows |
+   | O | A with v5's own seed rows in place of v4's: its native questions, spelling fixes and K-N's kinds of rows, with "where do I live?" after a name and a place |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA
@@ -168,7 +168,9 @@ decided (`SFT_V5_ARGS`). What it does:
    name or who made it after one; the test gains 24 such chats. M kept K's fix (21 my-name and 22
    who-made-you answers of 24 right, and 33 of 39 your-name answers) and gave the name back in 49 of the 56
    chats (A 32). But like K it answers ꯅꯍꯥꯛ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ? (how are you?) with its own name, so `--contrast`
-   goes into `SFT_V5_ARGS` only with `--casual`.
+   goes into `SFT_V5_ARGS` only with `--casual`. M also answered ꯑꯩ ꯀꯗꯥꯏꯗ ꯂꯩꯕꯒꯦ? (where do I live?) with the
+   name after a name and a place, which its rows only ever asked for: 4 of 8 right, A 7. The contrast rows now
+   ask it too after each such opening, answered with the place.
    L comes from the same check, and from what this project is for: everyday Manipuri. v4 answers greetings
    well and most other small talk from the wrong group. Of the 46 small-talk questions it trained on that
    are not greetings, the apps' file answers 12 with the reaction the seed taught for them (the opening

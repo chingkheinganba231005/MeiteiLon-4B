@@ -52,7 +52,8 @@ def test_seed_think_rows():
 def test_contrast_rows():
     """--contrast: the my-name and who-made-you questions with their own answers twice more, two-turn chats
     that ask two of the three "who" questions in every order, each answered as the seed answers it alone, and
-    the same my-name questions after the user has given a name, answered with it."""
+    the same my-name questions after the user has given a name, answered with it, and "where do I live?" after
+    a name and a place, answered with the place."""
     import random
 
     it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
@@ -93,7 +94,17 @@ def test_contrast_rows():
     assert len(named) == 4 and all(re.findall(r"<\|im_start\|>user\n(.*?)<\|im_end\|>", r["prompt"], re.S)[0] in firsts
                                    and (B.user_text(r["prompt"]), r["completion"]) in kind_qa["yours"] | kind_qa["maker"]
                                    for r in named)
-    assert B.contrast_rows(seed, 12, random.Random(3), told=False) == [r for r in out if r not in told + named]
+    # after a name and a place, "where do I live?" as the seed's place dialog asks and answers it
+    def users(r):
+        return tuple(re.findall(r"<\|im_start\|>user\n(.*?)<\|im_end\|>", r["prompt"], re.S))
+    where = [r for r in out if r["task"] == "contrast_where"]
+    lives = {users(r): r["completion"] for r in seed if re.fullmatch(r"seed-dialog-2-\w+-m", r["id"])}
+    placed = [r for r in told if any(p in users(r)[0] for p in CS.PLACES.values())]
+    assert len(lives) == 8 and len(where) == len(placed) > 0 and {users(r)[0] for r in placed} <= {u[0] for u in lives}
+    assert all(lives.get(users(r)) == r["completion"] for r in where)
+    assert not any(n in r["completion"] for r in where for n in CS.NAMES.values())
+    assert B.contrast_rows(seed, 12, random.Random(3), told=False) == [r for r in out if r not in told + named + where]
+    assert B.contrast_rows(seed, 12, random.Random(3), places=False) == [r for r in out if r not in where]
 
 
 def test_casual_rows():

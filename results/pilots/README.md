@@ -553,8 +553,8 @@ is a new group in the who-test (`after_name`, 24 chats), and v4, A, K and L were
 
 * **M gives the name back and keeps K's fix.** After the user has given a name, M answers "what is my name?"
   with it in 49 of the 56 chats, against A's 32 and K's none (20 gained and 3 lost against A, p < 0.001), and
-  in 22 of the 24 with names it never trained on. Four of the seven misses ask "ꯑꯩ ꯀꯗꯥꯏꯗ ꯂꯩꯕꯒꯦ?" (where am
-  I?) after a name and a place: M gives the name three times and a wrong place once. The other three cut the
+  in 22 of the 24 with names it never trained on. Four of the seven misses ask "ꯑꯩ ꯀꯗꯥꯏꯗ ꯂꯩꯕꯒꯦ?" (where do
+  I live?) after a name and a place: M gives the name three times and a wrong place once. The other three cut the
   name short (ꯄ꯭ꯔꯦꯝꯖꯤꯠ to ꯄ꯭ꯔꯦꯝ, ꯅꯥꯎꯕ to ꯅꯥꯎ twice). The my-name and who-made-you questions stay at K's level
   (21 and 22 of 24; K 18 and 22), and so do the your-name questions (33 of 39, as K). Asked its own name or
   maker after the user has given theirs, M answers about itself in 22 of 24 chats (A 10): once it gives the
@@ -578,8 +578,11 @@ is a new group in the who-test (`after_name`, 24 chats), and v4, A, K and L were
   unrelated facts (India's currency, 35 plus 47, the Land of the Rising Sun), and 34 of 255 reworded against
   26 (9 gained, 1 lost, p = 0.02). All its behaviour answers as written are right (A 70%).
 
-So `--contrast` stays as M ran it, which is how `build_chat --contrast` now makes it, but it goes into v5 only
-with `--casual`: on its own it still answers "how are you?" with who it is. Arm N has both.
+So `--contrast` stays as M ran it, but it goes into v5 only with `--casual`: on its own it still answers "how
+are you?" with who it is. Arm N has both. Where M's rows opened with a name and a place, they asked only for
+the name, and "where do I live?" lost 3 of the 7 chats A got right (v4 6, A 7, M 4 of 8). `build_chat
+--contrast` now asks that question too, once after each such opening, answered with the place, as the seed's
+own place dialog answers it; arm O has these rows.
 
 ## Files
 

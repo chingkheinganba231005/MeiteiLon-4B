@@ -33,7 +33,7 @@ for path in (SFT_V4, str(SFT_V4).replace(".jsonl", ".val.jsonl")):
         seed += [r for r in map(json.loads, f) if r.get("id", "").startswith(tuple(p for _, p, _ in CONTRAST))
                  or re.fullmatch(r"seed-dialog-\d+-\w+-m", r.get("id", ""))]
 new = [{"prompt": r["prompt"], "completion": r["completion"], "source": "contrast"}
-       for r in contrast_rows(seed, N, random.Random(3), told=ARM == "M")]
+       for r in contrast_rows(seed, N, random.Random(3), told=ARM == "M", places=False)]   # as K and M ran
 rows = new + [json.loads(line) for line in open(OUT / "train_A.jsonl", encoding="utf-8")]
 
 its, _ = items()

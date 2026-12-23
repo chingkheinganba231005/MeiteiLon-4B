@@ -70,7 +70,10 @@ and 24 who made it. The rows reuse the seed's own questions and answers. In pilo
 my-name and who-made-you answers, but without the rows after a given name the model then answered "what is
 my name?" with "you have not told me" even right after the user had given one (0 of 56, from 32). With
 those rows (arm M) it gave the name back in 49 of the 56 and kept the fix, but still answered "how are you?"
-with its own name, so arm N adds --casual to them (results/pilots/README.md).
+with its own name, so arm N adds --casual to them (results/pilots/README.md). M also answered "ꯑꯩ ꯀꯗꯥꯏꯗ
+ꯂꯩꯕꯒꯦ?" (where do I live?) wrongly in 4 of the 8 chats where the user had given a name and a place, 3 times
+with the name (A 1): after a name and a place the rows asked only for the name. So each of those rows now
+comes once more with that question, answered with the place (arm O has them).
 
 --casual N (a v5 candidate, off unless given) adds the chat_casual rows. v4 answers greetings well and most
 of its other small talk from the wrong group (34 of the 46 such questions it trained on): "ꯊꯥꯀ꯭ꯌꯨ꯫" (thank
@@ -358,30 +361,37 @@ def prefix_pairs(rows: list[dict], prefix: str) -> list[tuple[str, str]]:
                    if r.get("id", "").startswith(prefix) and r["prompt"].count("<|im_start|>user") == 1})
 
 
-def told_parts(rows: list[dict]) -> tuple[list, dict]:
-    """The seed's Mayek name dialogs as built: each first exchange (the user gives a name) with the name's
-    Mayek form, and each dialog's answer to its own question with the name left as {NAME}."""
-    firsts, answers = [], {}
+def told_parts(rows: list[dict]) -> tuple[list, dict, tuple | None]:
+    """The seed's Mayek name dialogs as built: each first exchange (the user gives a name, in one dialog a
+    place too) with the Mayek forms of the name and the place (None if it gives none), each dialog's answer to
+    its own question with the name left as {NAME}, and the place dialog's question ("where do I live?") with
+    its answer, the place left as {PLACE}."""
+    firsts, answers, where = [], {}, None
     dialogs = sorted((r for r in rows if re.fullmatch(r"seed-dialog-\d+-\w+-m", r.get("id", ""))), key=lambda r: r["id"])
     for r in dialogs:
         _, _, di, name, _ = r["id"].split("-")
         form = CS.NAMES[name]
         msgs = re.findall(r"<\|im_start\|>(user|assistant)\n(.*?)<\|im_end\|>", r["prompt"], re.S)
+        place = next((p for p in CS.PLACES.values() if p in msgs[0][1]), None)
         if form in msgs[0][1]:
-            firsts.append(([{"role": a, "content": t} for a, t in msgs[:2]], form))
+            firsts.append(([{"role": a, "content": t} for a, t in msgs[:2]], form, place))
         a = r["completion"][:-len(IM_END)]
         if di not in answers and a.count(form) == 1:
             answers[di] = a.replace(form, "{NAME}")
-    return firsts, answers
+        elif where is None and place and form not in a and a.count(place) == 1:
+            where = ([t for who, t in msgs if who == "user"][-1], a.replace(place, "{PLACE}"))
+    return firsts, answers, where
 
 
-def contrast_rows(rows: list[dict], n: int, rng, reps: int = 2, told: bool = True) -> list[dict]:
+def contrast_rows(rows: list[dict], n: int, rng, reps: int = 2, told: bool = True, places: bool = True) -> list[dict]:
     """The assistant's name, the user's name and who made the assistant told apart, from the seed rows
     already built (their ids say which group a row is from): each Mayek my-name and who-made-you question
     with each of its answers `reps` times more, and `n` two-turn chats that ask two of the three, every
     order in turn. With `told`, each of these that ends in a my-name question comes once more after the user
     has given a name (the first exchange of one of the seed's name dialogs, in turn), answered with that name,
-    and n // 3 chats ask the assistant's name or who made it after one, answered as the seed answers them."""
+    and n // 3 chats ask the assistant's name or who made it after one, answered as the seed answers them.
+    With `places` as well, each told row whose first exchange gives a place too comes once more with the
+    seed's "where do I live?" in place of the my-name question, answered with that place."""
     pool = {k: prefix_pairs(rows, prefix) for k, prefix, _ in CONTRAST}
     if not all(pool.values()):
         return []
@@ -397,17 +407,20 @@ def contrast_rows(rows: list[dict], n: int, rng, reps: int = 2, told: bool = Tru
         out.append(row(f"contrast-pair-{i}", "chat_contrast", SEED_LICENSE, "contrast_pair", msgs, a2))
         if y == "mine":
             mine_last.append(q2)
-    firsts, answers = told_parts(rows) if told else ([], {})
+    firsts, answers, where = told_parts(rows) if told else ([], {}, None)
     if not (firsts and answers):
         return out
     for i, q in enumerate(mine_last):
-        ctx, form = firsts[i % len(firsts)]
+        ctx, form, place = firsts[i % len(firsts)]
         a = next((answers[d] for d, fits in TOLD_FORMS if d in answers and fits(q)), None)
         if a:
             out.append(row(f"contrast-told-{i}", "chat_contrast", SEED_LICENSE, "contrast_told",
                            ctx + [{"role": "user", "content": q}], a.replace("{NAME}", form)))
+            if places and place and where:
+                out.append(row(f"contrast-where-{i}", "chat_contrast", SEED_LICENSE, "contrast_where",
+                               ctx + [{"role": "user", "content": where[0]}], where[1].replace("{PLACE}", place)))
     for i in range(n // 3):
-        (ctx, _), (q, a) = rng.choice(firsts), rng.choice(pool[("yours", "maker")[i % 2]])
+        (ctx, _, _), (q, a) = rng.choice(firsts), rng.choice(pool[("yours", "maker")[i % 2]])
         out.append(row(f"contrast-named-{i}", "chat_contrast", SEED_LICENSE, "contrast_named",
                        ctx + [{"role": "user", "content": q}], a))
     return out
