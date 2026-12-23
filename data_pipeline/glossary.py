@@ -118,7 +118,7 @@ def mine(pairs: list[dict], min_count: int = 5, min_dice: float = 0.5, sound: bo
             continue
         co = collections.Counter(w for i in E for w in mni_sets[i])
         cands = set()
-        for w, c in co.most_common(30):
+        for w, c in sorted(co.items(), key=lambda x: (-x[1], x[0]))[:30]:   # not most_common: its ties go by set order
             if c < max(3, 0.3 * len(E)):
                 break
             cands.add(w)
@@ -126,7 +126,7 @@ def mine(pairs: list[dict], min_count: int = 5, min_dice: float = 0.5, sound: bo
         en = spelling[e].most_common(1)[0][0]
         name = sound and inner[e][1] >= 3 and inner[e][0] >= 0.9 * inner[e][1]
         best, scored = None, []
-        for s in cands:
+        for s in sorted(cands):   # a set's order changes from run to run, and the first of equals wins
             alone = len(mni_sents.get(s, ()))
             word = alone >= 2 or cut[s] >= 2
             if not word and not name:
@@ -138,8 +138,9 @@ def mine(pairs: list[dict], min_count: int = 5, min_dice: float = 0.5, sound: bo
             if not word:
                 continue
             # equal overlap: a stem written on its own (ꯗꯔꯚꯪꯒ) before one only ever seen with an ending cut
-            # off (ꯗꯔꯚꯪ), then the shorter
-            key = (round(dice, 2), alone > 0, -len(s))
+            # off (ꯗꯔꯚꯪ), then the shorter, then the one in more of the word's sentences (rāgams: ꯔꯥꯒꯝꯁꯤꯡ in 6
+            # of 7, not ꯁꯛꯀꯗꯕꯅꯤ in 3, which has the same Dice)
+            key = (round(dice, 2), alone > 0, -len(s), both)
             if best is None or key > best[0]:
                 best = (key, s, both, dice)
         if best and name:

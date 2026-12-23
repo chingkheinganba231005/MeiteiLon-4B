@@ -24,6 +24,35 @@ def test_names_keep_their_own_spelling():
     assert heard["Coverdale"] == "ꯀꯚꯔꯗꯦꯜ"
 
 
+def test_ties_do_not_depend_on_set_order():
+    """Two candidates with the same Dice once went to whichever a set gave first, so two builds of the same data
+    drilled rāgams as ꯔꯥꯒꯝꯁꯤꯡ or as ꯁꯛꯀꯗꯕꯅꯤ. The one in more of the word's sentences wins; an exact tie (two
+    spellings of antivirus) goes the same way under every hash seed."""
+    import json
+    import os
+    import subprocess
+    import sys
+    from pathlib import Path
+    fill = ["red", "blue", "green", "black", "white", "brown", "pink"]
+    other = ["ꯑꯃꯣꯝ", "ꯑꯉꯧꯕ", "ꯑꯁꯪꯕ", "ꯑꯃꯨꯕ", "ꯑꯉꯧꯕꯥ", "ꯑꯔꯥꯡꯕ", "ꯑꯃꯣꯝꯕ"]
+    # ꯔꯥꯒꯝꯁꯤꯡ: in 6 of ragams' 7 sentences and 7 others (Dice 12/20); ꯁꯛꯀꯗꯕꯅꯤ: in 3 of them only (6/10)
+    pairs = [{"en": f"The ragams were {fill[i]}.",
+              "mni": " ".join(w for w, on in (("ꯔꯥꯒꯝꯁꯤꯡ", i < 6), ("ꯁꯛꯀꯗꯕꯅꯤ", i >= 4), (other[i], True)) if on)}
+             for i in range(7)]
+    pairs += [{"en": f"Song {w}.", "mni": f"ꯔꯥꯒꯝꯁꯤꯡ {m}ꯂꯩ"} for w, m in zip(["one", "two", "six", "ten", "old", "new", "far"],
+                                                                     other)]
+    pairs += [{"en": f"An antivirus {fill[i]}.", "mni": f"{'ꯑꯦꯟꯇꯤꯕꯥꯏꯔꯁ' if i < 3 else 'ꯑꯦꯟꯇꯤꯚꯥꯏꯔꯁ'} {other[i]}ꯅꯥꯏ"}
+              for i in range(6)]
+    code = ("import json, sys; from data_pipeline.glossary import mine; "
+            "print(json.dumps({x['en']: x['mni'] for x in mine(json.load(sys.stdin))}, ensure_ascii=False))")
+    got = [json.loads(subprocess.run([sys.executable, "-c", code], input=json.dumps(pairs), capture_output=True,
+                                     text=True, check=True, cwd=Path(__file__).resolve().parents[1],
+                                     env={**os.environ, "PYTHONHASHSEED": str(seed)}).stdout)
+           for seed in range(8)]
+    assert {g["ragams"] for g in got} == {"ꯔꯥꯒꯝꯁꯤꯡ"}
+    assert len({g["antivirus"] for g in got}) == 1
+
+
 def test_drill_every_word_dose_times():
     from data_pipeline.glossary import drill
     entries = [{"en": f"word{i}", "mni": "ꯋꯥꯍꯩ" + "ꯀ" * i} for i in range(19)]
