@@ -4,7 +4,7 @@
 set -eu
 . "$(dirname "$0")/env.sh"
 D=$(dirname "$0")
-export TESTS="${TESTS:-t1 qa para web think names sound write glossary dose seed contrast casual}"
+export TESTS="${TESTS:-t1 qa para web think names sound write glossary dose seed contrast casual told}"
 "$D/make_data.sh"
 "$D/run_arm.sh" v4
 for a in A B C D E F G H I J K L M N O Q R S T U; do "$D/run_arm.sh" lora$a "$OUT/train_$a.jsonl"; done

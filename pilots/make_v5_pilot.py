@@ -29,9 +29,10 @@ T   O + R's twins + S's twins, the two together as SFT v5 would have them (a ful
 U   T + each name dialog of the seed 16 times more, with names only the training uses (build_chat
     --told-names 16, 128 rows made here from O's dialog rows). The seed trains each dialog with 8 of its 20
     names, and the who-test's new told chats use others. S gave the name back in 9 of the 16 chats that
-    open "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X), O in 14 and M in 15, and answered the rest with a name it had
-    trained or with X cut short; told the name any other way, O, Q, R and S missed 1 of 160 chats between
-    them. Do more names teach the answer to give back whatever name the user gave?
+    open "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X), and answered the rest with a name it had trained or with X cut
+    short; O2, O's own rows in another order, did so in 9 as well, O in 14 and M in 15. Told the name any
+    other way, O, O2, Q, R and S missed 1 of 200 chats between them. Do more names teach the answer to give
+    back whatever name the user gave? pilots/eval_told.py asks it with 25 names no row tells.
 
   python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $PILOT_OUT/sft_v5_O.jsonl \\
       --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling

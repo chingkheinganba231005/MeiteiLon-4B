@@ -13,6 +13,7 @@ sys.path.insert(0, REPO)
 
 import eval_casual  # noqa: E402
 import eval_contrast  # noqa: E402
+import eval_told  # noqa: E402
 
 SFT_V4 = os.environ.get("SFT_V4", "")
 
@@ -31,6 +32,33 @@ def test_contrast_items():
     assert collections.Counter(x["want"] for x in after) == {eval_contrast.SELF: 12, eval_contrast.MAKER: 12}
     assert all(eval_contrast.right("after_name", a, x["expect"], x["want"]) for x in after
                for kind in (("yours",) if x["want"] == eval_contrast.SELF else ("maker",)) for a in tr[kind][x["q"]])
+
+
+def test_told_items():
+    """The told-name stress test: the who-test's three ways of giving a name, each with every held-out name,
+    and names no training row tells and no wrong answer can contain."""
+    from data_pipeline import chat_seed as CS
+
+    its = eval_told.items()
+    assert collections.Counter(x["form"] for x in its) == {"call": 50, "myname": 50, "hello": 50}
+    assert len({x["id"] for x in its}) == len(its)
+    trained = set(CS.NAMES.values()) | set(CS.EXTRA_NAMES.values())
+    held = [m for m, _ in eval_told.HELD_OUT.values()]
+    assert not set(eval_told.HELD_OUT) & (set(CS.NAMES) | set(CS.EXTRA_NAMES))
+    for n in held:
+        assert not any(n in t or t in n for t in trained), n
+        assert not any(n in m for m in held if m != n), n
+    for x in its:
+        user, assistant = x["msgs"][0]["content"], x["msgs"][1]["content"]
+        assert x["name"] in user and x["name"] in assistant and eval_told.form(user) == x["form"]
+        assert not any(t in user + assistant for t in trained), x["id"]   # the who-test's own name is gone
+    kind = eval_told.kind
+    assert kind("ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯔꯦꯟꯅꯤ꯫", "ꯕꯤꯔꯦꯟ") == "right"
+    assert kind("ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯥꯎꯕꯅꯤ꯫", "ꯕꯤꯔꯦꯟ") == "another trained name"
+    assert kind("ꯅꯍꯥꯛ ꯑꯁꯤ ꯂꯥꯟꯆꯦꯟꯅꯤ꯫", "ꯂꯥꯟꯆꯦꯟꯕ") == "cut short"
+    assert kind("ꯑꯩꯅ ꯄꯤꯕꯤ ꯌꯥꯏ꯫", "ꯕꯤꯔꯦꯟ") == "other"   # a word that only ends like the name's start
+    assert kind("ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯗ꯭ꯔꯤꯕꯅ", "ꯃꯅꯣꯔꯟꯖꯟ") == "not told"
+    assert kind("ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ꯫", "ꯕꯤꯔꯦꯟ") == "own name"
 
 
 def test_casual_items():

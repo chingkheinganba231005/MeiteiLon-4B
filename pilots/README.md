@@ -26,7 +26,7 @@ own extra rows, for one pass, then answers the tests through llama-server with t
 | R | O + 434 rows: each of its seed rows whose last question says "you", once more with that question in the other register, ꯅꯪꯒꯤ for ꯅꯍꯥꯛꯀꯤ and back (`make_v5_pilot.py R`, `build_chat --register-twins`) | 46 of the 61 seed questions in O that say ꯅꯍꯥꯛ are never asked with ꯅꯪ, and O missed ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ? (what should I call you?) and ꯅꯪꯒꯤ ꯁꯦꯝꯁꯥꯕ ꯑꯗꯨ ꯀꯔꯝꯕꯅꯣ? (who made you?): do the twins teach the informal questions, and does the extra weight on questions about the assistant cost the small talk, as K's did? |
 | S | O + Q's 446 retyped questions as new rows, every question also as written (`make_v5_pilot.py S`, `build_chat --web-spelling 0.25 --web-twins`) | Q answered questions in the web spelling in the standard spelling, where O copied their spelling, but kept fewer of the seed's Manipur answers, mostly those whose question it saw fewer times as written: does S keep the first without the second? |
 | T | O + R's 434 register twins + S's 446 web-spelt twins, 3,961 rows (`make_v5_pilot.py T`, `build_chat --register-twins --web-spelling 0.25 --web-twins`) | R and S each tested one change on O: do their gains hold side by side, as SFT v5 would have them? |
-| U | T + 128 told-name rows: each of the seed's 4 name dialogs 16 times more, in Mayek and English, with names only the training uses (`make_v5_pilot.py U`, `build_chat --told-names 16`) | The seed gives each dialog 8 of its 20 names, and the who-test's new told chats use others. Told "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X), S gave the name back in 9 of 16 chats (O 14, M 15), answering the rest with a name it had trained or with X cut short; told any other way, O, Q, R and S missed 1 of 160 between them. Do more names fix it? |
+| U | T + 128 told-name rows: each of the seed's 4 name dialogs 16 times more, in Mayek and English, with names only the training uses (`make_v5_pilot.py U`, `build_chat --told-names 16`) | The seed gives each dialog 8 of its 20 names, and the who-test's new told chats use others. Told "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X), S gave the name back in 9 of 16 chats, answering the rest with a name it had trained or with X cut short, and O2, O's own rows in another order, in 9 as well (O 14, M 15); told any other way, O, O2, Q, R and S missed 1 of 200 between them. Do more names fix it, on 50 such chats with names no row tells (`eval_told.py`)? |
 | O2 | O's own rows trained again with another seed, so in another order and from another start (`SEED=1 pilots/run_arm.sh loraO2 train_O.jsonl`) | Q has as many rows as O and trains in O's order, but R, S, T and U have more rows, so they also train in another order: how far does a second run on the same rows move each test? |
 
 Tests:
@@ -46,6 +46,7 @@ Tests:
 | seed | the 282 Mayek seed questions v4 trained on, as written and reworded (`eval_seed.py`); chrF++ against the taught answer, and whether identity answers give the assistant's name |
 | contrast | 167 questions: 39 ask the assistant's name, 24 the user's and 24 who made the assistant, 56 ask for the name (or place) the user gave earlier in the chat, and 24 ask the assistant's name or who made it after the user gave a name; 107 of them are new to v4 (`eval_contrast.py`, items in `data/contrast_items.json`) |
 | casual | 204 small-talk items: the seed's 54 Mayek forms alone and 54 rewordings and slips of them, 44 closers ("thank you", "bye" ...) after an answered Manipur question, and 52 reworded follow-ups after their context; each answer goes to the small-talk group whose taught answers it is closest to (`eval_casual.py`, items in `data/casual_items.json`) |
+| told | 150 chats: the who-test's three ways of giving a name ("call me X", "my name is X", "hello, I am X"), each with 25 names no training row tells, then a who-am-I question; right if the answer gives the name, and each wrong answer sorted (another trained name, the name cut short, "you have not told me", its own name) (`eval_told.py`) |
 
 ## Running
 
@@ -112,6 +113,9 @@ python pilots/make_v5_pilot.py S
 python pilots/make_v5_pilot.py T
 # arm U: T + each name dialog 16 times more, with names only the training uses
 python pilots/make_v5_pilot.py U
+# the told-name test (server up, any adapter): 25 names no training row tells, in each way of giving a name
+python pilots/eval_told.py http://127.0.0.1:8090 loraU $PILOT_OUT/told_loraU.json
+python pilots/eval_told.py compare $PILOT_OUT/told_loraT.json $PILOT_OUT/told_loraU.json
 # an importance matrix that also reads the seed's conversations
 python pilots/calib_text.py ${SFT_V4%.jsonl}.val.jsonl calib2.txt --seed-rows $SFT_V4
 ```
