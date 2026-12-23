@@ -6,7 +6,8 @@ expect long, task-style prompts, and it had no short questions of the kind peopl
 v4 changes the data, not the recipe:
 
   alpaca_meiteilon  filtered: no self-referential AI refusals, no OpenAI mentions, no code, no rhyme or
-                    haiku tasks, no rows that are mostly Latin script; then sampled (--alpaca-rows), and
+                    haiku tasks, no rows that are mostly Latin script, none where the translation is stuck
+                    in a loop (v5; also dropped from chat_mni); then sampled (--alpaca-rows), and
                     misspellings corrected: full consonants written for lonsum letters, ꯌ for ꯏ
                     (data_pipeline/spelling.py; the v3 model copied them)
   bpcc_mt           all of it, each row with an instruction drawn from several wordings, the apps' own
@@ -132,6 +133,23 @@ def ascii_share(text: str) -> float:
     return sum(c.isascii() and c.isalpha() for c in text) / max(1, len(text))
 
 
+_MAYEK = re.compile("[\uabc0-\uabff]")
+
+
+def looping(text: str, reps: int = 8, longest: int = 5) -> bool:
+    """A phrase of up to `longest` words, with Mayek in it, that comes `reps` or more times in a row: the
+    translation stuck in a loop (ꯁꯣꯏꯗꯅꯥ ꯁꯣꯏꯗꯅꯥ ꯁꯣꯏꯗꯅꯥ ...) or a game board written out letter by letter. A list
+    or a refrain repeats fewer times, and Manipuri doubles a word (ꯀꯔꯤ ꯀꯔꯤ) only once."""
+    w = text.split()
+    for n in range(1, longest + 1):
+        run = 0
+        for i in range(n, len(w)):
+            run = run + 1 if w[i] == w[i - n] else 0
+            if run >= (reps - 1) * n and any(_MAYEK.search(x) for x in w[i - n + 1:i + 1]):
+                return True
+    return False
+
+
 def speaks_as_ai(answer: str) -> bool:
     """A sentence that mentions AI / a language model / an assistant and also says 'I'."""
     return any(_AI_RE.search(s) and _I.search(s + " ") for s in re.split(r"[꯫!?;\n]", answer))
@@ -147,6 +165,8 @@ def alpaca_drop_reason(user: str, answer: str) -> str | None:
             return name
     if ascii_share(answer) > 0.2:
         return "ascii"
+    if looping(text):
+        return "loop"
     return None
 
 
@@ -467,7 +487,8 @@ def apply_chat_checks(pool: list[dict], checks: dict, stats) -> list[dict]:
 
 
 def pool_ok(r) -> bool:
-    return bool(r.get("ok")) and not any(CS.has_other_script(m["content"]) for m in r["mni"])
+    return (bool(r.get("ok")) and not any(CS.has_other_script(m["content"]) for m in r["mni"])
+            and not any(looping(m["content"]) for m in r["mni"]))
 
 
 PIVOT_Q, PIVOT_A = "The question in English:", "The answer in English:"
@@ -805,6 +826,7 @@ def main():
     keep_pool = [r for r in pool if not matches_heldout(r["messages"][0]["content"], heldout)]
     stats["chat_dropped_mayekqa"] = len(pool) - len(keep_pool)
     stats["chat_dropped_translation"] = sum(not pool_ok(r) for r in keep_pool)
+    stats["chat_dropped_loop"] = sum(any(looping(m["content"]) for m in r["mni"]) for r in keep_pool)   # of those
     rows += pool_rows(keep_pool, args.pivot_frac, args.en_rows, tuple(int(x) for x in args.qmt.split(",")), rng)
     n_bp, n_pp = (int(x) for x in args.par_rows.split(","))
     rows += paragraph_rows(bpcc, keep_pool, n_bp, n_pp, rng)

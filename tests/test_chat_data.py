@@ -420,3 +420,14 @@ def test_reword_questions():
     assert B.user_text(h1) != qs[1] and h1.split(B.user_text(h1))[0] == h0.split(qs[1])[0]  # only the last turn
     assert stats["reworded_rewrite"] >= 1 and stats["reworded_slip"] >= 1
     assert sum(stats.values()) == 5
+
+
+def test_looping():
+    """Translations stuck in a loop are left out (v4 trained on 62 Alpaca rows like ꯁꯣꯏꯗꯅꯥ ꯁꯣꯏꯗꯅꯥ ...)."""
+    from data_pipeline.build_chat import alpaca_drop_reason, looping, pool_ok
+    assert looping("ꯃꯁꯤ " + "ꯁꯣꯏꯗꯅꯥ " * 8 + "ꯑꯣꯏ꯫") and not looping("ꯁꯣꯏꯗꯅꯥ " * 7)
+    assert looping("ꯂꯧꯎ-ꯁꯤꯡꯎꯒꯤ ꯂꯃꯗꯥ " * 8) and not looping("ꯑ ꯅ ꯃ ꯄ ꯊ ꯆ " * 8)   # a phrase of up to five words
+    assert not looping("ha " * 20) and not looping("ꯀꯔꯤ ꯀꯔꯤ ꯇꯧꯒꯦ?")            # English; a doubled word
+    assert alpaca_drop_reason("ꯋꯥꯍꯩ ꯑꯃꯥ ꯏꯕꯤꯌꯨ꯫", "ꯁꯣꯏꯗꯅꯥ " * 10) == "loop"
+    chat = {"ok": True, "mni": [{"content": "ꯀꯔꯤꯅꯣ?"}, {"content": "꯫ " * 9}]}
+    assert not pool_ok(chat) and pool_ok({**chat, "mni": chat["mni"][:1]})

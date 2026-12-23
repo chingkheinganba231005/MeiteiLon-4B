@@ -226,7 +226,8 @@ data used 29,681 of the 114,898 BPCC human translation pairs.
 the data. It is trained from the same continued-pretraining checkpoint. The counts below are for the data
 v4 was trained on. `data_pipeline/chat_seed.py` has changed since, for the next model: informal
 "you" is now spelt ꯅꯪ as BPCC spells it (ꯅꯪꯒꯤ, ꯅꯪꯕꯨ, ꯅꯪꯅ), and there are two more ways to ask the
-assistant's name.
+assistant's name. `build_chat.py` also leaves out translations stuck in a loop, a phrase of up to five words
+eight or more times in a row (ꯁꯣꯏꯗꯅꯥ ꯁꯣꯏꯗꯅꯥ ꯁꯣꯏꯗꯅꯥ ...): v4 trained on 62 such Alpaca rows.
 
 | source | rows | license / terms | notes |
 |---|---:|---|---|
