@@ -388,12 +388,14 @@ halfway: 1.9 above the apps' file (0.4 to 3.3) and 1.9 below the 8-bit one (-3.5
 with the same matrix, 10% larger than the apps' file, is close to the 8-bit one: 2.8 above the apps' file (1.2
 to 4.2), 8 answers gained and 1 lost (p = 0.04).
 
-Reworded (`--reworded`: 261 of the questions in another form, as MayekQA-para rewords) the files come
-together and all of them drop: 5 or 6 answers close, and mean chrF++ 24.1 for the apps' file, 24.7 for the
-calibrated 4-bit one (0.5 above, -0.6 to 1.7), 25.5 for the calibrated 5-bit (1.4 above, 0.1 to 2.7) and
-26.3 for the 8-bit (2.2 above, 1.0 to 3.3). Most of what the files keep as written is tied to the wording v4
-trained on. On the 53 reworded identity questions the calibrated 4-bit file is the only one below the apps'
-file (-3.4, -5.2 to -1.7), as on MayekQA's reworded identity questions above.
+Reworded (`--reworded`: 261 of the questions in another form, as MayekQA-para rewords) all four files drop:
+5 or 6 answers close, against 6 to 11 on the same questions as written, and mean chrF++ 24.1 for the apps'
+file, 24.7 for the calibrated 4-bit one (0.5 above, -0.6 to 1.7), 25.5 for the calibrated 5-bit (1.4 above,
+0.1 to 2.7) and 26.3 for the 8-bit (2.2 above, 1.0 to 3.3). A rule rewording (222 of the questions) costs
+each file 2.3 to 3.0 points, so the larger files keep most of their lead there. A typing slip (the other 39)
+costs the 8-bit and 5-bit files 6.0 and 7.3 points and the apps' file 0.6, which leaves all four within 1.3
+points of each other. On the 53 reworded identity questions the calibrated 4-bit file is the only one below
+the apps' file (-3.4, -5.2 to -1.7), as on MayekQA's reworded identity questions above.
 
 The totals are low partly because a right answer can use other words. But some misses are v4's own, the same
 in every file, on questions it trained on:
