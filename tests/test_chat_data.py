@@ -78,6 +78,33 @@ def test_contrast_rows():
     assert out == B.contrast_rows(seed, 12, random.Random(3)) and B.contrast_rows([], 12, random.Random(3)) == []
 
 
+def test_casual_rows():
+    """--casual: the seed's Mayek small talk with its own answers twice more, and two-turn chats in which each
+    follow-up of CASUAL_FLOWS comes after its context, in turn, answered as the seed answers it alone."""
+    import random
+
+    it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
+    seed = B.seed_rows(it2, reps=1)
+    group_qa = {g: set(B.smalltalk_pairs(seed, g)) for g in B.SMALLTALK_GROUP}
+    group_q = {g: {q for q, _ in v} for g, v in group_qa.items()}
+    assert all(group_qa.values()) and "ꯊꯥꯀ꯭ꯌꯨ꯫" in group_q["Thank you"] and "ꯍꯦꯂꯣ" in group_q["Hello"]
+    assert all(not (group_q[x] & group_q[y]) for x in group_q for y in group_q if x != y)
+    general = set(B.seed_pairs(seed, r"seed-general-\d+-m\d+-\d+"))
+    out = B.casual_rows(seed, 28, random.Random(4))
+    chats = [r for r in out if r["task"] == "casual_chat"]
+    single = [r for r in out if r["task"] == "casual_alone"]
+    pair = lambda r: (B.user_text(r["prompt"]), r["completion"].removesuffix("<|im_end|>"))  # noqa: E731
+    assert len(chats) == 28 and len(single) == 2 * sum(map(len, group_qa.values()))
+    assert {pair(r) for r in single} == set().union(*group_qa.values())
+    steps = [(c, f) for c, fs in B.CASUAL_FLOWS for f in fs]
+    assert len(steps) == 14 and all(f in B.SMALLTALK_GROUP for _, f in steps)
+    for i, r in enumerate(chats):
+        (_, q1), (_, a1), (_, q2) = re.findall(r"<\|im_start\|>(user|assistant)\n(.*?)<\|im_end\|>", r["prompt"], re.S)
+        ctx, f = steps[i % len(steps)]
+        assert (q1, a1) in (group_qa[ctx] if ctx else general) and pair(r) in group_qa[f] and q2 == pair(r)[0]
+    assert out == B.casual_rows(seed, 28, random.Random(4)) and B.casual_rows([], 28, random.Random(4)) == []
+
+
 def test_fix_no():
     """An opening "No" that IndicTrans2 wrote as ꯅꯠꯇ꯭ꯔꯒ (or) or ꯂꯩꯇꯦ becomes ꯅꯠꯇꯦ, in the seed and the chat pool,
     and a native speaker's version of the same answer still wins."""

@@ -107,6 +107,7 @@ decided (`SFT_V5_ARGS`). What it does:
    | I | the same kind of rows for 415 words seen 0, 2, 6 or 16 times, with 300 of the questions (a dose test) |
    | J | the whole glossary, 3,539 words, each eight times, answers in Mayek only |
    | K | 192 rows that set the user's name and the assistant's maker against the assistant's name, from the seed's own rows |
+   | L | K + 302 rows of the seed's own small talk: alone twice more, and 112 chats where it follows its context |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA
@@ -155,6 +156,16 @@ decided (`SFT_V5_ARGS`). What it does:
    two of the three (`build_chat --contrast 96`). It is tested on 87 such questions, 59 of them new to v4,
    and on 56 chats where the user has given a name first, so "who am I?" has an answer that K's rows must
    not teach it to forget (`pilots/eval_contrast.py`).
+   L comes from the same check, and from what this project is for: everyday Manipuri. v4 answers greetings
+   well and most other small talk from the wrong group. Of the 46 small-talk questions it trained on that
+   are not greetings, the apps' file answers 12 with the reaction the seed taught for them (the opening
+   sentence, closest to that group's in Mayek or back-translated into English), and 8 of 37 reworded ones.
+   ꯊꯥꯀ꯭ꯌꯨ꯫ (thank you), ꯑꯣꯛꯏ꯫ (okay) and ꯕꯥꯏ꯫ (bye) get ꯍꯦꯂꯣ! (hello!), and ꯅꯍꯥꯛ ꯀꯔꯝꯅ ꯂꯩꯔꯤꯕꯒꯦ? (how are you?)
+   gets "I am MeiteiLon AI". Its 162 small-talk rows are 0.1% of its SFT data, each asked alone. L adds
+   them twice more on top of K, and 112 two-turn chats in which small talk comes where people say it:
+   after a greeting, after "how are you?", or after an answered question (`build_chat --casual 112`). It is
+   tested on 204 items: the trained forms alone and after an answered Manipur question, and 106 rewordings
+   and slips of them, alone and in chats (`pilots/eval_casual.py`).
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

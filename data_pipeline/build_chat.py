@@ -36,6 +36,9 @@ v4 changes the data, not the recipe:
   chat_contrast     (--contrast N) three "who" questions told apart: the assistant's name, the user's and
                     who made the assistant. The seed's Mayek who-am-I and who-made-you questions twice
                     more, and N two-turn chats that ask two of the three
+  chat_casual       (--casual N) small talk told apart: the seed's Mayek small talk twice more, and N
+                    two-turn chats where it comes where people say it: after a greeting, after "how are
+                    you?", or after an answered question ("thank you", "that's wrong", "bye")
 
 --reword FRAC (v5; off for v4) retypes that share of the short Mayek questions in chat_seed, chat_mni,
 wiki_qa and chat_history: by turns, a native-speaker-confirmed rewording or a typing slip
@@ -57,6 +60,12 @@ I?), "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" (what is my name?) and "ꯅꯍꯥ
 it answers "who are you?": 68 of its Mayek seed rows answer with "ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ.", 24 ask about the user
 and 24 who made it. The rows reuse the seed's own questions and answers; pilot arm K tests them.
 
+--casual N (a v5 candidate, off unless given) adds the chat_casual rows. v4 answers greetings well and most
+of its other small talk from the wrong group (34 of the 46 such questions it trained on): "ꯊꯥꯀ꯭ꯌꯨ꯫" (thank
+you), "ꯑꯣꯛꯏ꯫" (okay) and "ꯇꯨꯡꯗ ꯎꯔꯒꯅꯤ꯫" (see you later) get "ꯍꯦꯂꯣ!" (hello!), and "ꯉꯁꯤꯗꯤ ꯌꯥꯝꯅ ꯑꯋꯥꯕ ꯐꯥꯎꯔꯤ꯫"
+(I feel very sad today) gets "ꯑꯩ ꯌꯥꯝꯅ ꯅꯨꯡꯉꯥꯏꯖꯩ" (I am very happy). Its 162 Mayek small-talk rows are 0.1%
+of v4's data, each asked alone. The rows reuse the seed's own; pilot arm L tests them.
+
 Rows sharing a word 8-gram with an evaluation set are dropped, and so are chat rows whose question
 matches a MayekQA general or Manipur question (bench/mayekqa.jsonl).
 
@@ -67,6 +76,7 @@ Usage:
   python -m data_pipeline.build_chat --base ... --out ... --reword 0.5 --seed-think --pivot-frac 0.4   # v5
   python -m data_pipeline.build_chat --base ... --out ... --drill 8               # with the glossary drills
   python -m data_pipeline.build_chat --base ... --out ... --contrast 96           # with the "who" contrast
+  python -m data_pipeline.build_chat --base ... --out ... --casual 112            # with small talk in chats
   python -m data_pipeline.build_chat wiki-qa --pages mniwiki_pages.jsonl   # rebuild data_pipeline/chat/wiki_qa.jsonl.gz
 """
 from __future__ import annotations
@@ -303,6 +313,46 @@ def contrast_rows(rows: list[dict], n: int, rng, reps: int = 2) -> list[dict]:
         (q1, a1), (q2, a2) = rng.choice(pool[x]), rng.choice(pool[y])
         msgs = [{"role": "user", "content": q1}, {"role": "assistant", "content": a1}, {"role": "user", "content": q2}]
         out.append(row(f"contrast-pair-{i}", "chat_contrast", SEED_LICENSE, "contrast_pair", msgs, a2))
+    return out
+
+
+# Small talk where people say it: what the user says after the assistant has answered a greeting, "how are
+# you?" or a question (None: a Mayek general-knowledge seed question with its answer). Groups are
+# chat_seed.SMALLTALK's, by their first English question.
+CASUAL_FLOWS = (("Hello", ("How are you?", "What are you doing?", "Can you help me?", "Do you love me?")),
+                ("How are you?", ("I am fine.", "I am bored.", "I am sad.", "I am happy today!")),
+                (None, ("Thank you", "You are very smart.", "Your answer is wrong.", "Okay", "Bye", "Good night")))
+SMALLTALK_GROUP = {qs[0]: gi for gi, (qs, _) in enumerate(CS.SMALLTALK)}
+
+
+def seed_pairs(rows: list[dict], pattern: str) -> list[tuple[str, str]]:
+    """The distinct (question, answer) pairs of the one-turn seed rows whose id matches `pattern`."""
+    rx = re.compile(pattern)
+    return sorted({(user_text(r["prompt"]), r["completion"][:-len(IM_END)]) for r in rows
+                   if rx.fullmatch(r.get("id", "")) and r["prompt"].count("<|im_start|>user") == 1})
+
+
+def smalltalk_pairs(rows: list[dict], first_q: str) -> list[tuple[str, str]]:
+    return seed_pairs(rows, rf"seed-smalltalk-{SMALLTALK_GROUP[first_q]}-m\d+-\d+")
+
+
+def casual_rows(rows: list[dict], n: int, rng, reps: int = 2) -> list[dict]:
+    """Small talk told apart, from the seed rows already built: each Mayek small-talk question with each of
+    its answers `reps` times more, and `n` two-turn chats in which a small-talk question follows its context
+    (CASUAL_FLOWS), every pair of context and follow-up in turn."""
+    groups = {q: smalltalk_pairs(rows, q) for q in SMALLTALK_GROUP}
+    answered = seed_pairs(rows, r"seed-general-\d+-m\d+-\d+")
+    if not all(groups.values()) or not answered:
+        return []
+    out = [row(f"casual-{SMALLTALK_GROUP[g]}-{i}-{j}", "chat_casual", SEED_LICENSE, "casual_alone",
+               [{"role": "user", "content": q}], a)
+           for g in SMALLTALK_GROUP for j in range(reps) for i, (q, a) in enumerate(groups[g])]
+    steps = [(ctx, f) for ctx, follow in CASUAL_FLOWS for f in follow]
+    for i in range(n):
+        ctx, f = steps[i % len(steps)]
+        (q1, a1), (q2, a2) = rng.choice(groups[ctx] if ctx else answered), rng.choice(groups[f])
+        msgs = [{"role": "user", "content": q1}, {"role": "assistant", "content": a1}, {"role": "user", "content": q2}]
+        out.append(row(f"casual-chat-{i}", "chat_casual", SEED_LICENSE, "casual_chat", msgs, a2))
     return out
 
 
@@ -722,6 +772,7 @@ def main():
     ap.add_argument("--seed-think", action="store_true", help="every Mayek seed question once more as a thinking row (v5)")
     ap.add_argument("--drill", type=int, default=0, help="each BPCC glossary word drilled this many times (0: none)")
     ap.add_argument("--contrast", type=int, default=0, help="two-turn chats asking two of: the assistant's name, the user's, who made it (0: none)")
+    ap.add_argument("--casual", type=int, default=0, help="two-turn chats with small talk after its context (0: none)")
     args = ap.parse_args()
     native = load_native(args.native)
     rng = random.Random(0)
@@ -737,6 +788,8 @@ def main():
     rows += seed_rows(it2, args.seed_reps, native, think=args.seed_think)
     if args.contrast:
         rows += contrast_rows(rows, args.contrast, random.Random(3))
+    if args.casual:
+        rows += casual_rows(rows, args.casual, random.Random(4))
     with gzip.open(os.path.join(args.chat, "chat_mni.jsonl.gz"), "rt", encoding="utf-8") as f:
         pool = [json.loads(l) for l in f]
     stats["chat_fixed_no"] = fix_no_turns(pool)
