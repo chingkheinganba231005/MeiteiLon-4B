@@ -1,4 +1,4 @@
-"""Arms O, Q, R and S: arm A's trained questions with v5's own seed rows in place of v4's.
+"""Arms O, Q, R, S and T: arm A's trained questions with v5's own seed rows in place of v4's.
 
 O   Every arm before O took its seed rows from v4's training data, so none of them trained the questions
     v5's seed adds, such as the informal ꯅꯪ ꯀꯅꯥꯅꯣ? and ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ? (chat_seed.NATIVE_Q), and every
@@ -24,6 +24,8 @@ S   O + Q's 446 retyped questions as new rows (build_chat --web-spelling 0.25 --
     but kept fewer of the seed's Manipur answers, mostly those it saw fewer times as written. Does S keep
     the first without the second? Its rows are O's and Q's own, so that S is O and Q's retyped rows and
     nothing else.
+T   O + R's twins + S's twins, the two together as SFT v5 would have them (a full build also retypes a
+    quarter of the register twins). Do both keep their gains side by side?
 
   python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $PILOT_OUT/sft_v5_O.jsonl \\
       --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling
@@ -32,6 +34,7 @@ S   O + Q's 446 retyped questions as new rows (build_chat --web-spelling 0.25 --
   python pilots/make_v5_pilot.py Q     # train_Q.jsonl from $PILOT_OUT/sft_v5_Q.jsonl
   python pilots/make_v5_pilot.py R     # train_R.jsonl from $PILOT_OUT/sft_v5_O.jsonl
   python pilots/make_v5_pilot.py S     # train_S.jsonl from $PILOT_OUT/sft_v5_O.jsonl and sft_v5_Q.jsonl
+  python pilots/make_v5_pilot.py T     # train_T.jsonl, the same files
 """
 import collections
 import json
@@ -43,8 +46,8 @@ from data_pipeline.build_chat import register_twins, web_questions
 from data_pipeline.paraphrase import load_web_spellings
 
 ARM = sys.argv[1] if len(sys.argv) > 1 else "O"
-WEB = {"O": 0.0, "Q": 0.25, "R": 0.0, "S": 0.25}[ARM]
-BUILD = {"R": "O", "S": "O"}.get(ARM, ARM)
+WEB = {"O": 0.0, "Q": 0.25, "R": 0.0, "S": 0.25, "T": 0.25}[ARM]
+BUILD = {"R": "O", "S": "O", "T": "O"}.get(ARM, ARM)
 SEED = ("chat_seed", "seed_pivot", "chat_contrast", "chat_casual")
 
 
@@ -56,19 +59,20 @@ def load(path):
 base = [r for r in load(OUT / "train_A.jsonl") if r["source"] != "chat_seed"]
 if WEB:
     stats = collections.Counter()
-    base += web_questions(base, WEB, load_web_spellings(), random.Random(6), stats, add=ARM == "S")
+    base += web_questions(base, WEB, load_web_spellings(), random.Random(6), stats, add=ARM in ("S", "T"))
     print("A's rows in the web spelling:", dict(stats))
 v5 = [r for r in load(OUT / f"sft_v5_{BUILD}.jsonl") if r["source"] in SEED]
-if ARM == "R":
+if ARM in ("S", "T"):   # Q's seed rows are O's in the same order, a quarter of their questions retyped
+    web = [r for r in load(OUT / "sft_v5_Q.jsonl") if r["source"] in SEED]
+    assert len(web) == len(v5) and all(a["completion"] == b["completion"] for a, b in zip(v5, web))
+    web_twins = [b for a, b in zip(v5, web) if a["prompt"] != b["prompt"]]
+    print("web twins of the seed rows:", dict(collections.Counter(r["source"] for r in web_twins)))
+if ARM in ("R", "T"):
     stats = collections.Counter()
     v5 += register_twins(v5, stats)
     print("register twins:", dict(stats))
-if ARM == "S":   # Q's seed rows are O's in the same order, a quarter of their questions retyped
-    web = [r for r in load(OUT / "sft_v5_Q.jsonl") if r["source"] in SEED]
-    assert len(web) == len(v5) and all(a["completion"] == b["completion"] for a, b in zip(v5, web))
-    twins = [b for a, b in zip(v5, web) if a["prompt"] != b["prompt"]]
-    v5 += twins
-    print("web twins of the seed rows:", dict(collections.Counter(r["source"] for r in twins)))
+if ARM in ("S", "T"):
+    v5 += web_twins
 seed = [{k: r[k] for k in ("prompt", "completion", "source")} for r in v5]
 rows = base + seed
 with open(OUT / f"train_{ARM}.jsonl", "w", encoding="utf-8") as f:

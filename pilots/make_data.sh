@@ -26,3 +26,4 @@ $PY pilots/make_v5_pilot.py O
 $PY pilots/make_v5_pilot.py Q
 $PY pilots/make_v5_pilot.py R     # train_R: train_O + its seed rows asked in the other register
 $PY pilots/make_v5_pilot.py S     # train_S: train_O + train_Q's retyped questions as new rows
+$PY pilots/make_v5_pilot.py T     # train_T: train_O + R's twins + S's twins
