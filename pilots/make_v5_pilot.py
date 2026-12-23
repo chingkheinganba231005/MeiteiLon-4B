@@ -1,4 +1,4 @@
-"""Arms O, Q, R, S and T: arm A's trained questions with v5's own seed rows in place of v4's.
+"""Arms O, Q, R, S, T and U: arm A's trained questions with v5's own seed rows in place of v4's.
 
 O   Every arm before O took its seed rows from v4's training data, so none of them trained the questions
     v5's seed adds, such as the informal ꯅꯪ ꯀꯅꯥꯅꯣ? and ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ? (chat_seed.NATIVE_Q), and every
@@ -26,6 +26,12 @@ S   O + Q's 446 retyped questions as new rows (build_chat --web-spelling 0.25 --
     nothing else.
 T   O + R's twins + S's twins, the two together as SFT v5 would have them (a full build also retypes a
     quarter of the register twins). Do both keep their gains side by side?
+U   T + each name dialog of the seed 16 times more, with names only the training uses (build_chat
+    --told-names 16, 128 rows made here from O's dialog rows). The seed trains each dialog with 8 of its 20
+    names, and the who-test's new told chats use others. S gave the name back in 9 of the 16 chats that
+    open "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X), O in 14 and M in 15, and answered the rest with a name it had
+    trained or with X cut short; told the name any other way, O, Q, R and S missed 1 of 160 chats between
+    them. Do more names teach the answer to give back whatever name the user gave?
 
   python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $PILOT_OUT/sft_v5_O.jsonl \\
       --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling
@@ -35,6 +41,7 @@ T   O + R's twins + S's twins, the two together as SFT v5 would have them (a ful
   python pilots/make_v5_pilot.py R     # train_R.jsonl from $PILOT_OUT/sft_v5_O.jsonl
   python pilots/make_v5_pilot.py S     # train_S.jsonl from $PILOT_OUT/sft_v5_O.jsonl and sft_v5_Q.jsonl
   python pilots/make_v5_pilot.py T     # train_T.jsonl, the same files
+  python pilots/make_v5_pilot.py U     # train_U.jsonl, the same files
 """
 import collections
 import json
@@ -42,12 +49,12 @@ import random
 import sys
 
 from paths import OUT
-from data_pipeline.build_chat import register_twins, web_questions
+from data_pipeline.build_chat import register_twins, told_name_rows, web_questions
 from data_pipeline.paraphrase import load_web_spellings
 
 ARM = sys.argv[1] if len(sys.argv) > 1 else "O"
-WEB = {"O": 0.0, "Q": 0.25, "R": 0.0, "S": 0.25, "T": 0.25}[ARM]
-BUILD = {"R": "O", "S": "O", "T": "O"}.get(ARM, ARM)
+WEB = {"O": 0.0, "Q": 0.25, "R": 0.0, "S": 0.25, "T": 0.25, "U": 0.25}[ARM]
+BUILD = {"R": "O", "S": "O", "T": "O", "U": "O"}.get(ARM, ARM)
 SEED = ("chat_seed", "seed_pivot", "chat_contrast", "chat_casual")
 
 
@@ -59,20 +66,27 @@ def load(path):
 base = [r for r in load(OUT / "train_A.jsonl") if r["source"] != "chat_seed"]
 if WEB:
     stats = collections.Counter()
-    base += web_questions(base, WEB, load_web_spellings(), random.Random(6), stats, add=ARM in ("S", "T"))
+    base += web_questions(base, WEB, load_web_spellings(), random.Random(6), stats, add=ARM in ("S", "T", "U"))
     print("A's rows in the web spelling:", dict(stats))
 v5 = [r for r in load(OUT / f"sft_v5_{BUILD}.jsonl") if r["source"] in SEED]
-if ARM in ("S", "T"):   # Q's seed rows are O's in the same order, a quarter of their questions retyped
+if ARM in ("S", "T", "U"):   # Q's seed rows are O's in the same order, a quarter of their questions retyped
     web = [r for r in load(OUT / "sft_v5_Q.jsonl") if r["source"] in SEED]
     assert len(web) == len(v5) and all(a["completion"] == b["completion"] for a, b in zip(v5, web))
     web_twins = [b for a, b in zip(v5, web) if a["prompt"] != b["prompt"]]
     print("web twins of the seed rows:", dict(collections.Counter(r["source"] for r in web_twins)))
-if ARM in ("R", "T"):
+told = []
+if ARM == "U":   # as a build makes them: from the dialog rows, with the register twins of any that say "you"
+    stats = collections.Counter()
+    told = told_name_rows(v5, 16, random.Random(8), stats)
+    told += register_twins(told, stats)
+    print("told-name rows:", dict(stats))
+if ARM in ("R", "T", "U"):
     stats = collections.Counter()
     v5 += register_twins(v5, stats)
     print("register twins:", dict(stats))
-if ARM in ("S", "T"):
+if ARM in ("S", "T", "U"):
     v5 += web_twins
+v5 += told
 seed = [{k: r[k] for k in ("prompt", "completion", "source")} for r in v5]
 rows = base + seed
 with open(OUT / f"train_{ARM}.jsonl", "w", encoding="utf-8") as f:

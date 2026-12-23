@@ -448,6 +448,31 @@ def contrast_rows(rows: list[dict], n: int, rng, reps: int = 2, told: bool = Tru
     return out
 
 
+def told_name_rows(rows: list[dict], k: int, rng, stats) -> list[dict]:
+    """Each of the seed's name dialogs `k` times more, in Mayek and in English, with a name only the training
+    uses (chat_seed.EXTRA_NAMES, k of them per dialog) in place of its own, made from the dialog rows already
+    built, in turn: the user gives the name, and the answer gives it back. The seed has 8 names in each
+    dialog, and pilot arm S answered 7 of the who-test's 16 "call me X" chats with another name it had
+    trained or with X cut short (pilots/make_v5_pilot.py, arm U)."""
+    by = {}
+    for r in rows:
+        m = re.fullmatch(r"seed-dialog-(\d+)-(\w+)-([me])", r.get("id", ""))
+        if m and m.group(2) in CS.NAMES:
+            by.setdefault((int(m.group(1)), m.group(3)), []).append((m.group(2), r))
+    taken = set(CS.NAMES.values()) | {n.lower() for n in CS.NAMES}
+    out = []
+    for (di, lang), named in sorted(by.items()):
+        for j, new in enumerate(rng.sample(sorted(CS.EXTRA_NAMES), k)):
+            name, r = named[j % len(named)]
+            old, to = (CS.NAMES[name], CS.EXTRA_NAMES[new]) if lang == "m" else (name, new)
+            p, c = r["prompt"].replace(old, to), r["completion"].replace(old, to)
+            if old not in r["prompt"] or any(t in (p + c if lang == "m" else (p + c).lower()) for t in taken):
+                continue   # the name must be given, and no other told name may be left in the chat
+            out.append({**r, "id": f"told-name-{di}-{new}-{lang}", "prompt": p, "completion": c})
+    stats["told_name_rows"] = len(out)
+    return out
+
+
 # Small talk where people say it: what the user says after the assistant has answered a greeting, "how are
 # you?" or a question (None: a Mayek general-knowledge seed question with its answer). Groups are
 # chat_seed.SMALLTALK's, by their first English question.
@@ -998,6 +1023,8 @@ def main():
     ap.add_argument("--contrast", type=int, default=0, help="two-turn chats asking two of: the assistant's name, the user's, who made it (0: none)")
     ap.add_argument("--casual", type=int, default=0, help="two-turn chats with small talk after its context (0: none)")
     ap.add_argument("--fix-spelling", action="store_true", help="correct the Mayek of every source, NUNG rule included (v5)")
+    ap.add_argument("--told-names", type=int, default=0,
+                    help="each name dialog this many times more with names only the training uses (0: none)")
     ap.add_argument("--register-twins", action="store_true",
                     help="add each seed question that says \"you\" in the other register too (ꯅꯍꯥꯛ/ꯅꯪ)")
     ap.add_argument("--web-spelling", type=float, default=0.0,
@@ -1054,6 +1081,9 @@ def main():
         reword_questions(rows, args.reword, lexicon(args.bpcc), random.Random(1), stats)
     if args.register_twins:
         rows += register_twins(rows, stats)
+    if args.told_names:   # after the rows they copy, so that every random pick made for those stays as it was
+        told = told_name_rows(rows, args.told_names, random.Random(8), stats)
+        rows += told + (register_twins(told, stats) if args.register_twins else [])
     web = {}
     if args.web_spelling:
         from data_pipeline.paraphrase import load_web_spellings

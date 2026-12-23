@@ -107,6 +107,29 @@ def test_contrast_rows():
     assert B.contrast_rows(seed, 12, random.Random(3), places=False) == [r for r in out if r not in where]
 
 
+def test_told_name_rows():
+    """--told-names: each name dialog k times more, a name only the training uses in place of its own, given in
+    the first turn and given back in the answer (in the place dialog, the place is)."""
+    import random
+
+    for a, x in CS.EXTRA_NAMES.items():   # new to the who-test: no told name, none holding or held in one
+        for b, y in CS.NAMES.items():
+            assert y not in x and x not in y and b.lower() not in a.lower() and a.lower() not in b.lower()
+    it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
+    seed = B.seed_rows(it2, reps=1)
+    dialogs = {tuple(r["id"].split("-")[i] for i in (2, 4)) for r in seed if re.fullmatch(r"seed-dialog-\d+-\w+-[me]", r["id"])}
+    stats = collections.Counter()
+    out = B.told_name_rows(seed, 5, random.Random(8), stats)
+    assert len(dialogs) == 8 and len(out) == 5 * len(dialogs) == stats["told_name_rows"]
+    for r in out:
+        _, _, di, new, lang = r["id"].split("-")
+        name = CS.EXTRA_NAMES[new] if lang == "m" else new
+        users = re.findall(r"<\|im_start\|>user\n(.*?)<\|im_end\|>", r["prompt"], re.S)
+        assert name in users[0] and (name in r["completion"]) == (di != "2") and r["source"] == "chat_seed"
+        assert not any(v in r["prompt"] + r["completion"] for v in CS.NAMES.values())
+    assert len({r["id"] for r in out}) == len(out) and out == B.told_name_rows(seed, 5, random.Random(8), collections.Counter())
+
+
 def test_casual_rows():
     """--casual: the seed's Mayek small talk with its own answers twice more, two-turn chats in which each
     follow-up of CASUAL_FLOWS comes after its context, in turn, answered as the seed answers it alone, and

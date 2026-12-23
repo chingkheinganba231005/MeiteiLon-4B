@@ -26,7 +26,8 @@ own extra rows, for one pass, then answers the tests through llama-server with t
 | R | O + 434 rows: each of its seed rows whose last question says "you", once more with that question in the other register, ꯅꯪꯒꯤ for ꯅꯍꯥꯛꯀꯤ and back (`make_v5_pilot.py R`, `build_chat --register-twins`) | 46 of the 61 seed questions in O that say ꯅꯍꯥꯛ are never asked with ꯅꯪ, and O missed ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ? (what should I call you?) and ꯅꯪꯒꯤ ꯁꯦꯝꯁꯥꯕ ꯑꯗꯨ ꯀꯔꯝꯕꯅꯣ? (who made you?): do the twins teach the informal questions, and does the extra weight on questions about the assistant cost the small talk, as K's did? |
 | S | O + Q's 446 retyped questions as new rows, every question also as written (`make_v5_pilot.py S`, `build_chat --web-spelling 0.25 --web-twins`) | Q answered questions in the web spelling in the standard spelling, where O copied their spelling, but kept fewer of the seed's Manipur answers, mostly those whose question it saw fewer times as written: does S keep the first without the second? |
 | T | O + R's 434 register twins + S's 446 web-spelt twins, 3,961 rows (`make_v5_pilot.py T`, `build_chat --register-twins --web-spelling 0.25 --web-twins`) | R and S each tested one change on O: do their gains hold side by side, as SFT v5 would have them? |
-| O2 | O's own rows trained again with another seed, so in another order and from another start (`SEED=1 pilots/run_arm.sh loraO2 train_O.jsonl`) | Q has as many rows as O and trains in O's order, but R, S and T have more rows, so they also train in another order: how far does a second run on the same rows move each test? |
+| U | T + 128 told-name rows: each of the seed's 4 name dialogs 16 times more, in Mayek and English, with names only the training uses (`make_v5_pilot.py U`, `build_chat --told-names 16`) | The seed gives each dialog 8 of its 20 names, and the who-test's new told chats use others. Told "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X), S gave the name back in 9 of 16 chats (O 14, M 15), answering the rest with a name it had trained or with X cut short; told any other way, O, Q, R and S missed 1 of 160 between them. Do more names fix it? |
+| O2 | O's own rows trained again with another seed, so in another order and from another start (`SEED=1 pilots/run_arm.sh loraO2 train_O.jsonl`) | Q has as many rows as O and trains in O's order, but R, S, T and U have more rows, so they also train in another order: how far does a second run on the same rows move each test? |
 
 Tests:
 
@@ -109,6 +110,8 @@ python pilots/make_v5_pilot.py R
 python pilots/make_v5_pilot.py S
 # arm T: O + R's twins + S's twins
 python pilots/make_v5_pilot.py T
+# arm U: T + each name dialog 16 times more, with names only the training uses
+python pilots/make_v5_pilot.py U
 # an importance matrix that also reads the seed's conversations
 python pilots/calib_text.py ${SFT_V4%.jsonl}.val.jsonl calib2.txt --seed-rows $SFT_V4
 ```
