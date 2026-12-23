@@ -19,21 +19,27 @@ happy to help"), so they compare arms rather than count what is right. Four grou
 It also counts the answers that greet when the user did not (closest to the greeting group) and those that
 give the assistant's name.
 
+The items and the taught openings are kept in pilots/data/casual_items.json, so the test runs without v4's
+SFT rows (the 4B notebook runs it on the 4B and on v4); `freeze` makes that file again from them.
+
   python pilots/eval_casual.py URL NAME OUT.json          # llama-server at URL (the adapter loaded there)
   python pilots/eval_casual.py score OUT.json             # adds the English check (IndicTrans2)
   python pilots/eval_casual.py compare BASE.json OTHER.json
+  python pilots/eval_casual.py freeze                     # needs SFT_V4
 """
 import collections
 import json
 import random
 import re
 import sys
+from pathlib import Path
 
 from paths import SFT_V4
 from eval_contrast import SELF, _bare, _variants
 
 GROUPS = ("alone_trained", "alone_new", "chat_trained", "chat_new")
 BT_MODEL = "ai4bharat/indictrans2-indic-en-dist-200M"
+FROZEN = Path(__file__).resolve().parent / "data" / "casual_items.json"
 
 
 def _seed():
@@ -59,7 +65,10 @@ def _chat(ctx, q):
             {"role": "user", "content": q}]
 
 
-def items():
+def items(frozen=True):
+    if frozen and FROZEN.exists():
+        d = json.load(open(FROZEN, encoding="utf-8"))
+        return d["items"], {int(g): a for g, a in d["taught"].items()}
     from data_pipeline.build_chat import CASUAL_FLOWS, SMALLTALK_GROUP
     from data_pipeline.paraphrase import lexicon
 
@@ -181,9 +190,19 @@ def compare(base, other):
     print(json.dumps(out, indent=1))
 
 
+def freeze():
+    its, taught = items(frozen=False)
+    with open(FROZEN, "w", encoding="utf-8") as f:
+        json.dump({"items": its, "taught": taught}, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(len(its), "items written to", FROZEN)
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "compare":
         compare(sys.argv[2], sys.argv[3])
+    elif sys.argv[1] == "freeze":
+        freeze()
     elif sys.argv[1] == "score":
         score(sys.argv[2])
     else:

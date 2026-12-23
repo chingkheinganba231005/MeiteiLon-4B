@@ -22,8 +22,12 @@ And two-turn chats where the user has given a name (or a place) first, so "who a
                  seed's eight who-am-I questions, which asked alone have no answer
 A told answer is right if it gives the name (or place) the user gave.
 
+The items and the taught answers are kept in pilots/data/contrast_items.json, so the test runs without v4's
+SFT rows (the 4B notebook runs it on the 4B and on v4); `freeze` makes that file again from them.
+
   python pilots/eval_contrast.py URL NAME OUT.json          # llama-server at URL (the adapter loaded there)
   python pilots/eval_contrast.py compare BASE.json OTHER.json
+  python pilots/eval_contrast.py freeze                     # needs SFT_V4
 """
 import collections
 import json
@@ -39,6 +43,7 @@ KINDS = (("yours", "seed-identity-0-m", ("behaviour-000", "behaviour-001")),
          ("mine", "seed-who_am_i-0-m", ("behaviour-004",)),
          ("maker", "seed-identity-1-m", ("behaviour-002",)))   # kind, v4's seed row ids, MayekQA's question
 GROUPS = tuple(f"{k}_{t}" for k, _, _ in KINDS for t in ("trained", "new")) + ("told_trained", "told_new")
+FROZEN = REPO / "pilots" / "data" / "contrast_items.json"
 UNKNOWN = ("ꯈꯪꯗꯦ", "ꯉꯝꯗꯦ", "ꯐꯪꯗꯦ", "ꯍꯥꯏꯗ꯭ꯔꯤ", "ꯈꯪꯗ꯭ꯔꯤ")
 # the seed's your-name questions with the pronoun swapped (the your-name form each comes from on the right)
 SWAPPED = ["ꯑꯩ ꯀꯔꯤꯅꯣ?",                       # ꯅꯍꯥꯛ ꯀꯔꯤꯅꯣ? (what are you?)
@@ -135,7 +140,10 @@ def _variants(qs, seen, lex):
     return out
 
 
-def items():
+def items(frozen=True):
+    if frozen and FROZEN.exists():
+        d = json.load(open(FROZEN, encoding="utf-8"))
+        return d["items"], {k: {q: set(a) for q, a in qa.items()} for k, qa in d["taught"].items()}
     from data_pipeline import chat_seed as CS
     from data_pipeline.paraphrase import lexicon
 
@@ -206,8 +214,19 @@ def compare(base, other):
     print(json.dumps(out, indent=1))
 
 
+def freeze():
+    its, tr = items(frozen=False)
+    taught = {k: {q: sorted(a) for q, a in sorted(qa.items())} for k, qa in tr.items()}
+    with open(FROZEN, "w", encoding="utf-8") as f:
+        json.dump({"items": its, "taught": taught}, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(len(its), "items written to", FROZEN)
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "compare":
         compare(sys.argv[2], sys.argv[3])
+    elif sys.argv[1] == "freeze":
+        freeze()
     else:
         run(*sys.argv[1:4])

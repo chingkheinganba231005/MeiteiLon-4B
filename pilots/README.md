@@ -34,8 +34,8 @@ Tests:
 | glossary | 300 glossary words H trained on and 300 it did not, each translated alone into Mayek |
 | dose | I's 415 words, each alone and inside a held-out BPCC sentence (`bpcc_val`); chrF++ of the sentences |
 | seed | the 282 Mayek seed questions v4 trained on, as written and reworded (`eval_seed.py`); chrF++ against the taught answer, and whether identity answers give the assistant's name |
-| contrast | 143 questions: 39 ask the assistant's name, 24 the user's and 24 who made the assistant, and 56 ask for the name (or place) the user gave earlier in the chat; 83 of them are new to v4 (`eval_contrast.py`) |
-| casual | 204 small-talk items: the seed's 54 Mayek forms alone and 54 rewordings and slips of them, 44 closers ("thank you", "bye" ...) after an answered Manipur question, and 52 reworded follow-ups after their context; each answer goes to the small-talk group whose taught answers it is closest to (`eval_casual.py`) |
+| contrast | 143 questions: 39 ask the assistant's name, 24 the user's and 24 who made the assistant, and 56 ask for the name (or place) the user gave earlier in the chat; 83 of them are new to v4 (`eval_contrast.py`, items in `data/contrast_items.json`) |
+| casual | 204 small-talk items: the seed's 54 Mayek forms alone and 54 rewordings and slips of them, 44 closers ("thank you", "bye" ...) after an answered Manipur question, and 52 reworded follow-ups after their context; each answer goes to the small-talk group whose taught answers it is closest to (`eval_casual.py`, items in `data/casual_items.json`) |
 
 ## Running
 
