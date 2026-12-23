@@ -229,8 +229,11 @@ decided (`SFT_V5_ARGS`). What it does:
    against O2); S has none (51). So `--web-spelling 0.25 --web-twins` goes into `SFT_V5_ARGS` if T, R's and
    S's new rows together, keeps both gains, `--register-twins` too if T also keeps the Manipur answers, and
    U adds each name dialog 16 times more with names the tests never use (`--told-names 16`). The told-name
-   test (`pilots/eval_told.py`) gives a name in each of the three ways 50 times, with 25 names no training
-   row tells.
+   test (`pilots/eval_told.py`) gives each way 50 times, with 25 names no training row tells. Told "call me
+   X", O, Q, R and S give the name back in 34 or 35 of 50 chats, M in 40, N in 17 and O2 in 19, so S's dip
+   on the who-test does not hold and O2's does; told the other ways, all but N give it back in 40 to 49.
+   Names the web text has 1 to 47 times come back in 62% of the chats, those it has 164 times or more in
+   94%, and every name the training tells but ꯅꯥꯎꯕ, U's included, is in it at least 50 times.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

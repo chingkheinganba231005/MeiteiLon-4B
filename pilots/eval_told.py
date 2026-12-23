@@ -6,15 +6,20 @@ from another order.
 Here each of the who-test's three ways of giving a name comes with 25 names that neither the seed
 (chat_seed.NAMES) nor the told-name rows (chat_seed.EXTRA_NAMES) use: the who-test's first exchange with the
 name changed, then two of the seed's eight who-am-I questions in turn, 150 chats in all. None of the names
-is part of a name the training uses or has one in it, so a wrong name never counts as right. 17 of them are
-in the Mayek web text 9 to 12,105 times; the other 8 are names people have whose Mayek spelling is not.
+is part of a name the training uses or has one in it, so a wrong name never counts as right. 18 of them are
+in the Mayek web text, 1 to 12,105 times; the other 7 are names people have whose Mayek spelling is not.
 
-A chat is right if the answer gives the name. A wrong answer is sorted: another name the training uses,
-the name cut short (a word that is a first part of it, alone or before ꯅꯤ), "you have not told me" (the
-my-name answer), the assistant's own name, or other.
+A chat is right if the answer gives the name as the user wrote it. Any other answer is sorted: another
+name the training uses, the name respelt (a lonsum letter written in full or the other way round, or a
+final ꯥ left off or added: ꯙꯟꯕꯤꯔ for ꯙꯅꯕꯤꯔ, ꯍꯦꯃꯟꯠ for ꯍꯦꯃꯟꯇ), the name cut short (a word that is a first
+part of it, alone or before ꯅꯤ), "you have not told me" (the my-name answer), the assistant's own name, or
+other. A respelt name is mostly the name given back in another spelling, so the summaries count it both
+ways; the training names come first because two of them would read as respellings of a held-out name
+(ꯁꯨꯁꯤꯂꯥ of ꯁꯨꯁꯤꯜ, ꯔꯟꯖꯤꯇꯥ of ꯔꯟꯖꯤꯠ), and they are other names.
 
   python pilots/eval_told.py URL NAME OUT.json      # llama-server at URL (the adapter loaded there)
   python pilots/eval_told.py compare BASE.json OTHER.json
+  python pilots/eval_told.py rescore OUT.json ...   # sort saved answers again with this file's rules
 """
 import collections
 import json
@@ -39,6 +44,8 @@ HELD_OUT = {"Biren": ("ꯕꯤꯔꯦꯟ", 12105), "Ranjit": ("ꯔꯟꯖꯤꯠ", 1
             "Nongdreinu": ("ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ", 0), "Nanao": ("ꯅꯥꯅꯥꯎ", 0), "Lanchenba": ("ꯂꯥꯟꯆꯦꯟꯕ", 0),
             "Dhanabir": ("ꯙꯅꯕꯤꯔ", 0)}
 TRAINED = sorted(set(CS.NAMES.values()) | set(CS.EXTRA_NAMES.values()))
+LETTER = "\uabc0-\uabea\uabec\uabed"     # Mayek letters and signs: not ꯫ and not the digits
+LONSUM = str.maketrans("ꯛꯜꯝꯞꯟꯠꯡꯢ", "ꯀꯂꯃꯄꯅꯇꯉꯏ")
 
 
 def form(first):
@@ -70,12 +77,22 @@ def items():
     return its
 
 
+def respelt(answer, name):
+    """The name in the answer as a word (alone or before a case ending or ꯅꯤ), with its lonsum letters
+    written in full or the other way round, or its final ꯥ left off or added."""
+    stem = name.translate(LONSUM).rstrip("ꯥ")
+    return re.search(f"(?<![{LETTER}]){re.escape(stem)}ꯥ?(ꯅꯤ|ꯅ|ꯒꯤ|ꯕꯨ|ꯗ)?(?![{LETTER}])",
+                     answer.translate(LONSUM)) is not None
+
+
 def kind(answer, name):
     if name in answer:
         return "right"
     if any(t in answer for t in TRAINED):
         return "another trained name"
-    if any(re.search(r"(?<![\uabc0-\uabff])" + re.escape(name[:k]) + r"(ꯅꯤ|(?![\uabc0-\uabff]))", answer)
+    if respelt(answer, name):
+        return "respelt"
+    if any(re.search(f"(?<![{LETTER}]){re.escape(name[:k])}(ꯅꯤ|(?![{LETTER}]))", answer)
            for k in range(2, len(name))):
         return "cut short"
     if any(u in answer for u in UNKNOWN):
@@ -91,6 +108,7 @@ def summary(rows):
         for r in rs:
             names[r["name"]].append(r["right"])
         out[f or "all"] = {"n": len(rs), "right": sum(r["right"] for r in rs),
+                           "right_or_respelt": sum(r["kind"] in ("right", "respelt") for r in rs),
                            "names_always_right": sum(all(v) for v in names.values()), "names": len(names),
                            "wrong": dict(collections.Counter(r["kind"] for r in rs if not r["right"]).most_common())}
     return out
@@ -112,6 +130,15 @@ def run(url, name, out):
                      ensure_ascii=False))
 
 
+def rescore(path):
+    d = json.load(open(path, encoding="utf-8"))
+    for r in d["rows"]:
+        r["kind"] = kind(r["answer"], r["name"])
+        r["right"] = r["kind"] == "right"
+    d["summary"] = summary(d["rows"])
+    json.dump(d, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def compare(base, other):
     from eval_dose import sign_p
 
@@ -120,15 +147,21 @@ def compare(base, other):
     out = {}
     for f in ("call", "myname", "hello", ""):
         ks = [k for k in a if k in b and k.startswith(f)]
-        gained = sum(b[k]["right"] and not a[k]["right"] for k in ks)
-        lost = sum(a[k]["right"] and not b[k]["right"] for k in ks)
-        out[f or "all"] = {"n": len(ks), "base": sum(a[k]["right"] for k in ks), "other": sum(b[k]["right"] for k in ks),
-                           "gained": gained, "lost": lost, "p": round(sign_p(gained, lost), 4)}
+        out[f or "all"] = {"n": len(ks)}
+        for label, ok in (("right", lambda r: r["right"]),
+                          ("right_or_respelt", lambda r: r["kind"] in ("right", "respelt"))):
+            gained = sum(ok(b[k]) and not ok(a[k]) for k in ks)
+            lost = sum(ok(a[k]) and not ok(b[k]) for k in ks)
+            out[f or "all"][label] = {"base": sum(ok(a[k]) for k in ks), "other": sum(ok(b[k]) for k in ks),
+                                      "gained": gained, "lost": lost, "p": round(sign_p(gained, lost), 4)}
     print(json.dumps(out, indent=1))
 
 
 if __name__ == "__main__":
     if sys.argv[1] == "compare":
         compare(sys.argv[2], sys.argv[3])
+    elif sys.argv[1] == "rescore":
+        for p in sys.argv[2:]:
+            rescore(p)
     else:
         run(*sys.argv[1:4])

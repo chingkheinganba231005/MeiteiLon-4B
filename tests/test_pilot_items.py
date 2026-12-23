@@ -59,6 +59,12 @@ def test_told_items():
     assert kind("ꯑꯩꯅ ꯄꯤꯕꯤ ꯌꯥꯏ꯫", "ꯕꯤꯔꯦꯟ") == "other"   # a word that only ends like the name's start
     assert kind("ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯗ꯭ꯔꯤꯕꯅ", "ꯃꯅꯣꯔꯟꯖꯟ") == "not told"
     assert kind("ꯑꯩ ꯃꯤꯇꯩꯂꯣꯟ ꯑꯦ.ꯑꯥꯏ. ꯅꯤ꯫", "ꯕꯤꯔꯦꯟ") == "own name"
+    assert kind("ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯙꯟꯕꯤꯔꯅꯤ꯫", "ꯙꯅꯕꯤꯔ") == "respelt"        # ꯟ for ꯅ
+    assert kind("ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯝꯐꯥꯁꯅꯅꯤ꯫", "ꯇꯝꯐꯥꯁꯅꯥ") == "respelt"      # the final ꯥ left off
+    assert kind("ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯟꯗ꯭ꯔꯀꯥꯂꯤꯅꯤ꯫", "ꯆꯟꯗ꯭ꯔꯀꯂꯥ") == "other"    # another name
+    assert kind("ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯂꯥꯟꯆꯦꯟ꯫", "ꯂꯥꯟꯆꯦꯟꯕ") == "cut short"        # before ꯫ too
+    for t in trained:   # a name the training uses is never the user's, respelt or not (ꯁꯨꯁꯤꯂꯥ, ꯁꯨꯁꯤꯜ)
+        assert all(kind(f"ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ {t}ꯅꯤ꯫", n) == "another trained name" for n in held), t
 
 
 def test_casual_items():

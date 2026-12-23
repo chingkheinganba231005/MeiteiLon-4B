@@ -912,17 +912,19 @@ items. S, like R, trains in another order than O.
   Manipur (227 items), S gets 51 right, O 41, O2 45, Q 33 and R 32. On the Manipur answers the new rows
   repeat, S gains 3 and loses none as written, 6 and none reworded; on the rest it gains as many as it loses
   (2 and 2, 1 and 1). MayekQA's behaviour questions: all 10 as written and all 17 reworded (O 9 and 15).
-* **The told chats dip after "call me X", as O2's do.** S gives the user's name back in 49 of the 56 told
-  chats (O 54: 1 gained, 6 lost), as O2, O's own rows in another order, does. All 7 of its misses open "ꯑꯩꯉꯣꯟꯗ
-  X ꯀꯧꯔꯛꯎ꯫" (call me X), as three of R's four losses did: 3 give another name it trained (ꯆꯥꯎꯕ for ꯉꯥꯟꯕ and
-  for ꯃꯂꯦꯝ, ꯉꯥꯟꯕ for ꯊꯣꯏꯕꯤ) and 4 cut the name short (ꯊꯣꯏꯕ for ꯊꯣꯏꯕꯤ, ꯁꯅꯥꯇꯣꯝꯕ for ꯁꯅꯥꯇꯣꯝꯕꯤ, ꯂꯤꯟ for ꯂꯤꯟꯊꯣꯏ
-  twice). Told "call me X", arms M to S give the name back in 9 (S) to 15 (M) of 16 chats, O2 in 9; told any
-  other way, O, O2, Q, R and S miss 1 of 200 between them. It is not the tokenizer: names it splits one way
-  alone and another way before ꯅꯤ (ꯊꯣꯏ|ꯕꯤ but ꯊ|ꯣꯏꯕ|ꯤꯅꯤ) fail no more often than names it splits the same way
-  (ꯂꯤꯟ|ꯊꯣꯏ, ꯃꯂ|ꯦꯝ), and four of the five names S gets wrong here come back right when the test gives them
-  another way (the fifth it gives only this way). Of O's told rows, this form opens the fewest (30, against 35
-  to 50 for the other three), always with the seed's 8 names. Arm U adds each name dialog 16 times more with
-  names the tests never use (`build_chat --told-names 16`).
+* **The told chats dip after "call me X" on the who-test, but not on 50 more.** S gives the user's name back
+  in 49 of the 56 told chats (O 54: 1 gained, 6 lost), as O2, O's own rows in another order, does. All 7 of
+  its misses open "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X), as three of R's four losses did: 3 give another name it
+  trained (ꯆꯥꯎꯕ for ꯉꯥꯟꯕ and for ꯃꯂꯦꯝ, ꯉꯥꯟꯕ for ꯊꯣꯏꯕꯤ) and 4 cut the name short (ꯊꯣꯏꯕ for ꯊꯣꯏꯕꯤ, ꯁꯅꯥꯇꯣꯝꯕ for
+  ꯁꯅꯥꯇꯣꯝꯕꯤ, ꯂꯤꯟ for ꯂꯤꯟꯊꯣꯏ twice). Told "call me X", arms M to S give the name back in 9 (S) to 15 (M) of 16
+  chats, O2 in 9; told any other way, O, O2, Q, R and S miss 1 of 200 between them. It is not the tokenizer:
+  names it splits one way alone and another way before ꯅꯤ (ꯊꯣꯏ|ꯕꯤ but ꯊ|ꯣꯏꯕ|ꯤꯅꯤ) fail no more often than names
+  it splits the same way (ꯂꯤꯟ|ꯊꯣꯏ, ꯃꯂ|ꯦꯝ), and four of the five names S gets wrong here come back right when
+  the test gives them another way (the fifth it gives only this way). Of O's told rows, this form opens the
+  fewest (30, against 35 to 50 for the other three), always with the seed's 8 names. On the told-name test's
+  50 "call me X" chats, with names no row tells, S gives the name back as often as O (34 each), and O2 in 19
+  (below). Arm U adds each name dialog 16 times more with names the tests never use (`build_chat --told-names
+  16`).
 * **Small talk dips a little, with more goodbyes.** 168 of 204 (O 173: 11 gained, 16 lost, p = 0.44; O2,
   O's own rows in another order, 165); alone, new forms 41 of 54 (O 46: 1 gained, 6 lost, p = 0.125). S
   answers 17 small-talk items that are not a goodbye with "ꯒꯨꯗꯕꯥꯏ! ꯆꯦꯛꯁꯤꯟꯕꯤꯒꯗꯕꯅꯤ꯫" (goodbye! take care),
@@ -963,18 +965,17 @@ another start. Whatever moves from O to O2 moves with no change to the data.
 | after its context, new forms | 52 | 43 | 43 | 42 | 42 |
 | greets when the user did not | | 0 | 0 | 0 | 1 |
 
-* **The who-test and the small talk move as far with no new rows as they did with R's and S's.** O2 gets
-  156 of the 167 who-test items and 165 of the 204 small-talk items (O 158 and 173, R 157 and 171, S 155
-  and 168). Against O2, neither R nor S gains or loses beyond chance on either test (R: 7 gained and 6
-  lost, 18 and 12; S: 3 and 4, 16 and 13). O2 gives the user's name back in 49 of the 56 told chats, as S
-  does, and all 7 of its misses come after "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X), as all of S's did: four answer
-  with ꯉꯥꯟꯕ, a name from the training chats, and three with "you have not told me your name". Told the
-  name any other way, it misses none. So the order alone moves "call me X" from 14 of 16 (O) to 9, and the
-  who-test's 16 such chats cannot show whether arm U's rows fix it: `pilots/eval_told.py` asks 50, with 25
-  names no training row tells. Most of the small-talk drop is in the chats with trained forms (O 38 of 44,
-  O2 29, p = 0.012), the largest move the order alone makes on any test: O2 answers "I'm going to sleep"
-  with "goodbye! take care" 5 times in all, where O said "good night! stay well", and gives praise ("well
-  done!", "good work") its taught answer 22 times of 28 (O 26).
+* **The who-test and the small talk move as far with no new rows as they did with R's and S's.** O2 gets 156
+  of the 167 who-test items and 165 of the 204 small-talk items (O 158 and 173, R 157 and 171, S 155 and 168).
+  Against O2, neither R nor S gains or loses beyond chance on either test (R: 7 gained and 6 lost, 18 and 12;
+  S: 3 and 4, 16 and 13). O2 gives the user's name back in 49 of the 56 told chats, as S does, and all 7 of
+  its misses come after "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X), as all of S's did: four answer with ꯉꯥꯟꯕ, a name from
+  the training chats, and three with "you have not told me your name". Told the name any other way, it misses
+  none. So the order alone moves "call me X" from 14 of 16 (O) to 9, and on the told-name test's 50 such
+  chats, with names no training row tells, from 34 to 19 (below). Most of the small-talk drop is in the chats
+  with trained forms (O 38 of 44, O2 29, p = 0.012), the largest move the order alone makes on any test: O2
+  answers "I'm going to sleep" with "goodbye! take care" 5 times in all, where O said "good night! stay well",
+  and gives praise ("well done!", "good work") its taught answer 22 times of 28 (O 26).
 * **Single answers flip with the order too.** O2 answers "ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ?" (what should I call you?),
   which no arm trains, and "ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?" and "ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯩꯅꯣ?" (what is your name?, web spelling)
   asked alone. O missed all three and S got all three, so S's answers to them come from the order, not
@@ -1021,6 +1022,50 @@ waits on it. Between two arms, a single answer, a few told chats, 9 small-talk i
 questions say nothing by themselves; the told-name test and O2 beside each new arm judge those.
 Files: `*_loraO2.*`, `*_compare_OO2.json` and `paired_OO2_*.json`.
 
+## The told-name test: 25 names no row tells
+
+The who-test gives a name each of three ways in 16 chats, too few to tell a fix from another order.
+`pilots/eval_told.py` takes the who-test's first exchange for each way, puts in turn each of 25 names that
+no training row tells, and asks two of the seed's eight who-am-I questions after it: 150 chats. 18 of the
+names are in the Mayek web text, 1 to 12,105 times; the other 7 are names people have whose Mayek spelling
+is not. A name counts as given back when the answer has it as the user wrote it, or respelt: a lonsum
+letter written in full or the other way round, or a final ꯥ left off or added (ꯙꯟꯕꯤꯔ for ꯙꯅꯕꯤꯔ, ꯍꯦꯃꯟꯠ for
+ꯍꯦꯃꯟꯇ, ꯇꯝꯐꯥꯁꯅ for ꯇꯝꯐꯥꯁꯅꯥ). The table counts both, with the names given back exactly as written
+in brackets.
+
+| name given back | n | M | N | O | O2 | Q | R | S |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X) | 50 | 40 (36) | 17 (15) | 34 (31) | 19 (16) | 35 (33) | 34 (30) | 34 (31) |
+| "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ X ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫" (my name is X) | 50 | 47 (43) | 32 (30) | 45 (42) | 49 (43) | 45 (43) | 43 (40) | 44 (42) |
+| "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫" (hello, I am X) | 50 | 40 (36) | 41 (37) | 46 (44) | 41 (39) | 44 (42) | 45 (42) | 41 (37) |
+| all | 150 | 127 (115) | 90 (82) | 125 (117) | 109 (98) | 124 (118) | 122 (112) | 119 (110) |
+
+* **"Call me X" fails one time in three.** Told this way, O, Q, R and S give the name back in 34 or 35 of
+  the 50 chats, M in 40, and N and O2 in 17 and 19; on the who-test's 16 such chats O had 14. Told the
+  other two ways, the arms give it back in 40 to 49 of 50, all but N after "my name is X" (32).
+* **S's dip on the who-test does not hold; O2's does.** On these 50 chats S gives the name back as often as
+  O (4 gained, 4 lost), and so do Q (4 and 3) and R (7 and 7). O2, O's own rows in another order, gains 1
+  and loses 16 against O, and Q, R and S each gain 15 to 17 against O2 and lose at most 1 (p < 0.001
+  each). Another order of the same rows gives "call me X" barely more than half as often, and the
+  who-test's 16 chats could not show which arm that was.
+* **How it misses.** After "call me X", N and O2 mostly answer "you have not told me your name" (19 times
+  each), as if the turn gave no name; O, Q, R and S more often cut the name short, change it or give a name
+  they trained. Cut short: ꯊꯝꯕꯜꯁꯪ as ꯊꯝꯕꯜ, ꯆꯟꯗ꯭ꯔꯀꯂꯥ as ꯆꯟꯗ꯭ꯔ, and the female ending ꯕꯤ as the male ꯕ (ꯅꯤꯉꯣꯝꯕꯤ
+  as ꯅꯤꯉꯣꯝꯕ, ꯉꯥꯡꯕꯤ as ꯉꯥꯡꯕ). Changed: ꯆꯟꯗ꯭ꯔꯀꯂꯥ as ꯆꯟꯗ꯭ꯔꯀꯥꯂꯤ, ꯂꯥꯟꯆꯦꯟꯕ as ꯂꯥꯟꯖꯦꯟ. Trained: ꯆꯥꯎꯕ, ꯉꯥꯟꯕ. Three of
+  these put a word the web text has far more often in the name's place: ꯉꯥꯡꯕ 3,332 times against ꯉꯥꯡꯕꯤ's 26,
+  ꯆꯟꯗ꯭ꯔ 331 against 9, ꯅꯤꯉꯣꯝꯕ 232 against 1.
+* **Rare names miss most.** Over the seven arms, the 10 names the Mayek web text has 164 to 12,105 times come
+  back in 94% of the chats (86% after "call me X"), the 8 it has 1 to 47 times in 62% (45%), and the 7 it does
+  not have in 72% (44%). Length matters less: names of one or two of v4's tokens come back in 82%, of four or
+  five in 78%, and two the web text lacks, ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ and ꯙꯅꯕꯤꯔ, in 95% and 93%. Four come back in every chat
+  of every arm: ꯕꯤꯔꯦꯟ, ꯔꯟꯖꯤꯠ, ꯕꯥꯂꯥ and ꯃꯅꯣꯔꯟꯖꯟ. The seed's 20 names are in the web text 6 to 3,629 times, all
+  but ꯅꯥꯎꯕ more than 80 times, and the 25 that arm U adds (`--told-names`) 50 to 1,394 times.
+
+U fixes "call me X" if it gives the name back clearly more often than T and than the 34 or 35 of 50 that
+O, Q, R and S do. If it does so only for the common names, the told rows need rare names too.
+Files: `told_lora<arm>.json` (every chat, its answer and how it was sorted) and
+`told_compare_<base><arm>.json`.
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
@@ -1048,4 +1093,5 @@ are `seed_lora<arm>.json`, with `seed_compare_lora<arm>.json` against v4 and `se
 two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN, AO, NO, OQ, NQ, AQ, OR, NR, AR, OS, QS, NS, AS, OO2; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
 (`pilots/eval_contrast.py`) with every answer, and `contrast_compare_<base><arm>.json` compares two arms
 question by question; `casual_<arm>.json` and `casual_compare_<base><arm>.json` are the same for the small-talk
-test (`pilots/eval_casual.py`).
+test (`pilots/eval_casual.py`). `told_lora<arm>.json` and `told_compare_<base><arm>.json` are the told-name
+test (`pilots/eval_told.py`).
