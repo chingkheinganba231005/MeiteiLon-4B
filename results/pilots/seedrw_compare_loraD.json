@@ -1,0 +1,163 @@
+{
+ "identity": {
+  "kept": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 17,
+   "other": 20,
+   "gained": 3,
+   "lost": 0,
+   "p": 0.25
+  },
+  "chrf_diff": {
+   "mean": -1.15,
+   "ci95": [
+    -3.1,
+    0.86
+   ]
+  }
+ },
+ "who_am_i": {
+  "kept": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": -0.91,
+   "ci95": [
+    -7.07,
+    5.3
+   ]
+  }
+ },
+ "limits": {
+  "kept": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": 3.22,
+   "ci95": [
+    -3.82,
+    11.96
+   ]
+  }
+ },
+ "smalltalk": {
+  "kept": {
+   "base": 1,
+   "other": 1,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": -3.82,
+   "ci95": [
+    -8.43,
+    0.38
+   ]
+  }
+ },
+ "manipur": {
+  "kept": {
+   "base": 1,
+   "other": 1,
+   "gained": 1,
+   "lost": 1,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": -0.28,
+   "ci95": [
+    -2.09,
+    1.59
+   ]
+  }
+ },
+ "general": {
+  "kept": {
+   "base": 3,
+   "other": 3,
+   "gained": 2,
+   "lost": 2,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": 0.83,
+   "ci95": [
+    -2.8,
+    4.54
+   ]
+  }
+ },
+ "all": {
+  "kept": {
+   "base": 5,
+   "other": 5,
+   "gained": 3,
+   "lost": 3,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 17,
+   "other": 20,
+   "gained": 3,
+   "lost": 0,
+   "p": 0.25
+  },
+  "chrf_diff": {
+   "mean": -0.59,
+   "ci95": [
+    -2.12,
+    0.78
+   ]
+  }
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "identity": {
+  "kept": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 18,
+   "other": 21,
+   "gained": 3,
+   "lost": 0,
+   "p": 0.25
+  },
+  "chrf_diff": {
+   "mean": 3.97,
+   "ci95": [
+    2.16,
+    5.73
+   ]
+  }
+ },
+ "who_am_i": {
+  "kept": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": 4.95,
+   "ci95": [
+    -4.15,
+    14.04
+   ]
+  }
+ },
+ "limits": {
+  "kept": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": 1.43,
+   "ci95": [
+    -6.21,
+    9.81
+   ]
+  }
+ },
+ "smalltalk": {
+  "kept": {
+   "base": 7,
+   "other": 8,
+   "gained": 1,
+   "lost": 0,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": -3.86,
+   "ci95": [
+    -7.65,
+    0.07
+   ]
+  }
+ },
+ "manipur": {
+  "kept": {
+   "base": 1,
+   "other": 2,
+   "gained": 1,
+   "lost": 0,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": -0.21,
+   "ci95": [
+    -1.88,
+    1.42
+   ]
+  }
+ },
+ "general": {
+  "kept": {
+   "base": 5,
+   "other": 7,
+   "gained": 3,
+   "lost": 1,
+   "p": 0.625
+  },
+  "names_it": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": 2.79,
+   "ci95": [
+    0.18,
+    5.89
+   ]
+  }
+ },
+ "all": {
+  "kept": {
+   "base": 13,
+   "other": 17,
+   "gained": 5,
+   "lost": 1,
+   "p": 0.219
+  },
+  "names_it": {
+   "base": 18,
+   "other": 21,
+   "gained": 3,
+   "lost": 0,
+   "p": 0.25
+  },
+  "chrf_diff": {
+   "mean": 0.81,
+   "ci95": [
+    -0.5,
+    2.12
+   ]
+  }
+ }
+}

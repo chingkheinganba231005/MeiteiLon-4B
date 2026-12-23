@@ -411,6 +411,39 @@ in every file, on questions it trained on:
 Arm K tests a fix for the first two: the seed's own who-am-I and who-made-you rows twice more, and 96 two-turn
 chats that ask two of the three "who" questions (`build_chat --contrast 96`).
 
+## What the arms kept of the seed
+
+The same test on arms A, B and D, all on the apps' file. A's and B's 1,000 rows hold 28 seed rows; D adds every
+seed question once more as a thinking row. No arm trained on the reworded questions, except 3 in B's rows,
+and leaving those out changes none of B's results.
+
+| file | close (of 282) | mean chrF++ | say ꯃꯤꯇꯩꯂꯣꯟ (of 28) | reworded: close (of 261) | mean chrF++ | say ꯃꯤꯇꯩꯂꯣꯟ (of 27) |
+|---|---:|---:|---:|---:|---:|---:|
+| v4 | 10 | 27.2 | 19 | 5 | 24.1 | 17 |
+| A | 13 | 26.6 | 18 | 5 | 22.6 | 14 |
+| B | 15 | 27.2 | 17 | 6 | 24.4 | 12 |
+| D | 17 | 27.4 | 21 | 5 | 23.5 | 20 |
+
+* **An extra pass moves the identity answers away from what v4 was taught.** A's answers to the identity
+  questions are 3.9 chrF++ further from the taught ones than v4's (95% bootstrap interval -6.3 to -1.6), and 4.5
+  further reworded (-6.7 to -2.2). B's are 3.1 and 3.7 further (-6.1 to -0.2, -5.9 to -1.4). Reworded, B names
+  the assistant in 12 of the 27 answers that should, where v4 does in 17 (5 lost, none gained, p = 0.06).
+* **D's thinking rows hold them.** D's identity answers are as close to the taught ones as v4's (+0.1 and -1.2,
+  both within chance), and it names the assistant the most often of the four. Against A that is 3 gained and
+  none lost as written, and 6 gained and none lost reworded (p = 0.03). The test asks with thinking off, so
+  what D learned in thinking rows carries over to its plain answers. As written, the seed questions are D's own
+  training rows, so its 17 close answers say little; reworded it keeps 5, as A does.
+* **Small talk came closer in B, not in D.** Against v4, B's small-talk answers are 5.6 chrF++ closer to the
+  taught ones as written (2.0 to 9.4) and 5.4 reworded (0.1 to 10.7). A's are 4.3 closer as written (1.4 to 7.2)
+  but not reworded (-1.1), and D's +0.4 and -3.8 (-8.4 to +0.4). Whether the answer is the right reaction at all
+  is what arm L's test measures.
+* **No arm fixes "who am I?".** Asked as written, v4 answers 5 of 8 with its own name, and A, B and D 4.
+  Reworded, the counts are 3, 3, 2 and 4 of 7.
+
+This is a second reason for v5's `--seed-think`: more training on other rows pulls the answers away from the
+seed (A, B), and the seed's questions as thinking rows hold them (D). v5 also rewords half of the seed's own
+rows (`--reword` covers `chat_seed`), so the taught answers come with reworded questions too.
+
 ## Files
 
 `t1_<arm>.json` (summary and every answer), `mayekqa_<arm>.scored.jsonl` and
@@ -432,4 +465,6 @@ the importance matrix `v4-imatrix.gguf`), `quant_speed.json`, `dose_v4q8.json` a
 apps' file, `mayekqa*_v4q8*`, `mayekqa*_v4q4im*` and `mayekqa*_v4q5im*` (MayekQA and its reworded set), and `paired_quant_*.json`
 (question by question; `_taught` is the behaviour and taught questions). `seed_<file>.json` is the seed test on
 each file and `seed_compare_<file>.json` compares it with the apps' file, question by question;
-`seedrw_<file>.json` and `seedrw_compare_<file>.json` are the same with the questions reworded.
+`seedrw_<file>.json` and `seedrw_compare_<file>.json` are the same with the questions reworded. The arms'
+are `seed_lora<arm>.json`, with `seed_compare_lora<arm>.json` against v4 and `seed_compare_AB.json` and
+`seed_compare_AD.json` against A (`seedrw_` the same reworded).
