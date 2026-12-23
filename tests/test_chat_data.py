@@ -1,5 +1,6 @@
 """SFT v4 data (data_pipeline/build_chat.py, chat_seed.py) and MayekQA scoring (bench/mayekqa.py)."""
 import collections
+import glob
 import gzip
 import json
 import re
@@ -115,6 +116,12 @@ def test_told_name_rows():
     for a, x in CS.EXTRA_NAMES.items():   # new to the who-test: no told name, none holding or held in one
         for b, y in CS.NAMES.items():
             assert y not in x and x not in y and b.lower() not in a.lower() and a.lower() not in b.lower()
+    names = json.load(open(os.path.join(ROOT, "pilots", "data", "names_split.json"), encoding="utf-8"))
+    tests = [open(f, encoding="utf-8").read() for f in glob.glob(os.path.join(ROOT, "bench", "*.jsonl"))
+             + glob.glob(os.path.join(ROOT, "pilots", "data", "*_items.json"))]
+    tests += [json.dumps(names[k], ensure_ascii=False) for k in ("test", "test_translit", "mayekqa_entities")]
+    tests.append(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8").read())
+    assert not [a for a, x in CS.EXTRA_NAMES.items() for t in tests if x in t or re.search(rf"\b{a}\b", t)]
     it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
     seed = B.seed_rows(it2, reps=1)
     dialogs = {tuple(r["id"].split("-")[i] for i in (2, 4)) for r in seed if re.fullmatch(r"seed-dialog-\d+-\w+-[me]", r["id"])}

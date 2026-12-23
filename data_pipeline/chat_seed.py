@@ -135,15 +135,16 @@ NAMES = {"Tomba": "ꯇꯣꯝꯕ", "Chaoba": "ꯆꯥꯎꯕ", "Ibomcha": "ꯏꯕ�
          "Ningthem": "ꯅꯤꯡꯊꯦꯝ", "Ranjita": "ꯔꯟꯖꯤꯇꯥ", "Sushila": "ꯁꯨꯁꯤꯂꯥ", "Kiran": "ꯀꯤꯔꯟ", "Tombi": "ꯇꯣꯝꯕꯤ",
          "Rajen": "ꯔꯥꯖꯦꯟ", "Ibemhal": "ꯏꯕꯦꯝꯍꯜ", "Sanjoy": "ꯁꯟꯖꯣꯏ", "Malem": "ꯃꯂꯦꯝ", "Naoba": "ꯅꯥꯎꯕ"}
 # Names only the training uses (build_chat --told-names). The who-test's told chats take theirs from NAMES, so
-# none of these is one of those, holds one or is held in one. Each is written this way at least 50 times in
-# 370 MB of Mayek web text, and none is also an everyday word.
+# none of these is one of those, holds one or is held in one, and none is in a test or the seed (Jiten is in
+# the names test, Kunjarani Devi in MayekQA, Mirabai Chanu in the seed, so they are left out). Each is written
+# this way at least 50 times in 370 MB of Mayek web text, and none is also an everyday word.
 EXTRA_NAMES = {"Ibohal": "ꯏꯕꯣꯍꯜ", "Iboyaima": "ꯏꯕꯣꯌꯥꯏꯃꯥ", "Ibemcha": "ꯏꯕꯦꯝꯆꯥ", "Memcha": "ꯃꯦꯝꯆꯥ",
                "Sanahal": "ꯁꯅꯥꯍꯜ", "Sanaton": "ꯁꯅꯥꯇꯣꯟ", "Sanathoi": "ꯁꯅꯥꯊꯣꯏ", "Nganthoi": "ꯉꯥꯟꯊꯣꯏ",
                "Thoithoi": "ꯊꯣꯏꯊꯣꯏ", "Herojit": "ꯍꯦꯔꯣꯖꯤꯠ", "Rohen": "ꯔꯣꯍꯦꯟ", "Bidyarani": "ꯕꯤꯗ꯭ꯌꯥꯔꯥꯅꯤ",
-               "Romita": "ꯔꯣꯃꯤꯇꯥ", "Sunil": "ꯁꯨꯅꯤꯜ", "Jiten": "ꯖꯤꯇꯦꯟ", "Lokendro": "ꯂꯣꯀꯦꯟꯗ꯭ꯔꯣ",
+               "Romita": "ꯔꯣꯃꯤꯇꯥ", "Sunil": "ꯁꯨꯅꯤꯜ", "Lokendro": "ꯂꯣꯀꯦꯟꯗ꯭ꯔꯣ",
                "Surjit": "ꯁꯨꯔꯖꯤꯠ", "Bijoy": "ꯕꯤꯖꯣꯏ", "Gopal": "ꯒꯣꯄꯥꯜ", "Nabakumar": "ꯅꯕꯀꯨꯃꯥꯔ",
-               "Sanajaoba": "ꯁꯅꯥꯖꯥꯎꯕ", "Tomchou": "ꯇꯣꯝꯆꯧ", "Pradip": "ꯄ꯭ꯔꯗꯤꯞ", "Kunjarani": "ꯀꯨꯟꯖꯔꯥꯅꯤ",
-               "Mirabai": "ꯃꯤꯔꯥꯕꯥꯏ", "Sarita": "ꯁꯔꯤꯇꯥ", "Somorendro": "ꯁꯣꯃꯣꯔꯦꯟꯗ꯭ꯔꯣ", "Joykumar": "ꯖꯣꯏꯀꯨꯃꯥꯔ"}
+               "Sanajaoba": "ꯁꯅꯥꯖꯥꯎꯕ", "Tomchou": "ꯇꯣꯝꯆꯧ", "Pradip": "ꯄ꯭ꯔꯗꯤꯞ", "Sarita": "ꯁꯔꯤꯇꯥ",
+               "Somorendro": "ꯁꯣꯃꯣꯔꯦꯟꯗ꯭ꯔꯣ", "Joykumar": "ꯖꯣꯏꯀꯨꯃꯥꯔ"}
 PLACES = {"Imphal": "ꯏꯝꯐꯥꯜ", "Thoubal": "ꯊꯧꯕꯥꯜ", "Bishnupur": "ꯕꯤꯁ꯭ꯅꯨꯄꯨꯔ", "Kakching": "ꯀꯛꯆꯤꯡ",
           "Churachandpur": "ꯆꯨꯔꯥꯆꯥꯟꯗꯄꯨꯔ", "Ukhrul": "ꯎꯈ꯭ꯔꯨꯜ", "Senapati": "ꯁꯦꯅꯥꯄꯇꯤ", "Moirang": "ꯃꯣꯏꯔꯥꯡ",
           "Delhi": "ꯗꯤꯜꯂꯤ", "Guwahati": "ꯒꯨꯋꯥꯍꯥꯇꯤ"}
