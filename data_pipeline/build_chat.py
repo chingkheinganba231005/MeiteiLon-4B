@@ -473,12 +473,18 @@ def told_name_rows(rows: list[dict], k: int, rng, stats) -> list[dict]:
     return out
 
 
-def told_rare_rows(rows: list[dict], k: int, stats) -> list[dict]:
+def told_rare_rows(rows: list[dict], k: int, stats, cross: bool = False) -> list[dict]:
     """Each of the seed's Mayek name dialogs `k` times more (at most 32), each time with another of
     chat_seed.RARE_NAMES in place of its own name, made from the dialog rows already built, in turn. Pilot
     arm U's told rows had common names, which v4 already gives back with any ending, and gave back no more
     names than T did without them; the names every arm misses most are rare, and most of them end in a
-    letter that joins the ending ꯅꯤ in one token (pilots/make_v5_pilot.py, arm V)."""
+    letter that joins the ending ꯅꯤ in one token (pilots/make_v5_pilot.py, arm V).
+
+    Each dialog asks one question after its way of giving the name ("call me X", then only "do you remember
+    my name?"), and arm V, with 32 of each, answered "what is my name?" after "call me X" with "you have not
+    told me your name" in all 12 of the told-name test's chats. With `cross`, a row keeps its first exchange
+    and its name and asks the question of each name dialog in turn, its own among them, answered as that
+    dialog answers it; the place dialog's rows ask its "where do I live?" in turn as well (arm Y)."""
     by = {}
     for r in rows:
         m = re.fullmatch(r"seed-dialog-(\d+)-(\w+)-m", r.get("id", ""))
@@ -487,15 +493,24 @@ def told_rare_rows(rows: list[dict], k: int, stats) -> list[dict]:
     if k * len(by) > len(CS.RARE_NAMES):
         raise ValueError(f"--told-rare {k}: {len(by)} dialogs and {len(CS.RARE_NAMES)} names, each used once")
     taken = set(CS.NAMES.values())
+    named_q = [d for d, named in sorted(by.items()) if all(CS.NAMES[n] in r["completion"] for n, r in named)]
+    tag = "<|im_start|>user\n"
     out = []
     for di, named in sorted(by.items()):
+        asks = named_q + ([] if di in named_q else [di])
         for j, to in enumerate(CS.RARE_NAMES[di::len(by)][:k]):
             name, r = named[j % len(named)]
             old = CS.NAMES[name]
-            p, c = r["prompt"].replace(old, to), r["completion"].replace(old, to)
+            p, c, rid = r["prompt"].replace(old, to), r["completion"].replace(old, to), f"told-rare-{di}-{j}-m"
+            if cross:
+                dq = asks[j % len(asks)]
+                name_q, rq = by[dq][j % len(by[dq])]
+                head, turn = r["prompt"].rsplit(tag, 1)[0], rq["prompt"].rsplit(tag, 1)[1]
+                p = (head + tag + turn).replace(old, to)
+                c, rid = rq["completion"].replace(CS.NAMES[name_q], to), f"told-cross-{di}-{j}-{dq}-m"
             if old not in r["prompt"] or any(t in p + c for t in taken):
                 continue   # the name must be given, and no other told name may be left in the chat
-            out.append({**r, "id": f"told-rare-{di}-{j}-m", "prompt": p, "completion": c})
+            out.append({**r, "id": rid, "prompt": p, "completion": c})
     stats["told_rare_rows"] = len(out)
     return out
 
@@ -1054,6 +1069,8 @@ def main():
                     help="each name dialog this many times more with names only the training uses (0: none)")
     ap.add_argument("--told-rare", type=int, default=0,
                     help="each Mayek name dialog this many times more, each time with another rare name (at most 32; 0: none)")
+    ap.add_argument("--told-cross", action="store_true",
+                    help="with --told-rare: the told rows ask every name dialog's question in turn, not only their own")
     ap.add_argument("--register-twins", action="store_true",
                     help="add each seed question that says \"you\" in the other register too (ꯅꯍꯥꯛ/ꯅꯪ)")
     ap.add_argument("--web-spelling", type=float, default=0.0,
@@ -1114,7 +1131,7 @@ def main():
         told = told_name_rows(rows, args.told_names, random.Random(8), stats)
         rows += told + (register_twins(told, stats) if args.register_twins else [])
     if args.told_rare:
-        told = told_rare_rows(rows, args.told_rare, stats)
+        told = told_rare_rows(rows, args.told_rare, stats, cross=args.told_cross)
         rows += told + (register_twins(told, stats) if args.register_twins else [])
     web = {}
     if args.web_spelling:

@@ -119,7 +119,8 @@ decided (`SFT_V5_ARGS`). What it does:
    | U | T + each name dialog 16 times more, with names only the training uses (`--told-names 16`) |
    | V | T + each Mayek name dialog 32 times more, each time with another rare name, most of them names whose last letter joins the ending ꯅꯤ in one token (`--told-rare 32`) |
    | W | T + 128 of its own rows again: U's and V's order with nothing new, the control for their told rows |
-   | O2 | O's own rows again with another seed, so in another order: how far a second run moves each test (Q trains in O's order, R, S, T, U, V and W in another) |
+   | Y | V's 128 rows with the same names, each way of giving the name followed by every name dialog's question in turn (`--told-rare 32 --told-cross`), in V's order |
+   | O2 | O's own rows again with another seed, so in another order: how far a second run moves each test (Q trains in O's order, R, S, T, U, V, W and Y in another) |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA
@@ -246,6 +247,12 @@ decided (`SFT_V5_ARGS`). What it does:
    names) and loses nothing against W at p < 0.05 on the who-test, the small talk, the taught answers or the
    Manipur items; if U's and V's both pass, V's go in, as they also practise "hello, I am X". W also shows
    whether U lost its MayekQA answers to its order.
+   V gave back fewer of the second set's names than T (145 of 240, T 162) and answered "what is my name?"
+   after "call me X" with "you have not told me your name" in all 12 of the first set's chats: each of the
+   seed's name dialogs asks one question after its way of giving the name, and V trains 32 rows of each
+   pairing. Y keeps V's rows, names and order and asks every name dialog's question after each way in turn
+   (`--told-rare 32 --told-cross`). Set before Y's and W's results: Y's rows are held to the same rule, and if
+   they pass they go in over U's and V's.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

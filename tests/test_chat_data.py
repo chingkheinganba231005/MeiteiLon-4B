@@ -170,6 +170,21 @@ def test_told_rare_rows():
     assert len(B.told_rare_rows(seed, 32, collections.Counter())) == 128
     with pytest.raises(ValueError):
         B.told_rare_rows(seed, 33, collections.Counter())
+    # --told-cross: the same first exchanges and names, each followed by every name dialog's question in turn,
+    # answered as that dialog answers it; "where do I live?" only after the exchange that gives a place
+    cross = B.told_rare_rows(seed, 32, collections.Counter(), cross=True)
+    plain = B.told_rare_rows(seed, 32, collections.Counter())
+    users = lambda r: re.findall(r"<\|im_start\|>user\n(.*?)<\|im_end\|>", r["prompt"], re.S)
+    asked = {(r["id"].split("-")[2], r["id"].split("-")[4]) for r in cross}
+    assert len(cross) == 128 and asked == {(a, b) for a in "0123" for b in "013"} | {("2", "2")}
+    for r, v in zip(cross, plain):
+        _, _, di, j, dq, _ = r["id"].split("-")
+        name = rare[int(di)::4][int(j)]
+        assert users(r)[0] == users(v)[0] and (name in r["completion"]) == (dq != "2")
+        assert (r["prompt"], r["completion"]) == (v["prompt"], v["completion"]) or dq != di
+        own = [s for s in seed if re.fullmatch(rf"seed-dialog-{dq}-\w+-m", s["id"])]
+        assert users(r)[-1] in {users(s)[-1] for s in own}
+        assert not any(x in r["prompt"] + r["completion"] for x in CS.NAMES.values())
 
 
 def test_casual_rows():

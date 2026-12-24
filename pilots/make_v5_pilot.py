@@ -45,6 +45,12 @@ W   T + 128 of its own rows once more, picked at random: as many rows as U and V
     order alone moved the told-name test as far as any told rows did (O2, O's rows in another order, gave
     back 33 fewer of 80 rare names after "call me X" than O). Against W, U and V show what their told rows
     do with the order held.
+Y   V's 128 rows with the same first exchanges and names, each followed by the question of every name dialog
+    in turn, its own among them (build_chat --told-rare 32 --told-cross): as many rows as V, so trained in
+    its order. Each of the seed's dialogs asks one question after its way of giving the name, and V, with 32
+    rows of each, answered "what is my name?" after "call me X" with "you have not told me your name" in all
+    12 of eval_told.py's chats, though it gave back more rare names than T after "hello, I am X". Do the
+    same rows, with their questions crossed, keep that and lose the rest?
 
   python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $PILOT_OUT/sft_v5_O.jsonl \\
       --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling
@@ -57,6 +63,7 @@ W   T + 128 of its own rows once more, picked at random: as many rows as U and V
   python pilots/make_v5_pilot.py U     # train_U.jsonl, the same files
   python pilots/make_v5_pilot.py V     # train_V.jsonl, the same files
   python pilots/make_v5_pilot.py W     # train_W.jsonl, the same files
+  python pilots/make_v5_pilot.py Y     # train_Y.jsonl, the same files
 """
 import collections
 import json
@@ -68,10 +75,10 @@ from data_pipeline.build_chat import register_twins, told_name_rows, told_rare_r
 from data_pipeline.paraphrase import load_web_spellings
 
 ARM = sys.argv[1] if len(sys.argv) > 1 else "O"
-WEB = {"O": 0.0, "Q": 0.25, "R": 0.0, "S": 0.25, "T": 0.25, "U": 0.25, "V": 0.25, "W": 0.25}[ARM]
-BUILD = {"R": "O", "S": "O", "T": "O", "U": "O", "V": "O", "W": "O"}.get(ARM, ARM)
+WEB = {"O": 0.0, "Q": 0.25, "R": 0.0, "S": 0.25, "T": 0.25, "U": 0.25, "V": 0.25, "W": 0.25, "Y": 0.25}[ARM]
+BUILD = {"R": "O", "S": "O", "T": "O", "U": "O", "V": "O", "W": "O", "Y": "O"}.get(ARM, ARM)
 SEED = ("chat_seed", "seed_pivot", "chat_contrast", "chat_casual")
-TWINS = ("S", "T", "U", "V", "W")   # the arms with web-spelt questions as new rows
+TWINS = ("S", "T", "U", "V", "W", "Y")   # the arms with web-spelt questions as new rows
 
 
 def load(path):
@@ -96,13 +103,13 @@ if ARM == "U":   # as a build makes them: from the dialog rows, with the registe
     told = told_name_rows(v5, 16, random.Random(8), stats)
     told += register_twins(told, stats)
     print("told-name rows:", dict(stats))
-if ARM == "V":   # U's row count, so U's order: the 128 rows of U, with rare names and Mayek only
+if ARM in ("V", "Y"):   # U's row count, so U's order: the 128 rows of U, with rare names and Mayek only
     stats = collections.Counter()
-    told = told_rare_rows(v5, 32, stats)
+    told = told_rare_rows(v5, 32, stats, cross=ARM == "Y")
     told += register_twins(told, stats)
     assert len(told) == 128, len(told)
     print("told-name rows:", dict(stats))
-if ARM in ("R", "T", "U", "V", "W"):
+if ARM in ("R", "T", "U", "V", "W", "Y"):
     stats = collections.Counter()
     v5 += register_twins(v5, stats)
     print("register twins:", dict(stats))
