@@ -22,13 +22,13 @@ notebook upload the 4B.
 | step | state |
 |---|---|
 | 1. Rehearse the GPU pipeline on CPU, with a real 0.8B and a 4B-shaped model | done |
-| 2. GPU notebook: resumable, checkpoints on Drive, uploads only if the 4B wins | drafted; waits on steps 3 and 4 |
-| 3. Choose the chat data (SFT v5) with LoRA pilots on v4 | 24 arms done: the told-name rows (arm Y) go in, the glossary drill (arm J) stays out; a better 4-bit file is being tested: about 3 hours of CPU |
+| 2. GPU notebook: resumable, checkpoints on Drive, uploads only if the 4B wins | drafted; waits on step 4 |
+| 3. Choose the chat data (SFT v5) with LoRA pilots on v4 | done: 24 arms; the told-name rows (arm Y) go in, the glossary drill (arm J) stays out, and the 4-bit file's importance matrix reads the seed's conversations too |
 | 4. Native-speaker sheets (`sheets/`) | waiting for the native speaker: none of the five back yet |
 | 5. Rebuild the data with 3 and 4, set the notebook, rehearse it again | after 3 and 4 |
-| 6. The GPU run, an estimated 18 hours on an A100 80GB | after 5 |
+| 6. The GPU run, an estimated 19 hours on an A100 80GB | after 5 |
 
-What stands between now and the GPU run: the 4-bit file's test, about 3 hours of CPU, and the filled sheets.
+What stands between now and the GPU run: the filled sheets, then the rebuild and rehearsal of step 5.
 
 What the pilots show so far: v4's 4-bit file as the apps run it, against the same file trained on the chat data
 chosen so far (arm Y), and on the same data with its 128 told-name rows swapped for 128 repeated rows (control W,
@@ -45,7 +45,9 @@ pilots choose the data; they do not predict the 4B's scores.
 | MayekQA knowledge questions asked in Mayek (105) and reworded (255) | 12, 26 | 7, 22 | 10, 19 |
 
 So the chat data fixes most of how the model talks about itself and with the user, and the told-name rows bring
-the user's name back after they give it: 199 of 240 chats with rare names, against 132 without them. It does not
+the user's name back after they give it: 199 of 240 chats with rare names, against 132 without them. These
+gains come from a second pass in which those rows are 71% of the data; in the full v5 data they are 2.2%, so
+the notebook also tests the 4B after the same pass and uploads whichever 4B beats v4 and talks better. It does not
 fix what the model knows when asked in Meitei Mayek, and that is what the finish line asks for. No pilot has
 moved that by more than chance. Drilling all 3,539 words of a glossary eight times (arm J) puts the words into
 translated sentences but not into the answers, and costs translation quality, so it stays out. The chosen

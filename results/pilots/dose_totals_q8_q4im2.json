@@ -1,0 +1,28 @@
+{
+ "alone": {
+  "base": 77,
+  "other": 78,
+  "gained": 13,
+  "lost": 12,
+  "p": 1.0
+ },
+ "in_sentence": {
+  "base": 166,
+  "other": 153,
+  "gained": 15,
+  "lost": 28,
+  "p": 0.066
+ },
+ "sentences": {
+  "n": 273,
+  "chrf_base": 42.82,
+  "chrf_other": 41.36,
+  "diff": -1.46,
+  "ci95": [
+   -2.28,
+   -0.61
+  ],
+  "better": 102,
+  "worse": 153
+ }
+}

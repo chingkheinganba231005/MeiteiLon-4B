@@ -10,5 +10,7 @@ rehearsal/run_4b_shaped.sh                                          # the 4B's s
 
 On a 16 GB machine AdamW's optimizer state does not fit for the 0.8B's full pretraining step; Adafactor
 does (peak 8.0 GB). The 4B-shaped model (`mk_mini4b.py`: real widths, heads, tied embeddings and vocabulary,
-4 layers, random weights) runs extend, SFT, MayekQA, GGUF and llama-server. Its full pretraining step needs
-more than 16 GB, and the 0.8B rehearsal covers that code. `peak.sh` prints each stage's peak memory.
+4 layers, random weights) runs extend, SFT, MayekQA, the second pass (`pilots/make_topup.py`,
+`pilots/lora_train.py --merge`), and GGUF with the notebook's importance matrix and llama-server for the SFT
+model and the merged one. Its full pretraining step needs more than 16 GB, and the 0.8B rehearsal covers that
+code. `peak.sh` prints each stage's peak memory.

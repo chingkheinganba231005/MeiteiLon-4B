@@ -1,8 +1,10 @@
 """CPU LoRA pilot on v4: one pass over a prompt/completion JSONL, loss on the completion only.
 
 LoRA on the MLPs of every layer and the q/k/v/o of the full-attention layers (llama.cpp can load
-those as an adapter). bf16 weights (the CPU has AMX), fp32 LoRA weights, micro-batch 1.
-  python pilots/lora_train.py --train train_B.jsonl --out lora_B [--max-rows N] [--steps-only] [--seed N]
+those as an adapter). bf16 weights (the CPU has AMX), fp32 LoRA weights, micro-batch 1. On a GPU it runs
+there, the same way. --merge also saves the model with the LoRA merged into it, as the GPU notebook's second
+pass uses it (pilots/make_topup.py).
+  python pilots/lora_train.py --train train_B.jsonl --out lora_B [--max-rows N] [--seed N] [--merge DIR]
 The order of the rows depends only on their number and the seed, so two files with the same number of rows
 train in the same order, and a file with more rows in another one.
 """
@@ -21,12 +23,15 @@ ap.add_argument("--lr", type=float, default=2e-4)
 ap.add_argument("--r", type=int, default=16)
 ap.add_argument("--max-len", type=int, default=512)
 ap.add_argument("--seed", type=int, default=0)
+ap.add_argument("--merge", default=None, help="also save the model with the LoRA merged into it here")
 a = ap.parse_args()
 torch.manual_seed(a.seed)
-torch.set_num_threads(4)
+dev = "cuda" if torch.cuda.is_available() else "cpu"
+if dev == "cpu":
+    torch.set_num_threads(4)
 
 tok = AutoTokenizer.from_pretrained(a.model)
-model = AutoModelForCausalLM.from_pretrained(a.model, dtype=torch.bfloat16)
+model = AutoModelForCausalLM.from_pretrained(a.model, dtype=torch.bfloat16).to(dev)
 model.config.use_cache = False
 targets = ["gate_proj", "up_proj", "down_proj"]
 attn = [f"model.layers.{i}.self_attn.{p}" for i, t in enumerate(model.config.layer_types) if t == "full_attention"
@@ -60,7 +65,7 @@ for k, i in enumerate(order):
     c = tok(r["completion"], add_special_tokens=False)["input_ids"]
     ids = (p + c)[: a.max_len]
     n_p = min(len(p), len(ids) - 1)
-    x = torch.tensor([ids])
+    x = torch.tensor([ids], device=dev)
     h = base.model(input_ids=x).last_hidden_state[0]          # (T, H)
     h = h[n_p - 1: len(ids) - 1]                              # positions that predict completion tokens
     y = x[0, n_p:]
@@ -79,3 +84,9 @@ for k, i in enumerate(order):
 model.save_pretrained(a.out)
 json.dump(log, open(os.path.join(a.out, "train_log.json"), "w"))
 print("SAVED", a.out, f"{(time.time() - t0) / 60:.1f} min")
+if a.merge:
+    merged = model.merge_and_unload().to(torch.bfloat16)
+    merged.config.use_cache = True
+    merged.save_pretrained(a.merge, safe_serialization=True)
+    tok.save_pretrained(a.merge)
+    print("MERGED", a.merge)

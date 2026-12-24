@@ -11,9 +11,11 @@ os.environ.setdefault("PILOT_OUT", tempfile.mkdtemp())   # pilots/paths.py makes
 sys.path.insert(0, os.path.join(REPO, "pilots"))
 sys.path.insert(0, REPO)
 
+import calib_text  # noqa: E402
 import eval_casual  # noqa: E402
 import eval_contrast  # noqa: E402
 import eval_told  # noqa: E402
+import make_topup  # noqa: E402
 
 SFT_V4 = os.environ.get("SFT_V4", "")
 
@@ -96,3 +98,28 @@ def test_frozen_items_are_v4s():
         assert b_its == f_its
         assert {k: {q: sorted(a) for q, a in v.items()} if isinstance(v, dict) else sorted(v) for k, v in b_tr.items()} \
             == {k: {q: sorted(a) for q, a in v.items()} if isinstance(v, dict) else sorted(v) for k, v in f_tr.items()}
+
+
+def test_topup_rows():
+    """The second pass takes every row of the pilots' kinds and a fixed sample of chats and Wikipedia questions."""
+    row = lambda i, src: {"id": f"{src}-{i}", "prompt": f"q{i}", "completion": f"a{i}", "source": src, "license": "x"}
+    rows = ([row(i, s) for s in make_topup.KINDS for i in range(3)] + [row(i, "chat_mni") for i in range(2000)]
+            + [row(i, "wiki_qa") for i in range(100)] + [row(i, "alpaca_meiteilon") for i in range(50)])
+    out = make_topup.topup_rows(rows)
+    got = collections.Counter(r["source"] for r in out)
+    assert got == {**{s: 3 for s in make_topup.KINDS}, "chat_mni": 883, "wiki_qa": 100}
+    assert all(set(r) == {"prompt", "completion", "source"} for r in out)
+    assert out == make_topup.topup_rows(rows)                              # the same rows every time
+
+
+def test_calib_rows():
+    """Seed rows go into the calibration text once each, at most one for every two validation rows."""
+    val = [{"prompt": f"v{i}", "completion": "x", "source": "bpcc_mt"} for i in range(10)]
+    seed = lambda n: [{"prompt": f"s{i % n}", "completion": "y", "source": "chat_seed"} for i in range(3 * n)]
+    other = [{"prompt": "o", "completion": "z", "source": "chat_mni"}]
+    assert sorted(r["prompt"] for r in calib_text.calib_rows(val)) == sorted(r["prompt"] for r in val)
+    few = calib_text.calib_rows(val, seed(3) + other)
+    assert collections.Counter(r["source"] for r in few) == {"bpcc_mt": 10, "chat_seed": 3}
+    many = calib_text.calib_rows(val, seed(40))
+    assert collections.Counter(r["source"] for r in many) == {"bpcc_mt": 10, "chat_seed": 5}
+    assert len({r["prompt"] for r in many}) == 15 and many == calib_text.calib_rows(val, seed(40))

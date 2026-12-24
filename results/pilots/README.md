@@ -385,6 +385,7 @@ nearly has many of the words it misses, so the same 415 words were asked again u
 | the same without the block, without the penalty, without both | 1.31 GB | 56, 57, 57 | | |
 | Q4_K_M made again from the bf16 weights | 1.31 GB | 55 | | |
 | **Q4_K_M with an importance matrix** | 1.31 GB | **78** | 31 gained, 9 lost (p = 0.001) | 10.6 |
+| Q4_K_M, the seed's conversations also in the matrix | 1.31 GB | 78 | 31 gained, 9 lost (p = 0.001) | |
 | Q5_K_M | 1.44 GB | 74 | | 8.7 |
 | Q5_K_M with an importance matrix | 1.44 GB | 76 | | |
 | Q6_K | 1.58 GB | 75 | | 7.5 |
@@ -432,12 +433,13 @@ the dose test.
 For the apps this means: the server app's 8-bit file is the safe one, never more than one answer behind
 the others on any test, and the best translator. The web and phone
 apps need a small file, and the calibrated 4-bit one writes the words but answers reworded identity
-questions worse, so they keep their file for now. A 5-bit file with the same matrix, 10% larger, keeps
+questions worse. A 5-bit file with the same matrix, 10% larger, keeps
 the words (76) and more of what v4 was taught (see the next section), but it too answers some reworded
 identity questions worse than the apps' file, if by less. The matrix's calibration text holds few of the
-seed's conversations (about 1% of v4's held-out rows), which may be why; a matrix that also reads them is
-next. The 4B notebook
-makes an 8-bit and a calibrated 4-bit file and tests both against v4's two app files.
+seed's conversations (about 1% of v4's held-out rows), which may be why: a 4-bit file whose matrix also
+reads them keeps the words and answers those questions as the apps' file does ("A matrix that reads the
+seed" below). The 4B notebook makes an 8-bit file and a 4-bit file with such a matrix and tests both
+against v4's two app files.
 
 ## What v4 kept of its seed
 
@@ -452,12 +454,14 @@ counts the answers that do.
 | Q8_0 | 18 | 31.1 | 20 | 7 |
 | Q4_K_M, importance matrix | 12 | 29.1 | 20 | 6 |
 | Q5_K_M, importance matrix | 17 | 30.0 | 21 | 7 |
+| Q4_K_M, the seed also in the matrix | 15 | 29.4 | 17 | 5 |
 
 The 8-bit file is closest to what v4 was taught: 3.8 chrF++ above the apps' file (95% bootstrap interval 2.3 to
 5.3), with 8 answers close that were not and none the other way (p = 0.008). The calibrated 4-bit file is
 halfway: 1.9 above the apps' file (0.4 to 3.3) and 1.9 below the 8-bit one (-3.5 to -0.5). The 5-bit file
 with the same matrix, 10% larger than the apps' file, is close to the 8-bit one: 2.8 above the apps' file (1.2
-to 4.2), 8 answers gained and 1 lost (p = 0.04).
+to 4.2), 8 answers gained and 1 lost (p = 0.04). The last row is the file of "A matrix that reads the
+seed" below.
 
 Reworded (`--reworded`: 261 of the questions in another form, as MayekQA-para rewords) all four files drop:
 5 or 6 answers close, against 6 to 11 on the same questions as written, and mean chrF++ 24.1 for the apps'
@@ -481,6 +485,48 @@ in every file, on questions it trained on:
 
 Arm K tests a fix for the first two: the seed's own who-am-I and who-made-you rows twice more, and 96 two-turn
 chats that ask two of the three "who" questions (`build_chat --contrast 96`).
+
+## A matrix that reads the seed
+
+The calibrated 4-bit file above gets v4's words back but answers reworded identity questions worse, and its
+calibration text holds few of the seed's conversations. A second matrix (`v4-imatrix-seed.gguf`) reads the
+same validation rows with every distinct seed row of v4's training data shuffled in: 598 rows, a third of the
+rows and 14% of the text (`pilots/calib_text.py --seed-rows`). Its Q4_K_M is the same size as the apps' file.
+
+| test | apps' Q4_K_M | Q8_0 | Q4_K_M, first matrix | Q4_K_M, the seed in the matrix |
+|---|---:|---:|---:|---:|
+| the 415 dose-test words, alone | 56 | 77 | 78 | 78 |
+| the same words in their sentences' translations | 146 | 166 | 157 | 153 |
+| chrF++ of those translations (273 sentences) | 41.5 | 42.8 | 42.1 | 41.4 |
+| MayekQA knowledge (105) and reworded (255) | 12, 26 | 13, 29 | 14, 26 | 13, 22 |
+| MayekQA behaviour and taught (25) and reworded (50) | 10, 17 | 11, 18 | 10, 12 | 10, 17 |
+| seed answers close (282) and mean chrF++ | 10, 27.2 | 18, 31.1 | 12, 29.1 | 15, 29.4 |
+| the same reworded (261) | 5, 24.1 | 6, 26.3 | 5, 24.7 | 5, 25.3 |
+
+* **It keeps the words and what v4 was taught.** It writes 78 of the 415 words, as the first matrix does
+  (against bf16 it gains 12 and loses 12). Of the reworded behaviour and taught questions it gets 17 of 50
+  right, as the apps' file does (2 gained, 2 lost), where the first matrix's file gets 12: against that one
+  it gains 6 and loses 1 (p = 0.13). Asked "who are you?" with a typing slip it now says "hello, I am MeiteiLon
+  AI. Is there anything I can help you with?", and a week has seven days again; "your name is Neil" stays.
+  On the seed test's 53 reworded identity questions it is 1.5 chrF++ below the apps' file (95% interval -4.0
+  to 0.8), where the first matrix is 3.4 below (-5.2 to -1.7).
+* **It keeps more of the seed as written:** 15 answers close against 12 for the first matrix (3 gained, none
+  lost), 2.1 chrF++ above the apps' file (0.6 to 3.7) and 1.7 below the 8-bit one (-3.2 to -0.2). It says
+  ꯃꯤꯇꯩꯂꯣꯟ in 17 of the 28 answers that should say it, against 19 to 21 for the other files; reworded, in 18
+  of 27, against 15 to 17.
+* **It translates a little worse than the first matrix:** 0.8 chrF++ below it on the 273 sentences (95%
+  interval -1.6 to 0.0; worse on 136 sentences, better on 108), 0.15 below the apps' file (-1.0 to 0.7) and
+  1.5 below the 8-bit file (-2.3 to -0.6).
+* **Reworded MayekQA knowledge is the lowest of the four, within chance:** 22 of 255, against 26 for the
+  apps' file (4 gained, 8 lost, p = 0.39) and 29 for the 8-bit one (4 gained, 11 lost, p = 0.12).
+
+So reading the seed moves the 4-bit file's precision from translation toward what v4 was taught, by about
+as much as these tests can tell apart either way. The 4B is meant first for conversation, so the notebook
+makes its 4-bit file with the seed in the matrix, in the share tested here: `calib_text.py` adds at most
+one seed row for every two validation rows, which for v5 is 678 of its 1,260 distinct seed rows, 16% of the
+text. For v4's web and phone apps this file writes 22 more of the 415 words than their own (31 gained,
+9 lost, p = 0.001), keeps more of the seed (2.1 chrF++ above it as written, 1.2 reworded, 0.1 to 2.3), and
+is within chance of it on everything else; the server app's 8-bit file is still the best translator.
 
 ## What the arms kept of the seed
 
@@ -1486,7 +1532,7 @@ them after "call me X". Y is held to the rule set before its results, against W 
   a misspelt word (W 3).
 
 So the v5 data takes Y's told rows: each of the seed's four Mayek name dialogs 32 times with a rare name, and
-every name question after each way of giving it. In the full v5 data they are 128 of 135,813 rows, against 128 of
+every name question after each way of giving it. In the full v5 data they are 128 of 135,784 rows, against 128 of
 4,089 here, so the pilot chooses the rows, and the notebook's told-name tests on the 4B (both sets) will show
 what they do at that share. Files: `*_loraY.*`, `*_compare_<base>Y.json` (O, O2, T, U, V and W) and
 `paired_WY_*.json`.
@@ -1508,10 +1554,13 @@ the web spelling), `paired_*.json`
 (question-by-question comparisons: `paired_para.json` is the reworded MayekQA, as `paired_A_B.json` with D
 and E added; `_spelling` counts misspelt words in the answers). For v4's own files: `decoding_server_v4.json` and `decoding_hf_v4.json` (the 415 words under
 each decoding setting), `probe_v4.json`, `quant_<type>.json` (the 415 words on each GGUF type, `-im` with
-the importance matrix `v4-imatrix.gguf`), `quant_speed.json`, `dose_v4q8.json` and `dose_v4q4im.json` (the
-8-bit and the calibrated 4-bit file on the dose test) with `dose_compare_*` and `dose_totals_*` against the
-apps' file, `mayekqa*_v4q8*`, `mayekqa*_v4q4im*` and `mayekqa*_v4q5im*` (MayekQA and its reworded set), and `paired_quant_*.json`
-(question by question; `_taught` is the behaviour and taught questions). `seed_<file>.json` is the seed test on
+the importance matrix `v4-imatrix.gguf`, `-im2` with `v4-imatrix-seed.gguf`, the matrix that also reads
+the seed), `quant_speed.json`, `dose_v4q8.json`, `dose_v4q4im.json` and `dose_v4q4im2.json` (the 8-bit
+and the two calibrated 4-bit files on the dose test) with `dose_compare_*` and `dose_totals_*` against the
+apps' file (`dose_totals_q4im_q4im2.json` and `dose_totals_q8_q4im2.json` compare the seed's file with the
+other two), `mayekqa*_v4q8*`, `mayekqa*_v4q4im*`, `mayekqa*_v4q5im*` and `mayekqa*_v4q4im2*` (MayekQA and
+its reworded set), and `paired_quant_*.json` (question by question; `_taught` is the behaviour and taught
+questions). `seed_<file>.json` is the seed test on
 each file and `seed_compare_<file>.json` compares it with the apps' file, question by question;
 `seedrw_<file>.json` and `seedrw_compare_<file>.json` are the same with the questions reworded. The arms'
 are `seed_lora<arm>.json`, with `seed_compare_lora<arm>.json` against v4 and `seed_compare_<base><arm>.json` between

@@ -52,8 +52,9 @@ One resumable notebook on one A100 80GB. Estimated from the 2B run (about 10 h),
 | embedding stage | ~45 min |
 | continued pretraining | ~12 h |
 | SFT | ~3 h |
-| evaluation and GGUF | ~2 h |
-| **total** | **~18 h** |
+| the pilots' second pass | ~20 min |
+| evaluation and GGUF, two 4Bs | ~3 h |
+| **total** | **~19 h** |
 
 A 40 GB card is too tight for full-parameter pretraining of the 4B: an estimated 36-38 GB even with 8-bit
 Adam.
@@ -68,12 +69,26 @@ decided (`SFT_V5_ARGS`). What it does:
   tokens blocked, file for file: Q8_0 (the server app's) and Q4_K_M (the web and phone apps'), on MayekQA,
   MayekQA-para, MayekQA-web, the pilots' 415 words, the who-test and the small-talk test and, on Q8_0, the
   app-style translation tests. The 4B's Q4_K_M is
-  made with an importance matrix from the v5 chat data: v4's plain Q4_K_M writes 56 of the 415 words right
-  where its full weights write 78, and a Q4_K_M with an importance matrix 78 (`results/pilots/README.md`).
-  That calibrated file answered reworded identity and taught questions worse than v4's other files, though,
-  so a matrix that also reads the seed's conversations is being tested on v4 before the 4B uses one.
-* It uploads the GGUF files only if the 4B beats v4 (Q8_0 against Q8_0) on both question sets and
-  translates at least as well.
+  made with an importance matrix from the v5 chat data's validation rows with the seed's conversations
+  shuffled in, a third of the rows (`pilots/calib_text.py --seed-rows`). On v4, the plain Q4_K_M writes 56
+  of the 415 words right where its full weights write 78, and a Q4_K_M with an importance matrix 78. A
+  matrix from the validation rows alone cost reworded identity and taught answers; with the seed's rows in
+  it, the 4-bit file answers those as the apps' file does and still writes the 78 words, and translates 0.8
+  chrF++ worse than with the first matrix, within chance of the apps' file (`results/pilots/README.md`,
+  "A matrix that reads the seed").
+* Two 4Bs are tested: the SFT model, and the same model after the pass each CPU pilot gave v4 (stage 3b).
+  The pilots' gains in the who-test, small talk and told names come from one LoRA pass over about 4,000
+  rows, seven in ten of them v5's own chat rows (the seed, its thinking rows, the contrast and small-talk
+  chats, the told-name rows). In the full v5 data the same rows are 2.2% of 135,784, and v4, trained on
+  its seed at 0.9% of its data, never learnt parts of it: 63 of its rows name its maker and it names its
+  maker in none of 8 answers (v5 has 395 such rows). Nothing on CPU can show whether 2.2% is enough for the
+  4B, so the notebook gives the SFT model the pilots' pass: the same kinds of rows in arm Y's numbers,
+  taken from its own v5 file (`pilots/make_topup.py`, 4,188 rows), LoRA rank 16, one pass
+  (`pilots/lora_train.py`), merged into the model. The pilots' passes also cost some knowledge answers
+  (MayekQA-para knowledge 10.2% for v4, 6.3 to 9.0% for arms T to Y), so the pass does not go in blind.
+* It uploads the GGUF files of a 4B only if it beats v4 (Q8_0 against Q8_0) on both question sets and
+  translates at least as well; if both 4Bs do, the one with more right in the who-test, the small-talk test
+  and the rare told names (on a tie, the one without the second pass), under the same file names either way.
   The upload goes to a new private repo, so the apps keep running v4 until they are pointed at it.
 * The 4B's Q4_K_M file will be roughly twice the size of v4's 1.3 GB (an estimate). Whether the phone app
   can run it is a question for the app side.
@@ -85,8 +100,11 @@ decided (`SFT_V5_ARGS`). What it does:
 * Real Qwen3.5-0.8B-Base, all stages with Adafactor: extend, embedding stage (peak 7.0 GB), full
   pretraining (8.0 GB), SFT, MayekQA, GGUF Q4_K_M, llama-server.
 * 4B-shaped model: the 4B's real widths, heads, tied embeddings and vocabulary, with 4 layers. Extend, SFT
-  (length 128, 9.1 GB), MayekQA, GGUF Q4_K_M (834 MB) and llama-server all run. Its full pretraining step
-  does not fit in 16 GB. That step is the one GPU-only stage, and the 0.8B ran the same code.
+  (length 128, 9.1 GB), MayekQA, the second pass (LoRA, merged, 3.4 GB), and for both models GGUF Q8_0, the
+  importance matrix with the seed's rows, Q4_K_M (834 MB) and llama-server all run. The two Q4_K_M files
+  carry the same metadata (chat template, tokenizer, shapes) apart from the model's name and the path of
+  its own matrix. Its full pretraining step does not fit in 16 GB. That step is the one GPU-only stage, and
+  the 0.8B ran the same code.
 
 **Knowledge ceilings** (above) and the v4 baselines in `results/`.
 

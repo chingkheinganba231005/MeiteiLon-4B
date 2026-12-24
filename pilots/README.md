@@ -131,6 +131,10 @@ python pilots/eval_dose.py drill $PILOT_OUT/dose_loraA.json $PILOT_OUT/dose_lora
 python pilots/drill_rule.py A J
 # an importance matrix that also reads the seed's conversations
 python pilots/calib_text.py ${SFT_V4%.jsonl}.val.jsonl calib2.txt --seed-rows $SFT_V4
+# the GPU notebook's second pass (stage 3b): the pilots' kinds of rows in arm Y's numbers from a model's own
+# v5 file, one LoRA pass, merged (on a GPU, lora_train.py runs there)
+python pilots/make_topup.py $MM_DATA/sft/sft_v5.jsonl topup.jsonl
+python pilots/lora_train.py --model <SFT model> --train topup.jsonl --out lora_top --merge <merged model dir>
 ```
 
 `run_all.sh` does all of it, every test on every arm, in about two days on 4 cores. Paths are set in
