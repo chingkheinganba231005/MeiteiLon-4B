@@ -268,6 +268,12 @@ decided (`SFT_V5_ARGS`). What it does:
    p = 0.13), so `--told-names 16` goes into `SFT_V5_ARGS` unless Y's rows pass too (`pilots/told_rule.py`). W
    falls between T and U on MayekQA (10 of 105 and 19 of 255; T 12 and 23, U 9 and 16), so U lost those
    answers partly to its order.
+   Y's rows pass the rule by more: 199 of the 240 given back (W 132; 32 names more often, none less often, p <
+   0.001), 61 of 80 after "call me X" (W 19) and 141 of the first set's 150 (W 114), and nothing lost
+   (who-test 159, W 153; small talk 173, W 168; taught answers 147 and 124, W 148 and 131; Manipur items 56, W
+   51). As set, they go in over U's: `SFT_V5_ARGS` takes `--told-rare 32 --told-cross`. Crossing the questions
+   ended V's "you have not told me your name" (2 of 390 chats, V 60) and brought back the names that join ꯅꯤ
+   after "hello, I am X" (36 of 40, W 14), though Y's rows ask the test's questions there less often than V's.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

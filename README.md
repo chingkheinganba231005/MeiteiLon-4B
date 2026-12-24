@@ -23,31 +23,34 @@ notebook upload the 4B.
 |---|---|
 | 1. Rehearse the GPU pipeline on CPU, with a real 0.8B and a 4B-shaped model | done |
 | 2. GPU notebook: resumable, checkpoints on Drive, uploads only if the 4B wins | drafted; waits on steps 3 and 4 |
-| 3. Choose the chat data (SFT v5) with LoRA pilots on v4 | 22 arms done (told-name rows: U's pass against control W, unless arm Y's do too); Y running, then J and a better 4-bit file: about 9 hours of CPU |
+| 3. Choose the chat data (SFT v5) with LoRA pilots on v4 | 23 arms done; the told-name rows are arm Y's, which pass against control W; J running, then a better 4-bit file: about 7 hours of CPU |
 | 4. Native-speaker sheets (`sheets/`) | waiting for the native speaker: none of the five back yet |
 | 5. Rebuild the data with 3 and 4, set the notebook, rehearse it again | after 3 and 4 |
 | 6. The GPU run, an estimated 18 hours on an A100 80GB | after 5 |
 
-What stands between now and the GPU run: the last pilots, about 9 hours of CPU, and the filled sheets.
+What stands between now and the GPU run: the last pilots, about 7 hours of CPU, and the filled sheets.
 
-What the pilots show so far: v4's 4-bit file as the apps run it, against the same file trained on the chat
-data chosen so far (arm T), and on the same data with 128 of its rows repeated, which changes the training
-order (control W). That alone moves these scores by up to 10. The pilots choose the data; they do not
-predict the 4B's scores.
+What the pilots show so far: v4's 4-bit file as the apps run it, against the same file trained on the chat data
+chosen so far (arm Y), and on the same data with its 128 told-name rows swapped for 128 repeated rows (control W,
+which trains in the same order). The same rows in another order (arm T) move these scores by up to 10, so the
+pilots choose the data; they do not predict the 4B's scores.
 
-| test | v4 | chosen data | another order |
+| test | v4 | chosen data | without the told-name rows |
 |---|---:|---:|---:|
-| who-test: its own name, its maker, the user's name (167) | 64 | 163 | 153 |
-| the same, only wordings the chosen data never trains (32) | 15 | 31 | 25 |
-| small talk, alone and in chats (204) | 35 | 172 | 168 |
-| the same, only wordings the chosen data never trains (38) | 2 | 30 | 29 |
+| who-test: its own name, its maker, the user's name (167) | 64 | 159 | 153 |
+| the same, only wordings the chosen data never trains (32) | 15 | 26 | 25 |
+| small talk, alone and in chats (204) | 35 | 173 | 168 |
+| the same, only wordings the chosen data never trains (38) | 2 | 28 | 29 |
 | MayekQA behaviour questions (10) and their rewordings (17) | 7, 11 | 10, 17 | 10, 17 |
-| MayekQA knowledge questions asked in Mayek (105) and reworded (255) | 12, 26 | 12, 23 | 10, 19 |
+| MayekQA knowledge questions asked in Mayek (105) and reworded (255) | 12, 26 | 7, 22 | 10, 19 |
 
-So the chat data fixes most of how the model talks about itself and with the user, but not what it knows when
-asked in Meitei Mayek, and that is what the finish line asks for. No pilot has moved it further than the
-training order alone does (up to 4 of the 105): the best, a glossary drill, gets 17 against 16 without the
-drill (arm J drills the whole glossary). The gain has to come from the 4B's size and full training. Qwen3.5-4B knows more than the 2B when asked in English (79 against 71 of 87), but whether it
+So the chat data fixes most of how the model talks about itself and with the user, and the told-name rows bring
+the user's name back after they give it: 199 of 240 chats with rare names, against 132 without them. It does not
+fix what the model knows when asked in Meitei Mayek, and that is what the finish line asks for. No pilot has
+moved that by more than chance: the best, a glossary drill, gets 17 of the 105 against 16 without the drill (arm
+J drills the whole glossary), the chosen data's 29 of the 360 against v4's 38 is 10 gained and 19 lost (p =
+0.14), and the same rows in another order move it by up to 4 of the 105. The gain has to come from the 4B's size
+and full training. Qwen3.5-4B knows more than the 2B when asked in English (79 against 71 of 87), but whether it
 also reads and writes Meitei Mayek better, only the GPU run can show. Details:
 [`docs/PLAN_4B.md`](docs/PLAN_4B.md) and [`results/pilots/README.md`](results/pilots/README.md).
 

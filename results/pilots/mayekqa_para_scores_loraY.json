@@ -1,0 +1,13 @@
+{
+ "loraY": {
+  "knowledge (general+manipur)": 8.6,
+  "general": 7.2,
+  "manipur": 18.8,
+  "taught": 51.5,
+  "behaviour": 100.0,
+  "refusal_rate": 0.0,
+  "answers_in_mayek": 99.3,
+  "mean_answer_chars": 97,
+  "misspelt_per_1000_words": 1.7
+ }
+}

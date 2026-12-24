@@ -1,0 +1,173 @@
+{
+ "set": "web",
+ "n": 91,
+ "arms": {
+  "loraO": {
+   "words": 1835,
+   "misspelt": 11,
+   "answers_with_one": 9,
+   "commonest": [
+    [
+     "ꯚꯥꯔꯇꯀꯤ",
+     5
+    ],
+    [
+     "ꯂꯃꯒꯤ",
+     3
+    ],
+    [
+     "ꯁꯦꯂ",
+     2
+    ],
+    [
+     "ꯍꯦꯅꯕ",
+     1
+    ]
+   ]
+  },
+  "loraT": {
+   "words": 1921,
+   "misspelt": 2,
+   "answers_with_one": 2,
+   "commonest": [
+    [
+     "ꯁꯦꯂ",
+     2
+    ]
+   ]
+  },
+  "loraU": {
+   "words": 1597,
+   "misspelt": 3,
+   "answers_with_one": 3,
+   "commonest": [
+    [
+     "ꯁꯦꯂ",
+     2
+    ],
+    [
+     "ꯂꯃꯒꯤ",
+     1
+    ]
+   ]
+  },
+  "loraV": {
+   "words": 1495,
+   "misspelt": 4,
+   "answers_with_one": 3,
+   "commonest": [
+    [
+     "ꯂꯃꯒꯤ",
+     2
+    ],
+    [
+     "ꯁꯦꯂ",
+     2
+    ]
+   ]
+  },
+  "loraW": {
+   "words": 1539,
+   "misspelt": 4,
+   "answers_with_one": 3,
+   "commonest": [
+    [
+     "ꯂꯃꯒꯤ",
+     2
+    ],
+    [
+     "ꯁꯦꯂ",
+     2
+    ]
+   ]
+  },
+  "loraY": {
+   "words": 1720,
+   "misspelt": 3,
+   "answers_with_one": 2,
+   "commonest": [
+    [
+     "ꯁꯦꯂ",
+     3
+    ]
+   ]
+  }
+ },
+ "pairs": {
+  "loraO vs loraT": {
+   "clean only in loraO": 0,
+   "clean only in loraT": 7,
+   "sign_test_p": 0.016
+  },
+  "loraO vs loraU": {
+   "clean only in loraO": 0,
+   "clean only in loraU": 6,
+   "sign_test_p": 0.031
+  },
+  "loraO vs loraV": {
+   "clean only in loraO": 0,
+   "clean only in loraV": 6,
+   "sign_test_p": 0.031
+  },
+  "loraO vs loraW": {
+   "clean only in loraO": 0,
+   "clean only in loraW": 6,
+   "sign_test_p": 0.031
+  },
+  "loraO vs loraY": {
+   "clean only in loraO": 0,
+   "clean only in loraY": 7,
+   "sign_test_p": 0.016
+  },
+  "loraT vs loraU": {
+   "clean only in loraT": 1,
+   "clean only in loraU": 0,
+   "sign_test_p": 1.0
+  },
+  "loraT vs loraV": {
+   "clean only in loraT": 1,
+   "clean only in loraV": 0,
+   "sign_test_p": 1.0
+  },
+  "loraT vs loraW": {
+   "clean only in loraT": 1,
+   "clean only in loraW": 0,
+   "sign_test_p": 1.0
+  },
+  "loraT vs loraY": {
+   "clean only in loraT": 0,
+   "clean only in loraY": 0,
+   "sign_test_p": 1.0
+  },
+  "loraU vs loraV": {
+   "clean only in loraU": 0,
+   "clean only in loraV": 0,
+   "sign_test_p": 1.0
+  },
+  "loraU vs loraW": {
+   "clean only in loraU": 0,
+   "clean only in loraW": 0,
+   "sign_test_p": 1.0
+  },
+  "loraU vs loraY": {
+   "clean only in loraU": 0,
+   "clean only in loraY": 1,
+   "sign_test_p": 1.0
+  },
+  "loraV vs loraW": {
+   "clean only in loraV": 0,
+   "clean only in loraW": 0,
+   "sign_test_p": 1.0
+  },
+  "loraV vs loraY": {
+   "clean only in loraV": 0,
+   "clean only in loraY": 1,
+   "sign_test_p": 1.0
+  },
+  "loraW vs loraY": {
+   "clean only in loraW": 0,
+   "clean only in loraY": 1,
+   "sign_test_p": 1.0
+  }
+ }
+}
