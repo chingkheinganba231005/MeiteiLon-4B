@@ -231,12 +231,14 @@ decided (`SFT_V5_ARGS`). What it does:
    answers than either (146 of 282 as written and 120 of 261 reworded; O2 121 and 101, p < 0.001 and
    0.009) and has the Manipur answers back (56 of 227), so its flags go into `SFT_V5_ARGS`:
    `--register-twins --web-spelling 0.25 --web-twins`. U adds each name dialog 16 times more with names the
-   tests never use (`--told-names 16`). The told-name test (`pilots/eval_told.py`) gives each way 50 times,
-   with 25 names no training row tells. Told "call me X", O, Q, R and S give the name back in 34 or 35 of 50
-   chats, M and T in 40, N in 17 and O2 in 19, so S's dip on the who-test does not hold and O2's does; told
-   the other ways, all but N give it back in 40 to 49. Names the web text has 1 to 47 times come back in 62%
-   of the chats, those it has 164 times or more in 94%, and every name the training tells but ꯅꯥꯎꯕ, U's
-   included, is in it at least 50 times.
+   tests never use (`--told-names 16`) and gives back no more names than T, so `--told-names` stays out;
+   V tries rare names instead (`--told-rare 32`). The told-name test (`pilots/eval_told.py`) gives each way
+   50 times, with 25 names no training row tells. Told "call me X", O, Q, R and S give the name back in 34
+   or 35 of 50 chats, M and T in 40, N in 17 and O2 in 19, so S's dip on the who-test does not hold and O2's
+   does; told the other ways, all but N give it back in 40 to 49. Names the web text has 1 to 47 times come
+   back in 62% of the chats, those it has 164 times or more in 94%, and every name the training tells but
+   ꯅꯥꯎꯕ, U's included, is in it at least 50 times. Of the rare names, those whose last letter joins ꯅꯤ in one
+   token come back least: 54% of the chats over O to U, the others 87%.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

@@ -1,0 +1,46 @@
+{
+ "set": "qa",
+ "n": 130,
+ "arms": {
+  "loraO": {
+   "words": 2355,
+   "misspelt": 0,
+   "answers_with_one": 0,
+   "commonest": []
+  },
+  "loraT": {
+   "words": 2360,
+   "misspelt": 0,
+   "answers_with_one": 0,
+   "commonest": []
+  },
+  "loraU": {
+   "words": 2329,
+   "misspelt": 1,
+   "answers_with_one": 1,
+   "commonest": [
+    [
+     "ꯈꯣꯡꯕꯥꯂꯗ",
+     1
+    ]
+   ]
+  }
+ },
+ "pairs": {
+  "loraO vs loraT": {
+   "clean only in loraO": 0,
+   "clean only in loraT": 0,
+   "sign_test_p": 1.0
+  },
+  "loraO vs loraU": {
+   "clean only in loraO": 1,
+   "clean only in loraU": 0,
+   "sign_test_p": 1.0
+  },
+  "loraT vs loraU": {
+   "clean only in loraT": 1,
+   "clean only in loraU": 0,
+   "sign_test_p": 1.0
+  }
+ }
+}

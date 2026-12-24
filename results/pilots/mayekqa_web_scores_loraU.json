@@ -1,0 +1,13 @@
+{
+ "loraU": {
+  "knowledge (general+manipur)": 5.6,
+  "general": 4.8,
+  "manipur": 11.1,
+  "taught": 46.7,
+  "behaviour": 100.0,
+  "refusal_rate": 0.0,
+  "answers_in_mayek": 97.8,
+  "mean_answer_chars": 104,
+  "misspelt_per_1000_words": 1.9
+ }
+}

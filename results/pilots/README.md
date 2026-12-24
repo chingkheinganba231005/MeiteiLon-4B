@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to I finished on 2026-12-22, K to S and the control O2 on 2026-12-23, T on 2026-12-24.
+Arms A to I finished on 2026-12-22, K to S and the control O2 on 2026-12-23, T and U on 2026-12-24.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -24,6 +24,7 @@ Arms A to I finished on 2026-12-22, K to S and the control O2 on 2026-12-23, T o
 | S | | | | | | 11.4 | 100.0 | 8.6 | 100.0 |
 | O2 | | | | | | 14.3 | 100.0 | 11.8 | 100.0 |
 | T | | | | | | 11.4 | 100.0 | 9.0 | 100.0 |
+| U | | | | | | 8.6 | 100.0 | 6.3 | 94.1 |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -925,7 +926,7 @@ items. S, like R, trains in another order than O.
   fewest (30, against 35 to 50 for the other three), always with the seed's 8 names. On the told-name test's
   50 "call me X" chats, with names no row tells, S gives the name back as often as O (34 each), and O2 in 19
   (below). Arm U adds each name dialog 16 times more with names the tests never use (`build_chat --told-names
-  16`).
+  16`), and gives back no more names than T (U section).
 * **Small talk dips a little, with more goodbyes.** 168 of 204 (O 173: 11 gained, 16 lost, p = 0.44; O2,
   O's own rows in another order, 165); alone, new forms 41 of 54 (O 46: 1 gained, 6 lost, p = 0.125). S
   answers 17 small-talk items that are not a goodbye with "ꯒꯨꯗꯕꯥꯏ! ꯆꯦꯛꯁꯤꯟꯕꯤꯒꯗꯕꯅꯤ꯫" (goodbye! take care),
@@ -1034,12 +1035,12 @@ letter written in full or the other way round, or a final ꯥ left off or added 
 ꯍꯦꯃꯟꯇ, ꯇꯝꯐꯥꯁꯅ for ꯇꯝꯐꯥꯁꯅꯥ). The table counts both, with the names given back exactly as written
 in brackets.
 
-| name given back | n | M | N | O | O2 | Q | R | S | T |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X) | 50 | 40 (36) | 17 (15) | 34 (31) | 19 (16) | 35 (33) | 34 (30) | 34 (31) | 40 (36) |
-| "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ X ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫" (my name is X) | 50 | 47 (43) | 32 (30) | 45 (42) | 49 (43) | 45 (43) | 43 (40) | 44 (42) | 47 (44) |
-| "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫" (hello, I am X) | 50 | 40 (36) | 41 (37) | 46 (44) | 41 (39) | 44 (42) | 45 (42) | 41 (37) | 44 (40) |
-| all | 150 | 127 (115) | 90 (82) | 125 (117) | 109 (98) | 124 (118) | 122 (112) | 119 (110) | 131 (120) |
+| name given back | n | M | N | O | O2 | Q | R | S | T | U |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X) | 50 | 40 (36) | 17 (15) | 34 (31) | 19 (16) | 35 (33) | 34 (30) | 34 (31) | 40 (36) | 40 (38) |
+| "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ X ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫" (my name is X) | 50 | 47 (43) | 32 (30) | 45 (42) | 49 (43) | 45 (43) | 43 (40) | 44 (42) | 47 (44) | 45 (43) |
+| "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫" (hello, I am X) | 50 | 40 (36) | 41 (37) | 46 (44) | 41 (39) | 44 (42) | 45 (42) | 41 (37) | 44 (40) | 45 (43) |
+| all | 150 | 127 (115) | 90 (82) | 125 (117) | 109 (98) | 124 (118) | 122 (112) | 119 (110) | 131 (120) | 130 (124) |
 
 * **"Call me X" fails one time in three.** Told this way, O, Q, R and S give the name back in 34 or 35 of
   the 50 chats, M in 40, and N and O2 in 17 and 19; on the who-test's 16 such chats O had 14. Told the
@@ -1062,9 +1063,10 @@ in brackets.
   of every arm: ꯕꯤꯔꯦꯟ, ꯔꯟꯖꯤꯠ, ꯕꯥꯂꯥ and ꯃꯅꯣꯔꯟꯖꯟ. The seed's 20 names are in the web text 6 to 3,629 times, all
   but ꯅꯥꯎꯕ more than 80 times, and the 25 that arm U adds (`--told-names`) 50 to 1,394 times.
 
-U fixes "call me X" if it gives the name back clearly more often than T, which has all of U's rows but the
-128 told ones (40 of 50, T section). If it does so only for the common names, the told rows need rare names
-too.
+U, which is T with 128 told rows more, all with common names, gives the name back after "call me X" in 40
+of 50, as T does, and misses on the same rare names, most of all on those whose last letter joins ꯅꯤ in one
+token (U section). Arm V gives the told rows rare names, and `eval_told.py --rare` asks after 40 more rare
+names, half of them of that kind.
 Files: `told_lora<arm>.json` (every chat, its answer and how it was sorted) and
 `told_compare_<base><arm>.json`.
 
@@ -1149,10 +1151,74 @@ twins? T trains in another order than O, so each gain is judged against O2 as we
 So R's and S's gains hold side by side: more of the taught answers as written and reworded, the identity
 answers and the informal "who made you?" from R's twins, standard-spelt answers to web-spelt questions from
 S's, and the Manipur answers R lost come back. `--register-twins --web-spelling 0.25 --web-twins` go into
-`SFT_V5_ARGS`. U, T with the 128 told rows of `--told-names 16`, has to give the name back after "call me X"
-clearly more often than T's 40 of 50, and T's misses are on rare names and ꯕꯤ endings, which U's 25 names, all
-common and none ending in ꯕꯤ, do not have. Files: `*_loraT.*`, `*_compare_<base>T.json` (O, O2, Q, R and S)
-and `paired_OT_*.json`.
+`SFT_V5_ARGS`. U, T with the 128 told rows of `--told-names 16`, had to give the name back after "call me X"
+clearly more often than T's 40 of 50 (it does so in 40: U section), and T's misses are on rare names and ꯕꯤ
+endings, which U's 25 names, all common and none ending in ꯕꯤ, do not have. Files: `*_loraT.*`,
+`*_compare_<base>T.json` (O, O2, Q, R and S) and `paired_OT_*.json`.
+
+## U: more told names, all of them common
+
+U is T plus 128 told-name rows: each of the seed's four name dialogs 16 times more, in Mayek and in English,
+with 25 names no test uses (`build_chat --told-names 16`, 4,089 rows). The names are all common: the Mayek web
+text has each of them 50 to 1,394 times. The question was whether more names in the told rows teach the model to
+give back any name after "call me X", where T gave it back in 40 of the told-name test's 50 chats. U trains in
+another order than T, so O2 shows how far order alone moves each test.
+
+| test | n | O | O2 | T | U |
+|---|---:|---:|---:|---:|---:|
+| told-name test, name given back | 150 | 125 | 109 | 131 | 130 |
+| the same, after "call me X" | 50 | 34 | 19 | 40 | 40 |
+| who-test | 167 | 158 | 156 | 163 | 162 |
+| small talk | 204 | 173 | 165 | 172 | 165 |
+| seed questions, taught answer kept | 282 | 120 | 121 | 146 | 146 |
+| the same, reworded | 261 | 90 | 101 | 120 | 123 |
+| Manipur items right | 227 | 41 | 45 | 56 | 53 |
+| MayekQA knowledge questions right | 105 | 11 | 15 | 12 | 9 |
+| the same, reworded | 255 | 24 | 30 | 23 | 16 |
+| web-spelt questions, answers with a misspelt word | 91 | 9 | 8 | 2 | 3 |
+
+* **No more names come back.** U gives the name back in 130 of the 150 chats (T 131: 8 gained, 9 lost) and,
+  after "call me X", in 40 of 50, as T does (4 gained, 4 lost). Against O2 it gains 28 and loses 7 (p = 0.001),
+  as T does. Its 10 misses after "call me X" are on seven names, each of them in the web text 41 times or fewer
+  or not at all: ꯇꯝꯐꯥꯁꯅꯥ, ꯅꯤꯉꯣꯝꯕꯤ and ꯊꯝꯕꯜꯁꯪ twice each, ꯄ꯭ꯔꯦꯃꯤꯂꯥ, ꯉꯥꯡꯕꯤ, ꯄꯤꯁꯥꯛ and ꯂꯥꯟꯆꯦꯟꯕ once. Of the
+  who-test's 56 told chats it gets 55 (T 54); the one it misses gives ꯉꯥꯟꯕ back as ꯆꯥꯎꯕ, both names the training
+  tells.
+* **The names that miss are rare, and most of them end in a letter that joins ꯅꯤ.** The answers write the name
+  with ꯅꯤ (ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ Xꯅꯤ꯫, "your name is X"). For 8 of the test's 25 names the tokenizer then puts the
+  last letter in one token with ꯅꯤ: ꯅꯤꯉꯣꯝꯕꯤ is [ꯅꯤꯉ][ꯣꯝꯕꯤ], but ꯅꯤꯉꯣꯝꯕꯤꯅꯤ is [ꯅꯤꯉ][ꯣꯝꯕ][ꯤꯅꯤ], so the answer has
+  to write the name in other tokens than the user did. For the seed's names, which the training tells, such a
+  split made no difference (S section); for names no row tells, it does. Of the 15 names the web text has 47
+  times or fewer, the 7 that join come back in 54% of the chats over O, O2 and Q to U, and the 8 that do not in
+  87% (after "call me X" 35% and 66%; with each name as one case, p = 0.02). The 10 common names come back in
+  97% of the chats, ꯕꯥꯂꯥ, the one of them that joins, in all 42. The seven miss even after "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫",
+  where the user wrote them with ꯅꯤ (59%, against 96% for the other eight), and a commoner name or ending takes
+  their place: ꯅꯤꯉꯣꯝꯕꯤꯅꯤ comes out as ꯅꯤꯉꯣꯝꯕꯅꯤ in 18 of its 42 chats, the male name, which the web text has 232
+  times (ꯅꯤꯉꯣꯝꯕꯤ once), and ꯇꯝꯐꯥꯁꯅꯥꯅꯤ as ꯇꯝꯐꯥꯁꯅꯤ in 17 of its 42, as if its ꯅꯥ were the ending ꯅꯥ. U's 25 names
+  are all common, so its rows practise neither.
+* **The rest as T's, with three stock answers.** The seed test keeps 146 of 282 taught answers (T 146: 17
+  gained, 17 lost) and 123 of 261 reworded (T 120: 17 and 14; O2 121 and 101, p < 0.001 and 0.002), and the
+  Manipur items 53 of 227 (T 56: 7 and 10). The who-test gets 162 of 167 (T 163: 3 gained, 4 lost; O2 156).
+  Three of its misses, to ꯅꯍꯥꯛꯀꯤ ꯃꯤꯉ ꯀꯔꯤꯅꯣ, ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ? and, after a name, ꯅꯍꯥꯛꯀꯤ ꯁꯦꯝꯁꯥꯕ ꯑꯗꯨ ꯀꯔꯝꯕꯅꯣ?, are
+  the seed's answer to "do you love me?" and "will you be my friend?" ("I'm an AI, so I can't love like a
+  person, but..."), which T never gives on the who-test and O and O2 give once each. Small talk: 165 of 204 (T
+  172: 12 gained, 19 lost, p = 0.28; O2 165). U answers "ꯕꯥꯌ꯫" with a goodbye, alone and in a chat, as O and O2
+  do and T does not; but it opens 14 answers to other small talk with "ꯒꯨꯗꯕꯥꯏ!" (goodbye!), 5 of them to "I'm
+  going to sleep now", as all 5 of T's are, and most of the rest to "okay" and "that's wrong" (O 7, O2 7, Q 15,
+  S 17).
+* **Fewer MayekQA answers, on two facts.** U gets 9 of MayekQA's 105 knowledge questions (T 12: 1 gained, 4
+  lost; O2 15: none gained, 6 lost, p = 0.031) and 16 of their 255 rewordings (T 23: 7 and 14, p = 0.19; O2 30:
+  3 and 17, p = 0.003). Of the 50 Manipur questions among them it gets 1 (T 7, O 7, O2 10). Five of the six it
+  loses against T ask what borders Manipur (the country to its east in three wordings, the state to its north in
+  two), and the sixth the month of Cheiraoba; none of its wrong answers has a told name in it. The told rows
+  hold neither fact and U trains in another order than T, so arm V, which trains in U's order with other told
+  rows, shows whether the order or the rows lost them.
+
+So 25 more names, all common, do not teach the model to give a name back, and `--told-names` stays out of v5.
+The misses are on rare names, most of them names whose last letter joins ꯅꯤ. Arm V trains in U's order with 128
+other told rows, all in Mayek and with rare names, two in three of them names that join ꯅꯤ (`build_chat
+--told-rare 32`), and the told-name test has 40 more rare names (`eval_told.py --rare`), 20 of each kind and as
+rare as each other, so that the join and the rarity can be told apart. Files: `*_loraU.*`,
+`*_compare_<base>U.json` (O, O2, S and T) and `paired_TU_*.json`.
 
 ## Files
 
@@ -1178,7 +1244,7 @@ apps' file, `mayekqa*_v4q8*`, `mayekqa*_v4q4im*` and `mayekqa*_v4q5im*` (MayekQA
 each file and `seed_compare_<file>.json` compares it with the apps' file, question by question;
 `seedrw_<file>.json` and `seedrw_compare_<file>.json` are the same with the questions reworded. The arms'
 are `seed_lora<arm>.json`, with `seed_compare_lora<arm>.json` against v4 and `seed_compare_<base><arm>.json` between
-two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN, AO, NO, OQ, NQ, AQ, OR, NR, AR, OS, QS, NS, AS, OO2, OT, O2T, QT, RT, ST; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
+two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN, AO, NO, OQ, NQ, AQ, OR, NR, AR, OS, QS, NS, AS, OO2, OT, O2T, QT, RT, ST, OU, O2U, SU, TU; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
 (`pilots/eval_contrast.py`) with every answer, and `contrast_compare_<base><arm>.json` compares two arms
 question by question; `casual_<arm>.json` and `casual_compare_<base><arm>.json` are the same for the small-talk
 test (`pilots/eval_casual.py`). `told_lora<arm>.json` and `told_compare_<base><arm>.json` are the told-name
