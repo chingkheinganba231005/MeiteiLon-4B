@@ -230,19 +230,22 @@ decided (`SFT_V5_ARGS`). What it does:
    (45 of 227, O 41), so Q's and R's drops there (33 and 32) look like their own (p = 0.029 and 0.047
    against O2); S has none (51). T, R's and S's new rows together, keeps both gains, has more of the taught
    answers than either (146 of 282 as written and 120 of 261 reworded; O2 121 and 101, p < 0.001 and
-   0.009) and has the Manipur answers back (56 of 227), so its flags go into `SFT_V5_ARGS`:
-   `--register-twins --web-spelling 0.25 --web-twins`. U adds each name dialog 16 times more with names the
-   tests never use (`--told-names 16`) and gives back no more of the test's names than T; V tries rare
-   names (`--told-rare 32`), and W, T's rows in U's and V's order with no told rows, holds the order for
-   both. The told-name test (`pilots/eval_told.py`) gives each way
-   50 times, with 25 names no training row tells. Told "call me X", O, Q, R and S give the name back in 34
-   or 35 of 50 chats, M and T in 40, N in 17 and O2 in 19, so S's dip on the who-test does not hold and O2's
-   does; told the other ways, all but N give it back in 40 to 49. Names the web text has 1 to 47 times come
-   back in 62% of the chats, those it has 164 times or more in 94%, and every name the training tells but
-   ꯅꯥꯎꯕ, U's included, is in it at least 50 times. A second set of 40 rare names, half of them names whose
-   last letter joins ꯅꯤ in one token and as rare as the other half, finds that the join costs names where the
-   user writes the name with ꯅꯤ (34% of the chats come back, the other half 83%) and not after "call me X"
-   (51% and 53%).
+   0.009) and has the Manipur answers back (56 of 227), so its flags go into `SFT_V5_ARGS`: `--register-twins
+   --web-spelling 0.25 --web-twins`. U adds each name dialog 16 times more with names the tests never use
+   (`--told-names 16`) and gives back no more of the test's names than T; V tries rare names (`--told-rare
+   32`), and W, T's rows in U's and V's order with no told rows, holds the order for both. The told-name test
+   (`pilots/eval_told.py`) gives each way 50 times, with 25 names no training row tells. Told "call me X", O,
+   Q, R and S give the name back in 34 or 35 of 50 chats, M and T in 40, N in 17 and O2 in 19, so S's dip on
+   the who-test does not hold and O2's does; told the other ways, all but N give it back in 40 to 49. Names
+   the web text has 1 to 47 times come back in 62% of the chats, those it has 164 times or more in 94%, and
+   every name the training tells but ꯅꯥꯎꯕ, U's included, is in it at least 50 times. A second set of 40 rare
+   names, half of them names whose last letter joins ꯅꯤ in one token and as rare as the other half, finds that
+   the join costs names where the user writes the name with ꯅꯤ (34% of the chats come back, the other half
+   83%) and not after "call me X" (51% and 53%). Set before V's and W's results: an arm's told rows go into
+   `SFT_V5_ARGS` if it gives back more of the second set's names than W (p < 0.05 by a sign test over the 40
+   names) and loses nothing against W at p < 0.05 on the who-test, the small talk, the taught answers or the
+   Manipur items; if U's and V's both pass, V's go in, as they also practise "hello, I am X". W also shows
+   whether U lost its MayekQA answers to its order.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of
