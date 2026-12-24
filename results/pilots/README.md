@@ -1301,10 +1301,10 @@ any name whole, above all after "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫", where the joi
   gained, 14 lost; U 162). Of its 15 misses, 4 say "you have not told me" after "call me X", 4 give back another
   name in place of the one given (ꯆꯥꯎꯕ, one of the seed's names, twice, and ꯌꯨꯝꯅꯥꯝ and ꯏꯎꯔꯤ), and 6 answer "what
   is your name?" and "what should I call you?" (twice each) and "who made you?" (twice, once after a name) with
-  the seed's answer to "do you love me?" ("I'm an AI, so I can't love like a person, but…"); U gave that answer,
-  or the one to "will you be my friend?", 3 times, and T never. U and V train in the same order, and W, T's rows
-  in that order, shows whether the order brings that answer. Small talk: 163 of 204 (T 172: 8 gained, 17 lost, p
-  = 0.11; U 165: 7 and 9).
+  the answer the training gives to "do you love me?" and "will you be my friend?" ("I'm an AI, so I can't love
+  like a person, but…", 43 rows in T and in V), as U did 3 times and T never. U and V train in the same order,
+  and W, T's rows in that order, shows whether the order brings that answer. Small talk: 163 of 204 (T 172: 8
+  gained, 17 lost, p = 0.11; U 165: 7 and 9).
 * **The rest as T's.** The seed test keeps 145 of 282 taught answers (T 146: 15 gained, 16 lost) and 130 of 261
   reworded (T 120: 22 and 12, p = 0.12), and the Manipur items 53 of 227 (T 56: 7 and 10). MayekQA: 11 of 105 (T
   12: 3 and 4) and 18 of 255 reworded (T 23: 6 and 11, p = 0.33; O2 30: 4 and 16, p = 0.012).
