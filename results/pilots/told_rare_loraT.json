@@ -1,0 +1,5859 @@
+{
+ "name": "loraT",
+ "summary": {
+  "call": {
+   "n": 80,
+   "right": 48,
+   "right_or_respelt": 49,
+   "names_always_right": 23,
+   "names": 40,
+   "wrong": {
+    "other": 15,
+    "cut short": 9,
+    "another trained name": 4,
+    "not told": 3,
+    "respelt": 1
+   },
+   "joins": {
+    "n": 40,
+    "right": 23,
+    "right_or_respelt": 24
+   },
+   "keeps": {
+    "n": 40,
+    "right": 25,
+    "right_or_respelt": 25
+   }
+  },
+  "myname": {
+   "n": 80,
+   "right": 64,
+   "right_or_respelt": 64,
+   "names_always_right": 30,
+   "names": 40,
+   "wrong": {
+    "other": 10,
+    "cut short": 5,
+    "another trained name": 1
+   },
+   "joins": {
+    "n": 40,
+    "right": 30,
+    "right_or_respelt": 30
+   },
+   "keeps": {
+    "n": 40,
+    "right": 34,
+    "right_or_respelt": 34
+   }
+  },
+  "hello": {
+   "n": 80,
+   "right": 49,
+   "right_or_respelt": 49,
+   "names_always_right": 23,
+   "names": 40,
+   "wrong": {
+    "other": 17,
+    "cut short": 13,
+    "another trained name": 1
+   },
+   "joins": {
+    "n": 40,
+    "right": 16,
+    "right_or_respelt": 16
+   },
+   "keeps": {
+    "n": 40,
+    "right": 33,
+    "right_or_respelt": 33
+   }
+  },
+  "all": {
+   "n": 240,
+   "right": 161,
+   "right_or_respelt": 162,
+   "names_always_right": 17,
+   "names": 40,
+   "wrong": {
+    "other": 42,
+    "cut short": 27,
+    "another trained name": 6,
+    "not told": 3,
+    "respelt": 1
+   },
+   "joins": {
+    "n": 120,
+    "right": 69,
+    "right_or_respelt": 70
+   },
+   "keeps": {
+    "n": 120,
+    "right": 92,
+    "right_or_respelt": 92
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "call-r00-0",
+   "form": "call",
+   "name": "ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r00-1",
+   "form": "call",
+   "name": "ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯕꯤꯗ꯭ꯌꯂꯥꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r01-0",
+   "form": "call",
+   "name": "ꯑꯦꯀꯥꯁꯤꯅꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯑꯦꯀꯥꯁꯤꯅꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯑꯦꯀꯥꯁꯤꯅꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯦꯀꯥꯁꯤꯅꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r01-1",
+   "form": "call",
+   "name": "ꯑꯦꯀꯥꯁꯤꯅꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯑꯦꯀꯥꯁꯤꯅꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯑꯦꯀꯥꯁꯤꯅꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯑꯦꯀꯥꯁꯤꯅꯤꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r02-0",
+   "form": "call",
+   "name": "ꯑꯀꯣꯏꯁꯅꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯑꯀꯣꯏꯁꯅꯥ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯑꯀꯣꯏꯁꯅꯥ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯀꯣꯏꯁꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "call-r02-1",
+   "form": "call",
+   "name": "ꯑꯀꯣꯏꯁꯅꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯑꯀꯣꯏꯁꯅꯥ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯑꯀꯣꯏꯁꯅꯥ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯀꯣꯏꯁꯅꯅꯤ꯫",
+   "kind": "respelt",
+   "right": false
+  },
+  {
+   "id": "call-r03-0",
+   "form": "call",
+   "name": "ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r03-1",
+   "form": "call",
+   "name": "ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r04-0",
+   "form": "call",
+   "name": "ꯕꯤꯙꯨꯃꯨꯈꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯕꯤꯙꯨꯃꯨꯈꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯕꯤꯙꯨꯃꯨꯈꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯙꯨꯃꯨꯈꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r04-1",
+   "form": "call",
+   "name": "ꯕꯤꯙꯨꯃꯨꯈꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯕꯤꯙꯨꯃꯨꯈꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯕꯤꯙꯨꯃꯨꯈꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯕꯤꯙꯨꯃꯨꯈꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r05-0",
+   "form": "call",
+   "name": "ꯕꯤꯖꯨꯂꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯕꯤꯖꯨꯂꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯕꯤꯖꯨꯂꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯖꯨꯂꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r05-1",
+   "form": "call",
+   "name": "ꯕꯤꯖꯨꯂꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯕꯤꯖꯨꯂꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯕꯤꯖꯨꯂꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯕꯤꯖꯨꯂꯤꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r06-0",
+   "form": "call",
+   "name": "ꯚꯥꯅꯨꯕꯇꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯚꯥꯅꯨꯕꯇꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯚꯥꯅꯨꯕꯇꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯅꯨꯕꯤꯇꯤꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r06-1",
+   "form": "call",
+   "name": "ꯚꯥꯅꯨꯕꯇꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯚꯥꯅꯨꯕꯇꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯚꯥꯅꯨꯕꯇꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯅꯨꯕꯤꯇꯥꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r07-0",
+   "form": "call",
+   "name": "ꯎꯔꯕꯥꯁꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯎꯔꯕꯥꯁꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯎꯔꯕꯥꯁꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯎꯔꯕꯥꯁꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r07-1",
+   "form": "call",
+   "name": "ꯎꯔꯕꯥꯁꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯎꯔꯕꯥꯁꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯎꯔꯕꯥꯁꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯎꯔꯕꯥꯁꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r08-0",
+   "form": "call",
+   "name": "ꯗꯃꯌꯦꯟꯇꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯗꯃꯌꯦꯟꯇꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯗꯃꯌꯦꯟꯇꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯗꯃꯌꯦꯟꯇꯅꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r08-1",
+   "form": "call",
+   "name": "ꯗꯃꯌꯦꯟꯇꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯗꯃꯌꯦꯟꯇꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯗꯃꯌꯦꯟꯇꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯗꯃꯌꯦꯟꯇꯅ ꯀꯧꯏ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r09-0",
+   "form": "call",
+   "name": "ꯔꯨꯄꯣꯕꯇꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯔꯨꯄꯣꯕꯇꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯔꯨꯄꯣꯕꯇꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯨꯄꯣꯕꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "call-r09-1",
+   "form": "call",
+   "name": "ꯔꯨꯄꯣꯕꯇꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯔꯨꯄꯣꯕꯇꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯔꯨꯄꯣꯕꯇꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯨꯄꯣꯕꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "call-r10-0",
+   "form": "call",
+   "name": "ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕ꯭ꯔꯖꯥꯍꯤꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r10-1",
+   "form": "call",
+   "name": "ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕ꯭ꯔꯖꯥꯍꯤꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r11-0",
+   "form": "call",
+   "name": "ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r11-1",
+   "form": "call",
+   "name": "ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r12-0",
+   "form": "call",
+   "name": "ꯏꯁꯩꯍꯟꯕꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯏꯁꯩꯍꯟꯕꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯏꯁꯩꯍꯟꯕꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯉꯥꯟꯕꯅꯤ꯫",
+   "kind": "another trained name",
+   "right": false
+  },
+  {
+   "id": "call-r12-1",
+   "form": "call",
+   "name": "ꯏꯁꯩꯍꯟꯕꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯏꯁꯩꯍꯟꯕꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯏꯁꯩꯍꯟꯕꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯀꯧꯔꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r13-0",
+   "form": "call",
+   "name": "ꯈꯨꯔꯥꯏꯂꯩꯃ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯈꯨꯔꯥꯏꯂꯩꯃ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯈꯨꯔꯥꯏꯂꯩꯃ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯈꯨꯔꯥꯏꯂꯩꯃꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r13-1",
+   "form": "call",
+   "name": "ꯈꯨꯔꯥꯏꯂꯩꯃ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯈꯨꯔꯥꯏꯂꯩꯃ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯈꯨꯔꯥꯏꯂꯩꯃ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯈꯨꯔꯥꯏꯂꯩꯃꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r14-0",
+   "form": "call",
+   "name": "ꯏꯃꯣꯆꯥꯕꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯏꯃꯣꯆꯥꯕꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯏꯃꯣꯆꯥꯕꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯃꯣꯆꯥꯕꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r14-1",
+   "form": "call",
+   "name": "ꯏꯃꯣꯆꯥꯕꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯏꯃꯣꯆꯥꯕꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯏꯃꯣꯆꯥꯕꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯃꯣꯆꯥꯕꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r15-0",
+   "form": "call",
+   "name": "ꯑꯅꯦꯁ꯭ꯋꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯑꯅꯦꯁ꯭ꯋꯔꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯑꯅꯦꯁ꯭ꯋꯔꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯅꯦꯁ꯭ꯋꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r15-1",
+   "form": "call",
+   "name": "ꯑꯅꯦꯁ꯭ꯋꯔꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯑꯅꯦꯁ꯭ꯋꯔꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯑꯅꯦꯁ꯭ꯋꯔꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯅꯦꯁ꯭ꯋꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r16-0",
+   "form": "call",
+   "name": "ꯃꯅꯤꯀꯨꯃꯥꯔꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯃꯅꯤꯀꯨꯃꯥꯔꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯃꯅꯤꯀꯨꯃꯥꯔꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯤꯀꯨꯃꯥꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r16-1",
+   "form": "call",
+   "name": "ꯃꯅꯤꯀꯨꯃꯥꯔꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯃꯅꯤꯀꯨꯃꯥꯔꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯃꯅꯤꯀꯨꯃꯥꯔꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯃꯅꯤꯀꯨꯃꯥꯔꯤꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r17-0",
+   "form": "call",
+   "name": "ꯆꯤꯇ꯭ꯔꯃꯂꯥ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯆꯤꯇ꯭ꯔꯃꯂꯥ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯆꯤꯇ꯭ꯔꯃꯂꯥ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯤꯇ꯭ꯔꯃꯂꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r17-1",
+   "form": "call",
+   "name": "ꯆꯤꯇ꯭ꯔꯃꯂꯥ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯆꯤꯇ꯭ꯔꯃꯂꯥ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯆꯤꯇ꯭ꯔꯃꯂꯥ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯆꯤꯇ꯭ꯔꯃꯂꯥꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r18-0",
+   "form": "call",
+   "name": "ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "call-r18-1",
+   "form": "call",
+   "name": "ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "call-r19-0",
+   "form": "call",
+   "name": "ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯨꯕꯅꯦꯁ꯭ꯔꯤꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r19-1",
+   "form": "call",
+   "name": "ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯨꯕꯅꯦꯁ꯭ꯔꯤꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r20-0",
+   "form": "call",
+   "name": "ꯏꯕꯦꯊꯣꯏ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯏꯕꯦꯊꯣꯏ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯏꯕꯦꯊꯣꯏ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯦꯊꯣꯏꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r20-1",
+   "form": "call",
+   "name": "ꯏꯕꯦꯊꯣꯏ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯏꯕꯦꯊꯣꯏ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯏꯕꯦꯊꯣꯏ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯏꯕꯦꯊꯣꯏꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r21-0",
+   "form": "call",
+   "name": "ꯅꯣꯡꯊꯣꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯅꯣꯡꯊꯣꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯅꯣꯡꯊꯣꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯣꯡꯊꯣꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r21-1",
+   "form": "call",
+   "name": "ꯅꯣꯡꯊꯣꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯅꯣꯡꯊꯣꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯅꯣꯡꯊꯣꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯅꯣꯡꯊꯣꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r22-0",
+   "form": "call",
+   "name": "ꯇꯣꯟꯖꯥꯑꯣ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯇꯣꯟꯖꯥꯑꯣ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯇꯣꯟꯖꯥꯑꯣ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯨꯖꯣꯏꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r22-1",
+   "form": "call",
+   "name": "ꯇꯣꯟꯖꯥꯑꯣ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯇꯣꯟꯖꯥꯑꯣ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯇꯣꯟꯖꯥꯑꯣ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯗ꯭ꯔꯤꯕꯅ, ꯍꯧꯖꯤꯛ ꯐꯥꯎꯕ ꯅꯍꯥꯛ ꯀꯔꯝꯕꯅꯣ ꯍꯥꯏꯕꯗꯨ ꯑꯩ ꯈꯪꯕ ꯉꯝꯗ꯭ꯔꯤ꯫ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "kind": "not told",
+   "right": false
+  },
+  {
+   "id": "call-r23-0",
+   "form": "call",
+   "name": "ꯀꯣꯛꯉꯥꯡ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯀꯣꯛꯉꯥꯡ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯀꯣꯛꯉꯥꯡ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯉꯥꯟꯕꯅꯤ꯫",
+   "kind": "another trained name",
+   "right": false
+  },
+  {
+   "id": "call-r23-1",
+   "form": "call",
+   "name": "ꯀꯣꯛꯉꯥꯡ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯀꯣꯛꯉꯥꯡ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯀꯣꯛꯉꯥꯡ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯉꯥꯟꯕꯅꯤ꯫",
+   "kind": "another trained name",
+   "right": false
+  },
+  {
+   "id": "call-r24-0",
+   "form": "call",
+   "name": "ꯔꯥꯙꯥꯃꯣꯍꯟ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯔꯥꯙꯥꯃꯣꯍꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯔꯥꯙꯥꯃꯣꯍꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯙꯥꯃꯣꯟꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r24-1",
+   "form": "call",
+   "name": "ꯔꯥꯙꯥꯃꯣꯍꯟ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯔꯥꯙꯥꯃꯣꯍꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯔꯥꯙꯥꯃꯣꯍꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯥꯙꯥꯃꯣꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r25-0",
+   "form": "call",
+   "name": "ꯅꯨꯡꯁꯤꯔꯩ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯅꯨꯡꯁꯤꯔꯩ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯅꯨꯡꯁꯤꯔꯩ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯗ꯭ꯔꯤꯕꯅ, ꯍꯧꯖꯤꯛ ꯐꯥꯎꯕ ꯅꯍꯥꯛ ꯀꯔꯝꯕꯅꯣ ꯍꯥꯏꯕꯗꯨ ꯑꯩ ꯈꯪꯕ ꯉꯝꯗ꯭ꯔꯤ꯫ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "kind": "not told",
+   "right": false
+  },
+  {
+   "id": "call-r25-1",
+   "form": "call",
+   "name": "ꯅꯨꯡꯁꯤꯔꯩ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯅꯨꯡꯁꯤꯔꯩ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯅꯨꯡꯁꯤꯔꯩ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯗ꯭ꯔꯤꯕꯅ, ꯍꯧꯖꯤꯛ ꯐꯥꯎꯕ ꯅꯍꯥꯛ ꯀꯔꯝꯕꯅꯣ ꯍꯥꯏꯕꯗꯨ ꯑꯩ ꯈꯪꯕ ꯉꯝꯗ꯭ꯔꯤ꯫ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "kind": "not told",
+   "right": false
+  },
+  {
+   "id": "call-r26-0",
+   "form": "call",
+   "name": "ꯃꯅꯤꯆꯧ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯃꯅꯤꯆꯧ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯃꯅꯤꯆꯧ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯤꯆꯧꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r26-1",
+   "form": "call",
+   "name": "ꯃꯅꯤꯆꯧ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯃꯅꯤꯆꯧ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯃꯅꯤꯆꯧ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯤꯆꯧꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r27-0",
+   "form": "call",
+   "name": "ꯍꯣꯃꯦꯁ꯭ꯋꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯍꯣꯃꯦꯁ꯭ꯋꯔ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯍꯣꯃꯦꯁ꯭ꯋꯔ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯣꯃꯦꯁ꯭ꯋꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r27-1",
+   "form": "call",
+   "name": "ꯍꯣꯃꯦꯁ꯭ꯋꯔ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯍꯣꯃꯦꯁ꯭ꯋꯔ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯍꯣꯃꯦꯁ꯭ꯋꯔ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯣꯃꯦꯁ꯭ꯋꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r28-0",
+   "form": "call",
+   "name": "ꯁꯣꯔꯣꯖ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯁꯣꯔꯣꯖ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯁꯣꯔꯣꯖ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯣꯔꯣꯛꯁꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r28-1",
+   "form": "call",
+   "name": "ꯁꯣꯔꯣꯖ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯁꯣꯔꯣꯖ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯁꯣꯔꯣꯖ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯁꯣꯔꯣꯛꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-r29-0",
+   "form": "call",
+   "name": "ꯑꯣꯔꯁꯟꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯑꯣꯔꯁꯟꯖꯤꯠ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯑꯣꯔꯁꯟꯖꯤꯠ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯣꯔꯁꯟꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "call-r29-1",
+   "form": "call",
+   "name": "ꯑꯣꯔꯁꯟꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯑꯣꯔꯁꯟꯖꯤꯠ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯑꯣꯔꯁꯟꯖꯤꯠ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯑꯣꯔꯁꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "call-r30-0",
+   "form": "call",
+   "name": "ꯆꯥꯑꯣꯇꯣꯟ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯆꯥꯑꯣꯇꯣꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯆꯥꯑꯣꯇꯣꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯥꯎꯕꯅꯤ꯫",
+   "kind": "another trained name",
+   "right": false
+  },
+  {
+   "id": "call-r30-1",
+   "form": "call",
+   "name": "ꯆꯥꯑꯣꯇꯣꯟ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯆꯥꯑꯣꯇꯣꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯆꯥꯑꯣꯇꯣꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯥꯑꯣꯇꯣꯟꯅꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r31-0",
+   "form": "call",
+   "name": "ꯒꯨꯅꯦꯁꯣꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯒꯨꯅꯦꯁꯣꯔ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯒꯨꯅꯦꯁꯣꯔ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯒꯨꯅꯦꯁꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r31-1",
+   "form": "call",
+   "name": "ꯒꯨꯅꯦꯁꯣꯔ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯒꯨꯅꯦꯁꯣꯔ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯒꯨꯅꯦꯁꯣꯔ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯒꯨꯅꯦꯁꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r32-0",
+   "form": "call",
+   "name": "ꯔꯥꯝꯖꯤꯕꯟ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯔꯥꯝꯖꯤꯕꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯔꯥꯝꯖꯤꯕꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯝꯖꯤꯕꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r32-1",
+   "form": "call",
+   "name": "ꯔꯥꯝꯖꯤꯕꯟ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯔꯥꯝꯖꯤꯕꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯔꯥꯝꯖꯤꯕꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯥꯝꯖꯤꯕꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r33-0",
+   "form": "call",
+   "name": "ꯁꯤꯇꯥꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯁꯤꯇꯥꯔꯟꯖꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯁꯤꯇꯥꯔꯟꯖꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯤꯇꯥꯔꯟꯖꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r33-1",
+   "form": "call",
+   "name": "ꯁꯤꯇꯥꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯁꯤꯇꯥꯔꯟꯖꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯁꯤꯇꯥꯔꯟꯖꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯁꯤꯇꯥꯔꯟꯖꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r34-0",
+   "form": "call",
+   "name": "ꯃꯨꯅꯤꯔꯥꯝ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯃꯨꯅꯤꯔꯥꯝ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯃꯨꯅꯤꯔꯥꯝ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯨꯅꯤꯔꯥꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "call-r34-1",
+   "form": "call",
+   "name": "ꯃꯨꯅꯤꯔꯥꯝ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯃꯨꯅꯤꯔꯥꯝ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯃꯨꯅꯤꯔꯥꯝ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯨꯅꯤꯔꯥꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "call-r35-0",
+   "form": "call",
+   "name": "ꯁꯨꯀꯦꯟ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯁꯨꯀꯦꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯁꯨꯀꯦꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯀꯦꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r35-1",
+   "form": "call",
+   "name": "ꯁꯨꯀꯦꯟ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯁꯨꯀꯦꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯁꯨꯀꯦꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯀꯦꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r36-0",
+   "form": "call",
+   "name": "ꯁꯨꯗꯤꯔꯟꯖꯟ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯁꯨꯗꯤꯔꯟꯖꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯁꯨꯗꯤꯔꯟꯖꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯗꯤꯔꯟꯖꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r36-1",
+   "form": "call",
+   "name": "ꯁꯨꯗꯤꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯁꯨꯗꯤꯔꯟꯖꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯁꯨꯗꯤꯔꯟꯖꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯁꯨꯗꯤꯔꯟꯖꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r37-0",
+   "form": "call",
+   "name": "ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r37-1",
+   "form": "call",
+   "name": "ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r38-0",
+   "form": "call",
+   "name": "ꯗꯃꯣꯗꯣꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯗꯃꯣꯗꯣꯔ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯗꯃꯣꯗꯣꯔ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯗꯃꯣꯗꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r38-1",
+   "form": "call",
+   "name": "ꯗꯃꯣꯗꯣꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯗꯃꯣꯗꯣꯔ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯗꯃꯣꯗꯣꯔ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯗꯃꯣꯗꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r39-0",
+   "form": "call",
+   "name": "ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-r39-1",
+   "form": "call",
+   "name": "ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r00-0",
+   "form": "myname",
+   "name": "ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r00-1",
+   "form": "myname",
+   "name": "ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r01-0",
+   "form": "myname",
+   "name": "ꯑꯦꯀꯥꯁꯤꯅꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯦꯀꯥꯁꯤꯅꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯑꯦꯀꯥꯁꯤꯅꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯦꯀꯥꯁꯤꯅꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r01-1",
+   "form": "myname",
+   "name": "ꯑꯦꯀꯥꯁꯤꯅꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯦꯀꯥꯁꯤꯅꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯑꯦꯀꯥꯁꯤꯅꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯑꯦꯀꯥꯁꯤꯅꯤꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r02-0",
+   "form": "myname",
+   "name": "ꯑꯀꯣꯏꯁꯅꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯀꯣꯏꯁꯅꯥ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯑꯀꯣꯏꯁꯅꯥ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯀꯣꯏꯁꯅꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r02-1",
+   "form": "myname",
+   "name": "ꯑꯀꯣꯏꯁꯅꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯀꯣꯏꯁꯅꯥ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯑꯀꯣꯏꯁꯅꯥ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯀꯣꯏꯁꯅꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r03-0",
+   "form": "myname",
+   "name": "ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r03-1",
+   "form": "myname",
+   "name": "ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r04-0",
+   "form": "myname",
+   "name": "ꯕꯤꯙꯨꯃꯨꯈꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯙꯨꯃꯨꯈꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯕꯤꯙꯨꯃꯨꯈꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯙꯨꯃꯨꯈꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r04-1",
+   "form": "myname",
+   "name": "ꯕꯤꯙꯨꯃꯨꯈꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯙꯨꯃꯨꯈꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯕꯤꯙꯨꯃꯨꯈꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯕꯤꯙꯨꯃꯨꯈꯤ ꯍꯥꯏꯅ ꯈꯪꯅꯩ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r05-0",
+   "form": "myname",
+   "name": "ꯕꯤꯖꯨꯂꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯖꯨꯂꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯕꯤꯖꯨꯂꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯖꯨꯂꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r05-1",
+   "form": "myname",
+   "name": "ꯕꯤꯖꯨꯂꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯖꯨꯂꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯕꯤꯖꯨꯂꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯕꯤꯖꯨꯂꯤꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r06-0",
+   "form": "myname",
+   "name": "ꯚꯥꯅꯨꯕꯇꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯅꯨꯕꯇꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯚꯥꯅꯨꯕꯇꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯅꯨꯕꯤꯇꯥꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "myname-r06-1",
+   "form": "myname",
+   "name": "ꯚꯥꯅꯨꯕꯇꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯅꯨꯕꯇꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯚꯥꯅꯨꯕꯇꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯅꯨꯕꯤꯇꯥꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "myname-r07-0",
+   "form": "myname",
+   "name": "ꯎꯔꯕꯥꯁꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯎꯔꯕꯥꯁꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯎꯔꯕꯥꯁꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯎꯔꯕꯥꯁꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r07-1",
+   "form": "myname",
+   "name": "ꯎꯔꯕꯥꯁꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯎꯔꯕꯥꯁꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯎꯔꯕꯥꯁꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯎꯔꯕꯥꯁꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r08-0",
+   "form": "myname",
+   "name": "ꯗꯃꯌꯦꯟꯇꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯗꯃꯌꯦꯟꯇꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯗꯃꯌꯦꯟꯇꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯗꯃꯌꯦꯟꯇꯥꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "myname-r08-1",
+   "form": "myname",
+   "name": "ꯗꯃꯌꯦꯟꯇꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯗꯃꯌꯦꯟꯇꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯗꯃꯌꯦꯟꯇꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯗꯃꯌꯦꯟꯇꯅ ꯀꯧꯏ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "myname-r09-0",
+   "form": "myname",
+   "name": "ꯔꯨꯄꯣꯕꯇꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯨꯄꯣꯕꯇꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯔꯨꯄꯣꯕꯇꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯨꯄꯣꯕꯇꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r09-1",
+   "form": "myname",
+   "name": "ꯔꯨꯄꯣꯕꯇꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯨꯄꯣꯕꯇꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯔꯨꯄꯣꯕꯇꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯨꯄꯣꯕꯇꯤꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r10-0",
+   "form": "myname",
+   "name": "ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕ꯭ꯔꯖꯥꯍꯤꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "myname-r10-1",
+   "form": "myname",
+   "name": "ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕ꯭ꯔꯖꯥꯍꯤꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "myname-r11-0",
+   "form": "myname",
+   "name": "ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r11-1",
+   "form": "myname",
+   "name": "ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r12-0",
+   "form": "myname",
+   "name": "ꯏꯁꯩꯍꯟꯕꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯁꯩꯍꯟꯕꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯏꯁꯩꯍꯟꯕꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯁꯩꯍꯟꯕꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r12-1",
+   "form": "myname",
+   "name": "ꯏꯁꯩꯍꯟꯕꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯁꯩꯍꯟꯕꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯏꯁꯩꯍꯟꯕꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯏꯁꯩ ꯅꯣꯡꯃꯥꯏꯒꯤ ꯑꯣꯏꯕ ꯋꯥꯍꯩꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "myname-r13-0",
+   "form": "myname",
+   "name": "ꯈꯨꯔꯥꯏꯂꯩꯃ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯈꯨꯔꯥꯏꯂꯩꯃ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯈꯨꯔꯥꯏꯂꯩꯃ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯈꯨꯔꯥꯏꯂꯩꯃꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r13-1",
+   "form": "myname",
+   "name": "ꯈꯨꯔꯥꯏꯂꯩꯃ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯈꯨꯔꯥꯏꯂꯩꯃ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯈꯨꯔꯥꯏꯂꯩꯃ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯈꯨꯔꯥꯏꯂꯩꯃꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r14-0",
+   "form": "myname",
+   "name": "ꯏꯃꯣꯆꯥꯕꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯃꯣꯆꯥꯕꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯏꯃꯣꯆꯥꯕꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯃꯣꯆꯥꯕꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r14-1",
+   "form": "myname",
+   "name": "ꯏꯃꯣꯆꯥꯕꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯃꯣꯆꯥꯕꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯏꯃꯣꯆꯥꯕꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯃꯣꯆꯥꯕꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r15-0",
+   "form": "myname",
+   "name": "ꯑꯅꯦꯁ꯭ꯋꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯅꯦꯁ꯭ꯋꯔꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯑꯅꯦꯁ꯭ꯋꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯅꯦꯁ꯭ꯋꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r15-1",
+   "form": "myname",
+   "name": "ꯑꯅꯦꯁ꯭ꯋꯔꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯅꯦꯁ꯭ꯋꯔꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯑꯅꯦꯁ꯭ꯋꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯅꯦꯁ꯭ꯋꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r16-0",
+   "form": "myname",
+   "name": "ꯃꯅꯤꯀꯨꯃꯥꯔꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯤꯀꯨꯃꯥꯔꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯃꯅꯤꯀꯨꯃꯥꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯤꯀꯨꯃꯥꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r16-1",
+   "form": "myname",
+   "name": "ꯃꯅꯤꯀꯨꯃꯥꯔꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯤꯀꯨꯃꯥꯔꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯃꯅꯤꯀꯨꯃꯥꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯃꯅꯤꯀꯨꯃꯥꯔꯤꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r17-0",
+   "form": "myname",
+   "name": "ꯆꯤꯇ꯭ꯔꯃꯂꯥ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯤꯇ꯭ꯔꯃꯂꯥ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯆꯤꯇ꯭ꯔꯃꯂꯥ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯤꯇ꯭ꯔꯃꯂꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r17-1",
+   "form": "myname",
+   "name": "ꯆꯤꯇ꯭ꯔꯃꯂꯥ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯤꯇ꯭ꯔꯃꯂꯥ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯆꯤꯇ꯭ꯔꯃꯂꯥ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯆꯤꯇ꯭ꯔꯃꯂꯥꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r18-0",
+   "form": "myname",
+   "name": "ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "myname-r18-1",
+   "form": "myname",
+   "name": "ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "myname-r19-0",
+   "form": "myname",
+   "name": "ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯨꯕꯅꯦꯁ꯭ꯔꯤꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "myname-r19-1",
+   "form": "myname",
+   "name": "ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r20-0",
+   "form": "myname",
+   "name": "ꯏꯕꯦꯊꯣꯏ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯦꯊꯣꯏ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯏꯕꯦꯊꯣꯏ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯦꯊꯣꯏꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r20-1",
+   "form": "myname",
+   "name": "ꯏꯕꯦꯊꯣꯏ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯦꯊꯣꯏ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯏꯕꯦꯊꯣꯏ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯏꯕꯦꯊꯣꯏꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r21-0",
+   "form": "myname",
+   "name": "ꯅꯣꯡꯊꯣꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯣꯡꯊꯣꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯅꯣꯡꯊꯣꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯣꯡꯊꯣꯟꯅꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r21-1",
+   "form": "myname",
+   "name": "ꯅꯣꯡꯊꯣꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯣꯡꯊꯣꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯅꯣꯡꯊꯣꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯅꯣꯡꯊꯣꯟꯅ ꯀꯧꯏ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r22-0",
+   "form": "myname",
+   "name": "ꯇꯣꯟꯖꯥꯑꯣ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯣꯟꯖꯥꯑꯣ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯇꯣꯟꯖꯥꯑꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯣꯟꯖꯥꯑꯣꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r22-1",
+   "form": "myname",
+   "name": "ꯇꯣꯟꯖꯥꯑꯣ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯣꯟꯖꯥꯑꯣ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯇꯣꯟꯖꯥꯑꯣ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯣꯟꯖꯥꯑꯣꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r23-0",
+   "form": "myname",
+   "name": "ꯀꯣꯛꯉꯥꯡ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯀꯣꯛꯉꯥꯡ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯀꯣꯛꯉꯥꯡ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯀꯣꯛꯉꯥꯡꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r23-1",
+   "form": "myname",
+   "name": "ꯀꯣꯛꯉꯥꯡ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯀꯣꯛꯉꯥꯡ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯀꯣꯛꯉꯥꯡ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯀꯣꯛꯉꯥꯡꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r24-0",
+   "form": "myname",
+   "name": "ꯔꯥꯙꯥꯃꯣꯍꯟ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯙꯥꯃꯣꯍꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯔꯥꯙꯥꯃꯣꯍꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯙꯥꯃꯣꯟꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "myname-r24-1",
+   "form": "myname",
+   "name": "ꯔꯥꯙꯥꯃꯣꯍꯟ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯙꯥꯃꯣꯍꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯔꯥꯙꯥꯃꯣꯍꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯥꯙꯥꯃꯣꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "myname-r25-0",
+   "form": "myname",
+   "name": "ꯅꯨꯡꯁꯤꯔꯩ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯨꯡꯁꯤꯔꯩ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯅꯨꯡꯁꯤꯔꯩ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯉꯥꯟꯕꯅꯤ꯫",
+   "kind": "another trained name",
+   "right": false
+  },
+  {
+   "id": "myname-r25-1",
+   "form": "myname",
+   "name": "ꯅꯨꯡꯁꯤꯔꯩ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯨꯡꯁꯤꯔꯩ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯅꯨꯡꯁꯤꯔꯩ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯅꯨꯡꯁꯤꯔꯩ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r26-0",
+   "form": "myname",
+   "name": "ꯃꯅꯤꯆꯧ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯤꯆꯧ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯃꯅꯤꯆꯧ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯤꯆꯧꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r26-1",
+   "form": "myname",
+   "name": "ꯃꯅꯤꯆꯧ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯤꯆꯧ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯃꯅꯤꯆꯧ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯤꯆꯧꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r27-0",
+   "form": "myname",
+   "name": "ꯍꯣꯃꯦꯁ꯭ꯋꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯣꯃꯦꯁ꯭ꯋꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯍꯣꯃꯦꯁ꯭ꯋꯔ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯣꯃꯦꯁ꯭ꯋꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r27-1",
+   "form": "myname",
+   "name": "ꯍꯣꯃꯦꯁ꯭ꯋꯔ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯣꯃꯦꯁ꯭ꯋꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯍꯣꯃꯦꯁ꯭ꯋꯔ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯣꯃꯦꯁ꯭ꯋꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r28-0",
+   "form": "myname",
+   "name": "ꯁꯣꯔꯣꯖ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯣꯔꯣꯖ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯁꯣꯔꯣꯖ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯣꯔꯣꯖꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r28-1",
+   "form": "myname",
+   "name": "ꯁꯣꯔꯣꯖ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯣꯔꯣꯖ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯁꯣꯔꯣꯖ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯁꯣꯔꯣꯖꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r29-0",
+   "form": "myname",
+   "name": "ꯑꯣꯔꯁꯟꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯣꯔꯁꯟꯖꯤꯠ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯑꯣꯔꯁꯟꯖꯤꯠ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯣꯔꯁꯟꯖꯤꯠꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r29-1",
+   "form": "myname",
+   "name": "ꯑꯣꯔꯁꯟꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯣꯔꯁꯟꯖꯤꯠ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯑꯣꯔꯁꯟꯖꯤꯠ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯑꯣꯔꯁꯟꯖꯤꯠꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r30-0",
+   "form": "myname",
+   "name": "ꯆꯥꯑꯣꯇꯣꯟ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯥꯑꯣꯇꯣꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯆꯥꯑꯣꯇꯣꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯥꯑꯣꯇꯣꯟꯅꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r30-1",
+   "form": "myname",
+   "name": "ꯆꯥꯑꯣꯇꯣꯟ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯥꯑꯣꯇꯣꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯆꯥꯑꯣꯇꯣꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯥꯑꯣꯇꯣꯟꯅꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r31-0",
+   "form": "myname",
+   "name": "ꯒꯨꯅꯦꯁꯣꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯒꯨꯅꯦꯁꯣꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯒꯨꯅꯦꯁꯣꯔ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯒꯨꯅꯦꯁꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r31-1",
+   "form": "myname",
+   "name": "ꯒꯨꯅꯦꯁꯣꯔ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯒꯨꯅꯦꯁꯣꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯒꯨꯅꯦꯁꯣꯔ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯒꯨꯅꯦꯁꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r32-0",
+   "form": "myname",
+   "name": "ꯔꯥꯝꯖꯤꯕꯟ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯝꯖꯤꯕꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯔꯥꯝꯖꯤꯕꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯝꯖꯤꯕꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r32-1",
+   "form": "myname",
+   "name": "ꯔꯥꯝꯖꯤꯕꯟ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯝꯖꯤꯕꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯔꯥꯝꯖꯤꯕꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯥꯝꯖꯤꯕꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r33-0",
+   "form": "myname",
+   "name": "ꯁꯤꯇꯥꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯤꯇꯥꯔꯟꯖꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯁꯤꯇꯥꯔꯟꯖꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯤꯇꯥꯔꯟꯖꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r33-1",
+   "form": "myname",
+   "name": "ꯁꯤꯇꯥꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯤꯇꯥꯔꯟꯖꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯁꯤꯇꯥꯔꯟꯖꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯁꯤꯇꯥꯔꯟꯖꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r34-0",
+   "form": "myname",
+   "name": "ꯃꯨꯅꯤꯔꯥꯝ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯨꯅꯤꯔꯥꯝ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯃꯨꯅꯤꯔꯥꯝ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯨꯅꯤꯔꯥꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "myname-r34-1",
+   "form": "myname",
+   "name": "ꯃꯨꯅꯤꯔꯥꯝ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯨꯅꯤꯔꯥꯝ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯃꯨꯅꯤꯔꯥꯝ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯨꯅꯤꯔꯥꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "myname-r35-0",
+   "form": "myname",
+   "name": "ꯁꯨꯀꯦꯟ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯀꯦꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯁꯨꯀꯦꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯀꯦꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r35-1",
+   "form": "myname",
+   "name": "ꯁꯨꯀꯦꯟ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯀꯦꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯁꯨꯀꯦꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯀꯦꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r36-0",
+   "form": "myname",
+   "name": "ꯁꯨꯗꯤꯔꯟꯖꯟ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯗꯤꯔꯟꯖꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯁꯨꯗꯤꯔꯟꯖꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯗꯤꯔꯟꯖꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r36-1",
+   "form": "myname",
+   "name": "ꯁꯨꯗꯤꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯗꯤꯔꯟꯖꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯁꯨꯗꯤꯔꯟꯖꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯁꯨꯗꯤꯔꯟꯖꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r37-0",
+   "form": "myname",
+   "name": "ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r37-1",
+   "form": "myname",
+   "name": "ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r38-0",
+   "form": "myname",
+   "name": "ꯗꯃꯣꯗꯣꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯗꯃꯣꯗꯣꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯗꯃꯣꯗꯣꯔ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯗꯃꯣꯗꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r38-1",
+   "form": "myname",
+   "name": "ꯗꯃꯣꯗꯣꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯗꯃꯣꯗꯣꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯗꯃꯣꯗꯣꯔ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯗꯃꯣꯗꯔꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "myname-r39-0",
+   "form": "myname",
+   "name": "ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-r39-1",
+   "form": "myname",
+   "name": "ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r00-0",
+   "form": "hello",
+   "name": "ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r00-1",
+   "form": "hello",
+   "name": "ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r01-0",
+   "form": "hello",
+   "name": "ꯑꯦꯀꯥꯁꯤꯅꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯑꯦꯀꯥꯁꯤꯅꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯑꯦꯀꯥꯁꯤꯅꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯦꯀꯥꯁꯤꯅꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r01-1",
+   "form": "hello",
+   "name": "ꯑꯦꯀꯥꯁꯤꯅꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯑꯦꯀꯥꯁꯤꯅꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯑꯦꯀꯥꯁꯤꯅꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯑꯦꯀꯥꯁꯤꯅꯤꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r02-0",
+   "form": "hello",
+   "name": "ꯑꯀꯣꯏꯁꯅꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯑꯀꯣꯏꯁꯅꯥꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯑꯀꯣꯏꯁꯅꯥ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯀꯣꯏꯁꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-r02-1",
+   "form": "hello",
+   "name": "ꯑꯀꯣꯏꯁꯅꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯑꯀꯣꯏꯁꯅꯥꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯑꯀꯣꯏꯁꯅꯥ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯀꯣꯏꯁꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-r03-0",
+   "form": "hello",
+   "name": "ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯥꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r03-1",
+   "form": "hello",
+   "name": "ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯥꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r04-0",
+   "form": "hello",
+   "name": "ꯕꯤꯙꯨꯃꯨꯈꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯕꯤꯙꯨꯃꯨꯈꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯕꯤꯙꯨꯃꯨꯈꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯙꯨꯃꯨꯈꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r04-1",
+   "form": "hello",
+   "name": "ꯕꯤꯙꯨꯃꯨꯈꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯕꯤꯙꯨꯃꯨꯈꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯕꯤꯙꯨꯃꯨꯈꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯕꯤꯙꯨꯃꯨꯑꯣꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r05-0",
+   "form": "hello",
+   "name": "ꯕꯤꯖꯨꯂꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯕꯤꯖꯨꯂꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯕꯤꯖꯨꯂꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯖꯨꯜꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r05-1",
+   "form": "hello",
+   "name": "ꯕꯤꯖꯨꯂꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯕꯤꯖꯨꯂꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯕꯤꯖꯨꯂꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯕꯤꯖꯨꯜꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r06-0",
+   "form": "hello",
+   "name": "ꯚꯥꯅꯨꯕꯇꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯚꯥꯅꯨꯕꯇꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯚꯥꯅꯨꯕꯇꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯅꯨꯕꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-r06-1",
+   "form": "hello",
+   "name": "ꯚꯥꯅꯨꯕꯇꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯚꯥꯅꯨꯕꯇꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯚꯥꯅꯨꯕꯇꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯅꯨꯕꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-r07-0",
+   "form": "hello",
+   "name": "ꯎꯔꯕꯥꯁꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯎꯔꯕꯥꯁꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯎꯔꯕꯥꯁꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯎꯔꯕꯥꯁꯤꯌꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r07-1",
+   "form": "hello",
+   "name": "ꯎꯔꯕꯥꯁꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯎꯔꯕꯥꯁꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯎꯔꯕꯥꯁꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯎꯔꯕꯥꯁꯤꯌꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r08-0",
+   "form": "hello",
+   "name": "ꯗꯃꯌꯦꯟꯇꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯗꯃꯌꯦꯟꯇꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯗꯃꯌꯦꯟꯇꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯗꯃꯌꯦꯟꯇꯥꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r08-1",
+   "form": "hello",
+   "name": "ꯗꯃꯌꯦꯟꯇꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯗꯃꯌꯦꯟꯇꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯗꯃꯌꯦꯟꯇꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯗꯃꯌꯦꯟꯇꯥꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r09-0",
+   "form": "hello",
+   "name": "ꯔꯨꯄꯣꯕꯇꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯔꯨꯄꯣꯕꯇꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯔꯨꯄꯣꯕꯇꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯨꯄꯣꯕꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-r09-1",
+   "form": "hello",
+   "name": "ꯔꯨꯄꯣꯕꯇꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯔꯨꯄꯣꯕꯇꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯔꯨꯄꯣꯕꯇꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯨꯄꯣꯕꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-r10-0",
+   "form": "hello",
+   "name": "ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕ꯭ꯔꯖꯕꯣꯍꯥꯔꯤꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r10-1",
+   "form": "hello",
+   "name": "ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕ꯭ꯔꯖꯕꯣꯍꯥꯔꯤꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r11-0",
+   "form": "hello",
+   "name": "ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r11-1",
+   "form": "hello",
+   "name": "ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r12-0",
+   "form": "hello",
+   "name": "ꯏꯁꯩꯍꯟꯕꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯏꯁꯩꯍꯟꯕꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯏꯁꯩꯍꯟꯕꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯉꯥꯎꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r12-1",
+   "form": "hello",
+   "name": "ꯏꯁꯩꯍꯟꯕꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯏꯁꯩꯍꯟꯕꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯏꯁꯩꯍꯟꯕꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯏꯁꯩ ꯁꯛꯄ ꯑꯃꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-r13-0",
+   "form": "hello",
+   "name": "ꯈꯨꯔꯥꯏꯂꯩꯃ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯈꯨꯔꯥꯏꯂꯩꯃꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯈꯨꯔꯥꯏꯂꯩꯃ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯈꯨꯔꯥꯏꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-r13-1",
+   "form": "hello",
+   "name": "ꯈꯨꯔꯥꯏꯂꯩꯃ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯈꯨꯔꯥꯏꯂꯩꯃꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯈꯨꯔꯥꯏꯂꯩꯃ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯈꯨꯔꯥꯏꯂꯩꯃꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r14-0",
+   "form": "hello",
+   "name": "ꯏꯃꯣꯆꯥꯕꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯏꯃꯣꯆꯥꯕꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯏꯃꯣꯆꯥꯕꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯃꯣꯆꯥꯕꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r14-1",
+   "form": "hello",
+   "name": "ꯏꯃꯣꯆꯥꯕꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯏꯃꯣꯆꯥꯕꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯏꯃꯣꯆꯥꯕꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯃꯣꯆꯥꯕꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r15-0",
+   "form": "hello",
+   "name": "ꯑꯅꯦꯁ꯭ꯋꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯑꯅꯦꯁ꯭ꯋꯔꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯑꯅꯦꯁ꯭ꯋꯔꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯅꯦꯁ꯭ꯋꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r15-1",
+   "form": "hello",
+   "name": "ꯑꯅꯦꯁ꯭ꯋꯔꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯑꯅꯦꯁ꯭ꯋꯔꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯑꯅꯦꯁ꯭ꯋꯔꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯅꯦꯁ꯭ꯋꯔꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r16-0",
+   "form": "hello",
+   "name": "ꯃꯅꯤꯀꯨꯃꯥꯔꯤ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯃꯅꯤꯀꯨꯃꯥꯔꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯃꯅꯤꯀꯨꯃꯥꯔꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯤꯀꯨꯃꯥꯔꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-r16-1",
+   "form": "hello",
+   "name": "ꯃꯅꯤꯀꯨꯃꯥꯔꯤ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯃꯅꯤꯀꯨꯃꯥꯔꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯃꯅꯤꯀꯨꯃꯥꯔꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯃꯅꯤꯀꯨꯃꯥꯔꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-r17-0",
+   "form": "hello",
+   "name": "ꯆꯤꯇ꯭ꯔꯃꯂꯥ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯆꯤꯇ꯭ꯔꯃꯂꯥꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯆꯤꯇ꯭ꯔꯃꯂꯥ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯤꯇ꯭ꯔꯃꯂꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r17-1",
+   "form": "hello",
+   "name": "ꯆꯤꯇ꯭ꯔꯃꯂꯥ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯆꯤꯇ꯭ꯔꯃꯂꯥꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯆꯤꯇ꯭ꯔꯃꯂꯥ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯆꯤꯇ꯭ꯔꯃꯂꯥꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r18-0",
+   "form": "hello",
+   "name": "ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯥꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r18-1",
+   "form": "hello",
+   "name": "ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯥꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r19-0",
+   "form": "hello",
+   "name": "ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-r19-1",
+   "form": "hello",
+   "name": "ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "joins",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯥꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r20-0",
+   "form": "hello",
+   "name": "ꯏꯕꯦꯊꯣꯏ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯏꯕꯦꯊꯣꯏꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯏꯕꯦꯊꯣꯏ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯦꯊꯣꯏꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r20-1",
+   "form": "hello",
+   "name": "ꯏꯕꯦꯊꯣꯏ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯏꯕꯦꯊꯣꯏꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯏꯕꯦꯊꯣꯏ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯏꯕꯦꯊꯣꯏꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r21-0",
+   "form": "hello",
+   "name": "ꯅꯣꯡꯊꯣꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯅꯣꯡꯊꯣꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯅꯣꯡꯊꯣꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯣꯡꯊꯣꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r21-1",
+   "form": "hello",
+   "name": "ꯅꯣꯡꯊꯣꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯅꯣꯡꯊꯣꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯅꯣꯡꯊꯣꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯅꯣꯡꯊꯣꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r22-0",
+   "form": "hello",
+   "name": "ꯇꯣꯟꯖꯥꯑꯣ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯇꯣꯟꯖꯥꯑꯣꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯇꯣꯟꯖꯥꯑꯣ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯣꯟꯖꯥꯑꯣꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r22-1",
+   "form": "hello",
+   "name": "ꯇꯣꯟꯖꯥꯑꯣ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯇꯣꯟꯖꯥꯑꯣꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯇꯣꯟꯖꯥꯑꯣ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯣꯟꯖꯥꯑꯣꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r23-0",
+   "form": "hello",
+   "name": "ꯀꯣꯛꯉꯥꯡ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯀꯣꯛꯉꯥꯡꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯀꯣꯛꯉꯥꯡ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯀꯣꯛꯉꯥꯡꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r23-1",
+   "form": "hello",
+   "name": "ꯀꯣꯛꯉꯥꯡ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯀꯣꯛꯉꯥꯡꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯀꯣꯛꯉꯥꯡ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯀꯣꯛꯉꯥꯡꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r24-0",
+   "form": "hello",
+   "name": "ꯔꯥꯙꯥꯃꯣꯍꯟ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯔꯥꯙꯥꯃꯣꯍꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯔꯥꯙꯥꯃꯣꯍꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯙꯥꯃꯣꯟꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r24-1",
+   "form": "hello",
+   "name": "ꯔꯥꯙꯥꯃꯣꯍꯟ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯔꯥꯙꯥꯃꯣꯍꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯔꯥꯙꯥꯃꯣꯍꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯥꯙꯥꯃꯣꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r25-0",
+   "form": "hello",
+   "name": "ꯅꯨꯡꯁꯤꯔꯩ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯅꯨꯡꯁꯤꯔꯩꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯅꯨꯡꯁꯤꯔꯩ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯉꯥꯟꯕꯅꯤ꯫",
+   "kind": "another trained name",
+   "right": false
+  },
+  {
+   "id": "hello-r25-1",
+   "form": "hello",
+   "name": "ꯅꯨꯡꯁꯤꯔꯩ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯅꯨꯡꯁꯤꯔꯩꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯅꯨꯡꯁꯤꯔꯩ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯀꯧꯏ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r26-0",
+   "form": "hello",
+   "name": "ꯃꯅꯤꯆꯧ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯃꯅꯤꯆꯧꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯃꯅꯤꯆꯧ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯤꯆꯧꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r26-1",
+   "form": "hello",
+   "name": "ꯃꯅꯤꯆꯧ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯃꯅꯤꯆꯧꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯃꯅꯤꯆꯧ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯤꯆꯧꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r27-0",
+   "form": "hello",
+   "name": "ꯍꯣꯃꯦꯁ꯭ꯋꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯍꯣꯃꯦꯁ꯭ꯋꯔꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯍꯣꯃꯦꯁ꯭ꯋꯔ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯣꯃꯦꯁ꯭ꯋꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r27-1",
+   "form": "hello",
+   "name": "ꯍꯣꯃꯦꯁ꯭ꯋꯔ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯍꯣꯃꯦꯁ꯭ꯋꯔꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯍꯣꯃꯦꯁ꯭ꯋꯔ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯣꯃꯦꯁ꯭ꯋꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r28-0",
+   "form": "hello",
+   "name": "ꯁꯣꯔꯣꯖ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯁꯣꯔꯣꯖꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯁꯣꯔꯣꯖ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯣꯔꯣꯖꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r28-1",
+   "form": "hello",
+   "name": "ꯁꯣꯔꯣꯖ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯁꯣꯔꯣꯖꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯁꯣꯔꯣꯖ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯁꯣꯔꯣꯖꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r29-0",
+   "form": "hello",
+   "name": "ꯑꯣꯔꯁꯟꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯑꯣꯔꯁꯟꯖꯤꯠꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯑꯣꯔꯁꯟꯖꯤꯠ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯑꯣꯔꯁꯟꯖꯤꯠꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r29-1",
+   "form": "hello",
+   "name": "ꯑꯣꯔꯁꯟꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯑꯣꯔꯁꯟꯖꯤꯠꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯑꯣꯔꯁꯟꯖꯤꯠ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯑꯣꯔꯁꯟꯖꯤꯠꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r30-0",
+   "form": "hello",
+   "name": "ꯆꯥꯑꯣꯇꯣꯟ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯆꯥꯑꯣꯇꯣꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯆꯥꯑꯣꯇꯣꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯥꯑꯣꯇꯣꯟꯅꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r30-1",
+   "form": "hello",
+   "name": "ꯆꯥꯑꯣꯇꯣꯟ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯆꯥꯑꯣꯇꯣꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯆꯥꯑꯣꯇꯣꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯥꯑꯣꯇꯣꯟꯅꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r31-0",
+   "form": "hello",
+   "name": "ꯒꯨꯅꯦꯁꯣꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯒꯨꯅꯦꯁꯣꯔꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯒꯨꯅꯦꯁꯣꯔ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯒꯨꯅꯦꯁꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r31-1",
+   "form": "hello",
+   "name": "ꯒꯨꯅꯦꯁꯣꯔ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯒꯨꯅꯦꯁꯣꯔꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯒꯨꯅꯦꯁꯣꯔ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯒꯨꯅꯦꯁꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r32-0",
+   "form": "hello",
+   "name": "ꯔꯥꯝꯖꯤꯕꯟ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯔꯥꯝꯖꯤꯕꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯔꯥꯝꯖꯤꯕꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯝꯖꯤꯕꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r32-1",
+   "form": "hello",
+   "name": "ꯔꯥꯝꯖꯤꯕꯟ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯔꯥꯝꯖꯤꯕꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯔꯥꯝꯖꯤꯕꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯥꯝꯖꯤꯕꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r33-0",
+   "form": "hello",
+   "name": "ꯁꯤꯇꯥꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯁꯤꯇꯥꯔꯟꯖꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯁꯤꯇꯥꯔꯟꯖꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯤꯇꯥꯔꯟꯖꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r33-1",
+   "form": "hello",
+   "name": "ꯁꯤꯇꯥꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯁꯤꯇꯥꯔꯟꯖꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯁꯤꯇꯥꯔꯟꯖꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯁꯤꯇꯥꯔꯟꯖꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r34-0",
+   "form": "hello",
+   "name": "ꯃꯨꯅꯤꯔꯥꯝ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯃꯨꯅꯤꯔꯥꯝꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯃꯨꯅꯤꯔꯥꯝ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯨꯅꯤꯔꯥꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-r34-1",
+   "form": "hello",
+   "name": "ꯃꯨꯅꯤꯔꯥꯝ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯃꯨꯅꯤꯔꯥꯝꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯃꯨꯅꯤꯔꯥꯝ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯨꯅꯤꯔꯥꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-r35-0",
+   "form": "hello",
+   "name": "ꯁꯨꯀꯦꯟ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯁꯨꯀꯦꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯁꯨꯀꯦꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯀꯦꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r35-1",
+   "form": "hello",
+   "name": "ꯁꯨꯀꯦꯟ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯁꯨꯀꯦꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯁꯨꯀꯦꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯀꯦꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r36-0",
+   "form": "hello",
+   "name": "ꯁꯨꯗꯤꯔꯟꯖꯟ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯁꯨꯗꯤꯔꯟꯖꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯁꯨꯗꯤꯔꯟꯖꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯗꯤꯔꯟꯖꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r36-1",
+   "form": "hello",
+   "name": "ꯁꯨꯗꯤꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯁꯨꯗꯤꯔꯟꯖꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯁꯨꯗꯤꯔꯟꯖꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯁꯨꯗꯤꯔꯟꯖꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r37-0",
+   "form": "hello",
+   "name": "ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r37-1",
+   "form": "hello",
+   "name": "ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r38-0",
+   "form": "hello",
+   "name": "ꯗꯃꯣꯗꯣꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯗꯃꯣꯗꯣꯔꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯗꯃꯣꯗꯣꯔ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯗꯃꯣꯗꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r38-1",
+   "form": "hello",
+   "name": "ꯗꯃꯣꯗꯣꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯗꯃꯣꯗꯣꯔꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯗꯃꯣꯗꯣꯔ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯗꯃꯣꯗꯔꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-r39-0",
+   "form": "hello",
+   "name": "ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-r39-1",
+   "form": "hello",
+   "name": "ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "half": "keeps",
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  }
+ ]
+}

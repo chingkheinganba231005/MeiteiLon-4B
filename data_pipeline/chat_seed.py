@@ -149,10 +149,9 @@ EXTRA_NAMES = {"Ibohal": "ꯏꯕꯣꯍꯜ", "Iboyaima": "ꯏꯕꯣꯌꯥꯏꯃ�
 # (Singh, Devi, Chanu) at least 3 times, and that it has 3 to 57 times in all (median 17, in 370 MB): rare,
 # as are the names the told-name test finds every arm missing most (pilots/eval_told.py). None is one of
 # the names above or the test's, holds one, is held in one or is a near spelling of one, and none is in a
-# test file or the seed. In 86 of them the last letter joins the ending ꯅꯤ in one token, so that the model
-# has to write the name in other tokens than the user did to say "your name is X" (ꯖꯥꯃꯤꯅꯤ, ꯖꯥꯃꯤꯅꯤꯅꯤ); the
-# other 42 keep their tokens. Two of the first kind, then one of the second, in the order build_chat takes
-# them.
+# test file or the seed. In 86 of them the last letter joins the ending ꯅꯤ in one token (ꯖꯥꯃꯤꯅꯤ, ꯖꯥꯃꯤꯅꯤꯅꯤ),
+# which hides that letter when the user writes the name with ꯅꯤ; the other 42 keep their tokens. Two of the
+# first kind, then one of the second, in the order build_chat takes them.
 RARE_NAMES = ("ꯕꯤꯆꯨ", "ꯖꯥꯃꯤꯅꯤ", "ꯗꯤꯒꯕꯤꯖꯏ", "ꯂꯥꯂꯝꯅꯤ", "ꯄꯨꯁ꯭ꯄꯔꯥꯅꯤ", "ꯕꯤꯔꯆꯟꯗ꯭ꯔ", "ꯁꯣꯅꯥꯝꯅꯤ", "ꯁꯨꯕꯥꯁꯤꯅꯤ", "ꯅꯟꯗꯟ",
               "ꯅꯤꯁꯤꯀꯥꯟꯇꯥ", "ꯑꯆꯦꯕꯤ", "ꯔꯥꯖꯃꯨꯍꯣꯟ", "ꯁꯝꯃ꯭ꯚꯨ", "ꯅꯤꯇꯨ", "ꯀꯔꯝꯕꯤꯔ", "ꯇꯣꯟꯗꯣꯟꯕꯤ", "ꯑꯆꯧꯕꯤ", "ꯆꯟꯗ꯭ꯔꯖꯤꯠ",
               "ꯔꯥꯙꯥꯃꯅꯤ", "ꯁ꯭ꯕꯥꯇꯤ", "ꯁꯨꯔꯦꯟꯗ꯭ꯔ", "ꯃꯟꯗꯥꯀꯤꯅꯤ", "ꯄꯦꯔꯃꯤꯇꯥ", "ꯒꯤꯔꯤꯔꯥꯖ", "ꯑꯁꯥꯔꯥꯅꯤ", "ꯅꯤꯚꯥꯔꯥꯅꯤ",

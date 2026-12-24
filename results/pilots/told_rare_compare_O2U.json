@@ -1,0 +1,70 @@
+{
+ "call": {
+  "n": 80,
+  "right": {
+   "base": 12,
+   "other": 59,
+   "gained": 47,
+   "lost": 0,
+   "p": 0.0
+  },
+  "right_or_respelt": {
+   "base": 12,
+   "other": 60,
+   "gained": 48,
+   "lost": 0,
+   "p": 0.0
+  }
+ },
+ "myname": {
+  "n": 80,
+  "right": {
+   "base": 55,
+   "other": 60,
+   "gained": 9,
+   "lost": 4,
+   "p": 0.267
+  },
+  "right_or_respelt": {
+   "base": 55,
+   "other": 60,
+   "gained": 9,
+   "lost": 4,
+   "p": 0.267
+  }
+ },
+ "hello": {
+  "n": 80,
+  "right": {
+   "base": 43,
+   "other": 50,
+   "gained": 11,
+   "lost": 4,
+   "p": 0.118
+  },
+  "right_or_respelt": {
+   "base": 43,
+   "other": 50,
+   "gained": 11,
+   "lost": 4,
+   "p": 0.118
+  }
+ },
+ "all": {
+  "n": 240,
+  "right": {
+   "base": 110,
+   "other": 169,
+   "gained": 67,
+   "lost": 8,
+   "p": 0.0
+  },
+  "right_or_respelt": {
+   "base": 110,
+   "other": 170,
+   "gained": 68,
+   "lost": 8,
+   "p": 0.0
+  }
+ }
+}

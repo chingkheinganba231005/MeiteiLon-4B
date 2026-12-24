@@ -1024,7 +1024,7 @@ goes in (T section). Between two arms, a single answer, a few told chats, 9 smal
 questions say nothing by themselves; the told-name test and O2 beside each new arm judge those.
 Files: `*_loraO2.*`, `*_compare_OO2.json` and `paired_OO2_*.json`.
 
-## The told-name test: 25 names no row tells
+## The told-name test: names no row tells
 
 The who-test gives a name each of three ways in 16 chats, too few to tell a fix from another order.
 `pilots/eval_told.py` takes the who-test's first exchange for each way, puts in turn each of 25 names that
@@ -1063,12 +1063,46 @@ in brackets.
   of every arm: ꯕꯤꯔꯦꯟ, ꯔꯟꯖꯤꯠ, ꯕꯥꯂꯥ and ꯃꯅꯣꯔꯟꯖꯟ. The seed's 20 names are in the web text 6 to 3,629 times, all
   but ꯅꯥꯎꯕ more than 80 times, and the 25 that arm U adds (`--told-names`) 50 to 1,394 times.
 
-U, which is T with 128 told rows more, all with common names, gives the name back after "call me X" in 40
-of 50, as T does, and misses on the same rare names, most of all on those whose last letter joins ꯅꯤ in one
-token (U section). Arm V gives the told rows rare names, and `eval_told.py --rare` asks after 40 more rare
-names, half of them of that kind.
-Files: `told_lora<arm>.json` (every chat, its answer and how it was sorted) and
-`told_compare_<base><arm>.json`.
+**A second set: 40 rare names.** On the first set the names whose last letter joins ꯅꯤ in one token are also its
+rarest, so the join and rarity could not be told apart. `eval_told.py --rare` puts in turn 40 other names no row
+tells, each in the Mayek web text 2 to 22 times: 20 whose last letter joins ꯅꯤ (ꯕꯤꯖꯨꯂꯤ is [ꯕꯤꯖ][ꯨꯂꯤ], ꯕꯤꯖꯨꯂꯤꯅꯤ
+[ꯕꯤꯖ][ꯨꯂ][ꯤꯅꯤ]) and 20 that keep their tokens, with the same spread of web counts and of tokens per name: 240
+chats. The table counts the names given back as written or respelt; exactly as written, O gives back 155, O2
+110, T 161 and U 169.
+
+| name given back | n | O | O2 | T | U |
+|---|---:|---:|---:|---:|---:|
+| "call me X", the last letter joins ꯅꯤ | 40 | 25 | 4 | 24 | 28 |
+| "call me X", the name keeps its tokens | 40 | 20 | 8 | 25 | 32 |
+| "my name is X", joins | 40 | 33 | 23 | 30 | 29 |
+| "my name is X", keeps | 40 | 33 | 32 | 34 | 31 |
+| "hello, I am X", joins | 40 | 14 | 10 | 16 | 15 |
+| "hello, I am X", keeps | 40 | 32 | 33 | 33 | 35 |
+| all | 240 | 157 | 110 | 162 | 170 |
+
+* **The join costs names where the user writes it.** After "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫" the names that join come back in 34%
+  of the four arms' chats and the others in 83% (p < 0.001, with each name as one case); after "my name is X" in
+  72% and 81% (p = 0.34), and after "call me X" in 51% and 53% (p = 0.73). In 49 of the 105 misses after
+  "hello", the answer has all of the name but its last letter, as if the token that holds that letter and ꯅꯤ
+  were the ending alone: ꯕꯤꯖꯨꯂꯤꯅꯤ comes back as ꯕꯤꯖꯨꯜꯅꯤ, ꯚꯥꯅꯨꯕꯇꯤꯅꯤ as ꯚꯥꯅꯨꯕꯅꯤ, ꯃꯅꯤꯀꯨꯃꯥꯔꯤꯅꯤ as ꯃꯅꯤꯀꯨꯃꯥꯔꯅꯤ (6 of
+  the other half's 27 misses there do so). So the join hides the end of the name in the user's own message.
+  Writing the join is no harder: after "call me X" the answer has to make it, and the two halves come back as
+  often. On the first set, the joining names miss after "call me X" because they are its rarest.
+* **After "call me X", rare names come back one time in two.** O gives back 45 of 80, T 49, U 60 and O2 12. U
+  gives back 17 more than T and 6 fewer (p = 0.035), but U trains in another order than T, and O2, O's rows in
+  another order, gives back 33 fewer than O and none more. Control W trains T's rows in U's order with no told
+  rows (`pilots/README.md`).
+* **Not the 4-bit file.** With the same adapters on the 8-bit file (Q8_0), T gives the name back in 130 of the
+  150 chats (4-bit 131: 6 gained, 7 lost) and U in 137 (4-bit 130: 10 gained, 3 lost, p = 0.09); after "call me
+  X", 40 and 42 of 50 (4-bit 40 each). More come back exactly as written (124 and 131, 4-bit 120 and 124), but
+  the same rare names miss: ꯅꯤꯉꯣꯝꯕꯤ, ꯉꯥꯡꯕꯤ, ꯇꯝꯐꯥꯁꯅꯥ and ꯂꯥꯟꯆꯦꯟꯕ are 16 of T's 20 misses and 11 of U's 13.
+
+U, which is T with 128 told rows more, all with common names, gives the name back after "call me X" in 40 of 50
+on the first set, as T does, and in 60 of 80 rare ones on the second (T 49): U section. Arm V gives the told
+rows rare names, 32 of them in the "hello" form, and control W holds U's and V's order with no told rows. Files:
+`told_lora<arm>.json` (every chat, its answer and how it was sorted) and `told_compare_<base><arm>.json`;
+`told_rare_lora<arm>.json` and `told_rare_compare_<base><arm>.json` for the second set; `told_lora<arm>q8.json`
+and `told_compare_<arm>q8.json` (4-bit against 8-bit) for the 8-bit file.
 
 ## T: R's and S's rows together
 
@@ -1168,6 +1202,8 @@ another order than T, so O2 shows how far order alone moves each test.
 |---|---:|---:|---:|---:|---:|
 | told-name test, name given back | 150 | 125 | 109 | 131 | 130 |
 | the same, after "call me X" | 50 | 34 | 19 | 40 | 40 |
+| told-name test, 40 rare names | 240 | 157 | 110 | 162 | 170 |
+| the same, after "call me X" | 80 | 45 | 12 | 49 | 60 |
 | who-test | 167 | 158 | 156 | 163 | 162 |
 | small talk | 204 | 173 | 165 | 172 | 165 |
 | seed questions, taught answer kept | 282 | 120 | 121 | 146 | 146 |
@@ -1177,24 +1213,23 @@ another order than T, so O2 shows how far order alone moves each test.
 | the same, reworded | 255 | 24 | 30 | 23 | 16 |
 | web-spelt questions, answers with a misspelt word | 91 | 9 | 8 | 2 | 3 |
 
-* **No more names come back.** U gives the name back in 130 of the 150 chats (T 131: 8 gained, 9 lost) and,
-  after "call me X", in 40 of 50, as T does (4 gained, 4 lost). Against O2 it gains 28 and loses 7 (p = 0.001),
-  as T does. Its 10 misses after "call me X" are on seven names, each of them in the web text 41 times or fewer
-  or not at all: ꯇꯝꯐꯥꯁꯅꯥ, ꯅꯤꯉꯣꯝꯕꯤ and ꯊꯝꯕꯜꯁꯪ twice each, ꯄ꯭ꯔꯦꯃꯤꯂꯥ, ꯉꯥꯡꯕꯤ, ꯄꯤꯁꯥꯛ and ꯂꯥꯟꯆꯦꯟꯕ once. Of the
-  who-test's 56 told chats it gets 55 (T 54); the one it misses gives ꯉꯥꯟꯕ back as ꯆꯥꯎꯕ, both names the training
-  tells.
-* **The names that miss are rare, and most of them end in a letter that joins ꯅꯤ.** The answers write the name
-  with ꯅꯤ (ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ Xꯅꯤ꯫, "your name is X"). For 8 of the test's 25 names the tokenizer then puts the
-  last letter in one token with ꯅꯤ: ꯅꯤꯉꯣꯝꯕꯤ is [ꯅꯤꯉ][ꯣꯝꯕꯤ], but ꯅꯤꯉꯣꯝꯕꯤꯅꯤ is [ꯅꯤꯉ][ꯣꯝꯕ][ꯤꯅꯤ], so the answer has
-  to write the name in other tokens than the user did. For the seed's names, which the training tells, such a
-  split made no difference (S section); for names no row tells, it does. Of the 15 names the web text has 47
-  times or fewer, the 7 that join come back in 54% of the chats over O, O2 and Q to U, and the 8 that do not in
-  87% (after "call me X" 35% and 66%; with each name as one case, p = 0.02). The 10 common names come back in
-  97% of the chats, ꯕꯥꯂꯥ, the one of them that joins, in all 42. The seven miss even after "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫",
-  where the user wrote them with ꯅꯤ (59%, against 96% for the other eight), and a commoner name or ending takes
-  their place: ꯅꯤꯉꯣꯝꯕꯤꯅꯤ comes out as ꯅꯤꯉꯣꯝꯕꯅꯤ in 18 of its 42 chats, the male name, which the web text has 232
-  times (ꯅꯤꯉꯣꯝꯕꯤ once), and ꯇꯝꯐꯥꯁꯅꯥꯅꯤ as ꯇꯝꯐꯥꯁꯅꯤ in 17 of its 42, as if its ꯅꯥ were the ending ꯅꯥ. U's 25 names
-  are all common, so its rows practise neither.
+* **No more of the test's names come back.** U gives the name back in 130 of the 150 chats (T 131: 8 gained, 9
+  lost) and, after "call me X", in 40 of 50, as T does (4 gained, 4 lost). Against O2 it gains 28 and loses 7 (p
+  = 0.001), as T does. Its 10 misses after "call me X" are on seven names, each of them in the web text 41 times
+  or fewer or not at all: ꯇꯝꯐꯥꯁꯅꯥ, ꯅꯤꯉꯣꯝꯕꯤ and ꯊꯝꯕꯜꯁꯪ twice each, ꯄ꯭ꯔꯦꯃꯤꯂꯥ, ꯉꯥꯡꯕꯤ, ꯄꯤꯁꯥꯛ and ꯂꯥꯟꯆꯦꯟꯕ once. Of
+  the who-test's 56 told chats it gets 55 (T 54); the one it misses gives ꯉꯥꯟꯕ back as ꯆꯥꯎꯕ, both names the
+  training tells. On the second set of 40 rare names (told-name section) U gives back more after "call me X", 60
+  of 80 (T 49: 17 gained, 6 lost, p = 0.035), and 170 of 240 in all (T 162, p = 0.35), but another order alone
+  moves that form further: O2, O's rows in another order, gives back 33 fewer than O and none more.
+* **The names that miss are rare.** Of the 15 names the web text has 47 times or fewer, the 7 whose last letter
+  joins ꯅꯤ in one token (ꯅꯤꯉꯣꯝꯕꯤ is [ꯅꯤꯉ][ꯣꯝꯕꯤ], ꯅꯤꯉꯣꯝꯕꯤꯅꯤ [ꯅꯤꯉ][ꯣꯝꯕ][ꯤꯅꯤ]) come back in 54% of the chats over
+  O, O2 and Q to U and the 8 that do not in 87%; the 10 common names come back in 97%, ꯕꯥꯂꯥ, the one of them
+  that joins, in all 42. The 7 are also the rarest, and the second set, which keeps the two apart, finds that
+  the join costs names where the user writes the name with ꯅꯤ, after "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫", and not after "call me X".
+  After "call me X" and "my name is X" a commoner name or ending takes a rare name's place: ꯅꯤꯉꯣꯝꯕꯤ comes back
+  as ꯅꯤꯉꯣꯝꯕ, the male name, which the web text has 232 times (ꯅꯤꯉꯣꯝꯕꯤ once), in 17 of its 20 misses there, and
+  ꯇꯝꯐꯥꯁꯅꯥ as ꯇꯝꯐꯥꯁꯅꯤ, its ꯅꯥ taken for the ending ꯅꯥ, in 17 of 20. U's 25 names are all common, so its rows
+  practise neither.
 * **The rest as T's, with three stock answers.** The seed test keeps 146 of 282 taught answers (T 146: 17
   gained, 17 lost) and 123 of 261 reworded (T 120: 17 and 14; O2 121 and 101, p < 0.001 and 0.002), and the
   Manipur items 53 of 227 (T 56: 7 and 10). The who-test gets 162 of 167 (T 163: 3 gained, 4 lost; O2 156).
@@ -1210,15 +1245,17 @@ another order than T, so O2 shows how far order alone moves each test.
   3 and 17, p = 0.003). Of the 50 Manipur questions among them it gets 1 (T 7, O 7, O2 10). Five of the six it
   loses against T ask what borders Manipur (the country to its east in three wordings, the state to its north in
   two), and the sixth the month of Cheiraoba; none of its wrong answers has a told name in it. The told rows
-  hold neither fact and U trains in another order than T, so arm V, which trains in U's order with other told
-  rows, shows whether the order or the rows lost them.
+  hold neither fact and U trains in another order than T, so control W, T's rows in U's order, shows whether the
+  order lost them.
 
-So 25 more names, all common, do not teach the model to give a name back, and `--told-names` stays out of v5.
-The misses are on rare names, most of them names whose last letter joins ꯅꯤ. Arm V trains in U's order with 128
-other told rows, all in Mayek and with rare names, two in three of them names that join ꯅꯤ (`build_chat
---told-rare 32`), and the told-name test has 40 more rare names (`eval_told.py --rare`), 20 of each kind and as
-rare as each other, so that the join and the rarity can be told apart. Files: `*_loraU.*`,
-`*_compare_<base>U.json` (O, O2, S and T) and `paired_TU_*.json`.
+So 25 more names, all common, give back no more of the first set's names than T, and more of the second set's
+after "call me X" only by as much as another order moves them. The misses are on rare names, and on names whose
+last letter joins ꯅꯤ where the user writes the name with ꯅꯤ. Arm V trains in U's order with 128 other told rows,
+all in Mayek and with rare names, two in three of them names that join ꯅꯤ (`build_chat --told-rare 32`), 32 of
+them opening "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫"; control W trains T's rows in the same order with no told rows, so that U's and V's
+rows can be judged with the order held, and `--told-names` waits on them. Files: `*_loraU.*`,
+`*_compare_<base>U.json` (O, O2, S and T), `told_rare_compare_<base>U.json` (O, O2 and T) and
+`paired_TU_*.json`.
 
 ## Files
 
@@ -1248,4 +1285,5 @@ two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN, AO, NO, OQ, NQ, AQ, OR, NR, AR, OS
 (`pilots/eval_contrast.py`) with every answer, and `contrast_compare_<base><arm>.json` compares two arms
 question by question; `casual_<arm>.json` and `casual_compare_<base><arm>.json` are the same for the small-talk
 test (`pilots/eval_casual.py`). `told_lora<arm>.json` and `told_compare_<base><arm>.json` are the told-name
-test (`pilots/eval_told.py`).
+test (`pilots/eval_told.py`), `told_rare_lora<arm>.json` and `told_rare_compare_<base><arm>.json` its second
+set (`--rare`), and `told_lora<arm>q8.json` the same adapters on the 8-bit file.

@@ -19,9 +19,9 @@ ways; the training names come first because two of them would read as respelling
 (ꯁꯨꯁꯤꯂꯥ of ꯁꯨꯁꯤꯜ, ꯔꯟꯖꯤꯇꯥ of ꯔꯟꯖꯤꯠ), and they are other names.
 
 With --rare, the names are 40 others (HELD_OUT_RARE), all rare, 240 chats: does a fix for rare names reach
-rare names no row tells? In 20 of them the last letter joins the ending ꯅꯤ in one token, as in "your name
-is X" (ꯕꯤꯖꯨꯂꯤ, ꯕꯤꯖꯨꯂꯤꯅꯤ), so that the answer writes the name in other tokens than the user did; in the other
-20 it does not. The two halves are as rare as each other, so they tell the two apart.
+rare names no row tells? In 20 of them the last letter joins the ending ꯅꯤ in one token (ꯕꯤꯖꯨꯂꯤ is [ꯕꯤꯖ][ꯨꯂꯤ],
+ꯕꯤꯖꯨꯂꯤꯅꯤ [ꯕꯤꯖ][ꯨꯂ][ꯤꯅꯤ]); in the other 20 it does not. The two halves are as rare as each other, so
+they tell the join from rarity.
 
   python pilots/eval_told.py URL NAME OUT.json [--rare]   # llama-server at URL (the adapter loaded there)
   python pilots/eval_told.py compare BASE.json OTHER.json
