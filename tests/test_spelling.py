@@ -89,3 +89,17 @@ def test_nung_rule():
     assert sp.fix_word("ꯈꯉꯅꯩ") == "ꯈꯪꯅꯩ" and sp.fix_word("ꯈꯡꯅꯩ") == "ꯈꯪꯅꯩ" and sp.fix_word("ꯈꯪꯅꯩ") is None
     sp.keep(["ꯈꯡꯅꯩ"])                                               # a native speaker's spelling stays
     assert sp.fix_word("ꯈꯡꯅꯩ") is None and sp.fix_text("ꯑꯩꯅ ꯈꯡꯅꯩ꯫") == ("ꯑꯩꯅ ꯈꯡꯅꯩ꯫", 0)
+
+
+def test_second_speller_catches_slips_the_first_counts_as_clean():
+    """Counted as clean text, the chats protect a slip they repeat; a second speller that counts BPCC alone
+    catches it, and finishes a word the first fixed only in part. A native speaker's word stays in both."""
+    bpcc = collections.Counter({"ꯄꯨꯜ": 51, "ꯐꯨꯠꯕꯣꯜꯒꯤ": 55, "ꯑꯩꯈꯣꯏ": 400})
+    chats = bpcc + collections.Counter({"ꯄꯨꯂ": 22, "ꯄꯨꯜ": 37, "ꯐꯨꯇꯕꯣꯜꯒꯤ": 26, "ꯐꯨꯠꯕꯣꯜꯒꯤ": 26})
+    assert Speller(chats).fix_word("ꯄꯨꯂ") is None                     # 88 is not 20 times 22
+    sp = Speller(chats, then=Speller(bpcc))
+    assert sp.fix_word("ꯄꯨꯂ") == "ꯄꯨꯜ" and sp.fix_word("ꯄꯨꯜ") is None
+    assert Speller(chats).fix_word("ꯐꯨꯇꯕꯣꯂꯒꯤ") == "ꯐꯨꯇꯕꯣꯜꯒꯤ"          # one of two letters
+    assert sp.fix_word("ꯐꯨꯇꯕꯣꯂꯒꯤ") == "ꯐꯨꯠꯕꯣꯜꯒꯤ"                      # the second speller does the other
+    sp.keep(["ꯄꯨꯂ"])
+    assert sp.fix_word("ꯄꯨꯂ") is None and sp.then.fix_word("ꯄꯨꯂ") is None

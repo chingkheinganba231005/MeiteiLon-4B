@@ -78,8 +78,13 @@ def nung(w: str) -> str:
 
 class Speller:
     def __init__(self, counts: collections.Counter, ratio: int = 20, common: int = 20, max_swaps: int = 3,
-                 nung: bool = False):
+                 nung: bool = False, then: Speller | None = None):
+        """`then`: a second speller that looks at each word as this one leaves it. Counting the IndicTrans2
+        chats as clean text finds right spellings that only the chats use, but a slip the chats repeat then
+        protects itself (ꯄꯨꯂ for ꯄꯨꯜ: 0 against 51 in BPCC, 22 against 88 with the chats); a second speller
+        that counts BPCC alone catches those."""
         self.counts, self.ratio, self.common, self.max_swaps, self.nung = counts, ratio, common, max_swaps, nung
+        self.then = then
         self._cache: dict[str, str | None] = {}
         # Stems ending in ꯥꯏ/ꯣꯏ or in a bare ꯥꯌ/ꯣꯌ (no vowel sign after the ꯌ), counted over all words.
         self._stems = collections.Counter()
@@ -116,13 +121,18 @@ class Speller:
             if best:
                 break
         best = best or (y if y != w else None)
+        if self.then:
+            best = self.then.fix_word(best or w) or best
         self._cache[w] = best
         return best
 
     def keep(self, words) -> None:
         """Never change these words (the native speaker's own spellings)."""
+        words = list(words)
         for w in words:
             self._cache[w] = None
+        if self.then:
+            self.then.keep(words)
 
     def fix_text(self, text: str) -> tuple[str, int]:
         n = 0

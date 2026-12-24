@@ -251,7 +251,9 @@ ways of the seed's own questions as more forms of them, and keeps one way of eac
 | questions after an earlier exchange (`chat_history`) | 2,999 | as the two rows joined | a one-turn question from `chat_mni`, `chat_seed` or `wiki_qa`, asked after an earlier exchange on another topic from the same sources. The apps send the last exchange with every new message, and the reply has to answer the new question |
 
 Rows sharing a word 8-gram with any evaluation set are dropped (10 rows), and so are
-conversations whose question matches a MayekQA general or Manipur question (53). Details
+conversations whose question matches a MayekQA general or Manipur question (53). Three `wiki_qa`
+rows stayed that ask MayekQA Manipur questions in other words (Ngari, Thabal Chongba, Paona
+Brajabashi; v4 answers all three wrong); from v5 the build drops such an article whole. Details
 on the conversation files: [`data_pipeline/chat/README.md`](../data_pipeline/chat/README.md).
 
 ## 4. Evaluation sets (MayekBench v0, `bench/build_eval_sets.py`)

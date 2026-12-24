@@ -622,3 +622,21 @@ def test_other_self():
         assert not pool_ok({**chat, "messages": [chat["messages"][0], {"role": "assistant", "content": said}]})
     # the user may name another assistant; only the assistant's own turns count
     assert pool_ok({**chat, "messages": [chat["messages"][0], {"role": "assistant", "content": "I am an AI assistant."}]})
+
+
+def test_heldout_articles_and_every_turn():
+    """A Wikipedia article one of whose questions is held out goes whole; the held-out set has MayekQA-para's
+    forms too, and every user turn is checked, not only the last."""
+    keys = B.heldout_keys(os.path.join(ROOT, "bench", "mayekqa.jsonl"), os.path.join(ROOT, "bench", "mayekqa_para.jsonl"))
+    assert B.qkey("ꯊꯥꯕꯜ ꯆꯣꯡꯕ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?") in keys and B.qkey("ꯊꯥꯕꯜ ꯆꯣꯡꯕ ꯀꯩꯅꯣ꯫") in keys   # MayekQA, para
+    assert B.qkey("ꯃꯥꯡꯖꯤꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?") not in keys
+    q = lambda i, text: B.row(i, "wiki_qa", "cc-by-sa-4.0", "wiki_qa", [{"role": "user", "content": text}], "ꯑꯃꯅꯤ꯫")
+    rows = [q("wiki-9-0", "ꯊꯥꯕꯜ ꯆꯣꯡꯕ ꯍꯥꯏꯕꯁꯤ ꯀꯩꯅꯣ?"), q("wiki-9-1", "ꯊꯥꯕꯜ ꯆꯣꯡꯕ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"), q("wiki-10-0", "ꯃꯥꯡꯖꯤꯡ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?")]
+    stats = collections.Counter()
+    assert [r["id"] for r in B.drop_heldout_articles(rows, keys, stats)] == ["wiki-10-0"]
+    assert stats["wiki_dropped_mayekqa"] == 2
+    chat = B.row("h", "chat_history", "x", "chat", [{"role": "user", "content": "ꯊꯥꯕꯜ ꯆꯣꯡꯕ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?"},
+                                                     {"role": "assistant", "content": "ꯖꯒꯣꯏꯅꯤ꯫"},
+                                                     {"role": "user", "content": "ꯑꯃꯨꯛ ꯍꯥꯏꯌꯨ꯫"}], "ꯍꯣꯏ꯫")
+    assert B.user_text(chat["prompt"]) == "ꯑꯃꯨꯛ ꯍꯥꯏꯌꯨ꯫"
+    assert any(B.qkey(t) in keys for t in B.user_turns(chat["prompt"]))

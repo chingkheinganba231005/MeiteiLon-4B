@@ -90,6 +90,17 @@ decided (`SFT_V5_ARGS`). What it does:
 
 **Knowledge ceilings** (above) and the v4 baselines in `results/`.
 
+**The v5 build, checked.** `build_chat` with `SFT_V5_ARGS` gives the same file every time (135,784 rows and
+1,357 for validation). Three MayekQA Manipur questions had reached its training rows: Ngari, Thabal Chongba
+and Paona Brajabashi each have a Wikipedia article whose two questions ask the same thing with the same
+answer, and the build dropped only the question asked word for word. The other one stayed, with its
+rewordings, its web-spelt copies and the history chats built from it: 10 rows, against one each in v4's
+data. v4 answers all three wrong, and of the 23 pilot arms only control O2 answers one (Ngari). The build
+now drops such an article whole before anything is copied from it, and checks every user turn of every
+row, not only the last, against MayekQA's questions and their MayekQA-para forms; no row of v5 asks one now. Articles that
+only state a fact MayekQA asks stay (the one on Thailand says Bangkok is its capital): Manipuri Wikipedia is
+in the pretraining text too, and of the six such items v4 answers one right (the state north of Manipur).
+
 ## Open data questions, and how each gets answered
 
 1. **The chat data mix (SFT v5).** CPU LoRA pilots on v4 (`pilots/`). Each arm adds one kind of row to the
@@ -304,7 +315,10 @@ decided (`SFT_V5_ARGS`). What it does:
    for ꯐꯪꯈꯤ (got). v5's answers break it 4,234 times, and outside alpaca_meiteilon and wiki_qa they have
    964 more of the slips the spelling fixer corrects there (full consonants for lonsum letters, ꯌ for ꯏ).
    `build_chat --fix-spelling` corrects both in every source, before the reworded questions get their
-   typing slips, and never changes a word the native speaker wrote; v5's answers then have neither.
+   typing slips, and never changes a word the native speaker wrote; v5's answers then have neither. Its
+   speller counts the IndicTrans2 chats as clean text, as v4's did, so a slip the chats repeat passed
+   (ꯄ꯭ꯔꯤꯟꯇ for ꯄ꯭ꯔꯤꯟꯠ, print, 338 times; ꯄꯨꯂ for ꯄꯨꯜ, pool; ꯖꯣꯌ for ꯖꯣꯏ, Joy); a second pass that counts BPCC
+   alone fixes 560 more words, and the answers now have no misspelling by either count.
    The gain is small: v4 breaks the rule in only 7 of the 27,960 words of its pilot test answers, having
    learnt it from the transliterated pretraining text, which follows it.
    It goes into `SFT_V5_ARGS` without a pilot: it changes spelling only, MayekQA's answers are English,

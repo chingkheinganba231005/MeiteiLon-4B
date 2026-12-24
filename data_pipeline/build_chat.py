@@ -108,11 +108,19 @@ skipped.
 wiki_qa's, before --reword adds its typing slips, and adds the NUNG rule (ꯪ after a bare letter, ꯡ after a
 vowel sign; data_pipeline/spelling.py). Without it the v5 mixture's answers break that rule 4,234 times,
 mostly in common verbs (ꯈꯡꯅꯩ for ꯈꯪꯅꯩ, I know), and have 964 misspelt words of the other kinds outside
-alpaca_meiteilon and wiki_qa; with it they have none of either. A word the native speaker wrote on a sheet
-is never changed, and the sentence-sheet rows are left as written.
+alpaca_meiteilon and wiki_qa; with it they have none of either. Its speller counts the IndicTrans2 chats as
+clean text, as v4's did, which finds right spellings that only the chats use but lets a slip the chats
+repeat pass; a second pass that counts BPCC alone catches those: ꯄ꯭ꯔꯤꯟꯇ for ꯄ꯭ꯔꯤꯟꯠ (print) 338 times, ꯄꯨꯂ for
+ꯄꯨꯜ (pool) 79, ꯖꯣꯌ for ꯖꯣꯏ (Joy), 560 words in all. A word the native speaker wrote on a sheet is never
+changed, and the sentence-sheet rows are left as written.
 
 Rows sharing a word 8-gram with an evaluation set are dropped, and so are chat rows whose question
-matches a MayekQA general or Manipur question (bench/mayekqa.jsonl).
+matches a MayekQA general or Manipur question (bench/mayekqa.jsonl), and rows with any user turn, after
+rewording, that is one of those questions or of their MayekQA-para forms. A Wikipedia article one of whose
+two questions is such a question goes whole, before anything is reworded or copied from it: its other
+question asks the same thing with the same answer (Ngari, Thabal Chongba and Paona Brajabashi; up to v5
+the build dropped only the question asked word for word, and kept the other, its rewordings and the
+history chats built from it).
 
 Usage:
   python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $MM_DATA/sft/sft_v4.jsonl
@@ -993,6 +1001,42 @@ def matches_heldout(en_question: str, heldout) -> bool:
     return False
 
 
+def qkey(text: str) -> str:
+    """A Mayek question as the held-out checks compare it: normalised, without its closing mark."""
+    return S.normalize(text).strip().rstrip("?꯫.!").strip()
+
+
+def heldout_keys(path: str, para_path: str) -> set[str]:
+    """The Mayek questions of MayekQA's general and Manipur items and of their MayekQA-para forms, as qkey."""
+    if not os.path.exists(path):
+        return set()
+    items = [json.loads(line) for line in open(path, encoding="utf-8")]
+    held = {x["id"] for x in items if x["cat"] in ("general", "manipur")}
+    keys = {qkey(x["q_mni"]) for x in items if x["id"] in held}
+    if os.path.exists(para_path):
+        keys |= {qkey(x["q_mni"]) for x in map(json.loads, open(para_path, encoding="utf-8")) if x.get("of") in held}
+    return keys
+
+
+_USER_TURN = re.compile(r"<\|im_start\|>user\n(.*?)<\|im_end\|>", re.S)
+
+
+def user_turns(prompt: str) -> list[str]:
+    """Every user turn of a rendered prompt."""
+    return _USER_TURN.findall(prompt)
+
+
+def drop_heldout_articles(rows: list[dict], keys: set[str], stats) -> list[dict]:
+    """Wikipedia rows without the articles one of whose questions is a held-out MayekQA question. An article's
+    two questions ask the same thing (ꯉꯥꯔꯤ ꯍꯥꯏꯕꯁꯤ ꯀꯔꯤꯅꯣ? and ꯉꯥꯔꯤ ꯑꯁꯤ ꯀꯔꯤꯅꯣ?) with the same answer, so both go,
+    before any row is reworded or copied from them."""
+    article = lambda r: r["id"].rsplit("-", 1)[0]
+    bad = {article(r) for r in rows if any(qkey(t) in keys for t in user_turns(r["prompt"]))}
+    kept = [r for r in rows if article(r) not in bad]
+    stats["wiki_dropped_mayekqa"] = len(rows) - len(kept)
+    return kept
+
+
 def ways_rows(ways: list[dict], reps: int, rng) -> list[dict]:
     """The native speaker's sentence sheet as translation rows (data_pipeline/ways.py), `reps` times each,
     each time with an instruction drawn from MT_WORDINGS."""
@@ -1043,6 +1087,7 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--chat", default=CHAT)
     ap.add_argument("--mayekqa", default=os.path.join(REPO, "bench", "mayekqa.jsonl"))
+    ap.add_argument("--mayekqa-para", default=os.path.join(REPO, "bench", "mayekqa_para.jsonl"))
     ap.add_argument("--alpaca-rows", type=int, default=36000)
     ap.add_argument("--mt-rows", type=int, default=30000, help="BPCC translation rows (v3 has 29,681: all of them)")
     ap.add_argument("--bpcc", default=os.path.join(os.environ.get("MM_DATA", ""), "parallel", "bpcc_train.jsonl"),
@@ -1087,7 +1132,8 @@ def main():
     stats = collections.Counter()
 
     rows, bpcc = load_base(args.base, args.alpaca_rows, args.mt_rows, rng, stats)
-    speller = Speller(clean_counts(args.bpcc, os.path.join(args.chat, "chat_mni.jsonl.gz")), nung=args.fix_spelling)
+    speller = Speller(clean_counts(args.bpcc, os.path.join(args.chat, "chat_mni.jsonl.gz")), nung=args.fix_spelling,
+                      then=Speller(clean_counts(args.bpcc), nung=True) if args.fix_spelling else None)
     if args.fix_spelling:
         speller.keep(w for t in native_texts(native, ways) for w in WORD.findall(t))
     fix_spelling(rows, speller, {"alpaca_meiteilon"}, stats)
@@ -1116,9 +1162,11 @@ def main():
     n_bp, n_pp = (int(x) for x in args.par_rows.split(","))
     rows += paragraph_rows(bpcc, keep_pool, n_bp, n_pp, rng)
     wiki = os.path.join(args.chat, "wiki_qa.jsonl.gz")
+    held_keys = heldout_keys(args.mayekqa, args.mayekqa_para)
     if os.path.exists(wiki):
-        rows += wiki_rows(wiki)
-        fix_spelling(rows, speller, {"wiki_qa"}, stats)
+        wrows = wiki_rows(wiki)
+        fix_spelling(wrows, speller, {"wiki_qa"}, stats)
+        rows += drop_heldout_articles(wrows, held_keys, stats)
     rows += history_rows(rows, args.history_rows, rng)
     if args.fix_spelling:
         fix_spelling(rows, speller, {r["source"] for r in rows} - {"alpaca_meiteilon", "wiki_qa", "native_ways"}, stats)
@@ -1145,15 +1193,15 @@ def main():
         rows += drill
 
     grams = eval_ngrams()
-    heldout_mni = {q for _, q in heldout}
     if web:
         from data_pipeline.paraphrase import web_spelling
-        heldout_mni |= {web_spelling(q, web) for q in heldout_mni}
+        held_keys |= {qkey(web_spelling(q, web)) for q in held_keys}
     test_ways = W.test_forms(ways)
     kept, by_source = [], collections.Counter()
     for r in rows:
         w = S.mayek_words(r["prompt"] + " " + r["completion"])
-        if any(" ".join(w[i:i + 8]) in grams for i in range(len(w) - 7)) or user_text(r["prompt"]).strip() in heldout_mni:
+        if any(" ".join(w[i:i + 8]) in grams for i in range(len(w) - 7)) or any(qkey(t) in held_keys
+                                                                                 for t in user_turns(r["prompt"])):
             stats["decontaminated"] += 1
             continue
         if test_ways and has_test_way(r, test_ways):
