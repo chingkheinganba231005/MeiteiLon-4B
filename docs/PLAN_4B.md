@@ -226,14 +226,16 @@ decided (`SFT_V5_ARGS`). What it does:
    Against O2, R's and S's gains on the taught answers as written hold where their new rows repeat an
    answer (p < 0.001 and 0.001), and their gains on the reworded ones do not. O2 keeps O's Manipur answers
    (45 of 227, O 41), so Q's and R's drops there (33 and 32) look like their own (p = 0.029 and 0.047
-   against O2); S has none (51). So `--web-spelling 0.25 --web-twins` goes into `SFT_V5_ARGS` if T, R's and
-   S's new rows together, keeps both gains, `--register-twins` too if T also keeps the Manipur answers, and
-   U adds each name dialog 16 times more with names the tests never use (`--told-names 16`). The told-name
-   test (`pilots/eval_told.py`) gives each way 50 times, with 25 names no training row tells. Told "call me
-   X", O, Q, R and S give the name back in 34 or 35 of 50 chats, M in 40, N in 17 and O2 in 19, so S's dip
-   on the who-test does not hold and O2's does; told the other ways, all but N give it back in 40 to 49.
-   Names the web text has 1 to 47 times come back in 62% of the chats, those it has 164 times or more in
-   94%, and every name the training tells but ꯅꯥꯎꯕ, U's included, is in it at least 50 times.
+   against O2); S has none (51). T, R's and S's new rows together, keeps both gains, has more of the taught
+   answers than either (146 of 282 as written and 120 of 261 reworded; O2 121 and 101, p < 0.001 and
+   0.009) and has the Manipur answers back (56 of 227), so its flags go into `SFT_V5_ARGS`:
+   `--register-twins --web-spelling 0.25 --web-twins`. U adds each name dialog 16 times more with names the
+   tests never use (`--told-names 16`). The told-name test (`pilots/eval_told.py`) gives each way 50 times,
+   with 25 names no training row tells. Told "call me X", O, Q, R and S give the name back in 34 or 35 of 50
+   chats, M and T in 40, N in 17 and O2 in 19, so S's dip on the who-test does not hold and O2's does; told
+   the other ways, all but N give it back in 40 to 49. Names the web text has 1 to 47 times come back in 62%
+   of the chats, those it has 164 times or more in 94%, and every name the training tells but ꯅꯥꯎꯕ, U's
+   included, is in it at least 50 times.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of

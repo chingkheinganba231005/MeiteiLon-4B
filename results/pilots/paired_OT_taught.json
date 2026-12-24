@@ -1,0 +1,82 @@
+{
+ "n": 50,
+ "arms": {
+  "loraO": {
+   "reworded_right": 28,
+   "right_as_written": 28,
+   "kept_when_reworded": 0.96
+  },
+  "loraO2": {
+   "reworded_right": 28,
+   "right_as_written": 30,
+   "kept_when_reworded": 0.93
+  },
+  "loraR": {
+   "reworded_right": 29,
+   "right_as_written": 30,
+   "kept_when_reworded": 0.97
+  },
+  "loraS": {
+   "reworded_right": 29,
+   "right_as_written": 30,
+   "kept_when_reworded": 0.97
+  },
+  "loraT": {
+   "reworded_right": 33,
+   "right_as_written": 33,
+   "kept_when_reworded": 1.0
+  }
+ },
+ "pairs": {
+  "loraO vs loraO2": {
+   "only loraO": 3,
+   "only loraO2": 3,
+   "sign_test_p": 1.0
+  },
+  "loraO vs loraR": {
+   "only loraO": 2,
+   "only loraR": 3,
+   "sign_test_p": 1.0
+  },
+  "loraO vs loraS": {
+   "only loraO": 1,
+   "only loraS": 2,
+   "sign_test_p": 1.0
+  },
+  "loraO vs loraT": {
+   "only loraO": 0,
+   "only loraT": 5,
+   "sign_test_p": 0.062
+  },
+  "loraO2 vs loraR": {
+   "only loraO2": 0,
+   "only loraR": 1,
+   "sign_test_p": 1.0
+  },
+  "loraO2 vs loraS": {
+   "only loraO2": 1,
+   "only loraS": 2,
+   "sign_test_p": 1.0
+  },
+  "loraO2 vs loraT": {
+   "only loraO2": 0,
+   "only loraT": 5,
+   "sign_test_p": 0.062
+  },
+  "loraR vs loraS": {
+   "only loraR": 1,
+   "only loraS": 1,
+   "sign_test_p": 1.0
+  },
+  "loraR vs loraT": {
+   "only loraR": 0,
+   "only loraT": 4,
+   "sign_test_p": 0.125
+  },
+  "loraS vs loraT": {
+   "only loraS": 0,
+   "only loraT": 4,
+   "sign_test_p": 0.125
+  }
+ }
+}

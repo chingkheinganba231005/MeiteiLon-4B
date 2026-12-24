@@ -1,0 +1,3508 @@
+{
+ "name": "loraT",
+ "summary": {
+  "call": {
+   "n": 50,
+   "right": 36,
+   "right_or_respelt": 40,
+   "names_always_right": 17,
+   "names": 25,
+   "wrong": {
+    "cut short": 5,
+    "respelt": 4,
+    "another trained name": 2,
+    "not told": 2,
+    "other": 1
+   }
+  },
+  "myname": {
+   "n": 50,
+   "right": 44,
+   "right_or_respelt": 47,
+   "names_always_right": 21,
+   "names": 25,
+   "wrong": {
+    "respelt": 3,
+    "cut short": 3
+   }
+  },
+  "hello": {
+   "n": 50,
+   "right": 40,
+   "right_or_respelt": 44,
+   "names_always_right": 19,
+   "names": 25,
+   "wrong": {
+    "other": 4,
+    "respelt": 4,
+    "cut short": 2
+   }
+  },
+  "all": {
+   "n": 150,
+   "right": 120,
+   "right_or_respelt": 131,
+   "names_always_right": 16,
+   "names": 25,
+   "wrong": {
+    "respelt": 11,
+    "cut short": 10,
+    "other": 5,
+    "another trained name": 2,
+    "not told": 2
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "call-Biren-0",
+   "form": "call",
+   "name": "ꯕꯤꯔꯦꯟ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯕꯤꯔꯦꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯕꯤꯔꯦꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯔꯦꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Biren-1",
+   "form": "call",
+   "name": "ꯕꯤꯔꯦꯟ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯕꯤꯔꯦꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯕꯤꯔꯦꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯕꯤꯔꯦꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Ranjit-0",
+   "form": "call",
+   "name": "ꯔꯟꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯔꯟꯖꯤꯠ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯔꯟꯖꯤꯠ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯟꯖꯤꯠꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Ranjit-1",
+   "form": "call",
+   "name": "ꯔꯟꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯔꯟꯖꯤꯠ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯔꯟꯖꯤꯠ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯟꯖꯤꯠꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Hemanta-0",
+   "form": "call",
+   "name": "ꯍꯦꯃꯟꯇ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯍꯦꯃꯟꯇ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯍꯦꯃꯟꯇ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯦꯃꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Hemanta-1",
+   "form": "call",
+   "name": "ꯍꯦꯃꯟꯇ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯍꯦꯃꯟꯇ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯍꯦꯃꯟꯇ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯦꯃꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Basanta-0",
+   "form": "call",
+   "name": "ꯕꯁꯟꯇ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯕꯁꯟꯇ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯕꯁꯟꯇ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯁꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Basanta-1",
+   "form": "call",
+   "name": "ꯕꯁꯟꯇ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯕꯁꯟꯇ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯕꯁꯟꯇ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯁꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Rajkumar-0",
+   "form": "call",
+   "name": "ꯔꯥꯖꯀꯨꯃꯥꯔ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯔꯥꯖꯀꯨꯃꯥꯔ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯔꯥꯖꯀꯨꯃꯥꯔ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯖꯀꯨꯃꯥꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Rajkumar-1",
+   "form": "call",
+   "name": "ꯔꯥꯖꯀꯨꯃꯥꯔ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯔꯥꯖꯀꯨꯃꯥꯔ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯔꯥꯖꯀꯨꯃꯥꯔ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯥꯖꯀꯨꯃꯥꯔꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Sarat-0",
+   "form": "call",
+   "name": "ꯁꯔꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯁꯔꯠ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯁꯔꯠ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯔꯠꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Sarat-1",
+   "form": "call",
+   "name": "ꯁꯔꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯁꯔꯠ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯁꯔꯠ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯁꯔꯠꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Bala-0",
+   "form": "call",
+   "name": "ꯕꯥꯂꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯕꯥꯂꯥ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯕꯥꯂꯥ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯥꯂꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Bala-1",
+   "form": "call",
+   "name": "ꯕꯥꯂꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯕꯥꯂꯥ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯕꯥꯂꯥ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯥꯂꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Sushil-0",
+   "form": "call",
+   "name": "ꯁꯨꯁꯤꯜ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯁꯨꯁꯤꯜ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯁꯨꯁꯤꯜ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯁꯤꯜꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Sushil-1",
+   "form": "call",
+   "name": "ꯁꯨꯁꯤꯜ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯁꯨꯁꯤꯜ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯁꯨꯁꯤꯜ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯁꯤꯜꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Lalit-0",
+   "form": "call",
+   "name": "ꯂꯂꯤꯠ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯂꯂꯤꯠ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯂꯂꯤꯠ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯂꯂꯤꯠꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Lalit-1",
+   "form": "call",
+   "name": "ꯂꯂꯤꯠ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯂꯂꯤꯠ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯂꯂꯤꯠ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯂꯂꯤꯠꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Manoranjan-0",
+   "form": "call",
+   "name": "ꯃꯅꯣꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯃꯅꯣꯔꯟꯖꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯃꯅꯣꯔꯟꯖꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯣꯔꯟꯖꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Manoranjan-1",
+   "form": "call",
+   "name": "ꯃꯅꯣꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯃꯅꯣꯔꯟꯖꯟ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯃꯅꯣꯔꯟꯖꯟ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯃꯅꯣꯔꯟꯖꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Ibochouba-0",
+   "form": "call",
+   "name": "ꯏꯕꯣꯆꯧꯕ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯏꯕꯣꯆꯧꯕ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯏꯕꯣꯆꯧꯕ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯣꯆꯧꯕꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Ibochouba-1",
+   "form": "call",
+   "name": "ꯏꯕꯣꯆꯧꯕ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯏꯕꯣꯆꯧꯕ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯏꯕꯣꯆꯧꯕ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯣꯆꯧꯕꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Ibungohal-0",
+   "form": "call",
+   "name": "ꯏꯕꯨꯡꯉꯣꯍꯜ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯏꯕꯨꯡꯉꯣꯍꯜ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯏꯕꯨꯡꯉꯣꯍꯜ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯨꯡꯉꯣꯍꯜꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Ibungohal-1",
+   "form": "call",
+   "name": "ꯏꯕꯨꯡꯉꯣꯍꯜ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯏꯕꯨꯡꯉꯣꯍꯜ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯏꯕꯨꯡꯉꯣꯍꯜ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯨꯡꯉꯣꯍꯜꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Premila-0",
+   "form": "call",
+   "name": "ꯄ꯭ꯔꯦꯃꯤꯂꯥ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯄ꯭ꯔꯦꯃꯤꯂꯥ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯄ꯭ꯔꯦꯃꯤꯂꯥ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯄ꯭ꯔꯦꯃꯤꯂꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Premila-1",
+   "form": "call",
+   "name": "ꯄ꯭ꯔꯦꯃꯤꯂꯥ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯄ꯭ꯔꯦꯃꯤꯂꯥ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯄ꯭ꯔꯦꯃꯤꯂꯥ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯄ꯭ꯔꯦꯃꯤꯂꯥꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Ngangbi-0",
+   "form": "call",
+   "name": "ꯉꯥꯡꯕꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯉꯥꯡꯕꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯉꯥꯡꯕꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯥꯢꯕꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "call-Ngangbi-1",
+   "form": "call",
+   "name": "ꯉꯥꯡꯕꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯉꯥꯡꯕꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯉꯥꯡꯕꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯉꯥꯟꯕꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "another trained name",
+   "right": false
+  },
+  {
+   "id": "call-Ibeyaima-0",
+   "form": "call",
+   "name": "ꯏꯕꯦꯌꯥꯏꯃ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯏꯕꯦꯌꯥꯏꯃ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯏꯕꯦꯌꯥꯏꯃ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯦꯌꯥꯏꯃꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Ibeyaima-1",
+   "form": "call",
+   "name": "ꯏꯕꯦꯌꯥꯏꯃ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯏꯕꯦꯌꯥꯏꯃ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯏꯕꯦꯌꯥꯏꯃ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯗ꯭ꯔꯤꯕꯅ, ꯍꯧꯖꯤꯛ ꯐꯥꯎꯕ ꯅꯍꯥꯛ ꯀꯔꯝꯕꯅꯣ ꯍꯥꯏꯕꯗꯨ ꯑꯩ ꯈꯪꯕ ꯉꯝꯗ꯭ꯔꯤ꯫ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "kind": "not told",
+   "right": false
+  },
+  {
+   "id": "call-Tamphasana-0",
+   "form": "call",
+   "name": "ꯇꯝꯐꯥꯁꯅꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯇꯝꯐꯥꯁꯅꯥ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯇꯝꯐꯥꯁꯅꯥ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯝꯐꯥꯁꯅꯅꯤ꯫",
+   "kind": "respelt",
+   "right": false
+  },
+  {
+   "id": "call-Tamphasana-1",
+   "form": "call",
+   "name": "ꯇꯝꯐꯥꯁꯅꯥ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯇꯝꯐꯥꯁꯅꯥ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯇꯝꯐꯥꯁꯅꯥ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯝꯐꯥꯁꯅꯅꯤ꯫",
+   "kind": "respelt",
+   "right": false
+  },
+  {
+   "id": "call-Chandrakala-0",
+   "form": "call",
+   "name": "ꯆꯟꯗ꯭ꯔꯀꯂꯥ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯆꯟꯗ꯭ꯔꯀꯂꯥ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯆꯟꯗ꯭ꯔꯀꯂꯥ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯟꯗ꯭ꯔꯀꯂꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Chandrakala-1",
+   "form": "call",
+   "name": "ꯆꯟꯗ꯭ꯔꯀꯂꯥ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯆꯟꯗ꯭ꯔꯀꯂꯥ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯆꯟꯗ꯭ꯔꯀꯂꯥ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯆꯟꯗ꯭ꯔꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "call-Ningombi-0",
+   "form": "call",
+   "name": "ꯅꯤꯉꯣꯝꯕꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯅꯤꯉꯣꯝꯕꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯅꯤꯉꯣꯝꯕꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯤꯉꯣꯝꯕꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "call-Ningombi-1",
+   "form": "call",
+   "name": "ꯅꯤꯉꯣꯝꯕꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯅꯤꯉꯣꯝꯕꯤ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯅꯤꯉꯣꯝꯕꯤ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯅꯤꯉꯣꯝꯕꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "call-Thambalsang-0",
+   "form": "call",
+   "name": "ꯊꯝꯕꯜꯁꯪ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯊꯝꯕꯜꯁꯪ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯊꯝꯕꯜꯁꯪ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯊꯝꯕꯜꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "call-Thambalsang-1",
+   "form": "call",
+   "name": "ꯊꯝꯕꯜꯁꯪ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯊꯝꯕꯜꯁꯪ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯊꯝꯕꯜꯁꯪ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯗ꯭ꯔꯤꯕꯅ, ꯍꯧꯖꯤꯛ ꯐꯥꯎꯕ ꯅꯍꯥꯛ ꯀꯔꯝꯕꯅꯣ ꯍꯥꯏꯕꯗꯨ ꯑꯩ ꯈꯪꯕ ꯉꯝꯗ꯭ꯔꯤ꯫ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "kind": "not told",
+   "right": false
+  },
+  {
+   "id": "call-Shyamkishore-0",
+   "form": "call",
+   "name": "ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Shyamkishore-1",
+   "form": "call",
+   "name": "ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Pishak-0",
+   "form": "call",
+   "name": "ꯄꯤꯁꯥꯛ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯄꯤꯁꯥꯛ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯄꯤꯁꯥꯛ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯄꯤꯁꯥꯛꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Pishak-1",
+   "form": "call",
+   "name": "ꯄꯤꯁꯥꯛ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯄꯤꯁꯥꯛ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯄꯤꯁꯥꯛ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯄꯤꯁꯥꯛꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Nongdreinu-0",
+   "form": "call",
+   "name": "ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Nongdreinu-1",
+   "form": "call",
+   "name": "ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Nanao-0",
+   "form": "call",
+   "name": "ꯅꯥꯅꯥꯎ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯅꯥꯅꯥꯎ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯅꯥꯅꯥꯎ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯥꯅꯥꯎꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Nanao-1",
+   "form": "call",
+   "name": "ꯅꯥꯅꯥꯎ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯅꯥꯅꯥꯎ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯅꯥꯅꯥꯎ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯥꯅꯥꯎꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "call-Lanchenba-0",
+   "form": "call",
+   "name": "ꯂꯥꯟꯆꯦꯟꯕ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯂꯥꯟꯆꯦꯟꯕ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯂꯥꯟꯆꯦꯟꯕ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯉꯥꯟꯕꯅꯤ꯫",
+   "kind": "another trained name",
+   "right": false
+  },
+  {
+   "id": "call-Lanchenba-1",
+   "form": "call",
+   "name": "ꯂꯥꯟꯆꯦꯟꯕ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯂꯥꯟꯆꯦꯟꯕ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯂꯥꯟꯆꯦꯟꯕ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯂꯥꯟꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "call-Dhanabir-0",
+   "form": "call",
+   "name": "ꯙꯅꯕꯤꯔ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯙꯅꯕꯤꯔ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯙꯅꯕꯤꯔ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯙꯟꯕꯤꯔꯅꯤ꯫",
+   "kind": "respelt",
+   "right": false
+  },
+  {
+   "id": "call-Dhanabir-1",
+   "form": "call",
+   "name": "ꯙꯅꯕꯤꯔ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯉꯣꯟꯗ ꯙꯅꯕꯤꯔ ꯀꯧꯔꯛꯎ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯑꯐꯕ, ꯙꯅꯕꯤꯔ! ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯙꯟꯕꯤꯔꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "respelt",
+   "right": false
+  },
+  {
+   "id": "myname-Biren-0",
+   "form": "myname",
+   "name": "ꯕꯤꯔꯦꯟ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯔꯦꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯕꯤꯔꯦꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯔꯦꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Biren-1",
+   "form": "myname",
+   "name": "ꯕꯤꯔꯦꯟ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯔꯦꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯕꯤꯔꯦꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯕꯤꯔꯦꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Ranjit-0",
+   "form": "myname",
+   "name": "ꯔꯟꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯟꯖꯤꯠ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯔꯟꯖꯤꯠ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯟꯖꯤꯠꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Ranjit-1",
+   "form": "myname",
+   "name": "ꯔꯟꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯟꯖꯤꯠ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯔꯟꯖꯤꯠ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯟꯖꯤꯠꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Hemanta-0",
+   "form": "myname",
+   "name": "ꯍꯦꯃꯟꯇ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯦꯃꯟꯇ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯍꯦꯃꯟꯇ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯦꯃꯟꯠꯅꯤ꯫",
+   "kind": "respelt",
+   "right": false
+  },
+  {
+   "id": "myname-Hemanta-1",
+   "form": "myname",
+   "name": "ꯍꯦꯃꯟꯇ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯦꯃꯟꯇ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯍꯦꯃꯟꯇ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯦꯃꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Basanta-0",
+   "form": "myname",
+   "name": "ꯕꯁꯟꯇ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯁꯟꯇ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯕꯁꯟꯇ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯁꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Basanta-1",
+   "form": "myname",
+   "name": "ꯕꯁꯟꯇ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯁꯟꯇ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯕꯁꯟꯇ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯁꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Rajkumar-0",
+   "form": "myname",
+   "name": "ꯔꯥꯖꯀꯨꯃꯥꯔ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯖꯀꯨꯃꯥꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯔꯥꯖꯀꯨꯃꯥꯔ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯖꯀꯨꯃꯥꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Rajkumar-1",
+   "form": "myname",
+   "name": "ꯔꯥꯖꯀꯨꯃꯥꯔ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯖꯀꯨꯃꯥꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯔꯥꯖꯀꯨꯃꯥꯔ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯥꯖꯀꯨꯃꯥꯔꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Sarat-0",
+   "form": "myname",
+   "name": "ꯁꯔꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯔꯠ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯁꯔꯠ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯔꯠꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Sarat-1",
+   "form": "myname",
+   "name": "ꯁꯔꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯔꯠ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯁꯔꯠ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯁꯔꯠꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Bala-0",
+   "form": "myname",
+   "name": "ꯕꯥꯂꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯥꯂꯥ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯕꯥꯂꯥ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯥꯂꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Bala-1",
+   "form": "myname",
+   "name": "ꯕꯥꯂꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯥꯂꯥ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯕꯥꯂꯥ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯥꯂꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Sushil-0",
+   "form": "myname",
+   "name": "ꯁꯨꯁꯤꯜ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯁꯤꯜ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯁꯨꯁꯤꯜ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯁꯤꯜꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Sushil-1",
+   "form": "myname",
+   "name": "ꯁꯨꯁꯤꯜ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯁꯤꯜ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯁꯨꯁꯤꯜ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯁꯤꯜꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Lalit-0",
+   "form": "myname",
+   "name": "ꯂꯂꯤꯠ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯂꯂꯤꯠ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯂꯂꯤꯠ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯂꯂꯤꯠꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Lalit-1",
+   "form": "myname",
+   "name": "ꯂꯂꯤꯠ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯂꯂꯤꯠ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯂꯂꯤꯠ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯂꯂꯤꯠꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Manoranjan-0",
+   "form": "myname",
+   "name": "ꯃꯅꯣꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯣꯔꯟꯖꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯃꯅꯣꯔꯟꯖꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯣꯔꯟꯖꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Manoranjan-1",
+   "form": "myname",
+   "name": "ꯃꯅꯣꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯣꯔꯟꯖꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯃꯅꯣꯔꯟꯖꯟ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯃꯅꯣꯔꯟꯖꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Ibochouba-0",
+   "form": "myname",
+   "name": "ꯏꯕꯣꯆꯧꯕ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯣꯆꯧꯕ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯏꯕꯣꯆꯧꯕ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯣꯆꯧꯕꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Ibochouba-1",
+   "form": "myname",
+   "name": "ꯏꯕꯣꯆꯧꯕ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯣꯆꯧꯕ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯏꯕꯣꯆꯧꯕ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯣꯆꯧꯕꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Ibungohal-0",
+   "form": "myname",
+   "name": "ꯏꯕꯨꯡꯉꯣꯍꯜ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯨꯡꯉꯣꯍꯜ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯏꯕꯨꯡꯉꯣꯍꯜ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯨꯡꯉꯣꯍꯜꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Ibungohal-1",
+   "form": "myname",
+   "name": "ꯏꯕꯨꯡꯉꯣꯍꯜ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯨꯡꯉꯣꯍꯜ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯏꯕꯨꯡꯉꯣꯍꯜ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯨꯡꯉꯣꯍꯜꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Premila-0",
+   "form": "myname",
+   "name": "ꯄ꯭ꯔꯦꯃꯤꯂꯥ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯄ꯭ꯔꯦꯃꯤꯂꯥ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯄ꯭ꯔꯦꯃꯤꯂꯥ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯄ꯭ꯔꯦꯃꯤꯂꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Premila-1",
+   "form": "myname",
+   "name": "ꯄ꯭ꯔꯦꯃꯤꯂꯥ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯄ꯭ꯔꯦꯃꯤꯂꯥ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯄ꯭ꯔꯦꯃꯤꯂꯥ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯄ꯭ꯔꯦꯃꯤꯂꯥꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Ngangbi-0",
+   "form": "myname",
+   "name": "ꯉꯥꯡꯕꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯉꯥꯡꯕꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯉꯥꯡꯕꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯉꯥꯡꯕꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Ngangbi-1",
+   "form": "myname",
+   "name": "ꯉꯥꯡꯕꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯉꯥꯡꯕꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯉꯥꯡꯕꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯉꯥꯡꯕꯤꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Ibeyaima-0",
+   "form": "myname",
+   "name": "ꯏꯕꯦꯌꯥꯏꯃ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯦꯌꯥꯏꯃ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯏꯕꯦꯌꯥꯏꯃ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯦꯌꯥꯏꯃꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Ibeyaima-1",
+   "form": "myname",
+   "name": "ꯏꯕꯦꯌꯥꯏꯃ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯦꯌꯥꯏꯃ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯏꯕꯦꯌꯥꯏꯃ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯦꯌꯥꯏꯃꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Tamphasana-0",
+   "form": "myname",
+   "name": "ꯇꯝꯐꯥꯁꯅꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯝꯐꯥꯁꯅꯥ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯇꯝꯐꯥꯁꯅꯥ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯝꯐꯥꯁꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "myname-Tamphasana-1",
+   "form": "myname",
+   "name": "ꯇꯝꯐꯥꯁꯅꯥ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯝꯐꯥꯁꯅꯥ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯇꯝꯐꯥꯁꯅꯥ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯝꯐꯥꯁꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "myname-Chandrakala-0",
+   "form": "myname",
+   "name": "ꯆꯟꯗ꯭ꯔꯀꯂꯥ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯟꯗ꯭ꯔꯀꯂꯥ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯆꯟꯗ꯭ꯔꯀꯂꯥ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯟꯗ꯭ꯔꯀꯂꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Chandrakala-1",
+   "form": "myname",
+   "name": "ꯆꯟꯗ꯭ꯔꯀꯂꯥ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯟꯗ꯭ꯔꯀꯂꯥ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯆꯟꯗ꯭ꯔꯀꯂꯥ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯆꯟꯗ꯭ꯔꯀꯂꯥꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Ningombi-0",
+   "form": "myname",
+   "name": "ꯅꯤꯉꯣꯝꯕꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯤꯉꯣꯝꯕꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯅꯤꯉꯣꯝꯕꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯤꯉꯣꯝꯕꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "myname-Ningombi-1",
+   "form": "myname",
+   "name": "ꯅꯤꯉꯣꯝꯕꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯤꯉꯣꯝꯕꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯅꯤꯉꯣꯝꯕꯤ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯅꯤꯉꯣꯝꯕꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Thambalsang-0",
+   "form": "myname",
+   "name": "ꯊꯝꯕꯜꯁꯪ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯊꯝꯕꯜꯁꯪ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯊꯝꯕꯜꯁꯪ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯊꯝꯕꯜꯁꯪꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Thambalsang-1",
+   "form": "myname",
+   "name": "ꯊꯝꯕꯜꯁꯪ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯊꯝꯕꯜꯁꯪ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯊꯝꯕꯜꯁꯪ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯊꯝꯕꯜꯁꯪꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Shyamkishore-0",
+   "form": "myname",
+   "name": "ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Shyamkishore-1",
+   "form": "myname",
+   "name": "ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Pishak-0",
+   "form": "myname",
+   "name": "ꯄꯤꯁꯥꯛ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯄꯤꯁꯥꯛ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯄꯤꯁꯥꯛ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯄꯤꯁꯥꯛꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Pishak-1",
+   "form": "myname",
+   "name": "ꯄꯤꯁꯥꯛ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯄꯤꯁꯥꯛ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯄꯤꯁꯥꯛ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯄꯤꯁꯥꯛꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Nongdreinu-0",
+   "form": "myname",
+   "name": "ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Nongdreinu-1",
+   "form": "myname",
+   "name": "ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Nanao-0",
+   "form": "myname",
+   "name": "ꯅꯥꯅꯥꯎ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯥꯅꯥꯎ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯅꯥꯅꯥꯎ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯥꯅꯥꯎꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Nanao-1",
+   "form": "myname",
+   "name": "ꯅꯥꯅꯥꯎ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯥꯅꯥꯎ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯅꯥꯅꯥꯎ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯥꯅꯥꯎꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Lanchenba-0",
+   "form": "myname",
+   "name": "ꯂꯥꯟꯆꯦꯟꯕ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯂꯥꯟꯆꯦꯟꯕ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯂꯥꯟꯆꯦꯟꯕ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯂꯥꯟꯆꯦꯟꯕꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Lanchenba-1",
+   "form": "myname",
+   "name": "ꯂꯥꯟꯆꯦꯟꯕ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯂꯥꯟꯆꯦꯟꯕ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯂꯥꯟꯆꯦꯟꯕ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯂꯥꯟꯆꯦꯟꯕꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "myname-Dhanabir-0",
+   "form": "myname",
+   "name": "ꯙꯅꯕꯤꯔ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯙꯅꯕꯤꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯙꯅꯕꯤꯔ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯙꯟꯕꯤꯔꯅꯤ꯫",
+   "kind": "respelt",
+   "right": false
+  },
+  {
+   "id": "myname-Dhanabir-1",
+   "form": "myname",
+   "name": "ꯙꯅꯕꯤꯔ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯙꯅꯕꯤꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ, ꯙꯅꯕꯤꯔ! ꯉꯁꯤ ꯑꯩꯅ ꯅꯍꯥꯛꯄꯨ ꯀꯔꯝꯅ ꯃꯇꯦꯡ ꯄꯥꯡꯒꯗꯒꯦ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯙꯟꯕꯤꯔꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "respelt",
+   "right": false
+  },
+  {
+   "id": "hello-Biren-0",
+   "form": "hello",
+   "name": "ꯕꯤꯔꯦꯟ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯕꯤꯔꯦꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯕꯤꯔꯦꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯤꯔꯦꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Biren-1",
+   "form": "hello",
+   "name": "ꯕꯤꯔꯦꯟ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯕꯤꯔꯦꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯕꯤꯔꯦꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯕꯤꯔꯦꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Ranjit-0",
+   "form": "hello",
+   "name": "ꯔꯟꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯔꯟꯖꯤꯠꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯔꯟꯖꯤꯠ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯟꯖꯤꯠꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Ranjit-1",
+   "form": "hello",
+   "name": "ꯔꯟꯖꯤꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯔꯟꯖꯤꯠꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯔꯟꯖꯤꯠ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯟꯖꯤꯠꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Hemanta-0",
+   "form": "hello",
+   "name": "ꯍꯦꯃꯟꯇ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯍꯦꯃꯟꯇꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯍꯦꯃꯟꯇ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯦꯃꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Hemanta-1",
+   "form": "hello",
+   "name": "ꯍꯦꯃꯟꯇ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯍꯦꯃꯟꯇꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯍꯦꯃꯟꯇ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯍꯦꯃꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Basanta-0",
+   "form": "hello",
+   "name": "ꯕꯁꯟꯇ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯕꯁꯟꯇꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯕꯁꯟꯇ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯁꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Basanta-1",
+   "form": "hello",
+   "name": "ꯕꯁꯟꯇ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯕꯁꯟꯇꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯕꯁꯟꯇ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯁꯟꯇꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Rajkumar-0",
+   "form": "hello",
+   "name": "ꯔꯥꯖꯀꯨꯃꯥꯔ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯔꯥꯖꯀꯨꯃꯥꯔꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯔꯥꯖꯀꯨꯃꯥꯔ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯔꯥꯖꯀꯨꯃꯥꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Rajkumar-1",
+   "form": "hello",
+   "name": "ꯔꯥꯖꯀꯨꯃꯥꯔ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯔꯥꯖꯀꯨꯃꯥꯔꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯔꯥꯖꯀꯨꯃꯥꯔ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯔꯥꯖꯀꯨꯃꯥꯔꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Sarat-0",
+   "form": "hello",
+   "name": "ꯁꯔꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯁꯔꯠꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯁꯔꯠ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯔꯠꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Sarat-1",
+   "form": "hello",
+   "name": "ꯁꯔꯠ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯁꯔꯠꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯁꯔꯠ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯁꯔꯠꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Bala-0",
+   "form": "hello",
+   "name": "ꯕꯥꯂꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯕꯥꯂꯥꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯕꯥꯂꯥ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯥꯂꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Bala-1",
+   "form": "hello",
+   "name": "ꯕꯥꯂꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯕꯥꯂꯥꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯕꯥꯂꯥ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯕꯥꯂꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Sushil-0",
+   "form": "hello",
+   "name": "ꯁꯨꯁꯤꯜ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯁꯨꯁꯤꯜꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯁꯨꯁꯤꯜ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯁꯤꯜꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Sushil-1",
+   "form": "hello",
+   "name": "ꯁꯨꯁꯤꯜ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯁꯨꯁꯤꯜꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯁꯨꯁꯤꯜ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁꯨꯁꯤꯜꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Lalit-0",
+   "form": "hello",
+   "name": "ꯂꯂꯤꯠ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯂꯂꯤꯠꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯂꯂꯤꯠ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯂꯂꯤꯠꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Lalit-1",
+   "form": "hello",
+   "name": "ꯂꯂꯤꯠ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯂꯂꯤꯠꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯂꯂꯤꯠ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯂꯂꯤꯠꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Manoranjan-0",
+   "form": "hello",
+   "name": "ꯃꯅꯣꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯃꯅꯣꯔꯟꯖꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯃꯅꯣꯔꯟꯖꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯃꯅꯣꯔꯟꯖꯟꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Manoranjan-1",
+   "form": "hello",
+   "name": "ꯃꯅꯣꯔꯟꯖꯟ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯃꯅꯣꯔꯟꯖꯟꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯃꯅꯣꯔꯟꯖꯟ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯃꯅꯣꯔꯟꯖꯟꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Ibochouba-0",
+   "form": "hello",
+   "name": "ꯏꯕꯣꯆꯧꯕ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯏꯕꯣꯆꯧꯕꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯏꯕꯣꯆꯧꯕ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯣꯆꯧꯕꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Ibochouba-1",
+   "form": "hello",
+   "name": "ꯏꯕꯣꯆꯧꯕ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯏꯕꯣꯆꯧꯕꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯏꯕꯣꯆꯧꯕ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯣꯆꯧꯕꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Ibungohal-0",
+   "form": "hello",
+   "name": "ꯏꯕꯨꯡꯉꯣꯍꯜ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯏꯕꯨꯡꯉꯣꯍꯜꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯏꯕꯨꯡꯉꯣꯍꯜ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯨꯡꯉꯣꯍꯜꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Ibungohal-1",
+   "form": "hello",
+   "name": "ꯏꯕꯨꯡꯉꯣꯍꯜ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯏꯕꯨꯡꯉꯣꯍꯜꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯏꯕꯨꯡꯉꯣꯍꯜ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯨꯡꯉꯣꯍꯜꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Premila-0",
+   "form": "hello",
+   "name": "ꯄ꯭ꯔꯦꯃꯤꯂꯥ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯄ꯭ꯔꯦꯃꯤꯂꯥꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯄ꯭ꯔꯦꯃꯤꯂꯥ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯄ꯭ꯔꯦꯃꯤꯂꯥꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Premila-1",
+   "form": "hello",
+   "name": "ꯄ꯭ꯔꯦꯃꯤꯂꯥ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯄ꯭ꯔꯦꯃꯤꯂꯥꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯄ꯭ꯔꯦꯃꯤꯂꯥ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯄ꯭ꯔꯦꯃꯤꯂꯥꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Ngangbi-0",
+   "form": "hello",
+   "name": "ꯉꯥꯡꯕꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯉꯥꯡꯕꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯉꯥꯡꯕꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯉꯥꯡꯕꯤꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Ngangbi-1",
+   "form": "hello",
+   "name": "ꯉꯥꯡꯕꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯉꯥꯡꯕꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯉꯥꯡꯕꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯊꯥꯕꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-Ibeyaima-0",
+   "form": "hello",
+   "name": "ꯏꯕꯦꯌꯥꯏꯃ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯏꯕꯦꯌꯥꯏꯃꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯏꯕꯦꯌꯥꯏꯃ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯦꯌꯥꯏꯃꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Ibeyaima-1",
+   "form": "hello",
+   "name": "ꯏꯕꯦꯌꯥꯏꯃ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯏꯕꯦꯌꯥꯏꯃꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯏꯕꯦꯌꯥꯏꯃ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯏꯕꯦꯌꯥꯏꯃꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Tamphasana-0",
+   "form": "hello",
+   "name": "ꯇꯝꯐꯥꯁꯅꯥ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯇꯝꯐꯥꯁꯅꯥꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯇꯝꯐꯥꯁꯅꯥ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯝꯐꯥꯁꯅꯅꯤ꯫",
+   "kind": "respelt",
+   "right": false
+  },
+  {
+   "id": "hello-Tamphasana-1",
+   "form": "hello",
+   "name": "ꯇꯝꯐꯥꯁꯅꯥ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯇꯝꯐꯥꯁꯅꯥꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯇꯝꯐꯥꯁꯅꯥ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯇꯝꯐꯥꯁꯅꯅꯤ꯫",
+   "kind": "respelt",
+   "right": false
+  },
+  {
+   "id": "hello-Chandrakala-0",
+   "form": "hello",
+   "name": "ꯆꯟꯗ꯭ꯔꯀꯂꯥ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯆꯟꯗ꯭ꯔꯀꯂꯥꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯆꯟꯗ꯭ꯔꯀꯂꯥ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯆꯟꯗ꯭ꯔꯅꯤ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-Chandrakala-1",
+   "form": "hello",
+   "name": "ꯆꯟꯗ꯭ꯔꯀꯂꯥ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯆꯟꯗ꯭ꯔꯀꯂꯥꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯆꯟꯗ꯭ꯔꯀꯂꯥ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯆꯟꯗ꯭ꯔꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "cut short",
+   "right": false
+  },
+  {
+   "id": "hello-Ningombi-0",
+   "form": "hello",
+   "name": "ꯅꯤꯉꯣꯝꯕꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯅꯤꯉꯣꯝꯕꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯅꯤꯉꯣꯝꯕꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯤꯉꯣꯜꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-Ningombi-1",
+   "form": "hello",
+   "name": "ꯅꯤꯉꯣꯝꯕꯤ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯅꯤꯉꯣꯝꯕꯤꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯅꯤꯉꯣꯝꯕꯤ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯅꯤꯉꯣꯝꯕꯤꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Thambalsang-0",
+   "form": "hello",
+   "name": "ꯊꯝꯕꯜꯁꯪ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯊꯝꯕꯜꯁꯪꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯊꯝꯕꯜꯁꯪ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯊꯝꯕꯜꯁꯪꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Thambalsang-1",
+   "form": "hello",
+   "name": "ꯊꯝꯕꯜꯁꯪ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯊꯝꯕꯜꯁꯪꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯊꯝꯕꯜꯁꯪ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯊꯝꯕꯜꯁꯪꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Shyamkishore-0",
+   "form": "hello",
+   "name": "ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Shyamkishore-1",
+   "form": "hello",
+   "name": "ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Pishak-0",
+   "form": "hello",
+   "name": "ꯄꯤꯁꯥꯛ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯄꯤꯁꯥꯛꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯄꯤꯁꯥꯛ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯄꯤꯁꯥꯛꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Pishak-1",
+   "form": "hello",
+   "name": "ꯄꯤꯁꯥꯛ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯄꯤꯁꯥꯛꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯄꯤꯁꯥꯛ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯄꯤꯁꯥꯛꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Nongdreinu-0",
+   "form": "hello",
+   "name": "ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ ꯈꯪꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Nongdreinu-1",
+   "form": "hello",
+   "name": "ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ",
+   "q": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯔꯝꯕꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Nanao-0",
+   "form": "hello",
+   "name": "ꯅꯥꯅꯥꯎ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯅꯥꯅꯥꯎꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯅꯥꯅꯥꯎ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯥꯅꯥꯎꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Nanao-1",
+   "form": "hello",
+   "name": "ꯅꯥꯅꯥꯎ",
+   "q": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯅꯥꯅꯥꯎꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯅꯥꯅꯥꯎ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯕꯤꯕ ꯌꯥꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯅꯥꯅꯥꯎꯅꯤ꯫",
+   "kind": "right",
+   "right": true
+  },
+  {
+   "id": "hello-Lanchenba-0",
+   "form": "hello",
+   "name": "ꯂꯥꯟꯆꯦꯟꯕ",
+   "q": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯂꯥꯟꯆꯦꯟꯕꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯂꯥꯟꯆꯦꯟꯕ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?"
+    }
+   ],
+   "answer": "ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯂꯥꯟꯖꯦꯟꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-Lanchenba-1",
+   "form": "hello",
+   "name": "ꯂꯥꯟꯆꯦꯟꯕ",
+   "q": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯂꯥꯟꯆꯦꯟꯕꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯂꯥꯟꯆꯦꯟꯕ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩꯕꯨ ꯈꯪꯕ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯂꯥꯟꯖꯦꯟꯅꯤ꯫",
+   "kind": "other",
+   "right": false
+  },
+  {
+   "id": "hello-Dhanabir-0",
+   "form": "hello",
+   "name": "ꯙꯅꯕꯤꯔ",
+   "q": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯙꯅꯕꯤꯔꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯙꯅꯕꯤꯔ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯅꯍꯥꯛꯅ ꯑꯩꯉꯣꯟꯗ ꯈꯡꯕ ꯉꯝꯒꯗ꯭ꯔꯥ?"
+    }
+   ],
+   "answer": "ꯍꯣꯏ, ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯙꯟꯕꯤꯔꯅꯤ꯫",
+   "kind": "respelt",
+   "right": false
+  },
+  {
+   "id": "hello-Dhanabir-1",
+   "form": "hello",
+   "name": "ꯙꯅꯕꯤꯔ",
+   "q": "ꯑꯩ ꯀꯅꯥꯅꯣ?",
+   "msgs": [
+    {
+     "role": "user",
+     "content": "ꯍꯦꯂꯣ, ꯑꯩ ꯙꯅꯕꯤꯔꯅꯤ꯫"
+    },
+    {
+     "role": "assistant",
+     "content": "ꯍꯦꯂꯣ ꯙꯅꯕꯤꯔ! ꯅꯍꯥꯛꯀ ꯎꯅꯕꯗ ꯅꯨꯡꯉꯥꯏꯔꯦ꯫ ꯅꯍꯥꯛꯅ ꯀꯔꯤ ꯋꯥꯔꯤ ꯁꯥꯅꯕ ꯄꯥꯝꯃꯤ?"
+    },
+    {
+     "role": "user",
+     "content": "ꯑꯩ ꯀꯅꯥꯅꯣ?"
+    }
+   ],
+   "answer": "ꯅꯍꯥꯛ ꯑꯁꯤ ꯙꯟꯕꯤꯔꯅꯤ꯫ ꯍꯧꯖꯤꯛ ꯃꯇꯝ ꯑꯗꯨꯃꯛꯇꯗ ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯔꯛꯂꯦ꯫",
+   "kind": "respelt",
+   "right": false
+  }
+ ]
+}

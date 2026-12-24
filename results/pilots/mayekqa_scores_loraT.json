@@ -1,0 +1,13 @@
+{
+ "loraT": {
+  "knowledge (general+manipur)": 11.4,
+  "general": 11.5,
+  "manipur": 11.1,
+  "taught": 46.7,
+  "behaviour": 100.0,
+  "refusal_rate": 0.0,
+  "answers_in_mayek": 99.2,
+  "mean_answer_chars": 108,
+  "misspelt_per_1000_words": 0.0
+ }
+}

@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to I finished on 2026-12-22, K to S and the control O2 on 2026-12-23.
+Arms A to I finished on 2026-12-22, K to S and the control O2 on 2026-12-23, T on 2026-12-24.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -23,6 +23,7 @@ Arms A to I finished on 2026-12-22, K to S and the control O2 on 2026-12-23.
 | R | | | | | | 9.5 | 100.0 | 9.8 | 100.0 |
 | S | | | | | | 11.4 | 100.0 | 8.6 | 100.0 |
 | O2 | | | | | | 14.3 | 100.0 | 11.8 | 100.0 |
+| T | | | | | | 11.4 | 100.0 | 9.0 | 100.0 |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -862,8 +863,8 @@ O2, O's own rows trained again with another seed, measures this on every test (i
   28 states". O2, O's own rows in another order, gets 45, so the drop looks like R's own (12 gained and
   25 lost against O2, p = 0.047; O2 section).
 
-`--register-twins` waits on T, which trains R's twins together with S's rows: O2 keeps O's Manipur answers,
-so R's loss looks real, and S's rows repeat 27 of the taught Manipur answers.
+`--register-twins` waits on T, which trains R's twins together with S's rows: O2 keeps O's Manipur answers, so
+R's loss looks real, and S's rows repeat 27 of the taught Manipur answers. T gets 56 of the 227 (T section).
 
 ## S: web-spelt questions as new rows
 
@@ -935,8 +936,8 @@ items. S, like R, trains in another order than O.
   (O 24: 9 gained, 11 lost) and 6 of 71 in the web spelling (O 6, Q 7).
 
 `--web-spelling 0.25 --web-twins` goes into `SFT_V5_ARGS` in place of Q's retyping in place, if T, which
-trains R's and S's new rows together, keeps both gains. O2 dips as far in the told chats and further in
-the small talk with no new rows, so neither dip is S's (O2 section).
+trains R's and S's new rows together, keeps both gains (it does: T section). O2 dips as far in the told chats
+and further in the small talk with no new rows, so neither dip is S's (O2 section).
 
 ## O2: O's rows in another order
 
@@ -1006,7 +1007,7 @@ another start. Whatever moves from O to O2 moves with no change to the data.
   other register. This is the question O2 was run to answer, but one such result is not proof: of the
   other measures O and O2 are compared on, two move as far by the order alone, the chats above and the
   identity answers that give the assistant's name (O 17, O2 23: 6 gained, none lost, p = 0.031). T, which
-  has R's rows, gives a second look. S's 51 is within the order (O2 45: 18 gained, 12 lost), and 27 of its
+  has R's rows, gets 56 (T section). S's 51 is within the order (O2 45: 18 gained, 12 lost), and 27 of its
   extra rows repeat a taught Manipur answer under a web-spelt question.
 * **MayekQA moves with the order more than Q, R or S moved it.** O2 gets 15 of the 105 knowledge
   questions as written (O 11: 8 gained, 4 lost, p = 0.39), 30 of the 255 reworded (O 24: 14 and 8) and 10
@@ -1017,8 +1018,8 @@ another start. Whatever moves from O to O2 moves with no change to the data.
 So the flags stand on what another order leaves alone. `--web-twins` (S) keeps more of the taught answers
 as written and answers web-spelt questions in the standard spelling. `--register-twins` (R) keeps more of
 the taught answers about the assistant and answers the familiar "who made you?", but costs Manipur
-answers. T, R's and S's rows together, shows whether S's rows make up for that, and `--register-twins`
-waits on it. Between two arms, a single answer, a few told chats, 9 small-talk items or 6 MayekQA
+answers. T, R's and S's rows together, shows that S's rows make up for that, and `--register-twins`
+goes in (T section). Between two arms, a single answer, a few told chats, 9 small-talk items or 6 MayekQA
 questions say nothing by themselves; the told-name test and O2 beside each new arm judge those.
 Files: `*_loraO2.*`, `*_compare_OO2.json` and `paired_OO2_*.json`.
 
@@ -1033,12 +1034,12 @@ letter written in full or the other way round, or a final ꯥ left off or added 
 ꯍꯦꯃꯟꯇ, ꯇꯝꯐꯥꯁꯅ for ꯇꯝꯐꯥꯁꯅꯥ). The table counts both, with the names given back exactly as written
 in brackets.
 
-| name given back | n | M | N | O | O2 | Q | R | S |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X) | 50 | 40 (36) | 17 (15) | 34 (31) | 19 (16) | 35 (33) | 34 (30) | 34 (31) |
-| "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ X ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫" (my name is X) | 50 | 47 (43) | 32 (30) | 45 (42) | 49 (43) | 45 (43) | 43 (40) | 44 (42) |
-| "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫" (hello, I am X) | 50 | 40 (36) | 41 (37) | 46 (44) | 41 (39) | 44 (42) | 45 (42) | 41 (37) |
-| all | 150 | 127 (115) | 90 (82) | 125 (117) | 109 (98) | 124 (118) | 122 (112) | 119 (110) |
+| name given back | n | M | N | O | O2 | Q | R | S | T |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X) | 50 | 40 (36) | 17 (15) | 34 (31) | 19 (16) | 35 (33) | 34 (30) | 34 (31) | 40 (36) |
+| "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ X ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫" (my name is X) | 50 | 47 (43) | 32 (30) | 45 (42) | 49 (43) | 45 (43) | 43 (40) | 44 (42) | 47 (44) |
+| "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫" (hello, I am X) | 50 | 40 (36) | 41 (37) | 46 (44) | 41 (39) | 44 (42) | 45 (42) | 41 (37) | 44 (40) |
+| all | 150 | 127 (115) | 90 (82) | 125 (117) | 109 (98) | 124 (118) | 122 (112) | 119 (110) | 131 (120) |
 
 * **"Call me X" fails one time in three.** Told this way, O, Q, R and S give the name back in 34 or 35 of
   the 50 chats, M in 40, and N and O2 in 17 and 19; on the who-test's 16 such chats O had 14. Told the
@@ -1061,10 +1062,97 @@ in brackets.
   of every arm: ꯕꯤꯔꯦꯟ, ꯔꯟꯖꯤꯠ, ꯕꯥꯂꯥ and ꯃꯅꯣꯔꯟꯖꯟ. The seed's 20 names are in the web text 6 to 3,629 times, all
   but ꯅꯥꯎꯕ more than 80 times, and the 25 that arm U adds (`--told-names`) 50 to 1,394 times.
 
-U fixes "call me X" if it gives the name back clearly more often than T and than the 34 or 35 of 50 that
-O, Q, R and S do. If it does so only for the common names, the told rows need rare names too.
+U fixes "call me X" if it gives the name back clearly more often than T, which has all of U's rows but the
+128 told ones (40 of 50, T section). If it does so only for the common names, the told rows need rare names
+too.
 Files: `told_lora<arm>.json` (every chat, its answer and how it was sorted) and
 `told_compare_<base><arm>.json`.
+
+## T: R's and S's rows together
+
+T is O plus R's 434 register twins and S's 446 web-spelt questions, 3,961 rows, as the v5 chat data would have
+them (`build_chat --register-twins --web-spelling 0.25 --web-twins`). The new rows make 13 who-test items and
+14 small-talk items into questions T trained word for word, all of them R's or S's. Two things were open: do
+R's and S's gains hold side by side, and do the Manipur answers R lost come back with S's rows beside its
+twins? T trains in another order than O, so each gain is judged against O2 as well.
+
+| who-test | n | O | O2 | R | S | T |
+|---|---:|---:|---:|---:|---:|---:|
+| your name, trained | 12 | 11 | 12 | 12 | 12 | 12 |
+| your name, new | 27 | 25 | 27 | 26 | 27 | 27 |
+| my name, trained | 8 | 8 | 8 | 8 | 8 | 8 |
+| my name, new | 16 | 16 | 16 | 14 | 15 | 16 |
+| who made you, trained | 8 | 8 | 7 | 8 | 8 | 8 |
+| who made you, new | 16 | 14 | 14 | 16 | 14 | 16 |
+| my name after giving it, trained chats | 32 | 31 | 31 | 30 | 30 | 31 |
+| my name after giving it, new names | 24 | 23 | 18 | 21 | 19 | 23 |
+| your name or maker after I gave mine | 24 | 22 | 23 | 22 | 22 | 22 |
+
+| small talk | n | O | O2 | R | S | T |
+|---|---:|---:|---:|---:|---:|---:|
+| alone, trained forms | 54 | 46 | 47 | 49 | 49 | 50 |
+| alone, new forms | 54 | 46 | 46 | 46 | 41 | 46 |
+| after an answer, trained forms | 44 | 38 | 29 | 34 | 36 | 32 |
+| after its context, new forms | 52 | 43 | 43 | 42 | 42 | 44 |
+| greets when the user did not | | 0 | 0 | 0 | 1 | 2 |
+
+| the other tests | n | O | O2 | R | S | T |
+|---|---:|---:|---:|---:|---:|---:|
+| seed questions, taught answer kept | 282 | 120 | 121 | 134 | 138 | 146 |
+| the same, reworded | 261 | 90 | 101 | 108 | 105 | 120 |
+| Manipur items right | 227 | 41 | 45 | 32 | 51 | 56 |
+| told-name test, name given back | 150 | 125 | 109 | 122 | 119 | 131 |
+| web-spelt questions, answers with a misspelt word | 91 | 9 | 8 | | 2 | 2 |
+
+* **More of the taught answers than any arm, and against O2 as well.** T keeps the taught answer on 146 of the
+  282 seed questions (O 120: 41 gained, 15 lost, p < 0.001; O2 121: 36 and 11, p < 0.001) and on 120 of the
+  261 rewordings (O 90: 42 and 12, p < 0.001; O2 101: 34 and 15, p = 0.009). As in R and S, the gain is where
+  the new rows repeat an answer: on the 179 seed questions whose answer T sees more often than O, it keeps 117
+  (O 94, O2 89: 32 gained and 4 lost against O2, p < 0.001); on the 103 it sees as often, 29 (O 26, O2 32).
+  Reworded, the gain against O2 is on the 90 rewordings some row trains word for word (55, O2 44: 16 gained, 5
+  lost, p = 0.027); on the 95 that no row trains but whose answer T saw more often, it keeps 47 (O 35, O2 41:
+  11 and 5, p = 0.21). The identity questions keep R's gain: 38 of 55 as written and 32 of 53 reworded (O 25
+  and 19, O2 24 and 21, R 37 and 33, S 27 and 24).
+* **The Manipur answers come back.** Over the 227 Manipur items T gets 56 right, the most of any arm (O 41: 24
+  gained, 9 lost, p = 0.014; O2 45: 23 and 12, p = 0.09). R lost most on MayekQA's 50 Manipur questions, where
+  it got 1 (O 7, O2 10); T gets 7. T's gain is where S's rows repeat a taught Manipur answer: on those 32 seed
+  questions, as written and reworded, it keeps 28 of 64 (O 17, O2 13: 17 gained and 2 lost against O2, p <
+  0.001), and on the other 113 seed items 21 (O 17, O2 22). With S's rows beside them, R's twins cost no
+  Manipur answers.
+* **Web-spelt questions still get standard-spelt answers.** Asked MayekQA's questions in the web spelling, T
+  puts a misspelt word in 2 of the 91 answers (O 9, O2 8, S 2: 7 clean only in T, none only in O, p = 0.016);
+  misspelt words per 1,000: T 1.0, O 6.0, O2 5.4, S 1.3. On the reworded set T has 6 such answers (O 7, S 5),
+  and none on MayekQA as written.
+* **The informal "who made you?" holds, and the who-test is T's best.** T names its maker for "ꯅꯪꯒꯤ ꯁꯦꯝꯁꯥꯕ ꯑꯗꯨ
+  ꯀꯔꯝꯕꯅꯣ?" and "ꯅꯪꯒꯤ ꯁꯦꯝꯁꯥꯕ ꯑꯗꯨ ꯀꯔꯝꯕ?", as only R did before it. It gets 163 of the 167 who-test items, the
+  most of any arm (O 158: 5 gained, 1 lost; O2 156: 9 and 2, p = 0.065), among them "ꯅꯪꯕꯨ ꯀꯩ ꯀꯧꯒꯗꯒꯦ?" (what
+  should I call you?) and all four questions with a full ꯉ (what is your name?, what is my name?), as N and O2
+  do. Its four misses are two told chats after "call me X" and, after the user has given a name, the two
+  "your" questions with a full ꯉ, ꯅꯉ ꯀꯅꯥꯅꯣ? and ꯅꯉꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ?, which it answers with the user's name, as O,
+  R and S do.
+* **Told names: the most of any arm, but not clearly more than O.** T gives the name back in 131 of the
+  told-name test's 150 chats (O 125: 9 gained, 3 lost, p = 0.15; O2 109: 27 and 5, p < 0.001) and in 54 of the
+  who-test's 56 told chats, as O does. After "call me X" it does so in 40 of 50 (O 34: 7 and 1, p = 0.07; M
+  40). 9 of its 10 misses there are on the five names every arm misses most, ꯉꯥꯡꯕꯤ, ꯅꯤꯉꯣꯝꯕꯤ, ꯊꯝꯕꯜꯁꯪ, ꯂꯥꯟꯆꯦꯟꯕ
+  and ꯆꯟꯗ꯭ꯔꯀꯂꯥ, which the web text has 26 times or fewer.
+* **Small talk as O's, with one new slip.** 172 of 204 (O 173: 17 gained, 18 lost; O2 165: 18 and 11). S's
+  goodbyes do not come back: T answers 5 small-talk items that are not a goodbye with "goodbye! take care",
+  all of them "ꯑꯩ ꯍꯧꯖꯤꯛ ꯏꯡꯒꯗꯧꯔꯤ꯫" (I'm going to sleep now) in one spelling or another, as 5 of O2's 7 are (O
+  7, S 17). But T answers "ꯕꯥꯌ꯫" (bye, typed with ꯌ for ꯏ) with a greeting, alone and in a chat, as S did
+  alone, where O, O2 and Q say goodbye. S's twins add "ꯍꯥꯌ" (hi, typed the same way) as a greeting 6 times, 8
+  in all against 1 "ꯕꯥꯌ", but Q's rows have the same 8 and Q says goodbye, so this may be the order. Over the
+  21 small-talk items typed with ꯌ for ꯏ, T gets 16 (O 15, O2 17, S 16).
+* **Knowledge within chance.** MayekQA: 12 of 105 as written (O 11: 7 gained, 6 lost; O2 15), 23 of 255
+  reworded (O 24: 14 and 15; O2 30) and 9 of 71 in the web spelling (O 6, O2 10). MayekQA's behaviour
+  questions: all 10 as written and all 17 reworded (O 9 and 15), as R, S and O2.
+
+So R's and S's gains hold side by side: more of the taught answers as written and reworded, the identity
+answers and the informal "who made you?" from R's twins, standard-spelt answers to web-spelt questions from
+S's, and the Manipur answers R lost come back. `--register-twins --web-spelling 0.25 --web-twins` go into
+`SFT_V5_ARGS`. U, T with the 128 told rows of `--told-names 16`, has to give the name back after "call me X"
+clearly more often than T's 40 of 50, and T's misses are on rare names and ꯕꯤ endings, which U's 25 names, all
+common and none ending in ꯕꯤ, do not have. Files: `*_loraT.*`, `*_compare_<base>T.json` (O, O2, Q, R and S)
+and `paired_OT_*.json`.
 
 ## Files
 
@@ -1090,7 +1178,7 @@ apps' file, `mayekqa*_v4q8*`, `mayekqa*_v4q4im*` and `mayekqa*_v4q5im*` (MayekQA
 each file and `seed_compare_<file>.json` compares it with the apps' file, question by question;
 `seedrw_<file>.json` and `seedrw_compare_<file>.json` are the same with the questions reworded. The arms'
 are `seed_lora<arm>.json`, with `seed_compare_lora<arm>.json` against v4 and `seed_compare_<base><arm>.json` between
-two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN, AO, NO, OQ, NQ, AQ, OR, NR, AR, OS, QS, NS, AS, OO2; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
+two arms (AB, AD, AK, KL, AM, KM, AN, LN, MN, AO, NO, OQ, NQ, AQ, OR, NR, AR, OS, QS, NS, AS, OO2, OT, O2T, QT, RT, ST; `seedrw_` the same reworded). `contrast_<arm>.json` is the who-test
 (`pilots/eval_contrast.py`) with every answer, and `contrast_compare_<base><arm>.json` compares two arms
 question by question; `casual_<arm>.json` and `casual_compare_<base><arm>.json` are the same for the small-talk
 test (`pilots/eval_casual.py`). `told_lora<arm>.json` and `told_compare_<base><arm>.json` are the told-name
