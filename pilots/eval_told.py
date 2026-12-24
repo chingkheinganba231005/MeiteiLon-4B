@@ -18,7 +18,12 @@ other. A respelt name is mostly the name given back in another spelling, so the 
 ways; the training names come first because two of them would read as respellings of a held-out name
 (ꯁꯨꯁꯤꯂꯥ of ꯁꯨꯁꯤꯜ, ꯔꯟꯖꯤꯇꯥ of ꯔꯟꯖꯤꯠ), and they are other names.
 
-  python pilots/eval_told.py URL NAME OUT.json      # llama-server at URL (the adapter loaded there)
+With --rare, the names are 40 others (HELD_OUT_RARE), all rare, 240 chats: does a fix for rare names reach
+rare names no row tells? In 20 of them the last letter joins the ending ꯅꯤ in one token, as in "your name
+is X" (ꯕꯤꯖꯨꯂꯤ, ꯕꯤꯖꯨꯂꯤꯅꯤ), so that the answer writes the name in other tokens than the user did; in the other
+20 it does not. The two halves are as rare as each other, so they tell the two apart.
+
+  python pilots/eval_told.py URL NAME OUT.json [--rare]   # llama-server at URL (the adapter loaded there)
   python pilots/eval_told.py compare BASE.json OTHER.json
   python pilots/eval_told.py rescore OUT.json ...   # sort saved answers again with this file's rules
 """
@@ -44,6 +49,16 @@ HELD_OUT = {"Biren": ("ꯕꯤꯔꯦꯟ", 12105), "Ranjit": ("ꯔꯟꯖꯤꯠ", 1
             "Thambalsang": ("ꯊꯝꯕꯜꯁꯪ", 0), "Shyamkishore": ("ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ", 0), "Pishak": ("ꯄꯤꯁꯥꯛ", 0),
             "Nongdreinu": ("ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ", 0), "Nanao": ("ꯅꯥꯅꯥꯎ", 0), "Lanchenba": ("ꯂꯥꯟꯆꯦꯟꯕ", 0),
             "Dhanabir": ("ꯙꯅꯕꯤꯔ", 0)}
+# 40 rare names for --rare, mined from the Mayek web text as chat_seed.RARE_NAMES were (the word before
+# ꯁꯤꯡꯍ, ꯗꯦꯕꯤ or ꯆꯥꯅꯨ), each in it 2 to 22 times, none in the SFT data, none near a name the training or the
+# 25 above use or near another of the 40. In the first 20 the last letter joins ꯅꯤ in one token; in the
+# other 20 it does not. Both halves have the same spread of web counts and of tokens per name.
+HELD_OUT_RARE = ("ꯕꯤꯗ꯭ꯌꯂꯛꯁꯃꯤ", "ꯑꯦꯀꯥꯁꯤꯅꯤ", "ꯑꯀꯣꯏꯁꯅꯥ", "ꯔꯥꯙꯥꯄꯤꯌꯥꯔꯤ", "ꯕꯤꯙꯨꯃꯨꯈꯤ", "ꯕꯤꯖꯨꯂꯤ", "ꯚꯥꯅꯨꯕꯇꯤ", "ꯎꯔꯕꯥꯁꯤ",
+                 "ꯗꯃꯌꯦꯟꯇꯤ", "ꯔꯨꯄꯣꯕꯇꯤ", "ꯕ꯭ꯔꯖꯕꯤꯍꯥꯔꯤ", "ꯚꯥꯒ꯭ꯌꯁ꯭ꯔꯤ", "ꯏꯁꯩꯍꯟꯕꯤ", "ꯈꯨꯔꯥꯏꯂꯩꯃ", "ꯏꯃꯣꯆꯥꯕꯤ", "ꯑꯅꯦꯁ꯭ꯋꯔꯤ",
+                 "ꯃꯅꯤꯀꯨꯃꯥꯔꯤ", "ꯆꯤꯇ꯭ꯔꯃꯂꯥ", "ꯇꯤꯂꯥꯀꯦꯁꯣꯔꯤ", "ꯚꯨꯕꯅꯦꯁ꯭ꯋꯔꯤ",
+                 "ꯏꯕꯦꯊꯣꯏ", "ꯅꯣꯡꯊꯣꯟ", "ꯇꯣꯟꯖꯥꯑꯣ", "ꯀꯣꯛꯉꯥꯡ", "ꯔꯥꯙꯥꯃꯣꯍꯟ", "ꯅꯨꯡꯁꯤꯔꯩ", "ꯃꯅꯤꯆꯧ", "ꯍꯣꯃꯦꯁ꯭ꯋꯔ", "ꯁꯣꯔꯣꯖ",
+                 "ꯑꯣꯔꯁꯟꯖꯤꯠ", "ꯆꯥꯑꯣꯇꯣꯟ", "ꯒꯨꯅꯦꯁꯣꯔ", "ꯔꯥꯝꯖꯤꯕꯟ", "ꯁꯤꯇꯥꯔꯟꯖꯟ", "ꯃꯨꯅꯤꯔꯥꯝ", "ꯁꯨꯀꯦꯟ", "ꯁꯨꯗꯤꯔꯟꯖꯟ",
+                 "ꯅꯔꯦꯟꯗ꯭ꯔꯖꯤꯠ", "ꯗꯃꯣꯗꯣꯔ", "ꯚꯤꯁ꯭ꯅꯨꯀꯥꯟꯇ")
 TRAINED = sorted(set(CS.NAMES.values()) | set(CS.EXTRA_NAMES.values()) | set(CS.RARE_NAMES))
 LETTER = "\uabc0-\uabea\uabec\uabed"     # Mayek letters and signs: not ꯫ and not the digits
 LONSUM = str.maketrans("ꯛꯜꯝꯞꯟꯠꯡꯢ", "ꯀꯂꯃꯄꯅꯇꯉꯏ")
@@ -56,25 +71,30 @@ def form(first):
     return "hello" if first.startswith("ꯍꯦꯂꯣ") else "myname"
 
 
-def items():
+def items(rare=False):
     """The who-test's first exchange of each way of giving a name, with each held-out name in turn, then
-    two of the seed's who-am-I questions (the same rotation for every way)."""
+    two of the seed's who-am-I questions (the same rotation for every way). With rare, HELD_OUT_RARE's
+    names, each item marked with its half ("joins": the last letter joins ꯅꯤ in one token)."""
     d = json.load(open(CONTRAST, encoding="utf-8"))
     mine_q = sorted(d["taught"]["mine"])
     first = {}
     for x in d["items"]:
         if x["group"] == "told_new":
             first.setdefault(form(x["msgs"][0]["content"]), (x["msgs"][:2], x["expect"]))
+    names = ([(f"r{j:02d}", n) for j, n in enumerate(HELD_OUT_RARE)] if rare
+             else [(latin, name) for latin, (name, _) in HELD_OUT.items()])
     its = []
     for f in ("call", "myname", "hello"):
         ctx, old = first[f]
-        for j, (latin, (name, _)) in enumerate(HELD_OUT.items()):
+        for j, (latin, name) in enumerate(names):
             new = [{**m, "content": m["content"].replace(old, name)} for m in ctx]
             assert name in new[0]["content"] and name in new[1]["content"] and old not in json.dumps(new, ensure_ascii=False)
             for k in range(2):
                 q = mine_q[(2 * j + k) % len(mine_q)]
                 its.append({"id": f"{f}-{latin}-{k}", "form": f, "name": name, "q": q,
                             "msgs": new + [{"role": "user", "content": q}]})
+                if rare:
+                    its[-1]["half"] = "joins" if j < 20 else "keeps"
     return its
 
 
@@ -112,13 +132,17 @@ def summary(rows):
                            "right_or_respelt": sum(r["kind"] in ("right", "respelt") for r in rs),
                            "names_always_right": sum(all(v) for v in names.values()), "names": len(names),
                            "wrong": dict(collections.Counter(r["kind"] for r in rs if not r["right"]).most_common())}
+        for h in sorted({r["half"] for r in rs if "half" in r}):
+            hs = [r for r in rs if r.get("half") == h]
+            out[f or "all"][h] = {"n": len(hs), "right": sum(r["right"] for r in hs),
+                                  "right_or_respelt": sum(r["kind"] in ("right", "respelt") for r in hs)}
     return out
 
 
-def run(url, name, out):
+def run(url, name, out, rare=False):
     from bench.mayekqa import BLOCK, complete_llamacpp, load_block, render_prompt
 
-    its = items()
+    its = items(rare)
     answers = complete_llamacpp([render_prompt(x["msgs"], think=False) for x in its], url, 120,
                                 block=load_block(BLOCK))
     rows = []
@@ -165,4 +189,4 @@ if __name__ == "__main__":
         for p in sys.argv[2:]:
             rescore(p)
     else:
-        run(*sys.argv[1:4])
+        run(*sys.argv[1:4], rare="--rare" in sys.argv[4:])

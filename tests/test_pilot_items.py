@@ -65,6 +65,17 @@ def test_told_items():
     assert kind("ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ ꯂꯥꯟꯆꯦꯟ꯫", "ꯂꯥꯟꯆꯦꯟꯕ") == "cut short"        # before ꯫ too
     for t in trained:   # a name the training uses is never the user's, respelt or not (ꯁꯨꯁꯤꯂꯥ, ꯁꯨꯁꯤꯜ)
         assert all(kind(f"ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ {t}ꯅꯤ꯫", n) == "another trained name" for n in held), t
+    rare = eval_told.HELD_OUT_RARE   # --rare: 40 more, apart from the training's names and the 25
+    its = eval_told.items(rare=True)
+    assert len(rare) == len(set(rare)) == 40 and len(its) == 240 and len({x["id"] for x in its}) == 240
+    assert collections.Counter((x["form"], x["half"]) for x in its) == {
+        (f, h): 40 for f in ("call", "myname", "hello") for h in ("joins", "keeps")}
+    for n in rare:
+        assert not any(n in t or t in n for t in trained), n
+        assert not any(n in m or m in n for m in held + [r for r in rare if r != n]), n
+    for x in its:
+        user, assistant = x["msgs"][0]["content"], x["msgs"][1]["content"]
+        assert x["name"] in user and x["name"] in assistant and not any(t in user + assistant for t in trained)
 
 
 def test_casual_items():
