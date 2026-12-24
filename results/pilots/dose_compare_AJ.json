@@ -1,0 +1,68 @@
+{
+ "base": "loraA",
+ "arm": "loraJ",
+ "dose0": {
+  "alone": {
+   "base": 13,
+   "arm": 22,
+   "gained": 14,
+   "lost": 5,
+   "p": 0.064
+  },
+  "in_sentence": {
+   "base": 41,
+   "arm": 36,
+   "gained": 5,
+   "lost": 10,
+   "p": 0.302
+  }
+ },
+ "dose2": {
+  "alone": {
+   "base": 11,
+   "arm": 31,
+   "gained": 23,
+   "lost": 3,
+   "p": 0.0
+  },
+  "in_sentence": {
+   "base": 33,
+   "arm": 57,
+   "gained": 31,
+   "lost": 7,
+   "p": 0.0
+  }
+ },
+ "dose6": {
+  "alone": {
+   "base": 15,
+   "arm": 26,
+   "gained": 13,
+   "lost": 2,
+   "p": 0.007
+  },
+  "in_sentence": {
+   "base": 31,
+   "arm": 53,
+   "gained": 32,
+   "lost": 10,
+   "p": 0.001
+  }
+ },
+ "dose16": {
+  "alone": {
+   "base": 16,
+   "arm": 28,
+   "gained": 14,
+   "lost": 2,
+   "p": 0.004
+  },
+  "in_sentence": {
+   "base": 44,
+   "arm": 53,
+   "gained": 18,
+   "lost": 9,
+   "p": 0.122
+  }
+ }
+}

@@ -1,0 +1,1900 @@
+{
+ "summary": {
+  "name": "loraJ",
+  "n": 236,
+  "en2mni_exact": 2.1,
+  "en2mni_chrf": 19.2,
+  "mni2en_exact": 1.7,
+  "mni2en_chrf": 12.5
+ },
+ "rows": [
+  {
+   "en": "American black duck",
+   "mni": "ꯑꯃꯦꯔꯤꯀꯥꯟ ꯑꯃꯨꯕ ꯉꯥꯅꯨ",
+   "in_mayekqa": false,
+   "sim": 0.59,
+   "to_mni": "ꯑꯃꯦꯔꯤꯀꯥꯒꯤ ꯕ꯭ꯂꯦꯛ ꯗꯛ",
+   "to_en": "american black dog"
+  },
+  {
+   "en": "Mykola Babak",
+   "mni": "ꯃꯥꯏꯀꯣꯂꯥ ꯕꯥꯕꯛ",
+   "in_mayekqa": false,
+   "sim": 0.82,
+   "to_mni": "ꯃꯥꯏꯀꯣ ꯕꯥꯛꯅ",
+   "to_en": "play classical music"
+  },
+  {
+   "en": "Navin Nischol",
+   "mni": "ꯅꯚꯤꯟ ꯅꯤꯁ꯭ꯀꯣꯜ",
+   "in_mayekqa": false,
+   "sim": 0.7,
+   "to_mni": "ꯅꯤꯋꯥꯟ ꯅꯤꯁꯣꯜ",
+   "to_en": "nvidia"
+  },
+  {
+   "en": "Hebron",
+   "mni": "ꯍꯦꯕ꯭ꯔꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯍꯣꯟꯗꯦꯟ",
+   "to_en": "ꯍꯦꯕ꯭ꯔꯣꯟ"
+  },
+  {
+   "en": "Sheffield",
+   "mni": "ꯁꯦꯐꯐꯤꯜ꯭ꯗ",
+   "in_mayekqa": false,
+   "sim": 0.88,
+   "to_mni": "ꯁꯦꯐꯤꯂꯦꯟ",
+   "to_en": "sophomore"
+  },
+  {
+   "en": "Bengali language",
+   "mni": "ꯕꯦꯡꯒꯂꯤ ꯂꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.64,
+   "to_mni": "ꯕꯦꯡꯒꯥꯂꯤ ꯂꯣꯜ",
+   "to_en": "bengali language"
+  },
+  {
+   "en": "Sanarik",
+   "mni": "ꯁꯅꯔꯤꯛ",
+   "in_mayekqa": false,
+   "sim": 0.83,
+   "to_mni": "ꯁꯝꯕꯔꯠ",
+   "to_en": "hello"
+  },
+  {
+   "en": "Chechen language",
+   "mni": "ꯆꯦꯆꯦꯟ ꯂꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.72,
+   "to_mni": "ꯆꯦꯅꯦ ꯂꯣꯟ",
+   "to_en": "french language"
+  },
+  {
+   "en": "Albert Einstein",
+   "mni": "ꯑꯜꯕꯔ꯭ꯠ ꯑꯥꯢꯟꯁ꯭ꯇꯥꯢꯟ",
+   "in_mayekqa": false,
+   "sim": 0.79,
+   "to_mni": "ꯑꯜꯕꯔꯠ ꯏꯂꯤꯌꯠꯅ",
+   "to_en": "all right, okay"
+  },
+  {
+   "en": "Tamoyaigee Ebecha",
+   "mni": "ꯇꯥꯃꯣꯌꯥꯢꯒꯤ ꯏꯕꯦꯆꯥ",
+   "in_mayekqa": false,
+   "sim": 0.84,
+   "to_mni": "ꯇꯨꯃꯤꯌꯣꯒꯤꯔꯤ ꯏꯛꯆꯥ",
+   "to_en": "tamil language"
+  },
+  {
+   "en": "Amano-Iwato",
+   "mni": "ꯑꯃꯅꯣ-ꯏꯋꯇꯣ",
+   "in_mayekqa": false,
+   "sim": 0.84,
+   "to_mni": "ꯑꯦꯃꯥꯅꯤ-ꯏꯊꯣ",
+   "to_en": "yes-oh"
+  },
+  {
+   "en": "Tomthin Shija",
+   "mni": "ꯇꯣꯝꯊꯤꯟ ꯁꯤꯖ",
+   "in_mayekqa": false,
+   "sim": 0.91,
+   "to_mni": "�ꯤꯟꯒꯤ ꯍꯤꯌꯨ",
+   "to_en": "play today's news"
+  },
+  {
+   "en": "Uchek Langmeitong",
+   "mni": "ꯎꯆꯦꯛ ꯂꯥꯡꯃꯩꯇꯣꯡ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯎꯀꯨ ꯂꯦꯝꯃꯟꯒꯨꯟ",
+   "to_en": "fly around the house"
+  },
+  {
+   "en": "Lingam",
+   "mni": "ꯂꯤꯡꯒꯝ",
+   "in_mayekqa": false,
+   "sim": 0.83,
+   "to_mni": "ꯂꯥꯏꯝ",
+   "to_en": "play music"
+  },
+  {
+   "en": "Mustique Airport",
+   "mni": "ꯃꯨꯁ꯭ꯇꯤꯛ ꯑꯦꯌꯔꯄꯣꯔꯠ",
+   "in_mayekqa": false,
+   "sim": 0.76,
+   "to_mni": "ꯁꯨꯃꯁꯥ ꯑꯦꯌꯔꯐꯤꯜꯗ",
+   "to_en": "Mansfield Airport"
+  },
+  {
+   "en": "Sharad Kapoor",
+   "mni": "ꯁꯔꯗ ꯀꯄꯨꯔ",
+   "in_mayekqa": false,
+   "sim": 0.63,
+   "to_mni": "ꯁꯔꯗꯤ ꯀꯄꯨꯔ",
+   "to_en": "sunday morning"
+  },
+  {
+   "en": "Lionel Messi",
+   "mni": "ꯂꯤꯑꯣꯅꯦꯜ ꯃꯦꯁꯤ",
+   "in_mayekqa": false,
+   "sim": 0.91,
+   "to_mni": "ꯏꯅꯦꯂꯣꯟ ꯃꯦꯁꯤꯅ",
+   "to_en": "blue sky"
+  },
+  {
+   "en": "Uzbek language",
+   "mni": "ꯎꯓꯕꯦꯛ ꯂꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.55,
+   "to_mni": "ꯌꯨꯕꯤꯟꯛ ꯂꯣꯟ",
+   "to_en": "nagpuri language"
+  },
+  {
+   "en": "Andean tit-spinetail",
+   "mni": "ꯑꯦꯟꯗꯤꯌꯥꯟ ꯇꯤꯠ-ꯁ꯭ꯄꯥꯢꯟꯇꯦꯜ",
+   "in_mayekqa": false,
+   "sim": 0.74,
+   "to_mni": "ꯑꯦꯟꯗꯦꯟ ꯇꯥꯏꯄꯤꯛꯇꯥꯏ",
+   "to_en": "Finnish Time-Machine"
+  },
+  {
+   "en": "El-Baz",
+   "mni": "ꯑꯜꯕꯥꯖ",
+   "in_mayekqa": false,
+   "sim": 0.55,
+   "to_mni": "ꯏꯕꯥ ꯖꯥꯁ",
+   "to_en": "ꯑꯥꯙꯨꯕ"
+  },
+  {
+   "en": "Parambrata Chatterjee",
+   "mni": "ꯄꯔꯝꯕ꯭ꯔꯇ ꯆꯠꯇꯔꯖꯤ",
+   "in_mayekqa": false,
+   "sim": 0.73,
+   "to_mni": "ꯄꯟꯆꯔꯕ ꯆꯇꯔꯖꯥꯇꯤꯒꯤ",
+   "to_en": "play me the playlist"
+  },
+  {
+   "en": "Sharad Kelkar",
+   "mni": "ꯁꯔꯗ ꯀꯦꯜꯀꯔ",
+   "in_mayekqa": false,
+   "sim": 0.8,
+   "to_mni": "ꯁꯔꯗꯤ ꯀꯂꯦꯛꯇꯔ",
+   "to_en": "play music"
+  },
+  {
+   "en": "Bodhchandra Singh",
+   "mni": "ꯅꯤꯡꯊꯧ ꯕꯣꯙꯆꯟꯗ꯭ꯔ",
+   "in_mayekqa": false,
+   "sim": 0.55,
+   "to_mni": "ꯕꯣꯙꯆꯟꯗ꯭ꯔ ꯁꯤꯡꯍ",
+   "to_en": "King Bhumja"
+  },
+  {
+   "en": "Parmeet Sethi",
+   "mni": "ꯄꯔꯃꯤꯠ ꯁꯦꯊꯤ",
+   "in_mayekqa": false,
+   "sim": 0.82,
+   "to_mni": "ꯄꯔꯦꯝ ꯁꯠꯇꯤ",
+   "to_en": "play background music"
+  },
+  {
+   "en": "Khuyoi Tompok",
+   "mni": "ꯈꯨꯌꯣꯢ ꯇꯣꯝꯄꯣꯛ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯈꯨꯋꯥꯏ ꯇꯣꯝꯄꯣꯠꯅ",
+   "to_en": "hello how are you doing today"
+  },
+  {
+   "en": "Lanphamda Ibeni",
+   "mni": "ꯂꯥꯟꯐꯝꯗ ꯏꯕꯦꯅꯤ",
+   "in_mayekqa": false,
+   "sim": 0.8,
+   "to_mni": "ꯂꯥꯟꯅꯐꯝ ꯏꯚꯤꯅꯤ",
+   "to_en": "in battle"
+  },
+  {
+   "en": "Best Fake Smile",
+   "mni": "ꯕꯦꯁ꯭ꯠ ꯐꯦꯛ ꯁ꯭ꯃꯥꯢꯜ",
+   "in_mayekqa": false,
+   "sim": 0.8,
+   "to_mni": "ꯇꯦꯛꯁꯐꯤꯛ ꯃꯥꯏꯛ",
+   "to_en": "blue sky"
+  },
+  {
+   "en": "Palladium",
+   "mni": "ꯄꯜꯂꯥꯗꯤꯌꯝ",
+   "in_mayekqa": false,
+   "sim": 0.82,
+   "to_mni": "ꯄ�ꯗꯤꯜ",
+   "to_en": "phthalazine"
+  },
+  {
+   "en": "Nobap",
+   "mni": "ꯅꯣꯕꯥꯞ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯅꯣꯕꯦ",
+   "to_en": "no"
+  },
+  {
+   "en": "Kim Jong Un",
+   "mni": "ꯀꯤꯝ ꯖꯣꯡ-ꯎꯟ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯀ� ꯖꯣꯟ ꯌꯨ",
+   "to_en": "can you tell me the time"
+  },
+  {
+   "en": "Dharmendra",
+   "mni": "ꯙꯔꯃꯦꯟꯗ꯭ꯔ",
+   "in_mayekqa": false,
+   "sim": 0.89,
+   "to_mni": "ꯙꯥꯔꯃꯟ",
+   "to_en": "thank you"
+  },
+  {
+   "en": "Yang Guifei",
+   "mni": "ꯌꯥꯡ ꯒꯨꯢꯐꯩ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯌꯦꯡꯒ�ꯐꯤꯌꯥ",
+   "to_en": "lao ge"
+  },
+  {
+   "en": "Annapurna",
+   "mni": "ꯑꯟꯅꯄꯨꯔꯅꯥ",
+   "in_mayekqa": false,
+   "sim": 0.94,
+   "to_mni": "ꯑꯟꯅꯄꯨꯔꯥ",
+   "to_en": "no"
+  },
+  {
+   "en": "Paite people",
+   "mni": "ꯄꯥꯢꯇꯦ ꯀꯥꯡꯂꯨꯞ",
+   "in_mayekqa": false,
+   "sim": 0.52,
+   "to_mni": "ꯈꯔꯅꯤꯒꯤ ꯃꯤꯑꯣꯏꯁꯤꯡꯅ",
+   "to_en": "the clan"
+  },
+  {
+   "en": "Azure-rumped tanager",
+   "mni": "ꯑꯦꯓꯨꯔ-ꯔꯝꯄ꯭ꯗ ꯇꯅꯥꯒꯦꯔ",
+   "in_mayekqa": false,
+   "sim": 0.74,
+   "to_mni": "ꯑꯥꯙꯥꯔꯤꯛ ꯇꯦꯇꯔꯅꯤꯟꯇ",
+   "to_en": "sugar-taro"
+  },
+  {
+   "en": "British English",
+   "mni": "ꯕ꯭ꯔꯤꯇꯤꯁ ꯏꯪꯂꯤꯁ",
+   "in_mayekqa": false,
+   "sim": 0.85,
+   "to_mni": "ꯕ꯭ꯔꯤꯇꯤꯁ ꯏꯪꯂꯤꯁ",
+   "to_en": "english of the united states"
+  },
+  {
+   "en": "Acacia tit",
+   "mni": "ꯑꯀꯥꯁꯤꯌꯥ ꯇꯤꯠ",
+   "in_mayekqa": false,
+   "sim": 0.74,
+   "to_mni": "ꯑꯦꯛꯁꯤꯁ ꯇꯤꯛ",
+   "to_en": "thank you for the update"
+  },
+  {
+   "en": "Kha-Nganpa",
+   "mni": "ꯈꯥ ꯉꯥꯟꯄ",
+   "in_mayekqa": false,
+   "sim": 0.89,
+   "to_mni": "ꯈꯥꯅꯒꯥꯟꯄꯥ",
+   "to_en": "south"
+  },
+  {
+   "en": "Herachandra",
+   "mni": "ꯅꯤꯡꯊꯧ ꯍꯦꯔꯥꯆꯟꯗ꯭ꯔ",
+   "in_mayekqa": false,
+   "sim": 0.64,
+   "to_mni": "ꯍꯖꯔꯕꯥꯗ",
+   "to_en": "King Henry VIII"
+  },
+  {
+   "en": "Serhiy Kot",
+   "mni": "ꯁꯦꯔꯍꯤꯌ ꯀꯣꯠ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯁꯦꯔꯤꯌꯥ ꯀꯣꯛꯁ",
+   "to_en": "ꯑꯇꯥꯌꯣꯠꯀꯤ ꯀꯛ"
+  },
+  {
+   "en": "Marshall Islands",
+   "mni": "ꯃꯥꯔꯁꯦꯜ ꯏꯊꯠꯁꯤꯡ",
+   "in_mayekqa": false,
+   "sim": 0.55,
+   "to_mni": "ꯃꯦꯔꯤꯟ ꯏꯊꯠꯁꯤꯡ",
+   "to_en": "Mediterranean islands"
+  },
+  {
+   "en": "Amrish Puri",
+   "mni": "ꯑꯃꯔꯤꯁ ꯄꯨꯔꯤ",
+   "in_mayekqa": false,
+   "sim": 0.95,
+   "to_mni": "ꯑꯃꯤꯔꯤ ꯄꯨꯔꯤꯅ",
+   "to_en": "ꯑꯩꯕꯨ ꯊꯥꯒꯠꯆꯔꯤ꯫"
+  },
+  {
+   "en": "Andean solitaire",
+   "mni": "ꯑꯦꯟꯗꯤꯌꯥꯟ ꯁꯣꯂꯤꯇꯥꯢꯔ",
+   "in_mayekqa": false,
+   "sim": 0.84,
+   "to_mni": "ꯑꯦꯟꯗꯦꯟ ꯁꯣꯂꯤꯇꯥꯌꯥ",
+   "to_en": "play next song in nokia"
+  },
+  {
+   "en": "Mahadevi",
+   "mni": "ꯃꯍꯥꯗꯦꯕꯤ",
+   "in_mayekqa": false,
+   "sim": 0.8,
+   "to_mni": "ꯃꯍꯥꯗꯤꯕꯨ",
+   "to_en": "HARIBAI"
+  },
+  {
+   "en": "Castle",
+   "mni": "ꯀꯦꯁꯇꯜ",
+   "in_mayekqa": false,
+   "sim": 0.55,
+   "to_mni": "ꯁꯦꯜꯠ",
+   "to_en": "cage"
+  },
+  {
+   "en": "Aristotle",
+   "mni": "ꯑꯦꯔꯤꯁꯇꯣꯇꯜ",
+   "in_mayekqa": false,
+   "sim": 0.89,
+   "to_mni": "ꯑꯥꯔꯤꯇꯣꯂꯤꯅꯣꯁ",
+   "to_en": "atmosphere"
+  },
+  {
+   "en": "Geb",
+   "mni": "ꯒꯦꯕ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯖꯦꯒ",
+   "to_en": "ꯑꯩꯒꯤ ꯃꯃꯤꯡ"
+  },
+  {
+   "en": "Paona Brajabasi",
+   "mni": "ꯄꯥꯎꯅꯥ ꯕ꯭ꯔꯖꯕꯥꯁꯤ",
+   "in_mayekqa": false,
+   "sim": 0.85,
+   "to_mni": "ꯄꯥꯅꯣ ꯕ꯭ꯔꯥꯖꯤꯕꯥꯁꯥ",
+   "to_en": "tell me about the moon"
+  },
+  {
+   "en": "Kushmanda",
+   "mni": "ꯀꯨꯁ꯭ꯃꯥꯟꯗꯥ",
+   "in_mayekqa": false,
+   "sim": 0.94,
+   "to_mni": "ꯀꯨꯃꯟꯗꯥ",
+   "to_en": "in karnataka"
+  },
+  {
+   "en": "Teodor Shteingel",
+   "mni": "ꯊꯤꯑꯣꯗꯣꯔ ꯁ꯭ꯇꯦꯏꯟꯒꯦꯜ",
+   "in_mayekqa": false,
+   "sim": 0.84,
+   "to_mni": "ꯇꯦꯒꯣꯗ ꯊꯪꯒꯤꯠꯖ",
+   "to_en": "jamaica stilton"
+  },
+  {
+   "en": "Andean lapwing",
+   "mni": "ꯑꯦꯟꯗꯤꯌꯥꯟ ꯂꯦꯞꯋꯤꯡ",
+   "in_mayekqa": false,
+   "sim": 0.79,
+   "to_mni": "ꯑꯦꯟꯗꯦꯟ ꯂꯦꯝꯄꯤꯟ",
+   "to_en": "fill in the form"
+  },
+  {
+   "en": "Meitan Araba",
+   "mni": "ꯃꯩꯇꯥꯟ ꯑꯔꯥꯕ",
+   "in_mayekqa": false,
+   "sim": 0.95,
+   "to_mni": "ꯇꯤꯃꯥꯟ ꯑꯔꯥꯕꯥ",
+   "to_en": "light up"
+  },
+  {
+   "en": "Jackky Bhagnani",
+   "mni": "ꯖꯦꯛꯀꯤ ꯚꯒ꯭ꯅꯥꯅꯤ",
+   "in_mayekqa": false,
+   "sim": 0.77,
+   "to_mni": "ꯖꯦꯛ ꯚꯪꯒꯥꯅꯤ",
+   "to_en": "japanese idol"
+  },
+  {
+   "en": "Ivan Grigorovich-Barsky",
+   "mni": "ꯏꯚꯥꯟ ꯒ꯭ꯔꯤꯒꯣꯔꯣꯚꯤꯆ-ꯕꯥꯔꯁ꯭ꯀꯤ",
+   "in_mayekqa": false,
+   "sim": 0.8,
+   "to_mni": "ꯑꯥꯏꯅꯅ ꯒ꯭ꯔꯦꯒꯣꯔꯤꯐꯥꯎꯕꯕ-ꯕꯔꯠ",
+   "to_en": "Irene Grigorovich-Karmin"
+  },
+  {
+   "en": "Mawkyrwat",
+   "mni": "ꯃꯥꯎꯀꯤꯌꯔꯋꯥꯠ",
+   "in_mayekqa": false,
+   "sim": 0.84,
+   "to_mni": "ꯃꯦꯛꯀ꯭ꯋꯥꯏꯠ",
+   "to_en": "Kamendakal"
+  },
+  {
+   "en": "Xuanwu",
+   "mni": "ꯁ꯭ꯋꯥꯟꯋꯨ",
+   "in_mayekqa": false,
+   "sim": 0.67,
+   "to_mni": "ꯌꯨꯋꯥꯟꯋꯥꯅꯤ",
+   "to_en": "hello"
+  },
+  {
+   "en": "Mammootty",
+   "mni": "ꯃꯝꯃꯨꯠꯇꯤ",
+   "in_mayekqa": false,
+   "sim": 0.5,
+   "to_mni": "ꯃꯥꯃꯤ�ꯥꯏꯃꯥ",
+   "to_en": "what's happening"
+  },
+  {
+   "en": "American herring gull",
+   "mni": "ꯑꯃꯦꯔꯤꯀꯥꯟ ꯍꯦꯔꯔꯤꯡ ꯒꯨꯜ",
+   "in_mayekqa": false,
+   "sim": 0.92,
+   "to_mni": "ꯑꯃꯦꯔꯤꯀꯥꯒꯤ ꯍꯦꯔꯤꯔ ꯅꯠꯇ꯭ꯔꯒ ꯒꯜꯠ ꯑꯁꯤ",
+   "to_en": "american football"
+  },
+  {
+   "en": "Sarah E. Goode",
+   "mni": "ꯁꯔꯥꯍ ꯏ. ꯒꯨꯗꯦ",
+   "in_mayekqa": false,
+   "sim": 0.67,
+   "to_mni": "ꯁꯦꯔꯥ ꯒꯣꯒꯦ",
+   "to_en": "Shahid J. Khalil"
+  },
+  {
+   "en": "Chester",
+   "mni": "ꯆꯦꯁꯇꯔ",
+   "in_mayekqa": false,
+   "sim": 0.92,
+   "to_mni": "ꯊꯁꯕꯔ",
+   "to_en": "ꯇꯦꯁ"
+  },
+  {
+   "en": "Hathor",
+   "mni": "ꯍꯊꯣꯔ",
+   "in_mayekqa": false,
+   "sim": 0.91,
+   "to_mni": "ꯍꯊꯣ",
+   "to_en": "ꯊꯤꯔꯨ"
+  },
+  {
+   "en": "Jaaved Jaaferi",
+   "mni": "ꯖꯥꯚꯦꯗ ꯖꯦꯐꯐ꯭ꯔꯤ",
+   "in_mayekqa": false,
+   "sim": 0.64,
+   "to_mni": "ꯖꯥꯗꯦꯗ ꯖꯥꯐꯔꯤ",
+   "to_en": "Jade vs. Vegas"
+  },
+  {
+   "en": "Cebuano language",
+   "mni": "ꯁꯦꯕꯨꯑꯥꯅꯣ ꯂꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.62,
+   "to_mni": "ꯁꯦꯕꯨꯤꯌꯥ ꯂꯣꯟ",
+   "to_en": "Amandi language"
+  },
+  {
+   "en": "Carlisle",
+   "mni": "ꯀꯥꯔꯂꯤꯁꯜ",
+   "in_mayekqa": false,
+   "sim": 0.8,
+   "to_mni": "ꯀꯥꯔꯂꯤꯟꯒꯤ",
+   "to_en": "caroline"
+  },
+  {
+   "en": "Keibu Keioiba",
+   "mni": "ꯀꯩꯕꯨ ꯀꯩꯑꯣꯏꯕ",
+   "in_mayekqa": false,
+   "sim": 0.92,
+   "to_mni": "ꯀꯤꯕꯨ ꯀꯨꯏꯌꯥꯅꯤ",
+   "to_en": "go away"
+  },
+  {
+   "en": "Bani Yas",
+   "mni": "ꯕꯥꯅꯤ ꯌꯥꯁ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯕꯥꯅꯤ ꯌꯁ",
+   "to_en": "bye bye"
+  },
+  {
+   "en": "Ainley's storm petrel",
+   "mni": "ꯑꯩꯟꯂꯤꯒꯤ ꯁ꯭ꯇꯣꯔ꯭ꯝ ꯄꯦꯇ꯭ꯔꯦꯜ",
+   "in_mayekqa": false,
+   "sim": 0.79,
+   "to_mni": "ꯑꯦꯏꯂꯤꯒꯤ ꯁ꯭ꯇꯔꯥꯏꯛꯀꯤ ꯄꯦꯊꯜ",
+   "to_en": "my account at amazon"
+  },
+  {
+   "en": "Antin Vasynchuk",
+   "mni": "ꯑꯦꯟꯇꯤꯟ ꯋꯥꯁꯤꯟꯆꯨꯛ",
+   "in_mayekqa": false,
+   "sim": 0.83,
+   "to_mni": "ꯑꯦꯟꯇꯤꯅ ꯚꯟꯖꯥꯟꯀꯨ",
+   "to_en": "find out johnny's birthday"
+  },
+  {
+   "en": "Mykhailo Andriienko-Nechytailo",
+   "mni": "ꯃꯥꯏꯈꯥꯏꯂꯣ ꯑꯟꯗ꯭ꯔꯤꯌꯦꯟꯀꯣ-ꯅꯦꯆꯤꯇꯥꯏꯂꯣ",
+   "in_mayekqa": false,
+   "sim": 0.86,
+   "to_mni": "ꯃꯥꯏꯀ꯭ꯔꯣꯐꯣ ꯑꯟꯗ꯭ꯔꯤꯅꯤꯌꯟ-ꯅꯦꯛꯁꯤꯇꯥꯏ",
+   "to_en": "Mammoth nigrans - neotropical"
+  },
+  {
+   "en": "Ithoi Oinam",
+   "mni": "ꯏꯊꯣꯢ ꯑꯣꯢꯅꯥꯝ",
+   "in_mayekqa": false,
+   "sim": 0.95,
+   "to_mni": "�ꯅꯥꯝ ꯏꯂꯥꯏꯟ",
+   "to_en": "I'm trying to figure out how to get to the grocery store."
+  },
+  {
+   "en": "John M. Martinis",
+   "mni": "ꯖꯣꯟ ꯑꯦꯝ. ꯃꯥꯔꯇꯤꯅꯤꯁ",
+   "in_mayekqa": false,
+   "sim": 0.86,
+   "to_mni": "ꯖꯣꯟ ꯑꯦꯝ. ꯃꯥꯔꯇꯤꯅꯤꯁꯠ",
+   "to_en": "John F. Kennedy"
+  },
+  {
+   "en": "Chothe people",
+   "mni": "ꯆꯣꯊꯦ ꯀꯥꯡꯂꯨꯞ",
+   "in_mayekqa": false,
+   "sim": 0.56,
+   "to_mni": "ꯆꯣꯊꯣ ꯐꯨꯔꯨꯞꯀꯤ",
+   "to_en": "chicken"
+  },
+  {
+   "en": "Hrangkhol language",
+   "mni": "ꯍ꯭ꯔꯥꯡꯈꯣꯜ ꯂꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.76,
+   "to_mni": "ꯍꯥꯡꯒꯣꯜ ꯂꯣꯟ",
+   "to_en": "hindi language"
+  },
+  {
+   "en": "Europium",
+   "mni": "ꯏꯌꯨꯔꯣꯄꯤꯌꯝ",
+   "in_mayekqa": false,
+   "sim": 0.71,
+   "to_mni": "ꯏꯄꯨꯒꯤ ꯃꯅꯨꯡꯗ ꯂꯩꯕ\nꯇꯨꯡꯒꯤ ꯃꯃꯜ ꯑꯁꯤ 10ꯅꯤ꯫",
+   "to_en": "oop"
+  },
+  {
+   "en": "Shougrakpam Hemanta",
+   "mni": "ꯁꯧꯒ꯭ꯔꯥꯛꯄꯝ ꯍꯦꯃꯟꯇ",
+   "in_mayekqa": false,
+   "sim": 0.88,
+   "to_mni": "ꯁꯨꯒꯔꯀꯔꯍꯦꯝ ꯃꯟꯇꯨꯟ",
+   "to_en": "Shahabuddin"
+  },
+  {
+   "en": "Craigieburn Range",
+   "mni": "ꯀ꯭ꯔꯥꯢꯖꯤꯕ꯭ꯔꯟ ꯆꯤꯡꯁꯥꯡ ꯄꯔꯦꯡ",
+   "in_mayekqa": false,
+   "sim": 0.56,
+   "to_mni": "ꯀ꯭ꯔꯥꯏꯖꯦꯟꯒꯤ ꯄꯔꯤꯡ",
+   "to_en": "Kangchenjig valley"
+  },
+  {
+   "en": "Rigveda",
+   "mni": "ꯔꯤꯒ ꯚꯦꯗꯥ",
+   "in_mayekqa": false,
+   "sim": 0.8,
+   "to_mni": "ꯕꯤꯔꯋꯥꯗ",
+   "to_en": "rain rain"
+  },
+  {
+   "en": "Ginger",
+   "mni": "ꯁꯤꯡ",
+   "in_mayekqa": false,
+   "sim": 0.6,
+   "to_mni": "ꯏꯖꯤꯡꯕꯤꯟ",
+   "to_en": "c"
+  },
+  {
+   "en": "Patricia Espinosa",
+   "mni": "ꯄꯦꯇ꯭ꯔꯤꯁꯤꯌꯥ ꯑꯦꯁ꯭ꯄꯤꯅꯣꯁꯥ",
+   "in_mayekqa": false,
+   "sim": 0.82,
+   "to_mni": "ꯇꯤꯄ꯭ꯔꯦꯁ꯭ꯠ ꯑꯦꯁꯥꯏꯅꯣꯁꯣꯅꯥ",
+   "to_en": "pandora audio"
+  },
+  {
+   "en": "Belarusian language",
+   "mni": "ꯕꯦꯂꯥꯔꯨꯁꯤꯌꯥꯟ ꯂꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.75,
+   "to_mni": "ꯕꯦꯂꯥꯔꯠꯀꯤ ꯂꯣꯟ",
+   "to_en": "Austrian language"
+  },
+  {
+   "en": "Pengsiba",
+   "mni": "ꯄꯦꯡꯁꯤꯕ",
+   "in_mayekqa": false,
+   "sim": 0.93,
+   "to_mni": "ꯄꯦꯡꯁꯥꯕꯤ",
+   "to_en": "pooja"
+  },
+  {
+   "en": "Keke Moirang",
+   "mni": "ꯑꯂꯤꯄ ꯃꯣꯏꯂꯥꯡ",
+   "in_mayekqa": false,
+   "sim": 0.55,
+   "to_mni": "ꯀꯦꯦ ꯃꯣꯔꯥꯟꯒ ꯂꯣꯏꯅꯅ",
+   "to_en": "old age"
+  },
+  {
+   "en": "June Huh",
+   "mni": "ꯖꯨꯟ ꯍꯨꯍ",
+   "in_mayekqa": false,
+   "sim": 0.92,
+   "to_mni": "ꯖꯨꯟ ꯍꯨ",
+   "to_en": "may i have the weather in may"
+  },
+  {
+   "en": "Thongak Lairembi",
+   "mni": "ꯊꯣꯡꯉꯥꯛ ꯂꯥꯏꯂꯦꯝꯄꯤ",
+   "in_mayekqa": false,
+   "sim": 0.81,
+   "to_mni": "ꯊꯣꯟꯒꯜ ꯂꯥꯏꯇꯦꯝꯕꯤ",
+   "to_en": "good night"
+  },
+  {
+   "en": "Baku",
+   "mni": "ꯕꯥꯀꯨ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯕꯥꯀꯣ",
+   "to_en": "byebye"
+  },
+  {
+   "en": "Mukesh Khanna",
+   "mni": "ꯃꯨꯀꯦꯁ ꯈꯥꯟꯅꯥ",
+   "in_mayekqa": false,
+   "sim": 0.96,
+   "to_mni": "ꯃꯧꯁ ꯈꯟꯅ",
+   "to_en": "Mohanlal died"
+  },
+  {
+   "en": "Nandagopa",
+   "mni": "ꯅꯟꯗ ꯕꯥꯕꯥ",
+   "in_mayekqa": false,
+   "sim": 0.62,
+   "to_mni": "ꯅꯥꯟꯗꯥꯒꯣꯄꯥ",
+   "to_en": "noo"
+  },
+  {
+   "en": "Bragi",
+   "mni": "ꯕ꯭ꯔꯒꯤ",
+   "in_mayekqa": false,
+   "sim": 0.89,
+   "to_mni": "ꯕ꯭ꯔꯥꯒ",
+   "to_en": "yes"
+  },
+  {
+   "en": "Mukri",
+   "mni": "ꯃꯨꯀ꯭ꯔꯤ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯃꯤꯛꯀꯥ",
+   "to_en": "mama"
+  },
+  {
+   "en": "Lai Khadang Pandabi",
+   "mni": "ꯂꯥꯢ ꯈꯗꯥꯡ ꯄꯥꯟꯗꯕꯤ",
+   "in_mayekqa": false,
+   "sim": 0.94,
+   "to_mni": "ꯂꯥꯏ ꯈꯥꯟꯗꯪꯗꯥꯟ ꯄꯗꯤꯅꯤ",
+   "to_en": "what's the weather like today"
+  },
+  {
+   "en": "Alice in Wonderland",
+   "mni": "ꯑꯦꯂꯤꯁ ꯏꯟ ꯋꯟꯗꯥꯔꯂꯦꯟꯗ",
+   "in_mayekqa": false,
+   "sim": 0.73,
+   "to_mni": "ꯑꯦꯞꯂꯤꯟ ꯏꯟ ꯋꯤꯝꯕꯣꯟꯗ",
+   "to_en": "what's on the news"
+  },
+  {
+   "en": "Saraswati",
+   "mni": "ꯁꯔꯁ꯭ꯋꯇꯤ",
+   "in_mayekqa": false,
+   "sim": 0.8,
+   "to_mni": "ꯁꯔꯚꯤꯁ",
+   "to_en": "sickled"
+  },
+  {
+   "en": "Leikhamton",
+   "mni": "ꯂꯩꯈꯝꯇꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.95,
+   "to_mni": "ꯂꯤꯊꯝꯇꯟ",
+   "to_en": "how are you"
+  },
+  {
+   "en": "Cacus",
+   "mni": "ꯀꯥꯀꯨꯁ",
+   "in_mayekqa": false,
+   "sim": 0.6,
+   "to_mni": "ꯀꯨꯀꯛ",
+   "to_en": "cogwheel"
+  },
+  {
+   "en": "African grey hornbill",
+   "mni": "ꯑꯐ꯭ꯔꯤꯀꯥꯟ ꯒ꯭ꯔꯦ ꯃꯆꯨꯒꯤ ꯎꯆꯦꯛ ꯂꯥꯡꯃꯩ",
+   "in_mayekqa": false,
+   "sim": 0.51,
+   "to_mni": "ꯑꯐꯕꯥꯔꯠ ꯒ꯭ꯔꯦ ꯍꯣꯞꯤꯕꯟ",
+   "to_en": "red and green colored birds flying"
+  },
+  {
+   "en": "Senbi Kiyamba",
+   "mni": "ꯁꯦꯟꯕꯤ ꯀꯤꯌꯥꯝꯕ",
+   "in_mayekqa": false,
+   "sim": 0.96,
+   "to_mni": "ꯁꯟꯕꯤ ꯌꯤꯍꯨ",
+   "to_en": "white elephant"
+  },
+  {
+   "en": "Kushinadahime",
+   "mni": "ꯀꯨꯁꯤꯅꯗꯍꯤꯃꯦ",
+   "in_mayekqa": false,
+   "sim": 0.87,
+   "to_mni": "ꯀꯨꯤꯟꯗꯃꯤ",
+   "to_en": "can you repeat that"
+  },
+  {
+   "en": "Chamunda",
+   "mni": "ꯆꯥꯃꯨꯟꯗꯥ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯆꯅꯝꯗꯒꯤ",
+   "to_en": "in china"
+  },
+  {
+   "en": "Ame-no-oshihomimi",
+   "mni": "ꯑꯃꯦ-ꯅꯣ-ꯑꯣꯁꯤꯍꯣꯃꯤꯃꯤ",
+   "in_mayekqa": false,
+   "sim": 0.88,
+   "to_mni": "ꯑꯦꯃꯤꯅꯣꯣꯍꯣꯐꯤꯃꯤ",
+   "to_en": "Qaer-ꯎf-ꯐꯤꯗꯤꯝꯃꯤꯁꯤꯞ"
+  },
+  {
+   "en": "Mongol Empire",
+   "mni": "ꯃꯣꯡꯒꯣꯜ ꯂꯩꯄꯥꯛ ꯂꯩꯆꯥꯎ",
+   "in_mayekqa": false,
+   "sim": 0.56,
+   "to_mni": "ꯃꯣꯡꯒꯣꯜꯒꯤ ꯅꯤꯡꯊꯧꯔꯦꯜ ꯂꯩꯕꯥꯛ",
+   "to_en": "Kingdom of Cambodia"
+  },
+  {
+   "en": "Xihe",
+   "mni": "ꯁꯤꯍꯦ",
+   "in_mayekqa": false,
+   "sim": 0.75,
+   "to_mni": "ꯏꯐꯤꯁꯦ",
+   "to_en": "yes"
+  },
+  {
+   "en": "Dilip Prabhavalkar",
+   "mni": "ꯗꯤꯂꯤꯞ ꯄ꯭ꯔꯚꯥꯚꯜꯀꯔ",
+   "in_mayekqa": false,
+   "sim": 0.81,
+   "to_mni": "ꯏꯗꯤꯟ ꯄ꯭ꯔꯕꯚꯅꯥꯊꯀꯔ",
+   "to_en": "david jennings"
+  },
+  {
+   "en": "Andean swallow",
+   "mni": "ꯑꯦꯟꯗꯤꯌꯥꯟ ꯁ꯭ꯋꯥꯜꯂꯣ",
+   "in_mayekqa": false,
+   "sim": 0.81,
+   "to_mni": "ꯑꯦꯟꯗꯦꯟ ꯁ꯭ꯋꯤꯝ",
+   "to_en": "Nigerian musician"
+  },
+  {
+   "en": "Snotra",
+   "mni": "ꯁ꯭ꯅꯣꯇ꯭ꯔꯥ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯁ꯭ꯇꯅ꯭ꯔꯥ",
+   "to_en": "hello"
+  },
+  {
+   "en": "Mohan Joshi",
+   "mni": "ꯃꯣꯍꯟ ꯖꯣꯁꯤ",
+   "in_mayekqa": false,
+   "sim": 0.89,
+   "to_mni": "ꯃꯣꯍꯟ ꯖꯣꯁꯤ",
+   "to_en": "hello jay"
+  },
+  {
+   "en": "New Hampshire",
+   "mni": "ꯅ꯭ꯌꯨ ꯍꯦꯝꯞꯁꯥꯢꯔ",
+   "in_mayekqa": false,
+   "sim": 0.61,
+   "to_mni": "ꯅ꯭ꯌꯨꯍꯣꯟꯐꯤꯌꯥ",
+   "to_en": "new hampshire"
+  },
+  {
+   "en": "Serbo-Croatian Wikipedia",
+   "mni": "ꯁꯔꯕꯣ-ꯀ꯭ꯔꯣꯑꯦꯁꯤꯌꯥꯟ ꯋꯤꯀꯤꯄꯦꯗꯤꯌꯥ",
+   "in_mayekqa": false,
+   "sim": 0.81,
+   "to_mni": "ꯁꯦꯔꯦ-ꯀꯣꯔꯣꯋꯥꯏꯌꯤꯛ ꯋꯤꯀꯤꯄꯤꯗꯤꯌꯥ",
+   "to_en": "Cutey-Macross"
+  },
+  {
+   "en": "Varaha",
+   "mni": "ꯚꯔꯥꯍ",
+   "in_mayekqa": false,
+   "sim": 0.55,
+   "to_mni": "ꯕꯔꯥꯍ",
+   "to_en": "ꯚꯤꯔꯠ"
+  },
+  {
+   "en": "Bijou Thaangjam",
+   "mni": "ꯕꯤꯖꯧ ꯊꯥꯡꯖꯝ",
+   "in_mayekqa": false,
+   "sim": 0.92,
+   "to_mni": "ꯕꯤꯖꯨꯌꯥ ꯊꯪꯒꯥꯜꯖꯝ",
+   "to_en": "Bajrang Panchayat"
+  },
+  {
+   "en": "Alexandrine parakeet",
+   "mni": "ꯑꯂꯦꯛꯖꯦꯟꯗ꯭ꯔꯤꯟ ꯄꯦꯔꯥꯀꯤꯠ",
+   "in_mayekqa": false,
+   "sim": 0.7,
+   "to_mni": "ꯂꯦꯚꯦꯟꯁ꯭ꯔꯤꯅꯥꯄꯤꯁꯠ",
+   "to_en": "Alvin Paul"
+  },
+  {
+   "en": "Saudi Arabia",
+   "mni": "ꯁꯥꯎꯗꯤ ꯑꯔꯥꯕꯤꯌꯥ",
+   "in_mayekqa": false,
+   "sim": 0.96,
+   "to_mni": "ꯁꯣꯐꯠ ꯑꯥꯏꯔꯂꯦꯟꯗ",
+   "to_en": "oh my god"
+  },
+  {
+   "en": "Lernaean Hydra",
+   "mni": "ꯂꯦꯔꯅꯥꯌꯟ ꯍꯥꯢꯗ꯭ꯔꯥ",
+   "in_mayekqa": false,
+   "sim": 0.77,
+   "to_mni": "ꯂꯦꯅꯥꯔꯤ ꯍꯤꯗꯨ",
+   "to_en": "what is lalitgita"
+  },
+  {
+   "en": "Yamaguchi Prefecture",
+   "mni": "ꯌꯥꯃꯥꯒꯨꯆꯤ ꯂꯝꯈꯥꯢ",
+   "in_mayekqa": false,
+   "sim": 0.53,
+   "to_mni": "ꯌꯃꯥꯒꯨ ꯄ꯭ꯔꯣꯚꯤꯟꯁ",
+   "to_en": "Lakshmi Vilas Museum"
+  },
+  {
+   "en": "Duryodhana",
+   "mni": "ꯗꯨꯔꯌꯣꯙꯟ",
+   "in_mayekqa": false,
+   "sim": 0.89,
+   "to_mni": "ꯗꯨꯔꯙꯤꯔꯅ",
+   "to_en": "Dilip Kumar"
+  },
+  {
+   "en": "Pegasus",
+   "mni": "ꯄꯦꯒꯥꯁꯁ",
+   "in_mayekqa": false,
+   "sim": 0.92,
+   "to_mni": "ꯄꯦꯖꯁ",
+   "to_en": "pogon"
+  },
+  {
+   "en": "Rajat Kapoor",
+   "mni": "ꯔꯥꯖꯠ ꯀꯄꯨꯔ",
+   "in_mayekqa": false,
+   "sim": 0.74,
+   "to_mni": "ꯔꯥꯖꯀꯨꯃꯥꯔ ꯀꯄꯨꯔ",
+   "to_en": "King Khan"
+  },
+  {
+   "en": "Liv and Maddie",
+   "mni": "ꯂꯤꯚ ꯑꯃꯁꯨꯡ ꯃꯦꯗꯤ",
+   "in_mayekqa": false,
+   "sim": 0.54,
+   "to_mni": "ꯂꯤꯕ ꯑꯃꯁꯨꯡ ꯗꯦꯃꯤꯅ",
+   "to_en": "blue and pink"
+  },
+  {
+   "en": "Oresuki",
+   "mni": "ꯑꯣꯔꯦꯁꯨꯀꯤ",
+   "in_mayekqa": false,
+   "sim": 0.93,
+   "to_mni": "ꯑꯣꯛꯀꯤꯀꯨꯁ",
+   "to_en": "caterpillar"
+  },
+  {
+   "en": "Tamannaah Bhatia",
+   "mni": "ꯇꯃꯟꯅꯥ ꯚꯥꯇꯤꯌꯥ",
+   "in_mayekqa": false,
+   "sim": 0.81,
+   "to_mni": "ꯇꯃꯥꯅꯥ ꯚꯥꯍꯤꯜ",
+   "to_en": "Theodoros Vangelis"
+  },
+  {
+   "en": "Baldr",
+   "mni": "ꯕꯜꯗꯔ",
+   "in_mayekqa": false,
+   "sim": 0.89,
+   "to_mni": "ꯕꯗꯔꯗ",
+   "to_en": "bye bye"
+  },
+  {
+   "en": "Taothingmang",
+   "mni": "ꯇꯥꯎꯊꯤꯡꯃꯥꯡ",
+   "in_mayekqa": false,
+   "sim": 0.92,
+   "to_mni": "ꯇꯥꯎꯊꯍꯟꯒꯨꯟ",
+   "to_en": "thank you"
+  },
+  {
+   "en": "Asturian language",
+   "mni": "ꯑꯁ꯭ꯇꯨꯔꯤꯌꯥꯟ ꯂꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.71,
+   "to_mni": "ꯁꯣꯔꯇꯤꯛ ꯂꯣꯟ",
+   "to_en": "Ojibwe language"
+  },
+  {
+   "en": "Andaman treepie",
+   "mni": "ꯑꯟꯗꯃꯥꯟ ꯇ꯭ꯔꯤꯄꯥꯢ",
+   "in_mayekqa": false,
+   "sim": 0.77,
+   "to_mni": "ꯏꯟꯗꯥꯟ ꯇ꯭ꯔꯤꯄꯤ",
+   "to_en": "good morning"
+  },
+  {
+   "en": "Nynorsk",
+   "mni": "ꯅꯣꯔꯋꯦꯖꯤꯌꯥꯟ ꯅꯤꯅꯣꯔ꯭ꯁꯛ ꯂꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.52,
+   "to_mni": "ꯅꯤꯌꯟꯁ",
+   "to_en": "Nigerian Ndebele language"
+  },
+  {
+   "en": "Khepri",
+   "mni": "ꯈꯦꯄ꯭ꯔꯤ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯈꯔꯅ",
+   "to_en": "hello"
+  },
+  {
+   "en": "Bang That",
+   "mni": "ꯕꯦꯡ ꯗꯦꯠ",
+   "in_mayekqa": false,
+   "sim": 0.53,
+   "to_mni": "꯲꯰꯱꯹ꯒꯤ ꯃꯃꯤ ꯀꯨꯝꯍꯩ ꯑꯁꯤ ꯏꯪ ꯲꯰꯱꯸ꯗ ꯐꯣꯡꯈꯤ꯫",
+   "to_en": "pay bill"
+  },
+  {
+   "en": "Bajali district",
+   "mni": "ꯕꯥꯖꯥꯂꯤ ꯄꯅꯥ",
+   "in_mayekqa": false,
+   "sim": 0.52,
+   "to_mni": "ꯕꯥꯖꯤꯂꯥ ꯖꯤꯂꯥ",
+   "to_en": "Bengal province"
+  },
+  {
+   "en": "Ōyamatsumi",
+   "mni": "ꯑꯣꯌꯃꯠꯁꯨꯃꯤ",
+   "in_mayekqa": false,
+   "sim": 0.74,
+   "to_mni": "ꯑꯣꯁ꯭ꯇ꯭ꯔꯃꯤꯁꯤꯕꯨ",
+   "to_en": "Amlaichan"
+  },
+  {
+   "en": "Better",
+   "mni": "ꯕꯦꯠꯇꯔ",
+   "in_mayekqa": false,
+   "sim": 0.91,
+   "to_mni": "ꯕꯦꯇꯜ",
+   "to_en": "ꯏꯇꯔ"
+  },
+  {
+   "en": "Ameline swiftlet",
+   "mni": "ꯑꯃꯦꯂꯤꯟ ꯁ꯭ꯋꯤꯐ꯭ꯠꯂꯦꯠ",
+   "in_mayekqa": false,
+   "sim": 0.97,
+   "to_mni": "ꯑꯦꯝꯤꯂꯦꯅ ꯁ꯭ꯋꯥꯏꯟ",
+   "to_en": "balloon skydiver"
+  },
+  {
+   "en": "Maldives",
+   "mni": "ꯃꯥꯜꯗꯤꯚꯁ",
+   "in_mayekqa": false,
+   "sim": 0.75,
+   "to_mni": "ꯀꯥꯂꯥꯗꯤꯁ",
+   "to_en": "mcdonalds"
+  },
+  {
+   "en": "Kalaburagi district",
+   "mni": "ꯀꯥꯂꯥꯕꯨꯔꯥꯒꯤ ꯄꯅꯥ",
+   "in_mayekqa": false,
+   "sim": 0.65,
+   "to_mni": "ꯀꯥꯂꯥꯕꯤꯔꯥꯏꯠ ꯖꯤꯂꯥꯗ",
+   "to_en": "province of Brandenburg"
+  },
+  {
+   "en": "Harish Kumar",
+   "mni": "ꯍꯔꯤꯁ ꯀꯨꯃꯥꯔ",
+   "in_mayekqa": false,
+   "sim": 0.9,
+   "to_mni": "ꯍꯔꯤꯁ ꯀꯨꯃꯥꯔ",
+   "to_en": "Haryan Chand"
+  },
+  {
+   "en": "Dmytro Dikusar",
+   "mni": "ꯗꯤꯃꯤꯇ꯭ꯔꯣ ꯗꯤꯀꯨꯁꯥꯔ",
+   "in_mayekqa": false,
+   "sim": 0.89,
+   "to_mni": "ꯗ꯭ꯌꯨꯇꯣ ꯗꯤꯀꯥꯁ�",
+   "to_en": "dow theory"
+  },
+  {
+   "en": "Sanakeithel",
+   "mni": "ꯁꯅꯥꯀꯩꯊꯦꯜ",
+   "in_mayekqa": false,
+   "sim": 0.95,
+   "to_mni": "ꯁꯟꯀꯤꯊꯜ",
+   "to_en": "ꯁꯥꯏꯕ꯭ꯔꯦꯟꯠ"
+  },
+  {
+   "en": "Anil Kapoor",
+   "mni": "ꯑꯅꯤꯜ ꯀꯄꯨꯔ",
+   "in_mayekqa": false,
+   "sim": 0.78,
+   "to_mni": "ꯑꯟꯅꯤ ꯀꯄꯨꯔ",
+   "to_en": "ꯑꯥꯀꯥꯁ ꯈꯥꯟ"
+  },
+  {
+   "en": "Mehmood",
+   "mni": "ꯃꯦꯍꯃꯨꯗ",
+   "in_mayekqa": false,
+   "sim": 0.77,
+   "to_mni": "ꯈꯔꯅꯤꯗ",
+   "to_en": "ꯍꯦꯂꯣ"
+  },
+  {
+   "en": "Harshvardhan Rane",
+   "mni": "ꯍꯔꯁꯚꯔꯙꯟ ꯔꯥꯅꯦ",
+   "in_mayekqa": false,
+   "sim": 0.83,
+   "to_mni": "ꯍꯔꯕꯔꯙꯟ ꯔꯦꯅꯅ",
+   "to_en": "hello kiran"
+  },
+  {
+   "en": "Blackout Song",
+   "mni": "ꯕ꯭ꯂꯦꯛꯑꯥꯎꯠ ꯁꯣꯡ",
+   "in_mayekqa": false,
+   "sim": 0.75,
+   "to_mni": "ꯁ꯭ꯀꯣꯕꯣꯠ ꯁ꯭ꯋꯥꯟ",
+   "to_en": "biscuit cake"
+  },
+  {
+   "en": "Nitish Bharadwaj",
+   "mni": "ꯅꯤꯇꯤꯁ ꯚꯥꯔꯗ꯭ꯋꯥꯖ",
+   "in_mayekqa": false,
+   "sim": 0.93,
+   "to_mni": "ꯇꯤꯅꯤꯁ ꯕꯤꯔꯥꯗꯋꯥꯔꯗ",
+   "to_en": "newton benjamin"
+  },
+  {
+   "en": "Thoibi",
+   "mni": "ꯃꯣꯏꯂꯥꯡ ꯊꯣꯏꯄꯤ",
+   "in_mayekqa": false,
+   "sim": 0.53,
+   "to_mni": "ꯊꯣꯡꯕꯤ",
+   "to_en": "good night"
+  },
+  {
+   "en": "Zayed Khan",
+   "mni": "ꯓꯥꯌꯦꯗ ꯈꯥꯟ",
+   "in_mayekqa": false,
+   "sim": 0.84,
+   "to_mni": "ꯖꯦꯗ ꯈꯥꯟ",
+   "to_en": "Queen Elizabeth"
+  },
+  {
+   "en": "Matrikas",
+   "mni": "ꯃꯥꯇ꯭ꯔꯤꯀꯥ",
+   "in_mayekqa": false,
+   "sim": 0.93,
+   "to_mni": "ꯇꯨꯃꯤꯠꯁꯤꯡ",
+   "to_en": "ꯍꯦꯂꯣ"
+  },
+  {
+   "en": "Okram Ibobi Singh",
+   "mni": "ꯑꯣꯀ꯭ꯔꯝ ꯏꯕꯣꯕꯤ ꯁꯤꯡꯍ",
+   "in_mayekqa": false,
+   "sim": 0.93,
+   "to_mni": "ꯑꯣꯀ꯭ꯔꯝ ꯏꯕ꯭ꯔꯥꯍꯤꯝ ꯁꯤꯡꯍ",
+   "to_en": "Anand Viswanathan"
+  },
+  {
+   "en": "Esperanto",
+   "mni": "ꯑꯦꯁ꯭ꯄꯦꯔꯥꯟꯇꯣ ꯂꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.82,
+   "to_mni": "ꯑꯦꯛꯁꯤꯁꯣꯄꯅ",
+   "to_en": "African language"
+  },
+  {
+   "en": "Hirayama disease",
+   "mni": "ꯍꯤꯔꯥꯌꯥꯃꯥ ꯂꯩꯅꯥ",
+   "in_mayekqa": false,
+   "sim": 0.71,
+   "to_mni": "ꯍꯤꯔꯥꯌꯥꯃꯥ ꯂꯥꯏꯅꯥꯁꯤꯡ",
+   "to_en": "how are you doing today"
+  },
+  {
+   "en": "Lamkang language",
+   "mni": "ꯂꯝꯀꯥꯡ ꯂꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.67,
+   "to_mni": "ꯂꯦꯝꯒꯟ ꯂꯣꯟ",
+   "to_en": "language of the land"
+  },
+  {
+   "en": "Anna's hummingbird",
+   "mni": "ꯑꯟꯅꯥꯒꯤ ꯍꯝꯃꯤꯡꯕꯥꯔ꯭ꯗ",
+   "in_mayekqa": false,
+   "sim": 0.79,
+   "to_mni": "ꯑꯟꯅ ꯒꯨꯃꯔꯨꯏꯒ ꯂꯣꯏꯅꯅ",
+   "to_en": "the house of the mountain"
+  },
+  {
+   "en": "Demeter",
+   "mni": "ꯗꯦꯃꯤꯇꯔ",
+   "in_mayekqa": false,
+   "sim": 0.77,
+   "to_mni": "ꯗꯦꯃꯔꯤ",
+   "to_en": "david"
+  },
+  {
+   "en": "Islam",
+   "mni": "ꯏꯁ꯭ꯂꯥꯝ ꯂꯥꯏꯅꯤꯡ",
+   "in_mayekqa": false,
+   "sim": 0.59,
+   "to_mni": "ꯏꯪꯂꯦꯟ",
+   "to_en": "Shintoism"
+  },
+  {
+   "en": "Andean swift",
+   "mni": "ꯑꯦꯟꯗꯤꯌꯥꯟ ꯁ꯭ꯋꯤꯐ꯭ꯠ",
+   "in_mayekqa": false,
+   "sim": 0.83,
+   "to_mni": "ꯑꯦꯟꯗꯦꯟ ꯁ꯭ꯋꯥꯏ",
+   "to_en": "Navy Blue"
+  },
+  {
+   "en": "Enyo",
+   "mni": "ꯑꯦꯟꯌꯣ",
+   "in_mayekqa": false,
+   "sim": 0.89,
+   "to_mni": "ꯑꯦꯟꯌꯣ",
+   "to_en": "no"
+  },
+  {
+   "en": "Quantum",
+   "mni": "ꯀ꯭ꯋꯥꯟꯇꯝ",
+   "in_mayekqa": false,
+   "sim": 0.62,
+   "to_mni": "ꯀꯟꯀ꯭ꯂꯥꯟꯗ",
+   "to_en": "ꯀ꯭ꯋꯥꯟꯇꯝ ꯍꯥꯏꯕꯁꯤ"
+  },
+  {
+   "en": "Maahes",
+   "mni": "ꯃꯥꯍꯦꯁ",
+   "in_mayekqa": false,
+   "sim": 0.91,
+   "to_mni": "ꯃꯥꯍꯨꯝ",
+   "to_en": "mama"
+  },
+  {
+   "en": "Bholenath",
+   "mni": "ꯚꯣꯂꯦꯅꯥꯊ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯕꯣꯙꯅ",
+   "to_en": "Vichiro"
+  },
+  {
+   "en": "Kingston upon Hull",
+   "mni": "ꯀꯤꯡꯁ꯭ꯇꯣꯟ ꯑꯄꯣꯟ ꯍꯨꯜ",
+   "in_mayekqa": false,
+   "sim": 0.9,
+   "to_mni": "ꯀꯥꯒꯤ ꯃꯊꯛꯇ ꯂꯩꯕ ꯋꯥꯔꯜꯇꯟ",
+   "to_en": "play next album"
+  },
+  {
+   "en": "Assamese language",
+   "mni": "ꯑꯁꯥꯃꯤꯁ ꯂꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.56,
+   "to_mni": "ꯑꯁꯥꯝꯒꯤ ꯂꯣꯟ",
+   "to_en": "sanskrit language"
+  },
+  {
+   "en": "Cheikhei",
+   "mni": "ꯆꯩꯈꯩ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯆꯤꯀꯍꯣ",
+   "to_en": "bottom"
+  },
+  {
+   "en": "Angkor Wat",
+   "mni": "ꯑꯟꯀꯣꯔ ꯋꯥꯠ",
+   "in_mayekqa": false,
+   "sim": 0.94,
+   "to_mni": "ꯑꯟꯀꯣꯠ�ꯥꯏꯋꯥ",
+   "to_en": "no signal"
+  },
+  {
+   "en": "Hoderi",
+   "mni": "ꯍꯣꯗꯦꯔꯤ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯍꯔꯗꯥꯅꯤ",
+   "to_en": "hellow"
+  },
+  {
+   "en": "Montana",
+   "mni": "ꯃꯣꯟꯇꯥꯅꯥ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯃꯣꯟꯇꯅꯥ",
+   "to_en": "hello"
+  },
+  {
+   "en": "Khandoba",
+   "mni": "ꯈꯟꯗꯣꯕꯥ",
+   "in_mayekqa": false,
+   "sim": 0.93,
+   "to_mni": "ꯈꯟꯗꯚꯥꯗ",
+   "to_en": "sugarloaf"
+  },
+  {
+   "en": "Vienna",
+   "mni": "ꯚꯤꯌꯦꯟꯅꯥ",
+   "in_mayekqa": false,
+   "sim": 0.71,
+   "to_mni": "ꯚꯤꯟꯁ",
+   "to_en": "victory"
+  },
+  {
+   "en": "Chinese Wikipedia",
+   "mni": "ꯆꯥꯏꯅꯤꯁ ꯋꯤꯀꯤꯄꯦꯗꯤꯌꯥ",
+   "in_mayekqa": false,
+   "sim": 0.85,
+   "to_mni": "ꯆꯥꯏꯅꯥꯒꯤ ꯋꯥꯛꯆꯤꯡꯒꯤ",
+   "to_en": "ꯏꯪ 2016ꯒꯤ ꯖꯅꯨꯋꯥꯔꯤ ꯐꯥꯎꯕꯗ"
+  },
+  {
+   "en": "Chiru language",
+   "mni": "ꯆꯤꯔꯨ ꯂꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.67,
+   "to_mni": "ꯆꯤꯔ� ꯂꯣꯜ",
+   "to_en": "call lina"
+  },
+  {
+   "en": "Idaho",
+   "mni": "ꯑꯥꯏꯗꯥꯍꯣ",
+   "in_mayekqa": false,
+   "sim": 0.83,
+   "to_mni": "ꯑꯥꯏꯍꯥ",
+   "to_en": "ok"
+  },
+  {
+   "en": "Kangpokpi district",
+   "mni": "ꯀꯥꯡꯄꯣꯛꯄꯤ ꯄꯅꯥ",
+   "in_mayekqa": false,
+   "sim": 0.62,
+   "to_mni": "ꯀꯥꯟꯄꯤꯄꯤ ꯖꯤꯂꯥ",
+   "to_en": "Kashmiri district"
+  },
+  {
+   "en": "Dilip Kumar",
+   "mni": "ꯗꯤꯂꯤꯞ ꯀꯨꯃꯥꯔ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯏꯗꯤꯟ ꯀꯨꯃꯥꯔ",
+   "to_en": "david jones"
+  },
+  {
+   "en": "Feretrius",
+   "mni": "ꯐꯦꯔꯦꯇ꯭ꯔꯤꯌꯨꯁ",
+   "in_mayekqa": false,
+   "sim": 0.95,
+   "to_mni": "ꯐ꯭ꯔꯤꯇꯤꯌꯁ",
+   "to_en": "ꯐ꯭ꯔꯤꯁꯇꯤꯛꯁ"
+  },
+  {
+   "en": "Luwang Ningthou Punshiba",
+   "mni": "ꯂꯨꯋꯥꯡ ꯅꯤꯡꯊꯧ ꯄꯨꯟꯁꯤꯕ",
+   "in_mayekqa": false,
+   "sim": 0.95,
+   "to_mni": "ꯂꯨꯋꯝ ꯅꯤꯟꯇꯨꯝ ꯄꯈꯇꯤꯞ",
+   "to_en": "king of the land"
+  },
+  {
+   "en": "Sengmai language",
+   "mni": "ꯁꯦꯡꯃꯥꯢ ꯂꯣꯟꯊꯩ",
+   "in_mayekqa": false,
+   "sim": 0.69,
+   "to_mni": "ꯁꯦꯟꯠꯃꯥ ꯂꯣꯜ",
+   "to_en": "play music"
+  },
+  {
+   "en": "African broadbill",
+   "mni": "ꯑꯐ꯭ꯔꯤꯀꯥꯟ ꯕ꯭ꯔꯣꯗꯕꯤꯜ",
+   "in_mayekqa": false,
+   "sim": 0.87,
+   "to_mni": "ꯑꯐꯕ꯭ꯔꯤꯛ ꯕ꯭ꯔꯦꯕꯤꯟ",
+   "to_en": "the world wide web"
+  },
+  {
+   "en": "Jeetendra",
+   "mni": "ꯖꯤꯇꯦꯟꯗ꯭ꯔ",
+   "in_mayekqa": false,
+   "sim": 0.75,
+   "to_mni": "ꯖꯤꯠꯃꯟꯗ",
+   "to_en": "jagaddha"
+  },
+  {
+   "en": "African silverbill",
+   "mni": "ꯑꯐ꯭ꯔꯤꯀꯥꯟ ꯁꯤꯜꯚꯔꯕꯤꯜ",
+   "in_mayekqa": false,
+   "sim": 0.79,
+   "to_mni": "ꯑꯐꯕꯥꯏꯟꯒꯤ ꯁꯅꯥꯒꯤꯥꯜꯕꯤ",
+   "to_en": "ocean blue"
+  },
+  {
+   "en": "Yamanashi Prefecture",
+   "mni": "ꯌꯥꯃꯥꯅꯥꯁꯤ ꯂꯝꯈꯥꯢ",
+   "in_mayekqa": false,
+   "sim": 0.55,
+   "to_mni": "ꯌꯃꯥꯅꯤ ꯅꯦꯁꯅꯦꯜ ꯄꯥꯔꯛ",
+   "to_en": "Lakshmi language"
+  },
+  {
+   "en": "Mors",
+   "mni": "ꯃꯣꯔ꯭ꯁ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯃꯣꯔꯔ",
+   "to_en": "ꯍꯦꯂꯣ"
+  },
+  {
+   "en": "Abyssinian roller",
+   "mni": "ꯑꯦꯕꯤꯁꯁꯤꯅꯤꯌꯥꯟ ꯔꯣꯜꯂꯔ",
+   "in_mayekqa": false,
+   "sim": 0.85,
+   "to_mni": "ꯑꯦꯗꯤꯕꯤꯅꯤꯌꯟ ꯔꯣꯂꯔ",
+   "to_en": "African reticle"
+  },
+  {
+   "en": "Cuba",
+   "mni": "ꯀ꯭ꯌꯨꯕꯥ",
+   "in_mayekqa": false,
+   "sim": 0.67,
+   "to_mni": "ꯌꯨ. ꯌꯨ.",
+   "to_en": "no"
+  },
+  {
+   "en": "Angom",
+   "mni": "ꯑꯉꯣꯝ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯑꯟꯒꯣ",
+   "to_en": "yes"
+  },
+  {
+   "en": "Satyavati",
+   "mni": "ꯁꯇ꯭ꯌꯋꯇꯤ",
+   "in_mayekqa": false,
+   "sim": 0.67,
+   "to_mni": "ꯇꯁ�ꯥꯇꯤ",
+   "to_en": "kangchenjig"
+  },
+  {
+   "en": "Elizabeth Mrema",
+   "mni": "ꯑꯦꯂꯤꯖꯥꯕꯦꯊ ꯃ꯭ꯔꯦꯃꯥ",
+   "in_mayekqa": false,
+   "sim": 0.9,
+   "to_mni": "ꯏꯂꯤꯖꯝꯅꯥꯃꯔ",
+   "to_en": "Abigail Mcgill"
+  },
+  {
+   "en": "Sita",
+   "mni": "ꯁꯤꯇꯥ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯁꯥꯏꯁꯤ",
+   "to_en": "ꯏꯁꯩ"
+  },
+  {
+   "en": "Arctic Ocean",
+   "mni": "ꯑꯔꯇꯤꯛ ꯏꯄꯥꯛ",
+   "in_mayekqa": false,
+   "sim": 0.5,
+   "to_mni": "ꯑꯔ�ꯀ꯭ꯔꯤꯠ ꯑꯏꯪ ꯑꯁꯥꯒꯤ ꯐꯤꯚꯝ",
+   "to_en": "green earth"
+  },
+  {
+   "en": "Rowan Atkinson",
+   "mni": "ꯔꯣꯋꯥꯟ ꯑꯦꯠꯀꯤꯟꯁꯟ",
+   "in_mayekqa": false,
+   "sim": 0.92,
+   "to_mni": "ꯔꯨꯈꯟ ꯑꯦꯇꯝꯇꯟ",
+   "to_en": "retail amazon"
+  },
+  {
+   "en": "Nazi Germany",
+   "mni": "ꯅꯥꯓꯤ ꯖꯔꯃꯅꯤ",
+   "in_mayekqa": false,
+   "sim": 0.57,
+   "to_mni": "ꯅꯥꯖꯤ ꯖꯔꯃꯅꯤ",
+   "to_en": "nordic countries"
+  },
+  {
+   "en": "Pallepfam",
+   "mni": "ꯄꯂꯦꯞꯐꯝ",
+   "in_mayekqa": false,
+   "sim": 0.8,
+   "to_mni": "ꯄꯜꯂꯤꯕꯐꯝ",
+   "to_en": "place"
+  },
+  {
+   "en": "Hainan",
+   "mni": "ꯍꯥꯢꯅꯥꯟ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯍꯥꯟꯅꯥꯟ",
+   "to_en": "hello"
+  },
+  {
+   "en": "Kadarmapee",
+   "mni": "ꯀꯗꯔꯃꯄꯤ",
+   "in_mayekqa": false,
+   "sim": 0.62,
+   "to_mni": "ꯀꯗꯥꯃꯥ",
+   "to_en": "crazy"
+  },
+  {
+   "en": "Nongpoh",
+   "mni": "ꯅꯣꯡꯄꯣꯍ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯅꯨꯡꯁꯤꯔꯕ",
+   "to_en": "ꯍꯣ!"
+  },
+  {
+   "en": "Kamakhya Temple",
+   "mni": "ꯀꯥꯃꯥꯈ꯭ꯌꯥ ꯂꯥꯢꯁꯪ",
+   "in_mayekqa": false,
+   "sim": 0.64,
+   "to_mni": "�ꯃꯨꯜꯌꯥ ꯂꯥꯏꯁꯪ",
+   "to_en": "Kamakhya Temple"
+  },
+  {
+   "en": "Ukrainian language",
+   "mni": "ꯌꯨꯀ꯭ꯔꯦꯅꯤꯌꯥꯟ ꯂꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.6,
+   "to_mni": "ꯌꯨꯀ꯭ꯔꯦꯟ ꯂꯣꯟ",
+   "to_en": "lingnanese language"
+  },
+  {
+   "en": "Nongmatang",
+   "mni": "ꯅꯣꯡꯃꯇꯪ",
+   "in_mayekqa": false,
+   "sim": 0.89,
+   "to_mni": "ꯅꯨꯡꯁꯤꯔꯕ ꯅꯪꯒꯇꯒꯝ",
+   "to_en": "weather"
+  },
+  {
+   "en": "Paraguay",
+   "mni": "ꯄꯥꯔꯥꯒ꯭ꯋꯦ",
+   "in_mayekqa": false,
+   "sim": 0.67,
+   "to_mni": "ꯄ�ꯥꯏꯒꯤꯌꯥ",
+   "to_en": "Palmgren"
+  },
+  {
+   "en": "Mongba Hanba",
+   "mni": "ꯃꯣꯡꯄ ꯍꯟꯄ",
+   "in_mayekqa": false,
+   "sim": 0.63,
+   "to_mni": "ꯃꯣꯡꯒꯨꯏꯟ ꯍꯖꯥꯔꯦ",
+   "to_en": "blueberry"
+  },
+  {
+   "en": "Niger",
+   "mni": "ꯅꯥꯢꯖꯔ",
+   "in_mayekqa": false,
+   "sim": 0.6,
+   "to_mni": "ꯅꯤꯔꯤꯐ",
+   "to_en": "ꯑꯩꯒꯤ ꯊꯝꯃꯣꯏꯗ"
+  },
+  {
+   "en": "Aether",
+   "mni": "ꯑꯦꯏꯊꯔ",
+   "in_mayekqa": false,
+   "sim": 0.83,
+   "to_mni": "ꯑꯦꯦꯔꯦꯠ",
+   "to_en": "ꯏꯊꯟ"
+  },
+  {
+   "en": "Wonder Woman",
+   "mni": "ꯋꯥꯟꯗꯔ ꯋꯨꯃꯦꯟ",
+   "in_mayekqa": false,
+   "sim": 0.67,
+   "to_mni": "ꯋꯦꯟꯗꯤꯟ ꯋꯤꯡꯒꯔ",
+   "to_en": "wonderful"
+  },
+  {
+   "en": "Mongolia",
+   "mni": "ꯃꯣꯡꯒꯣꯂꯤꯌꯥ",
+   "in_mayekqa": false,
+   "sim": 0.89,
+   "to_mni": "ꯃꯣꯡꯒꯣꯜ",
+   "to_en": "Morocco"
+  },
+  {
+   "en": "Laman Ama",
+   "mni": "ꯂꯃꯟ ꯑꯃ",
+   "in_mayekqa": false,
+   "sim": 0.77,
+   "to_mni": "ꯂꯃꯟꯕꯨ",
+   "to_en": "friend"
+  },
+  {
+   "en": "Newport",
+   "mni": "ꯅ꯭ꯌꯨꯄꯣꯔꯠ",
+   "in_mayekqa": false,
+   "sim": 0.71,
+   "to_mni": "ꯅ꯭ꯌꯨꯄꯣꯔꯠ",
+   "to_en": "nephew"
+  },
+  {
+   "en": "Raj Kapoor",
+   "mni": "ꯔꯥꯖ ꯀꯄꯨꯔ",
+   "in_mayekqa": false,
+   "sim": 0.75,
+   "to_mni": "ꯔꯥꯖꯀꯨꯃꯥꯔ",
+   "to_en": "indiana jones"
+  },
+  {
+   "en": "Michigan",
+   "mni": "ꯃꯤꯆꯤꯒꯥꯟ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯃꯤꯁꯤꯁꯤꯄꯤ",
+   "to_en": "grandma"
+  },
+  {
+   "en": "Luna Park",
+   "mni": "ꯂꯨꯅꯥ ꯂꯝꯄꯥꯛ",
+   "in_mayekqa": false,
+   "sim": 0.82,
+   "to_mni": "ꯂꯨꯅꯥ ꯄꯥꯔꯛ",
+   "to_en": "play the sound of bells"
+  },
+  {
+   "en": "Espresso",
+   "mni": "ꯑꯦꯁ꯭ꯞꯔꯦꯁꯣ꯫",
+   "in_mayekqa": false,
+   "sim": 0.88,
+   "to_mni": "ꯁꯣꯄ꯭ꯔꯦꯁ",
+   "to_en": "Amenophis."
+  },
+  {
+   "en": "Vivek Oberoi",
+   "mni": "ꯚꯤꯚꯦꯛ ꯑꯣꯕꯦꯔꯣꯢ",
+   "in_mayekqa": false,
+   "sim": 0.72,
+   "to_mni": "ꯕꯤꯚꯛ ꯑꯣꯕꯔꯣ",
+   "to_en": "vividh upasana"
+  },
+  {
+   "en": "Kurma",
+   "mni": "ꯀꯨꯔꯃ",
+   "in_mayekqa": false,
+   "sim": 0.89,
+   "to_mni": "ꯀꯨꯔꯨꯜ",
+   "to_en": "ꯍꯦꯂꯣ"
+  },
+  {
+   "en": "February",
+   "mni": "ꯐꯦꯕꯔꯨꯋꯥꯔꯤ",
+   "in_mayekqa": false,
+   "sim": 0.82,
+   "to_mni": "ꯅꯕꯦꯝꯕꯔ",
+   "to_en": "February"
+  },
+  {
+   "en": "Guinea-Bissau",
+   "mni": "ꯒꯤꯅꯤ ꯕꯤꯁꯁꯥꯎ",
+   "in_mayekqa": false,
+   "sim": 0.78,
+   "to_mni": "ꯒꯤꯅꯤ-ꯕꯤꯁꯥꯏ",
+   "to_en": "ꯑꯩꯒꯤ ꯏꯃꯨꯡ ꯃꯅꯨꯡꯕꯨ ꯅꯨꯡꯉꯥꯏꯊꯣꯛꯎ"
+  },
+  {
+   "en": "Hephaestus",
+   "mni": "ꯍꯤꯐꯦꯏꯁꯇꯁ",
+   "in_mayekqa": false,
+   "sim": 0.56,
+   "to_mni": "ꯍꯦꯄꯤꯊꯦꯁꯁ",
+   "to_en": "harry potter"
+  },
+  {
+   "en": "Armaan Jain",
+   "mni": "ꯑꯔꯃꯥꯟ ꯖꯦꯟ",
+   "in_mayekqa": false,
+   "sim": 0.78,
+   "to_mni": "ꯑꯔꯃꯟ ꯖꯦꯟꯅ",
+   "to_en": "Mr. John"
+  },
+  {
+   "en": "Kalaratri",
+   "mni": "ꯀꯥꯜꯔꯥꯇ꯭ꯔꯤ",
+   "in_mayekqa": false,
+   "sim": 0.94,
+   "to_mni": "ꯀꯔꯇꯥꯔꯥ",
+   "to_en": "kangchen"
+  },
+  {
+   "en": "African crimson-winged finch",
+   "mni": "ꯑꯐ꯭ꯔꯤꯀꯥꯟ ꯀ꯭ꯔꯤꯝꯁꯣꯟ ꯃꯆꯨꯒꯤ ꯃꯁꯥꯄꯥꯟꯕꯤ ꯐꯤꯟ꯭ꯆ",
+   "in_mayekqa": false,
+   "sim": 0.64,
+   "to_mni": "ꯑꯐꯕꯥꯟꯒꯤ ꯀ꯭ꯔꯤꯁꯤ-ꯋꯤꯡꯒꯟꯗꯤꯛ ꯐꯤꯀꯤꯟ",
+   "to_en": "a pinkish purple color of the macadamia nut"
+  },
+  {
+   "en": "Abyssinian ground thrush",
+   "mni": "ꯑꯦꯕꯤꯁꯁꯤꯅꯤꯌꯥꯟ ꯂꯩꯃꯥꯢꯒꯤ ꯊ꯭ꯔꯁ",
+   "in_mayekqa": false,
+   "sim": 0.61,
+   "to_mni": "ꯑꯦꯗꯤꯕꯤꯅꯤꯌꯟ ꯒ꯭ꯔꯥꯍꯝ ꯇꯆꯛ",
+   "to_en": "The video of the animated series of Animorphs."
+  },
+  {
+   "en": "Latte",
+   "mni": "ꯂꯦꯇꯦ",
+   "in_mayekqa": false,
+   "sim": 0.67,
+   "to_mni": "ꯇꯦꯖꯤ",
+   "to_en": "fr"
+  },
+  {
+   "en": "Kotoamatsukami",
+   "mni": "ꯀꯣꯇꯣꯑꯃꯠꯁꯨꯀꯃꯤ",
+   "in_mayekqa": false,
+   "sim": 0.92,
+   "to_mni": "ꯀꯣꯨꯇꯝꯃꯨꯀꯥꯁꯤꯁꯅ",
+   "to_en": "play music"
+  },
+  {
+   "en": "Bhishma",
+   "mni": "ꯚꯤꯁ꯭ꯃ",
+   "in_mayekqa": false,
+   "sim": 0.83,
+   "to_mni": "ꯚꯤꯁꯃꯥ",
+   "to_en": "Shivaji"
+  },
+  {
+   "en": "Ukhrul district",
+   "mni": "ꯎꯈ꯭ꯔꯨꯜ ꯄꯅꯥ",
+   "in_mayekqa": false,
+   "sim": 0.52,
+   "to_mni": "ꯎꯙ꯭ꯌꯥ ꯖꯤꯂꯥꯗ",
+   "to_en": "nagaland"
+  },
+  {
+   "en": "Zhurong",
+   "mni": "ꯓꯨꯔꯣꯡ",
+   "in_mayekqa": false,
+   "sim": 0.86,
+   "to_mni": "ꯖꯨꯔꯣꯝ",
+   "to_en": "ꯖꯄꯥꯟ"
+  },
+  {
+   "en": "Pierre Puvis de Chavannes",
+   "mni": "ꯄꯤꯌꯔ ꯄꯨꯚꯤꯁ ꯗꯦ ꯆꯥꯚꯥꯅꯦꯁ",
+   "in_mayekqa": false,
+   "sim": 0.74,
+   "to_mni": "ꯄꯤꯔꯤꯌꯥ� ꯄꯤꯕꯤꯁꯄꯨ ꯆꯧꯔꯦꯅꯣꯅ",
+   "to_en": "Pineapple day of christmas"
+  },
+  {
+   "en": "Chandrakirti Singh",
+   "mni": "ꯅꯤꯡꯊꯧ ꯆꯟꯗ꯭ꯔꯀꯤꯔꯇꯤ",
+   "in_mayekqa": false,
+   "sim": 0.57,
+   "to_mni": "ꯆꯟꯗ꯭ꯔꯇꯤꯛꯀꯠ ꯁꯤꯡꯍ",
+   "to_en": "King David"
+  },
+  {
+   "en": "African spoonbill",
+   "mni": "ꯑꯐ꯭ꯔꯤꯀꯥꯟ ꯁ꯭ꯄꯨꯟꯕꯤꯜ",
+   "in_mayekqa": false,
+   "sim": 0.8,
+   "to_mni": "ꯑꯐꯕꯥꯟꯒꯤ ꯁ꯭ꯋꯥꯏꯤꯕꯠ",
+   "to_en": "airbnb"
+  },
+  {
+   "en": "American kestrel",
+   "mni": "ꯑꯃꯦꯔꯤꯀꯥꯟ ꯀꯦꯁ꯭ꯇ꯭ꯔꯦꯜ",
+   "in_mayekqa": false,
+   "sim": 0.93,
+   "to_mni": "ꯑꯃꯦꯔꯤꯀꯥꯒꯤ ꯀꯊꯜꯚꯔꯠ",
+   "to_en": "american cricket"
+  },
+  {
+   "en": "Tutankhamun's trumpets",
+   "mni": "ꯇꯨꯇꯥꯟꯈꯥꯃꯨꯟꯒꯤ ꯇ꯭ꯔꯝꯄꯦꯠꯁꯤꯡ",
+   "in_mayekqa": false,
+   "sim": 0.82,
+   "to_mni": "�ꯇ�ꯨꯃꯨꯒꯤ ꯇ꯭ꯔꯝꯄꯠꯁꯤꯡ",
+   "to_en": "The trigrams of Tuggerong"
+  },
+  {
+   "en": "Rishang Keishing",
+   "mni": "ꯔꯤꯁꯥꯡ ꯀꯩꯁꯤꯡ",
+   "in_mayekqa": false,
+   "sim": 0.93,
+   "to_mni": "ꯔꯤꯁꯪꯒꯦ ꯀꯤꯁꯕꯤꯟ",
+   "to_en": "ꯏꯝꯔꯥꯟ ꯀꯨꯁꯤꯡ"
+  },
+  {
+   "en": "Vedas",
+   "mni": "ꯚꯦꯗꯥ",
+   "in_mayekqa": false,
+   "sim": 0.6,
+   "to_mni": "ꯕꯦꯗꯁꯤꯡ",
+   "to_en": "Vd"
+  },
+  {
+   "en": "Saif Ali Khan",
+   "mni": "ꯁꯥꯢꯐ ꯑꯂꯤ ꯈꯥꯟ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯁꯥꯐꯤ ꯑꯂꯤ ꯈꯥꯟ",
+   "to_en": "sauda alba"
+  },
+  {
+   "en": "Rajesh Sharma",
+   "mni": "ꯔꯥꯖꯦꯁ ꯁꯔꯃ",
+   "in_mayekqa": false,
+   "sim": 0.8,
+   "to_mni": "ꯔꯥꯖꯦꯁ ꯔꯥꯝ",
+   "to_en": "rajesh kumar"
+  },
+  {
+   "en": "Yairipok Thambalnu",
+   "mni": "ꯌꯥꯏꯔꯤꯄꯣꯛ ꯊꯝꯕꯥꯜꯅꯨ",
+   "in_mayekqa": false,
+   "sim": 0.97,
+   "to_mni": "ꯌꯥꯏꯔꯤꯄꯣꯠꯀꯤ ꯊꯡꯀꯔꯅꯤ",
+   "to_en": "lady pandora"
+  },
+  {
+   "en": "Lateranus",
+   "mni": "ꯂꯥꯇꯦꯔꯥꯅꯨꯁ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯃꯇꯨꯡꯗꯦꯅꯣꯁꯠ",
+   "to_en": "blessings"
+  },
+  {
+   "en": "Nongpok Ningthou",
+   "mni": "ꯅꯣꯡꯄꯣꯛ ꯅꯤꯡꯊꯧ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯅꯨꯡꯁꯤꯔꯕ ꯅꯪꯒꯄꯠꯄꯨ",
+   "to_en": "north king"
+  },
+  {
+   "en": "Beautiful Life",
+   "mni": "ꯕ꯭ꯌꯨꯇꯤꯐꯨꯜ ꯂꯥꯢꯐ",
+   "in_mayekqa": false,
+   "sim": 0.8,
+   "to_mni": "ꯏꯔꯣꯏ-ꯃꯅꯨꯡꯒꯤ ꯑꯣꯏꯕ ꯄꯨꯟꯁꯤ",
+   "to_en": "blueberry jam"
+  },
+  {
+   "en": "Agami heron",
+   "mni": "ꯑꯒꯥꯃꯤ ꯍꯦꯔꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 1.0,
+   "to_mni": "ꯒꯥꯃꯃꯤ ꯍꯦꯔꯤ",
+   "to_en": "Ariane 5"
+  },
+  {
+   "en": "Puya Meithaba",
+   "mni": "ꯄꯨꯌꯥ ꯃꯩ ꯊꯥꯕ",
+   "in_mayekqa": false,
+   "sim": 0.96,
+   "to_mni": "ꯄ�ꯌꯅꯤ ꯃꯥꯏꯊꯥꯅꯤ",
+   "to_en": "turn on the light"
+  },
+  {
+   "en": "Aimol language",
+   "mni": "ꯑꯥꯢꯃꯣꯜ ꯂꯣꯟ",
+   "in_mayekqa": false,
+   "sim": 0.64,
+   "to_mni": "ꯑꯦꯃꯣꯂꯤ ꯂꯣꯜ",
+   "to_en": "language of the south"
+  },
+  {
+   "en": "African openbill",
+   "mni": "ꯑꯐ꯭ꯔꯤꯀꯥꯟ ꯑꯣꯄꯟꯕꯤꯜ",
+   "in_mayekqa": false,
+   "sim": 0.83,
+   "to_mni": "ꯑꯐꯕꯕꯣꯜ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯑꯣꯏꯕ ꯑꯣꯏ꯫",
+   "to_en": "opinion of the chinese"
+  },
+  {
+   "en": "Hermitage Museum",
+   "mni": "ꯔꯁꯤꯌꯥꯒꯤ ꯍꯔꯃꯤꯇꯦꯖ ꯃ꯭ꯌꯨꯖꯤꯌꯝ",
+   "in_mayekqa": false,
+   "sim": 0.5,
+   "to_mni": "ꯍꯤꯔꯤꯃꯤꯔꯤ ꯃ꯭ꯌꯨꯖꯤꯌꯝ",
+   "to_en": "germany history museum"
+  }
+ ]
+}

@@ -3516,5 +3516,420 @@
     "translation_right": true
    }
   ]
+ },
+ "loraJ": {
+  "n": 45,
+  "thinking_right": 21,
+  "translation_right": 23,
+  "only_translation": 6,
+  "only_thinking": 4,
+  "sign_test_p": 0.754,
+  "rows": [
+   {
+    "id": "general-000",
+    "source": "Paris is the capital city of France. It is located on the Seine River and has a population of over 2 million people.",
+    "thinking": "ꯔꯥꯁꯤ ꯑꯁꯤ ꯐ꯭ꯔꯥꯟꯁꯀꯤ ꯀꯣꯅꯨꯡꯅꯤ꯫ ꯃꯁꯤ ꯁꯤꯅ ꯇꯨꯔꯦꯟ ꯃꯅꯥꯛꯇ ꯂꯩ ꯑꯃꯁꯨꯡ ꯃꯤꯑꯣꯏ ꯂꯥꯈ 2 ꯍꯦꯟꯅ ꯂꯩ꯫",
+    "translation": "ꯄꯔꯤꯁꯠ ꯑꯁꯤ ꯐ꯭ꯔꯦꯟꯁꯀꯤ ꯀꯣꯅꯨꯡꯅꯤ꯫ ꯃꯁꯤ ꯁꯤꯅꯥꯒꯤ ꯇꯨꯔꯦꯜꯗ ꯂꯩ ꯑꯃꯁꯨꯡ ꯃꯤꯑꯣꯏ ꯂꯥꯈ ꯲ ꯍꯦꯟꯅ ꯂꯩ꯫",
+    "back": "Paris is the capital of France.\nIt lies on the Sinai River and has a population of over 2 million people.",
+    "thinking_right": false,
+    "translation_right": true
+   },
+   {
+    "id": "general-001",
+    "source": "Beijing is the capital city of China. It is located on the banks of the Huangpu River and has a population of over 21 million people.",
+    "thinking": "ꯕ꯭ꯔꯤꯇꯤꯁꯅ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯕ꯭ꯔꯤꯇꯤꯁꯅꯤ꯫ ꯃꯁꯤ ꯍꯨꯒꯄꯨ ꯇꯨꯔꯦꯜ ꯃꯅꯥꯛꯇ ꯂꯩ ꯑꯃꯁꯨꯡ ꯃꯤꯑꯣꯏ ꯃꯤꯂꯤꯌꯟ 21 ꯍꯦꯟꯅ ꯂꯩ꯫",
+    "translation": "ꯆꯥꯏꯅꯥꯒꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯕꯩꯖꯤꯡꯅꯤ꯫ ꯃꯁꯤ ꯍꯨꯒꯄꯨ ꯇꯨꯔꯦꯜ ꯇꯣꯔꯕꯥꯟꯗ ꯂꯩ ꯑꯃꯁꯨꯡ ꯃꯤꯑꯣꯏ ꯃꯤꯂꯤꯌꯟ ꯲꯱ ꯍꯦꯟꯅ ꯂꯩ꯫",
+    "back": "The capital of China is Beijing.\nIt is located on the banks of the Hooghly River and has a population of over 21 million people.",
+    "thinking_right": false,
+    "translation_right": true
+   },
+   {
+    "id": "general-004",
+    "source": "Canberra is the national capital of Australia. It was chosen as a compromise between Sydney and Melbourne, which are both major cities.",
+    "thinking": "ꯀꯦꯔꯦꯖꯥꯅ ꯑꯣꯁꯇ꯭ꯔꯤꯌꯥ ꯄꯨꯝꯕꯒꯤ ꯀꯣꯅꯨꯡꯅꯤ꯫ ꯃꯁꯤ ꯁꯍꯔ ꯑꯅꯤꯃꯛ ꯑꯁꯤ ꯑꯆꯧꯕ ꯁꯍꯔꯁꯤꯡ ꯑꯣꯏꯔꯤꯕ ꯁꯥꯎꯟꯗ ꯑꯃꯁꯨꯡ ꯃꯦꯜꯕꯣꯔꯟꯒꯤ ꯃꯔꯛꯇ ꯌꯥꯅꯕ ꯑꯃ ꯑꯣꯏꯅ ꯈꯟꯈꯤ꯫",
+    "translation": "ꯀꯦꯔꯥꯟꯅ ꯑꯁꯤ ꯑꯣꯁꯇ꯭ꯔꯦꯂꯤꯌꯟꯒꯤ ꯅꯦꯁꯅꯦꯜ ꯀꯣꯅꯨꯡꯅꯤ꯫ ꯃꯁꯤ ꯁꯤꯇꯤ ꯑꯅꯤꯃꯛ ꯑꯣꯏꯔꯤꯕ ꯁꯤꯗꯅꯤ ꯑꯃꯁꯨꯡ ꯃꯦꯜꯕꯣꯔꯟꯒꯤ ꯃꯔꯛꯇ ꯌꯥꯅꯗꯕ ꯑꯃ ꯑꯣꯏꯅ ꯈꯟꯈꯤ꯫",
+    "back": "Karen is the national capital of Australia.\nIt was chosen as a compromise between the two cities of Sydney and Melbourne.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-005",
+    "source": "The capital of the United States is Washington, D.C.",
+    "thinking": "ꯌꯨꯅꯥꯏꯇꯦꯗ ꯁ꯭ꯇꯦꯠꯁꯀꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯋꯥꯁꯤꯡꯇꯟ, ꯗ. ꯁꯤ. ꯅꯤ꯫",
+    "translation": "ꯌꯨꯅꯥꯏꯇꯦꯗ ꯁ꯭ꯇꯦꯠꯁꯀꯤ ꯀꯣꯅꯨꯡ ꯑꯁꯤ ꯋꯥꯁꯤꯡꯇꯟ, ꯗꯤ.ꯁꯤ.ꯅꯤ꯫",
+    "back": "The capital of the United States is Washington, ꯗꯤ.ꯁꯤ.ꯅꯤ.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-013",
+    "source": "Mercury is the planet that is closest to the Sun. It takes 87.97 Earth days for it to orbit once around the Sun.",
+    "thinking": "ꯏꯔꯐꯥꯟ ꯑꯁꯤ ꯁꯃꯨꯗ꯭ꯔꯅ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯅꯛꯄ ꯒ꯭ꯔꯍꯅꯤ꯫ ꯃꯁꯤꯅ ꯁꯃꯨꯗ꯭ꯔꯗ ꯑꯃꯨꯛ ꯍꯟꯅ ꯀꯣꯏꯁꯤꯟꯕ ꯃꯇꯝꯗ ꯅꯨꯃꯤꯠ 87.97 ꯏꯛ꯭ꯁ ꯆꯪꯏ꯫",
+    "translation": "ꯃꯦꯔꯤꯌꯣꯟ ꯑꯁꯤ ꯁꯨꯛꯇꯨꯝꯕ ꯃꯥꯂꯦꯝꯒꯤ ꯃꯐꯝꯅꯤ꯫ ꯃꯁꯤꯅ ꯃꯈꯣꯏꯕꯨ ꯁꯣꯛꯇ꯭ꯔꯤꯉꯩ ꯃꯃꯥꯡꯗ ꯅꯨꯃꯤꯠ ꯸꯷.꯹꯷ ꯏꯔꯛꯄ ꯌꯥꯏ꯫",
+    "back": "Marianne is the location of the world like the sun.\nIt may write 87.97 the day before they are touched.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-015",
+    "source": "The Earth's natural satellite is the Moon.",
+    "thinking": "ꯃꯥꯂꯦꯝꯒꯤ ꯃꯍꯧꯁꯥꯒꯤ ꯑꯣꯏꯕ ꯁ꯭ꯇꯤꯝꯌꯨꯟ ꯑꯁꯤ ꯌꯨꯅꯤ꯫",
+    "translation": "ꯏꯔꯥꯟꯒꯤ ꯃꯍꯧꯁꯥꯒꯤ ꯑꯣꯏꯕ ꯇꯦꯟꯖꯩ ꯑꯁꯤ ꯌꯨꯅꯤ꯫",
+    "back": "Iran's natural arrow is the uni.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-018",
+    "source": "The blue whale is the largest animal known to man. It can weigh up to 200 tons and measure over 180 feet long.",
+    "thinking": "ꯅꯨꯡꯁꯤꯠꯀꯤ ꯉꯥ ꯑꯁꯤ ꯃꯤꯑꯣꯏꯕꯗ ꯈꯪꯕ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯁꯥꯅꯤ꯫ ꯃꯁꯤ ꯇꯟ 200 ꯐꯥꯎꯕ ꯁꯥꯡꯕ ꯑꯃꯁꯨꯡ ꯃꯤꯇꯔ 180 ꯍꯦꯟꯅ ꯁꯥꯡꯉꯤ꯫",
+    "translation": "ꯕꯨꯜ� ꯕꯧ ꯑꯁꯤ ꯃꯤꯑꯣꯏꯕꯗ ꯈꯪꯕ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯁꯥꯅꯤ꯫ ꯃꯁꯤ ꯇꯟ ꯲꯰꯰ ꯐꯥꯎꯕ ꯁꯥꯡꯉꯤ ꯑꯃꯁꯨꯡ ꯃꯤꯇꯔ ꯱꯸꯰ ꯍꯦꯟꯅ ꯁꯥꯡꯕ ꯌꯥꯏ꯫",
+    "back": "The bullbow is the largest animal known to man.\nIt is up to 200 tons long and can be more than 180 meters long.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-020",
+    "source": "The cheetah, or caracal, is the fastest land mammal. It can reach speeds of up to 100 mph (160 km/h).",
+    "thinking": "ꯆꯤꯁꯊꯥ ꯅꯠꯇ꯭ꯔꯒ ꯀꯥꯔ� ꯑꯁꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯊꯨꯅ ꯂꯩꯕ ꯂꯝ-ꯆꯩꯕ ꯁꯥꯅꯤ꯫ ꯃꯁꯤꯅ ꯄꯨꯡꯗ ꯀꯤꯂꯣꯃꯤꯇꯔ 160 ꯐꯥꯎꯕ ꯂꯥꯞꯅ ꯆꯠꯄ ꯌꯥꯏ꯫",
+    "translation": "ꯆꯤꯁꯇ, ꯅꯠꯇ꯭ꯔꯒ ꯀꯥꯔ�ꯥꯛ ꯑꯁꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯊꯨꯅ ꯂꯩꯕ ꯂꯝ-ꯇꯨꯕ ꯃꯥꯟꯕ ꯁꯥꯅꯤ꯫ ꯃꯁꯤꯅ ꯄꯨꯡꯗ ꯀꯤꯂꯣꯃꯤꯇꯔ ꯱꯶꯰ ꯐꯥꯎꯕ ꯂꯥꯞꯅ ꯆꯠꯄ ꯌꯥꯏ꯫",
+    "back": "The chisel, or karak, is the fastest land animal.\nIt can travel up to 160 km / h.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-025",
+    "source": "The national anthem of India, \"Jana Gana Mana\", was written by Rabindranath Tagore. It is set to music composed by Shankar Jaishankar and lyrics by Subhash Mukherjee.",
+    "thinking": "ꯚꯥꯔꯠꯀꯤ ꯅꯦꯁ꯭ꯅꯦꯜ ꯑꯦꯟꯊꯦꯝ ꯑꯁꯤ ꯕꯤꯔꯦꯟꯗ꯭ꯔꯅꯥꯊ ꯇꯦꯒꯣꯅ ꯏꯕ ꯖꯌꯥ ꯒꯌꯥ ꯃꯅꯅꯤ꯫ ꯃꯁꯤ ꯁꯥꯎꯟ ꯁꯤꯖꯤꯟꯅꯗꯨꯅ ꯑꯃꯁꯨꯡ ꯁꯩꯁꯛꯄꯤ ꯁꯨꯁꯤ ꯃꯨꯔꯈꯅ ꯏꯁꯩ ꯁꯛꯄ ꯑꯃꯁꯨꯡ ꯁꯩꯍꯦꯛ ꯕꯤꯁꯔꯍꯤꯔꯤꯅ ꯁꯩꯔꯥꯡꯕꯗ ꯌꯨꯝꯐꯝ ꯑꯣꯏ꯫",
+    "translation": "ꯚꯥꯔꯠꯀꯤ ꯅꯦꯁꯅꯦꯜ ꯑꯦꯋꯥꯔꯗꯤ ꯑꯣꯏꯔꯤꯕ ꯖꯌꯟꯙꯟ ꯃꯟꯇꯀꯔꯒꯤ ꯏꯁꯩ ꯁꯛꯄꯗ ꯏꯕ, ꯖꯌꯥ ꯒꯌꯥ ꯃꯅꯅꯤ꯫ ꯃꯁꯤ ꯁꯪꯀꯔ ꯖꯌꯁꯪꯀꯔꯅ ꯁꯩꯔꯥꯡꯈꯤꯕ ꯏꯁꯩ ꯑꯃꯁꯨꯡ ꯁꯨꯙꯨ ꯆꯧꯍꯤꯒꯤꯅ ꯁꯩꯔꯥꯡꯕ ꯏꯁꯩꯅꯤ꯫",
+    "back": "Jaya Gaya Mana is the lyricist of the Indian National Award winning Jayandan Mantakar.\nIt was composed by Shankar Jayashankar and composed by Sudhu Chowhi.",
+    "thinking_right": true,
+    "translation_right": false
+   },
+   {
+    "id": "general-027",
+    "source": "Neil Armstrong and Buzz Aldrin were the first two people to walk on the Moon.",
+    "thinking": "ꯅꯤꯜ ꯑꯥꯔꯁꯟꯃꯦꯟ ꯑꯃꯁꯨꯡ ꯕꯠꯂꯥ ꯑꯜꯗꯔꯤꯅ ꯁꯃꯨꯗ꯭ꯔꯗ ꯆꯠꯄ ꯑꯍꯥꯟꯕ ꯃꯤꯑꯣꯏ ꯑꯅꯤ ꯑꯣꯏꯈꯤ꯫",
+    "translation": "ꯅꯤꯜ ꯑꯦꯔꯦꯟꯖꯃꯦꯟꯠ ꯑꯃꯁꯨꯡ ꯕꯠꯂꯥ ꯑꯜꯗ꯭ꯔꯤꯅꯣꯕꯨ ꯌꯨꯗ ꯆꯠꯄ ꯑꯍꯥꯟꯕ ꯃꯤꯑꯣꯏ ꯑꯅꯤ ꯑꯣꯏꯈꯤ꯫",
+    "back": "Neil Arrangement and Batla Aldrino were the first two people to visit Youtube.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-028",
+    "source": "Thomas Edison is credited with inventing the first practical incandescent light bulb. He developed it in 1879 and patented it in 1879, making it a significant advancement in lighting technology. The invention of the electric light bulb marked a major step forward in the development of modern society and has had a profound impact on our daily lives.",
+    "thinking": "ꯇꯦꯃꯤꯂꯥ ꯑꯁꯤ ꯑꯍꯥꯟꯕ ꯄꯣꯟꯗꯤꯆꯦꯔꯤꯕ ꯏꯜꯇꯦꯛ ꯇꯧꯔꯕ ꯃꯩ ꯊꯥꯎꯕꯒꯤ ꯕꯜꯕ ꯄꯨꯊꯣꯛꯈꯤꯕꯅꯤ꯫ ꯃꯍꯥꯛꯅ ꯏꯪ 1879ꯗ ꯃꯁꯤ ꯁꯦꯝꯈꯤ ꯑꯃꯁꯨꯡ ꯏꯪ 1879ꯗ ꯄꯥꯁꯕꯨꯛ ꯇꯧꯈꯤ, ꯃꯁꯤꯅ ꯃꯩ ꯄꯨꯊꯣꯛꯄꯒꯤ ꯊꯕꯛ ꯇꯧꯕꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯐꯒꯠꯍꯟꯈꯤ꯫ ꯏꯂꯦꯛꯇ꯭ꯔꯤꯛ ꯂꯥꯏꯠ ꯕꯜꯕ ꯄꯨꯊꯣꯛꯄ ꯑꯁꯤꯅ ꯑꯅꯧꯕ ꯃꯇꯝꯒꯤ ꯈꯨꯟꯅꯥꯏꯒꯤ ꯆꯥꯎꯈꯠꯂꯛꯄꯒꯤ ꯑꯆꯧꯕ ꯈꯣꯡꯆꯠ ꯑꯃ ꯑꯣꯏꯈꯤ ꯑꯃꯁꯨꯡ ꯑꯩꯈꯣꯏꯒꯤ ꯅꯨꯡꯇꯤꯒꯤ ꯄꯨꯟꯁꯤꯗ ꯌꯥꯝꯅ ꯏꯊꯤꯜ ꯄꯤꯈꯤ꯫",
+    "translation": "ꯇꯦꯃꯥꯟ ꯏꯗꯦꯟꯁꯅ ꯑꯍꯥꯟꯕ ꯄꯤꯕꯤꯌꯟ ꯏꯟꯀ꯭ꯂꯦꯗ ꯃꯩꯉꯥꯜꯕꯨ ꯍꯤꯡꯒꯠꯍꯟꯈꯤ ꯍꯥꯏꯅ ꯂꯧꯅꯩ꯫ ꯃꯍꯥꯛꯅ ꯃꯁꯤ ꯏꯪ 1879ꯗ ꯁꯦꯝꯈꯤ ꯑꯃꯁꯨꯡ ꯏꯪ 1879ꯗ ꯄꯥꯁꯕꯨꯛ ꯇꯧꯈꯤ, ꯃꯁꯤꯅ ꯃꯩ ꯄꯨꯊꯣꯛꯄꯒꯤ ꯃꯇꯥꯡꯗ ꯃꯔꯨꯑꯣꯏꯕ ꯐꯒꯠꯍꯜꯂꯤ꯫ ꯏꯂꯦꯛꯇ꯭ꯔꯤꯛ ꯊꯥꯎ ꯑꯁꯤ ꯄꯨꯊꯣꯛꯄ ꯑꯁꯤꯅ ꯑꯅꯧꯕ ꯃꯇꯝꯒꯤ ꯈꯨꯟꯅꯥꯏ ꯆꯥꯎꯈꯠꯍꯟꯕꯗ ꯑꯆꯧꯕ ꯈꯣꯡꯊꯥꯡ ꯑꯃ ꯑꯣꯏꯈꯤ ꯑꯃꯁꯨꯡ ꯑꯩꯈꯣꯏꯒꯤ ꯅꯨꯡꯇꯤꯒꯤ ꯄꯨꯟꯁꯤꯗ ꯌꯥꯝꯅ ꯏꯊꯤꯜ ꯄꯤꯈꯤ꯫",
+    "back": "Teman Edens is thought to have revived the flame in the first Puebloan Inquisition.\nHe created it in 1879 and passbooked it in 1879, making significant improvements in terms of power generation.\nThe production of this electric oil was a major step in the development of modern society and greatly influenced our daily lives.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-029",
+    "source": "Albert Einstein is credited with developing the theory of relativity. He was a German-born physicist who later became a naturalized American citizen. His work on the theory of relativity, published in 1905, revolutionized physics and laid the foundation for modern physics. The theory consists of two parts: special relativity and general relativity.",
+    "thinking": "ꯑꯦꯕꯔꯦꯜ ꯏꯅꯁꯦꯇꯔꯅ ꯊꯤꯑꯣꯔꯤ ꯑꯣꯐ ꯔꯦꯟꯇꯤꯅꯦꯜ ꯁꯦꯝꯒꯠꯈꯤꯕꯒꯤꯗꯃꯛ ꯏꯀꯥꯏ ꯈꯨꯝꯅꯩ꯫ ꯃꯍꯥꯛ ꯑꯁꯤ ꯃꯇꯨꯡꯗ ꯂꯦꯇꯤꯟ-ꯂꯥꯏꯇꯥꯛꯂꯣꯏ ꯑꯃ ꯑꯣꯏꯔꯤꯕ ꯑꯦꯔꯤꯖꯣꯅꯥ ꯑꯃꯦꯔꯤꯀꯥꯒꯤ ꯌꯨꯝꯂꯣꯟꯅꯔꯤꯕ ꯃꯤꯑꯣꯏ ꯑꯃ ꯑꯣꯏꯈꯤ꯫ ꯏꯪ 1905ꯗ ꯐꯣꯡꯈꯤꯕ ꯊꯤꯑꯣꯔꯤ ꯑꯣꯐ ꯔꯦꯟꯇꯤꯅꯦꯜꯒꯤ ꯃꯇꯥꯡꯗ ꯃꯍꯥꯛꯀꯤ ꯊꯕꯛ ꯑꯁꯤꯅ ꯐꯤꯖꯤꯁꯤꯌꯟꯕꯨ ꯍꯣꯡꯍꯟꯈꯤ ꯑꯃꯁꯨꯡ ꯑꯅꯧꯕ ꯐꯤꯖꯤꯛꯁꯀꯤ ꯌꯨꯝꯐꯝ ꯑꯣꯏꯍꯟꯈꯤ꯫ ꯊꯤꯑꯣꯔꯤ ꯑꯁꯤꯒꯤ ꯁꯔꯨꯛ ꯑꯅꯤ ꯂꯩ: ꯄ꯭ꯔꯣꯐꯦꯁꯅꯦꯜ ꯐ꯭ꯔꯦꯇꯤꯇꯤꯕ ꯑꯃꯁꯨꯡ ꯒ꯭ꯔꯤꯟꯐ꯭ꯔꯦꯗ ꯐ꯭ꯔꯦꯇꯤꯇꯤꯕ꯫",
+    "translation": "ꯑꯜꯕꯔꯠ� ꯑꯦꯟꯁꯥꯏꯀ꯭ꯂꯣꯄꯤ ꯑꯁꯤ ꯏꯂꯦꯛꯇ꯭ꯔꯤꯐꯤꯀꯦꯁꯟ ꯁꯤꯁ꯭ꯇꯦꯝ ꯁꯦꯝꯒꯠꯈꯤꯕ ꯑꯃꯅꯤ ꯍꯥꯏꯅ ꯂꯧꯅꯩ꯫ ꯃꯍꯥꯛ ꯃꯇꯨꯡꯗ ꯑꯅꯧꯕ ꯃꯇꯝꯒꯤ ꯃꯤꯑꯣꯏ ꯑꯃ ꯑꯣꯏꯔꯤꯕ ꯖꯔꯃꯟꯒꯤ ꯑꯣꯏꯕ ꯅ꯭ꯌꯨꯔꯣꯂꯣꯖꯤꯀꯦꯜ ꯑꯃꯥ ꯑꯣꯏꯔꯝꯃꯤ꯫ ꯏꯪ 1905ꯗ ꯐꯣꯡꯈꯤꯕ ꯏꯂꯦꯛꯇ꯭ꯔꯤꯐꯤꯀꯦꯁꯟ ꯁꯤꯁ꯭ꯇꯦꯝꯒꯤ ꯃꯇꯥꯡꯗ ꯃꯍꯥꯛꯀꯤ ꯊꯕꯛ ꯑꯁꯤꯅ ꯐꯤꯖꯤꯛꯁꯇ ꯏꯊꯤꯜ ꯄꯤꯈꯤ ꯑꯃꯁꯨꯡ ꯑꯅꯧꯕ ꯃꯇꯝꯒꯤ ꯐꯤꯖꯤꯛꯁꯀꯤ ꯌꯨꯝꯐꯝ ꯑꯣꯏꯍꯟꯈꯤ꯫ ꯊꯤꯑꯣꯔꯤ ꯑꯁꯤꯒꯤ ꯁꯔꯨꯛ ꯑꯅꯤ ꯂꯩ: ꯁ꯭ꯄꯦꯌꯔ ꯏꯂꯦꯛꯇ꯭ꯔꯤꯐꯤꯀꯦꯁꯟ ꯑꯃꯁꯨꯡ ꯖꯦꯅꯔꯦꯜ ꯏꯂꯦꯛꯇ꯭ꯔꯤꯐꯤꯀꯦꯁꯟ꯫",
+    "back": "The Albert encyclopedia is considered to be the originator of the electrification system.\nHe was a German neurologist who later became a modernist.\nHis work on the electrification system, published in 1905, influenced physics and formed the basis of modern physics.\nThe theory has two parts: Spare electrification and general electrification.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-033",
+    "source": "The national flower of India is the lotus. It is a symbol of purity and spirituality. The lotus grows in water, mud and soil. It blooms in the summer season and flowers bloom in the spring season.",
+    "thinking": "ꯚꯥꯔꯠꯀꯤ ꯖꯥꯇꯤꯒꯤ ꯂꯩ ꯑꯁꯤ ꯂꯐꯣꯏꯅꯤ꯫ ꯃꯁꯤ ꯑꯄꯗꯩ ꯑꯃꯁꯨꯡ ꯂꯥꯏꯔꯦꯝꯕꯤꯒꯤ ꯈꯨꯗꯝ ꯑꯃꯅꯤ꯫ ꯂꯐꯣꯏ ꯑꯁꯤ ꯏꯁꯤꯡ, ꯊꯨꯝ ꯑꯃꯁꯨꯡ ꯂꯩꯅꯨꯡꯗ ꯊꯥꯅꯩ꯫ ꯃꯁꯤꯅ ꯀꯥꯂꯦꯟꯊꯥꯗ ꯊꯜꯂꯤ ꯑꯃꯁꯨꯡ ꯅꯤꯡꯊꯝꯊꯥ ꯃꯇꯝꯗ ꯂꯩꯏ꯫",
+    "translation": "ꯚꯥꯔꯠꯀꯤ ꯅꯦꯁꯅꯦꯜ ꯖꯒꯣꯏ ꯑꯁꯤ ꯂꯩꯅꯤ꯫ ꯃꯁꯤ ꯂꯟ-ꯊꯨꯝ ꯑꯃꯁꯨꯡ ꯂꯥꯏꯔꯦꯝꯕꯤꯒꯤ ꯃꯁꯛ ꯑꯃꯅꯤ꯫ ꯂꯩꯁꯤ ꯏꯁꯤꯡ, ꯃꯩꯗ ꯑꯃꯁꯨꯡ ꯂꯩꯅꯨꯡꯗ ꯊꯥꯅꯩ꯫ ꯀꯨꯝꯒꯤ ꯃꯇꯝꯗ ꯂꯩ ꯊꯥꯏ ꯑꯃꯁꯨꯡ ꯅꯤꯡꯊꯝꯊꯥ ꯃꯇꯝꯗ ꯂꯩ ꯊꯥꯏ꯫",
+    "back": "The national dance of India is.\nIt is a symbol of wealth and divinity.\nThe flower is grown in water, fire, and on the ground.\nFlowering occurs during summer and flowering occurs in winter.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-034",
+    "source": "The Indian rupee is the official currency of India. It is subdivided into 100 paise, which are further divided into 100 smaller units called \"annas\".",
+    "thinking": "ꯚꯥꯔꯠꯀꯤ ꯂꯨꯄꯥ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯑꯀꯨꯞꯄ ꯃꯔꯣꯜ ꯑꯣꯏꯕ ꯁꯦꯜꯅꯤ꯫ ꯃꯁꯤ ꯄꯛꯏ 100ꯗ ꯈꯥꯏꯗꯣꯛꯏ, ꯃꯁꯤꯅ ꯃꯈꯥ ꯇꯥꯅ ꯑꯦꯅꯁ ꯍꯥꯏꯅ ꯀꯧꯕ ꯑꯄꯤꯛꯄ ꯌꯨꯅꯤꯠ 100ꯗ ꯈꯥꯏꯗꯣꯛꯏ꯫",
+    "translation": "ꯏꯟꯗꯤꯌꯟ ꯗꯣꯂꯔ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯑꯣꯐꯤꯁꯤꯌꯦꯜ ꯑꯣꯏꯕ ꯁꯦꯜ-ꯊꯨꯝꯒꯤ ꯑꯣꯏꯕ ꯂꯣꯟꯅꯤ꯫ ꯃꯁꯤ ꯄꯛꯏ ꯱꯰꯰ꯗ ꯈꯥꯏꯗꯣꯛꯏ, ꯃꯗꯨ ꯃꯈꯥ ꯇꯥꯅ ꯑꯦꯅꯃꯅꯥ ꯀꯧꯕ ꯑꯄꯤꯛꯄ ꯌꯨꯅꯤꯠ ꯱꯰꯰ꯗ ꯈꯥꯏꯗꯣꯛꯏ꯫",
+    "back": "The Indian dollar is the official currency of India.\nIt is divided into 100 units, which are further divided into 100 smaller units called Anamana.",
+    "thinking_right": true,
+    "translation_right": false
+   },
+   {
+    "id": "general-035",
+    "source": "The Japanese yen is the official currency of Japan. It was introduced on January 1, 1986 and has replaced the Japanese round sum as the country's primary currency.",
+    "thinking": "ꯖꯥꯄꯥꯟꯗ ꯁꯤꯖꯤꯟꯅꯕ ꯁꯦꯜ ꯑꯁꯤ ꯖꯄꯥꯟꯒꯤ ꯑꯣꯐꯤꯁꯤꯌꯦꯜ ꯑꯣꯏꯕ ꯁꯦꯟꯐꯝꯅꯤ꯫ ꯃꯁꯤ ꯏꯪ 1986ꯒꯤ ꯖꯅꯨꯋꯥꯔꯤ 1ꯗ ꯍꯧꯗꯣꯛꯈꯤ ꯑꯃꯁꯨꯡ ꯂꯩꯕꯥꯛ ꯑꯁꯤꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯁꯦꯟ ꯑꯣꯏꯅ ꯖꯣꯍꯥꯏꯗ꯭ꯔꯦꯠ ꯑꯗꯨ ꯑꯃꯨꯛ ꯍꯟꯅ ꯆꯠꯅꯍꯟꯈꯤ꯫",
+    "translation": "ꯖꯄꯥꯟ ꯌꯦꯟ ꯑꯁꯤ ꯖꯄꯥꯟꯒꯤ ꯑꯣꯐꯤꯁꯤꯌꯦꯜ ꯑꯣꯏꯕ ꯁꯦꯟꯐꯝꯅꯤ꯫ ꯃꯁꯤ ꯏꯪ ꯱꯹꯸꯶ꯀꯤ ꯖꯅꯨꯋꯥꯔꯤ ꯱ꯗ ꯍꯧꯗꯣꯛꯈꯤ ꯑꯃꯁꯨꯡ ꯂꯩꯕꯥꯛ ꯑꯁꯤꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯁꯦꯜ-ꯊꯨꯝꯒꯤ ꯑꯣꯏꯕ ꯁꯦꯟꯐꯝ ꯑꯣꯏꯅ ꯖꯋꯥꯟ ꯐꯣꯔ꯭ꯁ ꯑꯗꯨ ꯑꯃꯨꯛ ꯍꯟꯅ ꯆꯠꯅꯍꯟꯈꯤ꯫",
+    "back": "The Japanese yen is the official currency of Japan.\nIt was launched on 1 January 1986 and the Jawan Force was reinstated as the main economic asset of the country.",
+    "thinking_right": false,
+    "translation_right": true
+   },
+   {
+    "id": "general-036",
+    "source": "The currency used in America is called the United States Dollar.",
+    "thinking": "ꯑꯃꯦꯔꯤꯀꯥꯗ ꯁꯤꯖꯤꯟꯅꯕ ꯁꯦꯜ ꯑꯁꯤ ꯌꯨꯅꯥꯏꯇꯦꯗ ꯁ꯭ꯇꯦꯠꯁ ꯗꯣꯂꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫",
+    "translation": "ꯑꯃꯦꯔꯤꯀꯥꯗ ꯁꯤꯖꯤꯟꯅꯕ ꯁꯦꯜ-ꯊꯨꯝꯒꯤ ꯑꯣꯏꯕ ꯂꯣꯟ ꯑꯁꯤ ꯌꯨꯅꯥꯏꯇꯦꯗ ꯁ꯭ꯇꯦꯠꯁ ꯗꯣꯂꯔ ꯍꯥꯏꯅ ꯀꯧꯋꯤ ꯫",
+    "back": "The monetary language used in the United States is called the United States dollar.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-038",
+    "source": "A cricket team consists of 11 players.",
+    "thinking": "ꯀ꯭ꯔꯤꯠꯀꯤ ꯇꯤꯝ ꯑꯃꯗ ꯁꯥꯟꯅꯔꯣꯏ 11 ꯂꯩ꯫",
+    "translation": "ꯀ꯭ꯔꯤꯀꯦꯠꯀꯤ ꯇꯤꯝ ꯑꯃꯗ ꯁꯥꯟꯅꯔꯣꯏ ꯱꯱ ꯌꯥꯎꯏ꯫",
+    "back": "A cricket team consists of 11 players.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-039",
+    "source": "A triangle has three sides.",
+    "thinking": "ꯇꯡꯒ꯭ꯔꯥꯝ ꯑꯃꯅ ꯁꯔꯨꯛꯁꯤꯡ ꯑꯍꯨꯝ ꯂꯩ꯫",
+    "translation": "ꯇꯦꯃꯤꯟꯅ ꯃꯥꯏꯀꯩ ꯑꯍꯨꯝ ꯂꯩ꯫",
+    "back": "There are three sides to it.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-040",
+    "source": "A hexagon has six sides.",
+    "thinking": "ꯍꯦꯛꯁꯥꯒꯟ ꯑꯃꯗ ꯃꯥꯏꯀꯩ ꯇꯔꯨꯛ ꯂꯩ꯫",
+    "translation": "ꯍꯦꯃꯥꯟ ꯑꯃꯗ ꯁꯔꯨꯛ 6 ꯂꯩ꯫",
+    "back": "A heman has 6 parts.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-041",
+    "source": "There are 100 centimeters in one meter.",
+    "thinking": "ꯃꯤꯇꯔ ꯑꯃꯗ ꯃꯤꯂꯤꯃꯤꯇꯔ 100 ꯂꯩ꯫",
+    "translation": "ꯃꯤꯇꯔ ꯑꯃꯗ ꯃꯤꯇꯔ ꯱꯰꯰ ꯂꯩ꯫",
+    "back": "There are 100 meters in a meter.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-042",
+    "source": "There are 1000 milliliters in one liter. One gram is equal to one thousandth of a milliliter. Therefore, there are 1000 x 1000 = 1,000,000 grams in one liter.",
+    "thinking": "ꯀꯤꯂꯣꯒ꯭ꯔꯥꯝ ꯑꯃꯗ ꯒ꯭ꯔꯥꯝ 1000 ꯂꯩ꯫ ꯒ꯭ꯔꯥꯝ ꯑꯃ ꯑꯁꯤ ꯒ꯭ꯔꯥꯝ ꯑꯃꯗ ꯆꯥꯎꯔꯥꯛꯅ ꯁꯔꯨꯛ ꯑꯍꯨꯝ ꯊꯣꯛꯄꯒꯤ ꯑꯃꯅꯤ꯫ ꯃꯔꯝ ꯑꯗꯨꯅ, ꯕꯤꯂꯤꯌꯟ ꯑꯃꯗ ꯒ꯭ꯔꯥꯝ 1,000,000 ꯂꯩ꯫",
+    "translation": "ꯃꯤꯇꯔ ꯑꯃꯗ ꯃꯤꯂꯤꯃꯤꯇꯔ ꯱꯰꯰꯰ ꯂꯩ꯫ ꯒ꯭ꯔꯦꯟ ꯑꯃꯗ ꯃꯤꯇꯔ ꯑꯁꯤ ꯃꯤꯂꯤꯃꯤꯇꯔ ꯑꯃꯒꯤ ꯇꯔꯥꯍꯨꯝꯗꯣꯏꯅꯤ꯫ ꯃꯔꯝ ꯑꯗꯨꯅ, ꯃꯤꯂꯤꯃꯤꯇꯔ ꯑꯃꯗ ꯃꯤꯇꯔ ꯱꯰꯰꯰ x ꯱꯰꯰꯰ = 1,000,000 ꯑꯣꯏꯒꯅꯤ꯫",
+    "back": "There are 1000 millimeters per meter.\nThe metre per grain is thirteen of a millimetre.\nTherefore, 1000 x 1000 meters per millimeter would be 1,000,000.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-043",
+    "source": "There are 60 seconds in one minute.",
+    "thinking": "ꯃꯤꯅꯤꯠ ꯑꯃꯗ ꯃꯤꯅꯤꯠ 60 ꯂꯩ꯫",
+    "translation": "ꯃꯤꯇꯔ ꯑꯃꯗ ꯃꯤꯅꯤꯠꯗ ꯃꯤꯇꯔ ꯶꯰ ꯂꯩ꯫",
+    "back": "There are 60 meters per minute in a meter.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-045",
+    "source": "The Sahara Desert, located in North Africa, is widely considered to be one of the harshest deserts on Earth. It spans across 11 countries and covers an area of approximately 9.2 million square kilometers. With temperatures that can reach up to 56°C (133°F) during the day and night-time lows as low as -60°C (-76°F), it is often cited as one of the hottest deserts in the world.",
+    "thinking": "ꯅꯣꯡꯆꯨꯞ ꯊꯪꯕ ꯑꯐ꯭ꯔꯤꯀꯥꯗ ꯂꯩꯕ ꯍꯥꯁꯥ ꯗꯥꯝ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯁꯥꯊꯤꯅ ꯏꯪꯕ ꯇꯨꯔꯦꯜ ꯇꯣꯔꯕꯥꯟꯁꯤꯡꯒꯤ ꯃꯅꯨꯡꯗ ꯑꯃꯅꯤ ꯍꯥꯏꯅ ꯄꯥꯛ ꯁꯟꯅ ꯂꯧꯅꯩ꯫ ꯃꯁꯤꯅ ꯂꯩꯕꯥꯛ 11ꯅ ꯈꯥꯏꯗꯣꯛꯏ ꯑꯃꯁꯨꯡ ꯆꯥꯎꯔꯥꯛꯅ ꯁ꯭ꯀ꯭ꯋꯥꯔ ꯀꯤꯂꯣꯃꯤꯇꯔ ꯃꯤꯂꯤꯌꯟ 9.2ꯒꯤ ꯃꯐꯝ ꯑꯃ ꯀꯣꯟꯁꯤꯜꯂꯤ꯫ ꯅꯨꯃꯤꯠ ꯈꯨꯗꯤꯡꯒꯤ ꯄꯨꯡꯗ ꯑꯏꯪ-ꯑꯁꯥꯒꯤ ꯆꯥꯡ ꯑꯗꯨ ꯁꯦꯜꯁꯤꯌꯁ ꯗꯤꯒ꯭ꯔꯤ 56 ꯐꯥꯎꯕ ꯐꯪꯕ ꯑꯃꯁꯨꯡ ꯅꯨꯡꯊꯤꯜꯒꯤ ꯃꯇꯝꯗ ꯁꯦꯜꯁꯤꯌꯁ ꯗꯤꯒ꯭ꯔꯤ -60 ꯐꯥꯎꯕ ꯑꯣꯏꯕ ꯃꯔꯝꯅ, ꯃꯁꯤ ꯑꯌꯥꯝꯕꯅ ꯃꯥꯂꯦꯝꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯑꯁꯥꯕ ꯇꯨꯔꯦꯜꯒꯤ ꯃꯔꯛꯇ ꯌꯥꯎꯔꯤ꯫",
+    "translation": "ꯅꯣꯡꯆꯨꯞ ꯊꯪꯕ ꯑꯐ꯭ꯔꯤꯀꯥꯗ ꯂꯩꯕ ꯍꯖꯥꯔꯣꯡ ꯗꯦꯍꯔꯥꯗ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯁꯥꯊꯤꯅ ꯂꯩꯈꯥꯏ ꯑꯣꯏꯕ ꯗꯥꯍꯁꯤꯡ ꯑꯁꯤꯒꯤ ꯃꯅꯨꯡꯗ ꯑꯃꯅꯤ ꯍꯥꯏꯅ ꯄꯥꯛ ꯁꯟꯅ ꯂꯧꯅꯩ꯫ ꯃꯁꯤꯅ ꯂꯩꯕꯥꯛ 11ꯗ ꯈꯥꯏꯗꯣꯛꯏ ꯑꯃꯁꯨꯡ ꯆꯥꯎꯔꯥꯛꯅ ꯁ꯭ꯀ꯭ꯋꯥꯔ ꯀꯤꯂꯣꯃꯤꯇꯔ ꯃꯤꯂꯤꯌꯟ 9.2ꯒꯤ ꯃꯐꯝ ꯑꯃ ꯀꯣꯟꯁꯤꯜꯂꯤ꯫ ꯅꯨꯃꯤꯠ ꯈꯨꯗꯤꯡꯒꯤ ꯑꯏꯪ ꯑꯁꯥꯒꯤ ꯐꯤꯚꯝ ꯑꯁꯤ ꯁꯦꯜꯁꯤꯌꯁ ꯗꯤꯒ꯭ꯔꯤ 56 (ꯐꯨꯠꯕꯣꯜ 133) ꯐꯥꯎꯕ ꯐꯪꯕ ꯑꯃꯁꯨꯡ ꯅꯨꯡꯊꯤꯜꯒꯤ ꯃꯇꯝꯗ ꯁꯦꯜꯁꯤꯌꯁ ꯗꯤꯒ꯭ꯔꯤ -60 (ꯐꯨꯠꯕꯣꯜ -76) ꯐꯥꯎꯕꯗ, ꯃꯁꯤ ꯑꯌꯥꯝꯕꯅ ꯃꯥꯂꯦꯝꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯏꯪꯕ ꯗꯥꯍꯁꯤꯡ ꯑꯁꯤꯒꯤ ꯃꯅꯨꯡꯗ ꯑꯃꯅꯤ ꯍꯥꯏꯅ ꯂꯧꯏ꯫",
+    "back": "Hazarong Dehra in western Africa is widely considered to be one of the world's most severely eroded dahs.\nIt divides the country into 11 regions and covers an area of about 1 million square kilometers.\nIt is often considered one of the coldest lakes in the world, with daily temperatures reaching up to 56 ° C (Football 133) and up to -60 ° C at night (Football-76).",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-049",
+    "source": "The Ganges River is the longest river in India. It originates in the Himalayas and flows through several states before emptying into the Bay of Bengal.",
+    "thinking": "ꯒꯔ꯭ꯁ ꯇꯨꯔꯦꯜ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯁꯥꯡꯕ ꯇꯨꯔꯦꯜꯅꯤ꯫ ꯃꯁꯤ ꯍꯤꯃꯥꯂꯌꯗ ꯍꯧꯏ ꯑꯃꯁꯨꯡ ꯔꯥꯖ꯭ꯌ ꯀꯌꯥꯗ ꯆꯦꯜꯂꯤ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗ ꯕꯤꯌꯔ ꯑꯣꯐ ꯕꯦꯡꯒ꯭ꯂꯔꯗ ꯊꯥꯗꯣꯛꯏ꯫",
+    "translation": "ꯒꯔꯤꯕ ꯇꯨꯔꯦꯜ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯁꯥꯡꯕ ꯇꯨꯔꯦꯜꯅꯤ꯫ ꯃꯁꯤ ꯍꯤꯃꯥꯂꯌꯥꯗ ꯍꯧꯏ ꯑꯃꯁꯨꯡ ꯔꯥꯖ꯭ꯌ ꯀꯌꯥꯗ ꯐꯥꯎꯗꯨꯅ ꯕꯦ ꯑꯣꯐ ꯕꯦꯡꯒꯣꯜꯗ ꯊꯜꯂꯤ꯫",
+    "back": "The Garib River is the longest river in India.\nIt originates in the Himalayas and flows through several states into the Bay of Bengal.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-051",
+    "source": "The Taj Mahal was built by Shah Jahan, the Mughol emperor of India. It is a mausoleum for his wife Mumtaz and is one of the most famous monuments in the world.",
+    "thinking": "ꯇꯥꯖ ꯃꯍꯜ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯃꯨꯘꯜ ꯁꯥꯍ ꯖꯍꯥꯅꯤꯅ ꯁꯥꯈꯤꯕꯅꯤ꯫ ꯃꯁꯤ ꯃꯍꯥꯛꯀꯤ ꯂꯣꯏꯅꯕꯤ ꯃꯨꯝꯇꯥꯖꯤꯒꯤ ꯈꯨꯗꯣꯜꯅꯤ ꯑꯃꯁꯨꯡ ꯃꯥꯂꯦꯝꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯃꯃꯤꯡ ꯆꯠꯄ ꯃꯤꯇꯝꯁꯤꯡꯒꯤ ꯃꯅꯨꯡꯗ ꯑꯃꯅꯤ꯫",
+    "translation": "ꯇꯥꯖꯤ ꯃꯍꯜ ꯑꯁꯤ ꯚꯥꯔꯠꯀꯤ ꯃꯨꯘꯜ ꯅꯤꯡꯊꯧꯔꯦꯜ ꯍꯖꯥꯔꯣꯡꯅ ꯁꯥꯈꯤꯕꯅꯤ꯫ ꯃꯁꯤ ꯃꯍꯥꯛꯀꯤ ꯂꯣꯏꯅꯕꯤ ꯃꯨꯝꯇꯥꯖꯒꯤꯗꯃꯛ ꯄꯣꯛꯐꯝ ꯑꯃꯅꯤ ꯑꯃꯁꯨꯡ ꯃꯥꯂꯦꯝꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯃꯃꯤꯡ ꯆꯠꯄ ꯃꯤꯇꯝꯁꯤꯡꯒꯤ ꯃꯅꯨꯡꯗ ꯑꯃꯅꯤ꯫",
+    "back": "Taji Mahal was built by the Mughal Emperor Hazarong of India.\nIt is a birthplace for his wife Mumtaz and one of the most famous statues in the world.",
+    "thinking_right": true,
+    "translation_right": false
+   },
+   {
+    "id": "general-053",
+    "source": "The largest organ of the human body is the skin. It covers the entire surface of the body and plays a crucial role in protecting it from external threats.",
+    "thinking": "ꯃꯤꯑꯣꯏꯕꯒꯤ ꯍꯛꯆꯥꯡ ꯑꯁꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯄꯣꯠꯅꯤ꯫ ꯃꯁꯤꯅ ꯍꯛꯆꯥꯡꯒꯤ ꯃꯄꯨꯡ ꯐꯥꯕ ꯁꯔꯨꯛꯁꯤꯡ ꯑꯗꯨ ꯀꯨꯞꯁꯤꯜꯂꯤ ꯑꯃꯁꯨꯡ ꯃꯁꯤꯒꯤ ꯑꯀꯣꯏꯕꯗ ꯂꯩꯕ ꯑꯋꯥꯕꯁꯤꯡꯗꯒꯤ ꯉꯥꯛꯊꯣꯛꯏ꯫",
+    "translation": "ꯏꯕꯦꯝꯃ ꯑꯗꯨꯒꯤ ꯍꯛꯆꯥꯡꯒꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯄꯣꯠꯁꯛ ꯑꯁꯤ ꯎꯟꯁꯥꯅꯤ꯫ ꯃꯁꯤꯅ ꯍꯛꯆꯥꯡꯒꯤ ꯃꯄꯨꯡ ꯐꯥꯕ ꯁꯔꯨꯛꯁꯤꯡ ꯑꯗꯨ ꯀꯣꯟꯁꯤꯜꯂꯤ ꯑꯃꯁꯨꯡ ꯃꯁꯤꯒꯤ ꯑꯣꯟꯅ-ꯇꯩꯅꯕꯗ ꯃꯇꯦꯡ ꯄꯥꯡꯂꯤꯕ ꯊꯧꯗꯥꯡ ꯂꯧꯔꯤ꯫",
+    "back": "The body's largest organism is the skin.\nIt covers the entire body and plays a helpful role in its reversal.",
+    "thinking_right": false,
+    "translation_right": true
+   },
+   {
+    "id": "general-055",
+    "source": "The brain is responsible for thought and reasoning. It is located in the skull, which protects it from injury.",
+    "thinking": "ꯕ꯭ꯔꯥꯎꯟ ꯑꯁꯤꯅ ꯊꯥꯖꯕ ꯑꯃꯁꯨꯡ ꯋꯥꯔꯦꯞ ꯂꯧꯕꯒꯤ ꯊꯧꯗꯥꯡ ꯂꯧꯏ꯫ ꯃꯁꯤ ꯎꯟꯁꯥꯗ ꯂꯩ, ꯃꯁꯤꯅ ꯃꯗꯨ ꯑꯃꯥꯡꯑꯇꯥ ꯊꯣꯛꯍꯟꯕꯗ ꯁꯣꯛꯍꯜꯂꯤ꯫",
+    "translation": "ꯕ꯭ꯔꯦꯟꯁꯤꯡ ꯑꯁꯤ ꯋꯥꯈꯜ ꯑꯃꯁꯨꯡ ꯋꯥꯔꯦꯞ ꯂꯧꯕꯒꯤ ꯊꯧꯗꯥꯡ ꯂꯧꯏ꯫ ꯃꯁꯤ ꯎꯟꯁꯥꯗ ꯂꯩ, ꯃꯁꯤꯅ ꯃꯗꯨ ꯁꯣꯛꯄꯗꯒꯤ ꯉꯥꯛꯊꯣꯛꯏ꯫",
+    "back": "Brains are responsible for thinking and decision-making.\nIt is present in the skin, which prevents it from getting infected.",
+    "thinking_right": false,
+    "translation_right": true
+   },
+   {
+    "id": "general-056",
+    "source": "Vitamin D is made by the body when it absorbs sunlight. This process is called photoreaction and is essential for bone health, immune system function, mood regulation, and many other things.",
+    "thinking": "ꯚꯥꯏꯔꯁ ꯗ ꯑꯁꯤ ꯍꯛꯆꯥꯡ ꯑꯗꯨꯅ ꯅꯨꯡꯁꯥꯗꯒꯤ ꯂꯧꯕꯗ ꯁꯦꯝꯕ ꯌꯥꯏ꯫ ꯃꯁꯤꯒꯤ ꯊꯧꯑꯣꯡ ꯑꯁꯤꯕꯨ ꯐꯣꯇꯣꯁꯤꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ ꯑꯃꯁꯨꯡ ꯃꯁꯤ ꯍꯛꯆꯥꯡ ꯐꯒꯠꯍꯟꯕꯗ, ꯏꯟꯄꯨꯠ ꯁꯤꯁ꯭ꯇꯦꯝ ꯊꯕꯛ ꯇꯧꯕꯗ, ꯋꯥꯈꯜ ꯆꯥꯡꯌꯦꯡꯗ, ꯑꯃꯁꯨꯡ ꯑꯇꯣꯞꯄ ꯀꯌꯥ ꯌꯥꯎꯅ ꯌꯥꯝꯅ ꯃꯔꯨ ꯑꯣꯏ꯫",
+    "translation": "ꯕꯦꯇꯜ꯭ꯗ ꯗ ꯑꯁꯤ ꯍꯛꯆꯥꯡ ꯑꯁꯤꯅ ꯃꯩꯉꯥꯜ ꯂꯧꯕꯗ ꯁꯦꯝꯏ꯫ ꯃꯁꯤꯒꯤ ꯊꯧꯑꯣꯡ ꯑꯁꯤꯕꯨ ꯐꯣꯇꯣꯁꯤꯟ ꯍꯥꯏꯅ ꯀꯧꯋꯤ ꯑꯃꯁꯨꯡ ꯃꯁꯤ ꯎꯟꯁꯥ ꯑꯣꯏꯕ, ꯏꯃ꯭ꯌꯨꯟ ꯁꯤꯁꯇꯦꯝꯒꯤ ꯊꯕꯛ ꯇꯧꯕ, ꯐꯖꯕꯒꯤ ꯆꯥꯡ ꯍꯦꯟꯒꯠꯍꯟꯕ, ꯑꯃꯁꯨꯡ ꯑꯇꯣꯞꯄ ꯀꯌꯥ ꯌꯥꯎꯅ ꯇꯣꯉꯥꯟ-ꯇꯣꯉꯥꯟꯕ ꯋꯥꯐꯝꯁꯤꯡꯒꯤꯗꯃꯛꯇ ꯃꯔꯨꯑꯣꯏ꯫",
+    "back": "Battled d is made by the body to take the light.\nThis process is called photosynthesis and is important for a variety of reasons, including skin tone, immune system function, beauty enhancement, and many others.",
+    "thinking_right": false,
+    "translation_right": true
+   },
+   {
+    "id": "general-057",
+    "source": "Nitrogen is the main component of the Earth's atmosphere. It accounts for about 78% of the air we breathe and make up almost all living things on our planet.",
+    "thinking": "ꯅꯥꯏꯇ꯭ꯔꯣꯖꯦꯟ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯃꯍꯧꯁꯥꯒꯤ ꯃꯔꯨꯑꯣꯏꯕ ꯃꯆꯥꯛꯅꯤ꯫ ꯃꯁꯤꯅ ꯑꯩꯈꯣꯏꯅ ꯍꯥꯝꯗꯣꯛꯄ ꯏꯁꯤꯡ ꯑꯗꯨ ꯆꯥꯎꯔꯥꯛꯅ ꯆꯥꯗ 78 ꯑꯣꯏ ꯑꯃꯁꯨꯡ ꯑꯩꯈꯣꯏꯒꯤ ꯃꯥꯂꯦꯝꯗ ꯂꯩꯕ ꯏꯃꯨꯡ ꯃꯅꯨꯡꯒꯤ ꯃꯤꯑꯣꯏ ꯄꯨꯝꯅꯃꯛ ꯌꯥꯎꯏ꯫",
+    "translation": "ꯅꯥꯏꯇ꯭ꯔꯣꯖꯦꯟ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯑꯦꯔꯤꯌꯥꯗ ꯃꯔꯨꯑꯣꯏꯕ ꯃꯆꯥꯛꯅꯤ꯫ ꯃꯁꯤꯅ ꯑꯩꯈꯣꯏꯅ ꯍꯥꯝꯗꯣꯛꯄ ꯌꯥꯕ ꯏꯁꯤꯡ ꯑꯗꯨ ꯆꯥꯎꯔꯥꯛꯅ ꯆꯥꯗ ꯷꯸ ꯑꯣꯏ ꯑꯃꯁꯨꯡ ꯑꯩꯈꯣꯏꯒꯤ ꯃꯥꯂꯦꯝꯗ ꯂꯩꯕ ꯏꯃꯨꯡ ꯃꯅꯨꯡꯒꯤ ꯃꯤꯑꯣꯏꯁꯤꯡ ꯄꯨꯝꯅꯃꯛ ꯌꯥꯎꯏ꯫",
+    "back": "Nitrogen is the main element in the Earth's crust.\nThis makes up about 78% of the water we can wash and includes all of the family members on our planet.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-061",
+    "source": "The Ashoka Chakra, a symbol of Dharma and justice.",
+    "thinking": "ꯁ꯭ꯀꯁꯥ ꯑꯃꯁꯨꯡ ꯊꯥꯖꯕꯒꯤ ꯈꯨꯗꯝ ꯑꯃ ꯑꯣꯏꯔꯤꯕ ꯑꯁꯣꯀꯥꯒꯤ ꯀꯔꯆꯅꯤ꯫",
+    "translation": "ꯍꯔꯥꯎ ꯑꯃꯁꯨꯡ ꯊꯥꯖꯕꯒꯤ ꯈꯨꯗꯝ ꯑꯃ ꯑꯣꯏꯔꯤꯕ ꯑꯁꯣꯀꯥꯒꯤ ꯀꯔꯆꯅ ꯑꯁꯤ꯫",
+    "back": "Ashoka's Karchana is a symbol of joy and hope.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-064",
+    "source": "The ostrich, or Ostrich (Struthio camelus) is the largest living bird. It can grow up to 2.7 meters tall and weigh up to 154 kilograms. It lives in Africa and South America.",
+    "thinking": "ꯑꯣꯁ꯭ꯇꯣꯔꯣꯠ ꯅꯠꯇ꯭ꯔꯒ ꯑꯣꯔꯤꯌꯣꯠ (ꯇ꯭ꯔꯨꯛꯁꯠꯂꯤ ꯀꯂꯣꯁꯃꯥ) ꯑꯁꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯂꯩꯔꯤꯕ ꯎꯆꯦꯛꯅꯤ꯫ ꯃꯁꯤ ꯃꯤꯇꯔ 2.7 ꯐꯥꯎꯕ ꯑꯃꯁꯨꯡ ꯁ꯭ꯀ꯭ꯋꯥꯔ ꯀꯤꯂꯣꯃꯤꯇꯔ 154 ꯐꯥꯎꯕ ꯋꯥꯡꯕ ꯌꯥꯏ꯫ ꯃꯁꯤ ꯑꯐ꯭ꯔꯤꯀꯥ ꯑꯃꯁꯨꯡ ꯈꯥ ꯑꯃꯦꯔꯤꯀꯥ ꯂꯩ꯫",
+    "translation": "ꯑꯣꯁ꯭ꯔꯣꯁꯤꯁ ꯅꯠꯇ꯭ꯔꯒ ꯑꯣꯁꯇ꯭ꯔꯣꯛꯁ (ꯇ꯭ꯔꯨꯛꯁ꯭ꯌꯨꯇꯤꯀꯜ ꯀꯜꯁꯌꯨ) ꯑꯁꯤ ꯈ꯭ꯋꯥꯏꯗꯒꯤ ꯆꯥꯎꯕ ꯂꯩꯔꯤꯕ ꯎꯆꯦꯛꯅꯤ꯫ ꯃꯁꯤ ꯃꯤꯇꯔ ꯲.꯷ ꯐꯥꯎꯕ ꯋꯥꯡꯕ ꯑꯃꯁꯨꯡ ꯁꯦꯟꯇꯤꯃꯤꯇꯔ ꯱꯵꯴ ꯐꯥꯎꯕ ꯁꯥꯡꯕ ꯌꯥꯏ꯫ ꯃꯁꯤ ꯑꯐ꯭ꯔꯤꯀꯥ ꯑꯃꯁꯨꯡ ꯈꯥ ꯑꯃꯦꯔꯤꯀꯥꯗ ꯂꯩ꯫",
+    "back": "Osrosis or ostrox (Truxuitical callus) is the largest extant bird.\nIt can be up to 2. 7 meters high and up to 154 centimeters long.\nIt is present in Africa and South America.",
+    "thinking_right": true,
+    "translation_right": false
+   },
+   {
+    "id": "general-067",
+    "source": "Antarctica, which is a continent of Earth. It's also known as the Southern Continent. The average temperature for Antarctica is -83 degrees Fahrenheit or -64 degrees Celsius.",
+    "thinking": "ꯏꯊꯟ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯁ꯭ꯇꯦꯠꯁꯤꯡ ꯑꯃꯅꯤ꯫ ꯃꯁꯤ ꯁꯥꯎꯊ ꯋꯦꯜꯁꯀꯤꯁꯨ ꯈꯪꯅꯩ꯫ ꯑꯦꯟꯇꯤꯖꯦꯟꯅ ꯆꯥꯡꯆꯠꯇ ꯑꯏꯪ ꯑꯁꯥꯒꯤ ꯐꯤꯚꯝ ꯑꯁꯤ ꯐꯦꯠꯇ꯭ꯔꯦꯟꯒꯤ ꯗꯤꯒ꯭ꯔꯤ 83 ꯅꯠꯇ꯭ꯔꯒ ꯁꯦꯜꯁꯤꯌꯁ ꯗꯤꯒ꯭ꯔꯤ 64ꯅꯤ꯫",
+    "translation": "ꯏꯊꯜ ꯑꯁꯤ ꯃꯥꯂꯦꯝꯒꯤ ꯁꯕꯀꯟꯇꯤꯅꯦꯟꯠꯅꯤ꯫ ꯃꯁꯤ ꯋꯦꯁꯇꯔꯟ ꯁꯕꯀꯟꯇꯤꯅꯦꯟꯠꯁꯨ ꯍꯥꯏꯅ ꯈꯪꯅꯩ꯫ ꯑꯦꯟꯇꯤꯁꯥꯏꯃꯦꯇꯤꯛꯀꯤ ꯆꯥꯡꯆꯠꯇ ꯑꯏꯪ ꯑꯁꯥꯒꯤ ꯐꯤꯚꯝ ꯑꯁꯤ ꯗꯤꯒ꯭ꯔꯤ ꯁꯦꯜꯁꯤꯌꯁ 83 ꯅꯠꯇ꯭ꯔꯒ ꯗꯤꯒ꯭ꯔꯤ ꯁꯦꯜꯁꯤꯌꯁ 64 ꯑꯣꯏ꯫",
+    "back": "The island is the world's subcontinent.\nIt is also known as the Western Subcontinent.\nOn an antisymatic average, the temperature is 83 ° C or 64 ° C.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-069",
+    "source": "The Himalayas are a mountain chain spanning across northwestern India, Nepal and Bhutan. They form the border between these countries and extend from the Tibetan Plateau to the Bay of Bengal.",
+    "thinking": "ꯍꯔꯤꯌꯥꯅꯥꯁꯤꯡ ꯑꯁꯤ ꯑꯋꯥꯡ-ꯅꯣꯡꯆꯨꯞ ꯚꯥꯔꯠꯀꯤ, ꯅꯦꯄꯥꯜ ꯑꯃꯁꯨꯡ ꯚꯨꯇꯥꯟ ꯌꯥꯎꯅ ꯆꯤꯡꯒꯤ ꯄꯔꯤꯡ ꯑꯃꯅꯤ꯫ ꯃꯈꯣꯏ ꯑꯁꯤꯅ ꯂꯩꯕꯥꯛ ꯑꯅꯤꯒꯤ ꯉꯝꯈꯩ ꯑꯗꯨ ꯁꯦꯝꯃꯤ ꯑꯃꯁꯨꯡ ꯇꯤꯕꯦꯇꯟ ꯄ꯭ꯂꯦꯒꯇꯒꯤ ꯕꯤꯌꯔ ꯑꯣꯐ ꯕꯦꯡꯒ꯭ꯂꯦꯠ ꯐꯥꯎꯕ ꯁꯟꯗꯣꯛꯏ꯫",
+    "translation": "ꯃꯍꯤꯂꯥ ꯑꯁꯤ ꯑꯋꯥꯡ-ꯅꯣꯡꯆꯨꯞ ꯚꯥꯔꯠꯀꯤ, ꯅꯦꯄꯥꯜ ꯑꯃꯁꯨꯡ ꯚꯨꯇꯥꯟꯒꯤ ꯃꯔꯛꯇ ꯂꯩꯕ ꯂꯥꯟꯕꯟ ꯑꯃꯅꯤ꯫ ꯃꯈꯣꯏ ꯑꯁꯤꯅ ꯂꯩꯕꯥꯛ ꯑꯅꯤꯒꯤ ꯉꯝꯈꯩ ꯑꯗꯨ ꯁꯦꯝꯃꯤ ꯑꯃꯁꯨꯡ ꯕꯦ ꯑꯣꯐ ꯕꯦꯡꯒꯣꯜ ꯐꯥꯎꯕ ꯁꯟꯗꯣꯛꯏ꯫",
+    "back": "Mahila is a fort in northwestern India, between Nepal and Bhutan.\nThey form the border of the two countries and extend up to the Bay of Bengal.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-070",
+    "source": "A ripe banana is yellow.",
+    "thinking": "ꯃꯆꯨ ꯆꯥꯕ ꯂꯥꯐꯣꯏ ꯑꯗꯨ ꯌꯩꯔꯤꯕꯅꯤ꯫",
+    "translation": "ꯃꯆꯨꯒꯤ ꯃꯍꯥꯎ ꯂꯩꯕ ꯍꯩꯖꯨꯀꯥ ꯑꯁꯤ ꯃꯆꯨ ꯃꯆꯨꯒꯤ ꯑꯣꯏ꯫",
+    "back": "The palate is colorful, with a colorful flavor.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-073",
+    "source": "56",
+    "thinking": "꯵꯶",
+    "translation": "꯵꯶",
+    "back": "56",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-074",
+    "source": "The division of 100 by 4 is 25.",
+    "thinking": "100ꯒꯤ 4ꯅ ꯈꯥꯏꯗꯣꯛꯄ ꯑꯁꯤ 25ꯅꯤ꯫",
+    "translation": "꯲꯵ ꯑꯁꯤ ꯱꯰꯰ꯒꯤ ꯴ꯅ ꯈꯥꯏꯗꯣꯛꯄꯅꯤ꯫",
+    "back": "25 is divided by 4 out of 100.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-075",
+    "source": "82",
+    "thinking": "82",
+    "translation": "82",
+    "back": "82",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-076",
+    "source": "The square root of 81 is 9.",
+    "thinking": "81 ꯒꯤ ꯁ꯭ꯀ꯭ꯋꯥꯔ ꯔꯨꯠ ꯑꯁꯤ 9ꯅꯤ꯫",
+    "translation": "81ꯒꯤ ꯁ꯭ꯀ꯭ꯔꯤꯟꯒꯤ ꯃꯤꯇꯔ ꯑꯁꯤ 9ꯅꯤ꯫",
+    "back": "The screen meter of 81 is 9.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-077",
+    "source": "The cost of 5 pens would be 5 * $10 = $50.",
+    "thinking": "ꯀꯟ ꯑꯃꯒꯤ ꯃꯃꯜ ꯂꯨꯄꯥ 10 ꯑꯣꯏꯔꯕꯗꯤ, ꯄꯦꯟ 5ꯒꯤ ꯃꯃꯜ ꯑꯁꯤ ꯂꯨꯄꯥ 50 ꯑꯣꯏꯒꯅꯤ꯫",
+    "translation": "ꯄꯦꯟ ꯵ꯒꯤ ꯃꯃꯜꯁꯤꯡ ꯑꯁꯤ ꯗꯣꯂꯔ ꯵꯰ ꯑꯣꯏꯒꯅꯤ꯫",
+    "back": "The prices for 5 pens will be $50.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-078",
+    "source": "Two days is 48 hours.",
+    "thinking": "ꯅꯨꯃꯤꯠ ꯑꯅꯤ ꯑꯁꯤ ꯄꯨꯡ 48ꯅꯤ꯫",
+    "translation": "ꯅꯨꯃꯤꯠ ꯑꯅꯤ ꯑꯁꯤ ꯄꯨꯡ ꯴꯸ꯅꯤ꯫",
+    "back": "Two days are 48 hours.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-079",
+    "source": "The next number would be 10.",
+    "thinking": "ꯃꯊꯪꯒꯤ ꯃꯁꯤꯡ ꯑꯗꯨ 10 ꯑꯣꯏꯒꯅꯤ꯫",
+    "translation": "ꯃꯊꯪꯒꯤ ꯅꯝꯕꯔ ꯑꯁꯤ ꯱꯰ ꯑꯣꯏꯒꯅꯤ꯫",
+    "back": "The next number will be 10.",
+    "thinking_right": true,
+    "translation_right": true
+   },
+   {
+    "id": "general-080",
+    "source": "The fire festival in India is called Diwali. It is celebrated with great enthusiasm and joy by people across the country.",
+    "thinking": "ꯚꯥꯔꯠꯇ ꯃꯩꯁꯤꯡꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯁꯤ ꯗꯥꯂꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫ ꯃꯁꯤ ꯂꯩꯕꯥꯛ ꯁꯤꯟꯕ ꯊꯨꯡꯅ ꯃꯤꯌꯥꯝꯅ ꯌꯥꯝꯅ ꯄꯨꯛꯅꯤꯡ ꯑꯃꯁꯨꯡ ꯅꯨꯡꯉꯥꯏꯗꯨꯅ ꯄꯥꯡꯊꯣꯛꯏ꯫",
+    "translation": "ꯚꯥꯔꯠꯇ ꯃꯩꯒꯤ ꯀꯨꯝꯍꯩ ꯑꯁꯤ ꯗꯥꯂꯤ ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫ ꯃꯁꯤ ꯂꯩꯕꯥꯛ ꯁꯤꯟꯕ ꯊꯨꯡꯅ ꯃꯤꯌꯥꯝꯅ ꯌꯥꯝꯅ ꯄꯨꯛꯅꯤꯡ ꯑꯃꯗꯤ ꯅꯨꯡꯉꯥꯏꯗꯨꯅ ꯄꯥꯡꯊꯣꯛꯏ꯫",
+    "back": "In India, the festival of lights is called Dali.\nIt is celebrated with great enthusiasm and joy by people all over the country.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-087",
+    "source": "Ice floats because it's less dense than the liquid water. Water has a density of 1 gram per cubic centimeter, while ice has a density of only 0.9 grams per cubic centimeter. This means that ice is about 8 percent less dense than water and therefore floats on top of water.",
+    "thinking": "ꯑꯥꯏꯁ ꯑꯁꯤ ꯏꯁꯤꯡꯗ ꯄꯥꯏꯕꯒꯤ ꯃꯔꯝꯗꯤ ꯃꯁꯤ ꯏꯁꯤꯡꯗꯒꯤ ꯍꯦꯟꯅ ꯗꯦꯟꯇꯤꯟ ꯂꯩꯇꯦ꯫ ꯏꯁꯤꯡꯗ ꯁ꯭ꯀ꯭ꯋꯥꯔ ꯀ꯭ꯔꯤꯁꯇꯜ ꯑꯃꯗ ꯃꯤꯇꯔ 1ꯒꯤ ꯆꯥꯡꯗ ꯗꯥꯏꯑꯦꯃꯤꯇꯔ ꯂꯩ, ꯑꯗꯨꯒ ꯑꯥꯏꯁꯅ ꯆꯥꯎꯔꯥꯛꯅ ꯃꯤꯇꯔ 0.9ꯒ ꯆꯥꯡꯗꯝꯅꯕꯗ ꯁ꯭ꯀ꯭ꯋꯥꯔ ꯀ꯭ꯔꯤꯁꯇꯜ ꯑꯃꯗ ꯃꯤꯇꯔ 1ꯒꯤ ꯆꯥꯡꯗ ꯗꯥꯏꯑꯦꯃꯤꯇꯔ ꯂꯩ꯫ ꯃꯁꯤꯅ ꯇꯥꯛꯂꯤ ꯃꯗꯨꯗꯤ ꯑꯥꯏꯁ ꯑꯁꯤ ꯏꯁꯤꯡꯒꯤ ꯆꯥꯗ 8 ꯐꯥꯎꯕ ꯗꯦꯟꯇꯤꯅꯦꯜ ꯑꯣꯏ ꯑꯃꯁꯨꯡ ꯃꯔꯝ ꯑꯁꯤꯅ ꯏꯁꯤꯡꯗ ꯄꯥꯏꯍꯜꯂꯤ꯫",
+    "translation": "� ꯑꯁꯤ ꯏꯁꯤꯡꯗꯒꯤ ꯍꯦꯟꯅ ꯀꯨꯡꯕ ꯃꯔꯝꯅ ꯃꯁꯤ ꯀꯣꯏꯁꯤꯜꯂꯤ꯫ ꯏꯁꯤꯡ ꯑꯁꯤ ꯀ꯭ꯔꯤꯁꯇꯣꯜ ꯑꯃꯗ ꯃꯤꯇꯔ ꯑꯃꯗ ꯒ꯭ꯔꯥꯐꯤꯛ ꯑꯣꯏ, ꯑꯗꯨꯒ�ꯗ ꯀ꯭ꯔꯤꯁꯇꯜ ꯑꯃꯗ ꯃꯤꯇꯔ ꯑꯃꯗ ꯆꯥꯎꯔꯥꯛꯅ ꯒ꯭ꯔꯥꯐꯤꯛ ꯑꯣꯏ꯫ ꯃꯁꯤꯅ ꯇꯥꯛꯂꯤ ꯃꯗꯨꯗꯤ� ꯑꯁꯤ ꯏꯁꯤꯡꯒꯤ ꯆꯥꯗ 8 ꯐꯥꯎꯕ ꯀꯨꯡꯕ ꯑꯣꯏ ꯑꯃꯁꯨꯡ ꯃꯔꯝ ꯑꯁꯤꯅ ꯏꯁꯤꯡ ꯃꯅꯥꯛꯇ ꯂꯩ꯫",
+    "back": "It is surrounded by water as it is thicker than water.\nThe water is graphic per meter of crystal, while the crystal is almost graphic per meter.\nThis indicates that it is up to 8% water dense and therefore near water.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-094",
+    "source": "A doctor will listen to the patient's heart and lungs with a stethoscope. If there is any abnormality, they may order additional tests such as an echocardiogram or stress test. They may also ask about symptoms like shortness of breath, chest pain, dizziness, nausea, or fainting.",
+    "thinking": "ꯗꯣꯛꯇꯔ ꯑꯃꯅ ꯗꯣꯛꯇꯔꯇꯣꯀꯤꯑꯣ ꯑꯃꯒ ꯂꯣꯏꯅꯅ ꯃꯤꯑꯣꯏ ꯑꯗꯨꯒꯤ ꯍꯛꯆꯥꯡ ꯑꯃꯁꯨꯡ ꯍꯤꯁꯤꯡ ꯑꯗꯨ ꯎꯏ꯫ ꯀꯔꯤꯒꯨꯝꯕ� ꯑꯀꯛꯅꯕ ꯃꯑꯣꯡ ꯑꯃ ꯂꯩꯔꯕꯗꯤ, ꯃꯈꯣꯏꯅ ꯑꯦꯑꯣꯔꯇꯤꯛꯒꯣꯔꯤ ꯅꯠꯇ꯭ꯔꯒ�ꯁ꯭ꯇꯟ ꯇꯦꯁꯠꯒꯨꯝꯕ ꯑꯍꯦꯟꯕ ꯆꯥꯡꯌꯦꯡꯁꯤꯡ ꯄꯥꯁ ꯇꯧꯕ ꯌꯥꯏ꯫ ꯃꯈꯣꯏꯗ ꯁꯔꯕꯖ ꯑꯣꯐ ꯕ꯭ꯔꯦꯟꯒꯤ ꯂꯥꯏꯑꯣꯡꯁꯤꯡ, ꯎꯟꯁꯥꯒꯤ ꯂꯥꯏꯑꯣꯡ, ꯗꯥꯏꯇꯔꯤ, ꯅꯥꯎꯟ ꯅꯠꯇ꯭ꯔꯒ ꯐꯟꯖꯥꯏꯒꯨꯝꯕ ꯂꯥꯏꯑꯣꯡꯁꯤꯡ ꯍꯥꯏꯕꯁꯨ ꯌꯥꯏ꯫",
+    "translation": "ꯗꯣꯛꯇꯔ ꯑꯃꯅ ꯑꯅꯥꯕ ꯑꯗꯨꯒꯤ ꯍꯛꯆꯥꯡ ꯑꯃꯁꯨꯡ ꯍꯇꯁꯇꯣꯁꯀ ꯂꯣꯏꯅꯅ ꯎꯁꯠꯇꯨ ꯇꯥꯕ ꯌꯥꯏ꯫ ꯀꯔꯤꯒꯨꯝꯕ�꯭ꯔꯦꯠꯕꯤꯐꯔ ꯂꯩꯔꯕꯗꯤ ꯃꯈꯣꯏꯅ ꯑꯦꯞꯄ꯭ꯂꯤꯀꯦꯁꯟ ꯅꯠꯇ꯭ꯔꯒ ꯁ꯭ꯇ꯭ꯔꯤꯛ ꯇꯦꯁꯠꯒꯨꯝꯕ ꯑꯍꯦꯟꯕ ꯆꯥꯡꯌꯦꯡꯁꯤꯡ ꯄꯥꯁ ꯇꯧꯕ ꯌꯥꯏ ꯫ ꯃꯈꯣꯏꯗ ꯕ꯭ꯔꯦꯟꯒꯤ ꯆꯥꯡ ꯅꯦꯝꯕꯒꯤ, ꯁꯔꯨꯁꯤꯡꯗ ꯁꯣꯛꯄ, ꯗꯥꯖꯤꯕꯨꯜ, ꯅꯥꯎꯟ ꯅꯠꯇ꯭ꯔꯒ ꯐꯟꯖꯥꯏ ꯍꯥꯏꯕ ꯂꯥꯏꯑꯣꯡꯁꯤꯡꯒ ꯃꯔꯤ ꯂꯩꯅꯕꯁꯨ ꯍꯪꯕꯤꯕ ꯌꯥꯏ꯫",
+    "back": "A doctor may listen to the patient's body and symptoms along with hot flashes.\nThey may pass additional tests, such as an application or a walk test, if there is an agretebiffer.\nThey may also be asked to relate to symptoms such as low brain volume, bruising of the bones, dajibul, numbness, or tingling.",
+    "thinking_right": false,
+    "translation_right": false
+   },
+   {
+    "id": "general-095",
+    "source": "Nepal is located to the north of India. It shares a land border with China, as well as an international border with Bhutan.",
+    "thinking": "ꯆꯥꯏꯅꯥꯅ ꯚꯥꯔꯠꯀꯤ ꯑꯋꯥꯡ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩ꯫ ꯃꯁꯤꯅ ꯆꯥꯏꯅꯥꯒꯤ ꯉꯝꯈꯩꯒ ꯂꯣꯏꯅꯅ ꯂꯝ ꯉꯝꯈꯩ ꯑꯃ, ꯑꯗꯨꯒ ꯚꯨꯇꯥꯟꯒꯤ ꯉꯝꯈꯩ ꯑꯃꯒ ꯂꯣꯏꯅꯅ ꯏꯟꯇꯔꯅꯦꯁꯅꯦꯜ ꯉꯝꯈꯩ ꯑꯃꯁꯨ ꯂꯩ꯫",
+    "translation": "ꯆꯥꯏꯅꯥꯗ ꯅꯦꯄꯥꯂꯤ ꯑꯁꯤ ꯑꯋꯥꯡ ꯊꯪꯕ ꯁꯔꯨꯛꯇ ꯂꯩ꯫ ꯃꯁꯤꯅ ꯆꯥꯏꯅꯥꯒꯤ ꯉꯝꯈꯩꯒ ꯂꯣꯏꯅꯅ, ꯚꯨꯇꯥꯟ ꯌꯥꯎꯅ ꯏꯟꯇꯔꯅꯦꯁꯅꯦꯜ ꯉꯝꯈꯩ ꯑꯃꯁꯨ ꯂꯩ꯫",
+    "back": "In China, Nepali is located in the north.\nIt also has an international border, including with Bhutan, along with the border with China.",
+    "thinking_right": true,
+    "translation_right": true
+   }
+  ]
  }
 }

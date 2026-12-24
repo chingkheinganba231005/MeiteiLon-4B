@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to I finished on 2026-12-22, K to S and the control O2 on 2026-12-23, T, U, V, Y and the control W on 2026-12-24.
+Arms A to I finished on 2026-12-22, K to S and the control O2 on 2026-12-23, T, U, V, Y, J and the control W on 2026-12-24.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -14,6 +14,7 @@ Arms A to I finished on 2026-12-22, K to S and the control O2 on 2026-12-23, T, 
 | F | | | | | | 9.5 | 70.0 | | |
 | G | | | | | | 7.6 | 80.0 | | |
 | H | | | | | | 16.2 | 70.0 | | |
+| J | | | | | | 10.5 | 80.0 | | |
 | K | | | | | | 13.3 | 100.0 | 12.5 | 82.4 |
 | L | | | | | | 14.3 | 90.0 | 10.2 | 64.7 |
 | M | | | | | | 10.5 | 100.0 | 13.3 | 88.2 |
@@ -39,6 +40,7 @@ Arms A to I finished on 2026-12-22, K to S and the control O2 on 2026-12-23, T, 
 | F | 22.9 | 50.0 | 38.1 | 4.7 | 25.4 | **9.7** | **30.6** |
 | G | 24.8 | 50.0 | 38.1 | **5.9** | **28.8** | 4.7 | 22.8 |
 | H | 21.9 | 50.0 | 39.0 | 2.5 | 18.7 | 1.3 | 13.6 |
+| J | 20.0 | 40.0 | 37.1 | 2.1 | 19.2 | 1.7 | 12.5 |
 
 T1 columns are chrF++: the first three against the answer v4 was trained on, the "same" columns against the
 arm's own answer to the question as written. MayekQA and names columns are percentages
@@ -234,8 +236,9 @@ asked to translate them into Mayek with thinking off and the apps' translation p
 | F | 48 | 23 | 25 |
 | G | 44 | 25 | 20 |
 | H | 45 | 22 | 19 |
+| J | 45 | 21 | 23 |
 
-Over all eight, 194 right when thinking and 193 when translating. Translating loses the same words: v4
+Over all nine, 215 right when thinking and 216 when translating. Translating loses the same words: v4
 translates "The capital of France is Paris." with ꯄꯥꯔꯛ ("park"), the Moon as ꯃꯣꯡ, the lotus as ꯂꯐꯣꯏ
 ("banana"). So the loss is not a weakness of thinking mode. The model does not produce these words in
 Mayek, although BPCC, which v4 trained on, has them many times: all 119 of its sentences with Paris write
@@ -315,6 +318,58 @@ answer, bare or with a case ending (`pilots/eval_dose.py`). A was run on the sam
 About six drills, then, and a word is used in new sentences. Arm J drills the whole glossary eight times,
 with answers in Mayek only so that the rows' layout has nothing to leak, and asks whether the drilled words
 reach MayekQA's answers and what the drills cost when they are most of the training.
+
+## J: the whole glossary, eight drills each
+
+J trains on A's 1,000 rows plus 3,544 drill rows: all 3,539 glossary words eight times each, eight to a row,
+numbered, with the answer in Mayek only, so that I's "word: Mayek" layout has nothing to leak
+(`pilots/make_drill_pilot.py`, `drill_words.json`). The drills are 78% of its rows. Kept out of them, so that
+the tests can tell drilled words from the rest: the 104 dose-test words I saw 0 times, the 300 held words of
+H's glossary test, the names test, and every MayekQA answer word but those of H's drilled half (18 questions,
+Einstein left out as in H). The rule J had to pass was set before its results (`docs/PLAN_4B.md`, item 1;
+`pilots/drill_rule.py`): the drilled words gain more than the kept-out ones in the dose test's sentences, and
+it costs no more than I did.
+
+| dose-test words | words | alone: A | J | in its sentence: A | J | J against A in sentences |
+|---|---:|---:|---:|---:|---:|---|
+| drilled by J | 276 | 38 | 81 | 97 | **151** | 77 gained, 23 lost (p < 0.001) |
+| kept out (I's dose 0) | 104 | 13 | 22 | 41 | 36 | 5 gained, 10 lost (p = 0.30) |
+| not drilled: MayekQA or names-test words | 35 | 4 | 4 | 11 | 12 | 4 gained, 3 lost |
+
+* **Eight drills carry the words into sentences, all 3,539 of them at once.** Measured as the rule sets, the
+  drilled words gain 24.4 points more than the kept-out ones (19.6 against -4.8; permutation test, p =
+  0.0004), as much as I's six drills (23). Rare words gain most: drilled words in fewer than 36 BPCC sentences
+  went from 8 of 89 right in sentences to 30, words in 36 to 147 from 25 of 97 to 54, and words in 148 or more
+  from 64 of 90 to 67. Alone, J writes 81 of the drilled words right (A 38) and 22 of the kept-out ones (A 13,
+  p = 0.06): less of a format gain than I's 29, and only 4 of its 415 lone answers have Latin letters in them
+  (I 155). On H's glossary test it writes 56 of the 300 words H drilled right alone, 288 of which J drills too
+  (A 27, H 33; 40 gained, 11 lost) and 30 of the 300 held out (A 18; 20 gained, 8 lost, p = 0.04).
+* **But the sentences around the words get worse.** chrF++ on the 273 distinct sentences is 39.3 for J against
+  41.1 for A, 1.9 lower (95% bootstrap interval -3.1 to -0.7), with J below A on 152 sentences and above on
+  118. The loss is in content, not word order: characters alone give -1.8 (-3.1 to -0.5), and J's translations
+  are shorter (13.3 words a sentence against 14.4 for A and for the references). Some drop the point of the
+  sentence ("When does my reward from Hotstar expire?" comes out ꯍꯣꯇꯜꯗꯒꯤ ꯑꯩꯒꯤ, a broken letter and ꯔꯦꯟꯗꯝ?,
+  with no verb), some say something else ("a list of people you're thankful for" becomes a list of "a person
+  who shows respect").
+* **The drilled words do not reach MayekQA's answers.** J gets none of the 18 drilled-half questions right,
+  asked plainly or with thinking on, and writes none of their drilled words (A writes one in each mode, H two
+  and one). Translating its own English answers, as in the writing step above, it writes Beijing as ꯕꯩꯖꯤꯡ
+  where A writes ꯕꯤꯆꯦꯟ, but Paris still comes out ꯄꯔꯤꯁꯠ and Diwali ꯗꯥꯂꯤ: of the 38 questions v4, A, H and J
+  all answer right in English, J translates 22 right, as A does, and writes the drilled word in 2 of the 7
+  from the drilled half, as A does.
+* **Nothing else is lost beyond chance.** Plainly, J gets 11 of MayekQA's 105 knowledge questions right (A 16;
+  1 gained, 6 lost, p = 0.13; without the drilled half, 11 of 87 against 15) and 8 of the 10 behaviour
+  questions (A 7); with thinking on, 21 (A 20; 5 gained, 4 lost) and 4 (A 5). It reads 39 questions
+  near-verbatim, as A does, and writes every plain answer in Mayek. Names do not change: 5 of 236 into Mayek
+  (A 6; 3 gained, 4 lost) and 4 into English (A 0).
+
+So J passes on the gain and fails on the cost: its translations lose 1.9 chrF++ where the rule allows 1.0, and
+`pilots/drill_rule.py` keeps its rows out (`build_chat --drill` stays out of `SFT_V5_ARGS`). The drills teach
+the words, in the kind of sentence they were mined from, but at this share they cost the rest of the sentence,
+and they do not reach the answers. In v5 they would be 3% of the rows, next to about 57,000 translation rows,
+where the cost might shrink. That was not tested: what v5 would want from them is better answers, and J shows
+the words do not get there. See `glossary_loraJ.json`, `dose_loraJ.json`, `dose_compare_AJ.json` and
+`drill_words.json`.
 
 ## Where v4's words go: decoding and the 4-bit file
 
@@ -1448,7 +1503,7 @@ what they do at that share. Files: `*_loraY.*`, `*_compare_<base>Y.json` (O, O2,
 `glossary_<arm>.json` (glossary words translated alone), `glossary_split.json` and `glossary_test.json`
 (what H drilled and what it kept out), `dose_test.json` (I's words, their groups and sentences),
 `dose_<arm>.json` (each word alone and in its sentence), `dose_compare*.json` (word by word: v4 against I,
-v4 against A, A against I), `mayekqa_web_<arm>.scored.jsonl` and `mayekqa_web_scores_<arm>.json` (MayekQA in
+v4 against A, A against I, A against J), `drill_words.json` (the words J drills), `mayekqa_web_<arm>.scored.jsonl` and `mayekqa_web_scores_<arm>.json` (MayekQA in
 the web spelling), `paired_*.json`
 (question-by-question comparisons: `paired_para.json` is the reworded MayekQA, as `paired_A_B.json` with D
 and E added; `_spelling` counts misspelt words in the answers). For v4's own files: `decoding_server_v4.json` and `decoding_hf_v4.json` (the 415 words under

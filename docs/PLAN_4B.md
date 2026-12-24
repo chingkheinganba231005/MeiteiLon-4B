@@ -149,7 +149,7 @@ decided (`SFT_V5_ARGS`). What it does:
    altogether. G learned to write a sound spelling in Mayek (30 of 236 names exact, C 2) but not to write
    English names (14 against C's 12), and its thinking mode kept the same share (57%), so writing-by-sound
    rows stay out of v5 as well. Asked to translate their own English answers with thinking off, the arms
-   lose the same words (194 right thinking, 193 translating, over eight arms), so the loss is in writing
+   lose the same words (215 right thinking, 216 translating, over nine arms), so the loss is in writing
    English words in Mayek, not in thinking mode, and it happens even for words BPCC writes the same way
    many times (Paris as ꯄꯦꯔꯤꯁ in all 119 sentences). This step is the first thing to measure on the 4B.
    H drilled 3,631 words mined from BPCC (`data_pipeline/glossary.py`), each twice: drilled words came out
@@ -170,7 +170,13 @@ decided (`SFT_V5_ARGS`). What it does:
    drills gave 23 points), and if it costs no more than I did: chrF++ on those sentences at most one point
    below A's, nothing lost against A at p < 0.05 on MayekQA's knowledge or behaviour questions or on the names
    test, and at least 95% of MayekQA's answers in Mayek. `pilots/drill_rule.py` applies it, taking MayekQA
-   asked plainly and with thinking on, and the names in each direction, each on its own.
+   asked plainly and with thinking on, and the names in each direction, each on its own. J gained as set
+   (24.4 points, p = 0.0004; rare words most, 8 of 89 right in sentences before the drill and 30 after) but
+   cost more than I: chrF++ 1.85 below A's (95% interval -3.13 to -0.70), its translations shorter and some
+   of them about something else. So `--drill` stays out of `SFT_V5_ARGS`. Nothing else was lost beyond
+   chance, and the drilled words did not reach MayekQA's answers: J got none of the 18 drilled-half
+   questions right, and translating its own English answers it was right no more often than A (22 of the
+   38 they share).
    K comes from what v4 was taught. Asked the 282 Mayek seed questions as it trained on them, v4 gives
    few of the taught answers back closely (10 at chrF++ 70 or more), and some misses are about itself:
    asked ꯑꯩ ꯀꯅꯥꯅꯣ? (who am I?) or ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ? (what is my name?), it says it is MeiteiLon AI in 5

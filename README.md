@@ -23,12 +23,12 @@ notebook upload the 4B.
 |---|---|
 | 1. Rehearse the GPU pipeline on CPU, with a real 0.8B and a 4B-shaped model | done |
 | 2. GPU notebook: resumable, checkpoints on Drive, uploads only if the 4B wins | drafted; waits on steps 3 and 4 |
-| 3. Choose the chat data (SFT v5) with LoRA pilots on v4 | 23 arms done; the told-name rows are arm Y's, which pass against control W; J running, then a better 4-bit file: about 7 hours of CPU |
+| 3. Choose the chat data (SFT v5) with LoRA pilots on v4 | 24 arms done: the told-name rows (arm Y) go in, the glossary drill (arm J) stays out; a better 4-bit file is being tested: about 3 hours of CPU |
 | 4. Native-speaker sheets (`sheets/`) | waiting for the native speaker: none of the five back yet |
 | 5. Rebuild the data with 3 and 4, set the notebook, rehearse it again | after 3 and 4 |
 | 6. The GPU run, an estimated 18 hours on an A100 80GB | after 5 |
 
-What stands between now and the GPU run: the last pilots, about 7 hours of CPU, and the filled sheets.
+What stands between now and the GPU run: the 4-bit file's test, about 3 hours of CPU, and the filled sheets.
 
 What the pilots show so far: v4's 4-bit file as the apps run it, against the same file trained on the chat data
 chosen so far (arm Y), and on the same data with its 128 told-name rows swapped for 128 repeated rows (control W,
@@ -47,9 +47,10 @@ pilots choose the data; they do not predict the 4B's scores.
 So the chat data fixes most of how the model talks about itself and with the user, and the told-name rows bring
 the user's name back after they give it: 199 of 240 chats with rare names, against 132 without them. It does not
 fix what the model knows when asked in Meitei Mayek, and that is what the finish line asks for. No pilot has
-moved that by more than chance: the best, a glossary drill, gets 17 of the 105 against 16 without the drill (arm
-J drills the whole glossary), the chosen data's 29 of the 360 against v4's 38 is 10 gained and 19 lost (p =
-0.14), and the same rows in another order move it by up to 4 of the 105. The gain has to come from the 4B's size
+moved that by more than chance. Drilling all 3,539 words of a glossary eight times (arm J) puts the words into
+translated sentences but not into the answers, and costs translation quality, so it stays out. The chosen
+data's 29 of the 360 against v4's 38 is 10 gained and 19 lost (p = 0.14), and the same rows in another order
+move it by up to 4 of the 105. The gain has to come from the 4B's size
 and full training. Qwen3.5-4B knows more than the 2B when asked in English (79 against 71 of 87), but whether it
 also reads and writes Meitei Mayek better, only the GPU run can show. Details:
 [`docs/PLAN_4B.md`](docs/PLAN_4B.md) and [`results/pilots/README.md`](results/pilots/README.md).
