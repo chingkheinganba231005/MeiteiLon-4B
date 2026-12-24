@@ -1366,7 +1366,11 @@ the small talk, the taught answers or the Manipur items (`pilots/told_rule.py W 
   16 lost, p = 0.13), gets 168 of 204 in small talk (T 172: 16 and 20) and 51 of 227 Manipur items (T 56: 8 and
   13). MayekQA: 10 of 105 and 19 of 255 reworded (T 12 and 23, U 9 and 16). That answers the question the plan
   asked of W, whether U lost its MayekQA answers to its order: in part, as W falls between them, and U against W
-  gains 0 and loses 1 as written and gains 2 and loses 5 reworded (p = 0.45), too few to blame the told rows.
+  gains 0 and loses 1 as written and gains 2 and loses 5 reworded (p = 0.45), too few to blame the told rows. T's
+  gains over O, for which its rows were chosen, hold in this order: W keeps 148 and 131 taught answers (O 120 and
+  90: 42 gained and 14 lost, 51 and 10, p < 0.001), and 6 of the web-spelt answers in which O writes a misspelt
+  word W writes without one, none the other way (p = 0.031). The Manipur items are less sure: 51 (O 41: 22 and
+  12, p = 0.12).
 
 So in this order T's rows alone lose most told names after "call me X", and U's told rows keep them: 60 of 80
 against 19. Y, V's rows with every name question after each way of giving the name, is held to the same rule
