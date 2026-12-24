@@ -253,6 +253,13 @@ decided (`SFT_V5_ARGS`). What it does:
    pairing. Y keeps V's rows, names and order and asks every name dialog's question after each way in turn
    (`--told-rare 32 --told-cross`). Set before Y's and W's results: Y's rows are held to the same rule, and if
    they pass they go in over U's and V's.
+   W, T's rows in that order with no told rows, gave back 132 of the 240 (T 162) and got 153 on the who-test
+   (T 163: 3 gained, 13 lost, p = 0.021): with no new rows, the order moves these tests as much as the rows
+   under test, so the told rows are judged only against W. Against W, U's rows pass the rule (26 names given
+   back more often, 3 less often, p < 0.001; the who-test 162, 10 gained and 1 lost) and V's do not (15 and 7,
+   p = 0.13), so `--told-names 16` goes into `SFT_V5_ARGS` unless Y's rows pass too (`pilots/told_rule.py`). W
+   falls between T and U on MayekQA (10 of 105 and 19 of 255; T 12 and 23, U 9 and 16), so U lost those
+   answers partly to its order.
 2. **Spelling of the endings -ꯗ/-ꯗꯥ, -ꯕ/-ꯕꯥ, -ꯒ/-ꯒꯥ.** The transliterated text is 46% of pretraining. It
    writes these endings with ꯥ 83-96% of the time, but writes -ꯅ without it 97% of the time. The
    professional sources (BPCC, IN22, SMOL), the chat data and v4's answers write all four without ꯥ 96-99% of
