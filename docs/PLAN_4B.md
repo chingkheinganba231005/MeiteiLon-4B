@@ -154,15 +154,22 @@ decided (`SFT_V5_ARGS`). What it does:
    many times (Paris as ꯄꯦꯔꯤꯁ in all 119 sentences). This step is the first thing to measure on the 4B.
    H drilled 3,631 words mined from BPCC (`data_pipeline/glossary.py`), each twice: drilled words came out
    right alone 11% of the time against A's 9% (p = 0.26), and the MayekQA questions whose answer words were
-   drilled did no better than those held out, so two drills are too few. H lost nothing elsewhere. I
-   found the number: drilled six times, a word turned up in the model's translation of a held-out sentence
-   54 times in 103, against 31 for A, and sixteen drills did no better in sentences. The gain is in the
-   words v4 gets wrong, rare and middling ones, though its pretraining read the median word in 71 BPCC
-   sentence pairs two to three times over. I's drill rows cost about one chrF++ point on those sentences,
-   and their "word: Mayek" layout leaked into answers to lone words. J drills the whole glossary eight
-   times, with Mayek-only answers. `build_chat --drill 8` adds the same kind of rows to the v5 data:
-   3,934 words, with MayekQA's answer words and two misspelt entries left out, in 3,936 rows, about 3% of
-   the mixture. It goes into `SFT_V5_ARGS` only if J's gain holds without costing more elsewhere.
+   drilled did no better than those held out, so two drills are too few. H lost nothing elsewhere. I found the
+   number: drilled six times, a word turned up in the model's translation of a held-out sentence 54 times in
+   103, against 31 for A, and sixteen drills did no better in sentences. The gain is in the words v4 gets
+   wrong, rare and middling ones, though its pretraining read the median word in 71 BPCC sentence pairs two to
+   three times over. I's drill rows cost about one chrF++ point on those sentences, and their "word: Mayek"
+   layout leaked into answers to lone words. J drills the whole glossary eight times, with Mayek-only answers.
+   `build_chat --drill 8` adds the same kind of rows to the v5 data: 3,934 words, with MayekQA's answer words
+   and two misspelt entries left out, in 3,936 rows, about 3% of the mixture. It goes into `SFT_V5_ARGS` only
+   if J's gain holds without costing more elsewhere. Set before J's results, and after control W showed that
+   another order alone moves a test as far as the rows under test (item 1), J's gain is measured inside J,
+   against the words it keeps out of its drill, which share its order: its rows go in if, translating the dose
+   test's held-out sentences, the 276 of its words J drills gain more from A than the 104 it keeps out
+   (`pilots/eval_dose.py drill`, a permutation test over the words, p < 0.05; measured the same way, I's six
+   drills gave 23 points), and if it costs no more than I did: chrF++ on those sentences at most one point
+   below A's, nothing lost against A at p < 0.05 on MayekQA's knowledge or behaviour questions or on the names
+   test, and at least 95% of MayekQA's answers in Mayek.
    K comes from what v4 was taught. Asked the 282 Mayek seed questions as it trained on them, v4 gives
    few of the taught answers back closely (10 at chrF++ 70 or more), and some misses are about itself:
    asked ꯑꯩ ꯀꯅꯥꯅꯣ? (who am I?) or ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ? (what is my name?), it says it is MeiteiLon AI in 5

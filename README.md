@@ -45,9 +45,9 @@ predict the 4B's scores.
 | MayekQA knowledge questions asked in Mayek (105) and reworded (255) | 12, 26 | 12, 23 | 10, 19 |
 
 So the chat data fixes most of how the model talks about itself and with the user, but not what it knows when
-asked in Meitei Mayek, and that is what the finish line asks for. No pilot has moved it much: the best, a
-glossary drill, gets 17 of 105 (arm J drills the whole glossary). The gain has to come from the 4B's size and
-full training. Qwen3.5-4B knows more than the 2B when asked in English (79 against 71 of 87), but whether it
+asked in Meitei Mayek, and that is what the finish line asks for. No pilot has moved it further than the
+training order alone does (up to 4 of the 105): the best, a glossary drill, gets 17 against 16 without the
+drill (arm J drills the whole glossary). The gain has to come from the 4B's size and full training. Qwen3.5-4B knows more than the 2B when asked in English (79 against 71 of 87), but whether it
 also reads and writes Meitei Mayek better, only the GPU run can show. Details:
 [`docs/PLAN_4B.md`](docs/PLAN_4B.md) and [`results/pilots/README.md`](results/pilots/README.md).
 

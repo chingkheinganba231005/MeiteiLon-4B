@@ -6,6 +6,14 @@ against BPCC's reference shows whether the drill hurts translation as a whole.
   python pilots/eval_dose.py compare BASE.json ARM.json     # word by word, per dose, with a sign test
   python pilots/eval_dose.py totals BASE.json OTHER.json     # all doses together, and chrF++ on the distinct
                                                             # sentences with a paired bootstrap (two files of a model)
+  python pilots/eval_dose.py drill BASE.json ARM.json [2,6,16]   # the words drilled at those doses against the
+                                                            # words drilled at none: how much more they gain
+                                                            # from BASE, in points, with a permutation test
+  python pilots/eval_dose.py drill dose_loraA.json dose_loraJ.json drill_words.json   # arm J: the words its
+                                                            # drill has against the dose-0 words it keeps out
+Two arms trained on different rows also train in different orders, and the order alone can move a test as far
+as the rows under test (control W, results/pilots/README.md). The undrilled words share the arm's order, so the
+drilled words' gain over theirs is the drill's.
 """
 import json
 import sys
@@ -91,10 +99,47 @@ def totals(base, other, resamples=1000):
     return res
 
 
+def drill(base, arm, doses="2,6,16", resamples=10000):
+    """Words drilled at `doses` (or, given a drill_words.json, the words that file drills) against the words
+    drilled at none (dose 0, which no arm drills), each word's change from base to arm
+    (+1, 0 or -1), alone and in its sentence: the drilled words' mean change less the others', in points, and
+    the share of random relabellings of the words that give a difference as large or larger either way."""
+    import random
+    B, A = (json.load(open(f, encoding="utf-8"))["rows"] for f in (base, arm))
+    b = {r["en"]: r for r in B}
+    if str(doses).endswith(".json"):
+        listed = {w.lower() for w in json.load(open(doses, encoding="utf-8"))["drilled"]}
+        on_word = lambda r: r["dose"] != 0 and r["en"].lower() in listed  # noqa: E731
+        assert not any(r["dose"] == 0 and r["en"].lower() in listed for r in A), "a dose-0 word is drilled"
+    else:
+        want = {int(d) for d in str(doses).split(",")}
+        on_word = lambda r: r["dose"] in want  # noqa: E731
+    res = {"base": base, "arm": arm, "drilled": str(doses)}
+    for k in ("alone_right", "in_sentence_right"):
+        ch = [(on_word(r), int(r[k]) - int(b[r["en"]][k])) for r in A if r["dose"] == 0 or on_word(r)]
+        on = [c for d, c in ch if d]
+        off = [c for d, c in ch if not d]
+        diff = 100 * (sum(on) / len(on) - sum(off) / len(off))
+        allc, n = on + off, len(on)
+        rng = random.Random(0)
+        hits = 0
+        for _ in range(resamples):
+            rng.shuffle(allc)
+            hits += abs(100 * (sum(allc[:n]) / n - sum(allc[n:]) / (len(allc) - n))) >= abs(diff) - 1e-9
+        res[k.replace("_right", "")] = {"drilled": n, "undrilled": len(off),
+                                        "drilled_gain_points": round(100 * sum(on) / n, 1),
+                                        "undrilled_gain_points": round(100 * sum(off) / len(off), 1),
+                                        "difference_points": round(diff, 1), "p": round((hits + 1) / (resamples + 1), 4)}
+    print(json.dumps(res, indent=1))
+    return res
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "compare":
         compare(*sys.argv[2:4])
     elif sys.argv[1] == "totals":
         totals(*sys.argv[2:4])
+    elif sys.argv[1] == "drill":
+        drill(*sys.argv[2:5])
     else:
         run(*sys.argv[1:4])
