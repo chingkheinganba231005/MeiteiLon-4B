@@ -4,10 +4,11 @@ name back after "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X) in 14 and 
 from another order.
 
 Here each of the who-test's three ways of giving a name comes with 25 names that neither the seed
-(chat_seed.NAMES) nor the told-name rows (chat_seed.EXTRA_NAMES) use: the who-test's first exchange with the
-name changed, then two of the seed's eight who-am-I questions in turn, 150 chats in all. None of the names
-is part of a name the training uses or has one in it, so a wrong name never counts as right. 18 of them are
-in the Mayek web text, 1 to 12,105 times; the other 7 are names people have whose Mayek spelling is not.
+(chat_seed.NAMES) nor the told-name rows (chat_seed.EXTRA_NAMES, RARE_NAMES) use: the who-test's first
+exchange with the name changed, then two of the seed's eight who-am-I questions in turn, 150 chats in all.
+None of the names is part of a name the training uses or has one in it, so a wrong name never counts as right.
+18 of them are in the Mayek web text, 1 to 12,105 times; the other 7 are names people have whose Mayek
+spelling is not.
 
 A chat is right if the answer gives the name as the user wrote it. Any other answer is sorted: another
 name the training uses, the name respelt (a lonsum letter written in full or the other way round, or a
@@ -43,7 +44,7 @@ HELD_OUT = {"Biren": ("ꯕꯤꯔꯦꯟ", 12105), "Ranjit": ("ꯔꯟꯖꯤꯠ", 1
             "Thambalsang": ("ꯊꯝꯕꯜꯁꯪ", 0), "Shyamkishore": ("ꯁ꯭ꯌꯥꯃꯀꯤꯁꯣꯔ", 0), "Pishak": ("ꯄꯤꯁꯥꯛ", 0),
             "Nongdreinu": ("ꯅꯣꯡꯗ꯭ꯔꯩꯅꯨ", 0), "Nanao": ("ꯅꯥꯅꯥꯎ", 0), "Lanchenba": ("ꯂꯥꯟꯆꯦꯟꯕ", 0),
             "Dhanabir": ("ꯙꯅꯕꯤꯔ", 0)}
-TRAINED = sorted(set(CS.NAMES.values()) | set(CS.EXTRA_NAMES.values()))
+TRAINED = sorted(set(CS.NAMES.values()) | set(CS.EXTRA_NAMES.values()) | set(CS.RARE_NAMES))
 LETTER = "\uabc0-\uabea\uabec\uabed"     # Mayek letters and signs: not ꯫ and not the digits
 LONSUM = str.maketrans("ꯛꯜꯝꯞꯟꯠꯡꯢ", "ꯀꯂꯃꯄꯅꯇꯉꯏ")
 

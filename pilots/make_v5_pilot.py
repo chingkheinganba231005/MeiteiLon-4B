@@ -1,4 +1,4 @@
-"""Arms O, Q, R, S, T and U: arm A's trained questions with v5's own seed rows in place of v4's.
+"""Arms O, Q, R, S, T, U and V: arm A's trained questions with v5's own seed rows in place of v4's.
 
 O   Every arm before O took its seed rows from v4's training data, so none of them trained the questions
     v5's seed adds, such as the informal ꯅꯪ ꯀꯅꯥꯅꯣ? and ꯅꯪꯒꯤ ꯃꯤꯡ ꯀꯔꯤ ꯀꯧꯕꯒꯦ? (chat_seed.NATIVE_Q), and every
@@ -34,6 +34,13 @@ U   T + each name dialog of the seed 16 times more, with names only the training
     short; O2, O's own rows in another order, did so in 9 as well, O in 14 and M in 15. Told the name any
     other way, O, O2, Q, R and S missed 1 of 200 chats between them. Do more names teach the answer to give
     back whatever name the user gave? pilots/eval_told.py asks it with 25 names no row tells.
+V   T + each Mayek name dialog of the seed 32 times more, each time with another rare name (build_chat
+    --told-rare 32, 128 rows made here from O's dialog rows): as many rows as U, so trained in U's order. U
+    gave the name back after "call me X" in 40 of eval_told.py's 50 chats, as T did, and both missed most
+    on rare names whose last letter joins the ending ꯅꯤ in one token (ꯅꯤꯉꯣꯝꯕꯤ, ꯅꯤꯉꯣꯝꯕꯤꯅꯤ), where the model
+    has to write the name in other tokens than the user did: arms O to U gave the name back in 60% of those
+    chats and in 92% of the rest. U's names are all common. Do told rows with rare names, two in three of
+    that kind, teach the model to give back any name whole?
 
   python -m data_pipeline.build_chat --base $MM_DATA/sft/sft_v3_nollama.jsonl --out $PILOT_OUT/sft_v5_O.jsonl \\
       --reword 0.5 --seed-think --pivot-frac 0.4 --contrast 96 --casual 112 --fix-spelling
@@ -44,6 +51,7 @@ U   T + each name dialog of the seed 16 times more, with names only the training
   python pilots/make_v5_pilot.py S     # train_S.jsonl from $PILOT_OUT/sft_v5_O.jsonl and sft_v5_Q.jsonl
   python pilots/make_v5_pilot.py T     # train_T.jsonl, the same files
   python pilots/make_v5_pilot.py U     # train_U.jsonl, the same files
+  python pilots/make_v5_pilot.py V     # train_V.jsonl, the same files
 """
 import collections
 import json
@@ -51,12 +59,12 @@ import random
 import sys
 
 from paths import OUT
-from data_pipeline.build_chat import register_twins, told_name_rows, web_questions
+from data_pipeline.build_chat import register_twins, told_name_rows, told_rare_rows, web_questions
 from data_pipeline.paraphrase import load_web_spellings
 
 ARM = sys.argv[1] if len(sys.argv) > 1 else "O"
-WEB = {"O": 0.0, "Q": 0.25, "R": 0.0, "S": 0.25, "T": 0.25, "U": 0.25}[ARM]
-BUILD = {"R": "O", "S": "O", "T": "O", "U": "O"}.get(ARM, ARM)
+WEB = {"O": 0.0, "Q": 0.25, "R": 0.0, "S": 0.25, "T": 0.25, "U": 0.25, "V": 0.25}[ARM]
+BUILD = {"R": "O", "S": "O", "T": "O", "U": "O", "V": "O"}.get(ARM, ARM)
 SEED = ("chat_seed", "seed_pivot", "chat_contrast", "chat_casual")
 
 
@@ -68,10 +76,10 @@ def load(path):
 base = [r for r in load(OUT / "train_A.jsonl") if r["source"] != "chat_seed"]
 if WEB:
     stats = collections.Counter()
-    base += web_questions(base, WEB, load_web_spellings(), random.Random(6), stats, add=ARM in ("S", "T", "U"))
+    base += web_questions(base, WEB, load_web_spellings(), random.Random(6), stats, add=ARM in ("S", "T", "U", "V"))
     print("A's rows in the web spelling:", dict(stats))
 v5 = [r for r in load(OUT / f"sft_v5_{BUILD}.jsonl") if r["source"] in SEED]
-if ARM in ("S", "T", "U"):   # Q's seed rows are O's in the same order, a quarter of their questions retyped
+if ARM in ("S", "T", "U", "V"):   # Q's seed rows are O's in the same order, a quarter of their questions retyped
     web = [r for r in load(OUT / "sft_v5_Q.jsonl") if r["source"] in SEED]
     assert len(web) == len(v5) and all(a["completion"] == b["completion"] for a, b in zip(v5, web))
     web_twins = [b for a, b in zip(v5, web) if a["prompt"] != b["prompt"]]
@@ -82,11 +90,17 @@ if ARM == "U":   # as a build makes them: from the dialog rows, with the registe
     told = told_name_rows(v5, 16, random.Random(8), stats)
     told += register_twins(told, stats)
     print("told-name rows:", dict(stats))
-if ARM in ("R", "T", "U"):
+if ARM == "V":   # U's row count, so U's order: the 128 rows of U, with rare names and Mayek only
+    stats = collections.Counter()
+    told = told_rare_rows(v5, 32, stats)
+    told += register_twins(told, stats)
+    assert len(told) == 128, len(told)
+    print("told-name rows:", dict(stats))
+if ARM in ("R", "T", "U", "V"):
     stats = collections.Counter()
     v5 += register_twins(v5, stats)
     print("register twins:", dict(stats))
-if ARM in ("S", "T", "U"):
+if ARM in ("S", "T", "U", "V"):
     v5 += web_twins
 v5 += told
 seed = [{k: r[k] for k in ("prompt", "completion", "source")} for r in v5]

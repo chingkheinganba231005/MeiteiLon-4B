@@ -137,6 +137,41 @@ def test_told_name_rows():
     assert len({r["id"] for r in out}) == len(out) and out == B.told_name_rows(seed, 5, random.Random(8), collections.Counter())
 
 
+def test_told_rare_rows():
+    """--told-rare: each Mayek name dialog k times more, each time with another of the rare names, given in the
+    first turn and given back in the answer (in the place dialog, the place is); no name is used twice, and
+    none is a told name of the seed or the told rows, holds one or is held in one, or is in a test."""
+    import pytest
+
+    rare = CS.RARE_NAMES
+    assert len(rare) == len(set(rare)) == 128
+    known = set(CS.NAMES.values()) | set(CS.EXTRA_NAMES.values())
+    assert not [x for x in rare for y in known if x in y or y in x]
+    names = json.load(open(os.path.join(ROOT, "pilots", "data", "names_split.json"), encoding="utf-8"))
+    tests = [open(f, encoding="utf-8").read() for f in glob.glob(os.path.join(ROOT, "bench", "*.jsonl"))
+             + glob.glob(os.path.join(ROOT, "pilots", "data", "*_items.json"))]
+    tests += [json.dumps(names[k], ensure_ascii=False) for k in ("test", "test_translit", "mayekqa_entities")]
+    tests.append(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8").read())
+    assert not [x for x in rare for t in tests if x in t]
+    it2 = json.load(open(os.path.join(CHAT, "seed_it2.json"), encoding="utf-8"))
+    seed = B.seed_rows(it2, reps=1)
+    stats = collections.Counter()
+    out = B.told_rare_rows(seed, 5, stats)
+    assert len(out) == 4 * 5 == stats["told_rare_rows"]
+    given = []
+    for r in out:
+        _, _, di, j, lang = r["id"].split("-")
+        name = rare[int(di)::4][int(j)]
+        users = re.findall(r"<\|im_start\|>user\n(.*?)<\|im_end\|>", r["prompt"], re.S)
+        assert lang == "m" and name in users[0] and (name in r["completion"]) == (di != "2")
+        assert not any(v in r["prompt"] + r["completion"] for v in CS.NAMES.values())
+        given.append(name)
+    assert len(set(given)) == len(given) == len({r["id"] for r in out})
+    assert len(B.told_rare_rows(seed, 32, collections.Counter())) == 128
+    with pytest.raises(ValueError):
+        B.told_rare_rows(seed, 33, collections.Counter())
+
+
 def test_casual_rows():
     """--casual: the seed's Mayek small talk with its own answers twice more, two-turn chats in which each
     follow-up of CASUAL_FLOWS comes after its context, in turn, answered as the seed answers it alone, and

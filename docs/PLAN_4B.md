@@ -117,7 +117,8 @@ decided (`SFT_V5_ARGS`). What it does:
    | S | O + Q's 446 retyped questions as new rows, every question also as written |
    | T | O + R's register twins + S's web-spelt twins, the two together as SFT v5 would have them |
    | U | T + each name dialog 16 times more, with names only the training uses (`--told-names 16`) |
-   | O2 | O's own rows again with another seed, so in another order: how far a second run moves each test (Q trains in O's order, R, S, T and U in another) |
+   | V | T + each Mayek name dialog 32 times more, each time with another rare name, most of them names whose last letter joins the ending ꯅꯤ in one token (`--told-rare 32`) |
+   | O2 | O's own rows again with another seed, so in another order: how far a second run moves each test (Q trains in O's order, R, S, T, U and V in another) |
 
    A and B are done (`results/pilots/`). An extra pass on the questions as written helped only that
    wording; with half the questions reworded or mistyped (B), the gain carried over to reworded MayekQA

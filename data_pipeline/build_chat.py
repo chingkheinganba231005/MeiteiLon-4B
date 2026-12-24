@@ -473,6 +473,33 @@ def told_name_rows(rows: list[dict], k: int, rng, stats) -> list[dict]:
     return out
 
 
+def told_rare_rows(rows: list[dict], k: int, stats) -> list[dict]:
+    """Each of the seed's Mayek name dialogs `k` times more (at most 32), each time with another of
+    chat_seed.RARE_NAMES in place of its own name, made from the dialog rows already built, in turn. Pilot
+    arm U's told rows had common names, which v4 already gives back with any ending, and gave back no more
+    names than T did without them; the names every arm misses most are rare, and most of them end in a
+    letter that joins the ending ꯅꯤ in one token (pilots/make_v5_pilot.py, arm V)."""
+    by = {}
+    for r in rows:
+        m = re.fullmatch(r"seed-dialog-(\d+)-(\w+)-m", r.get("id", ""))
+        if m and m.group(2) in CS.NAMES:
+            by.setdefault(int(m.group(1)), []).append((m.group(2), r))
+    if k * len(by) > len(CS.RARE_NAMES):
+        raise ValueError(f"--told-rare {k}: {len(by)} dialogs and {len(CS.RARE_NAMES)} names, each used once")
+    taken = set(CS.NAMES.values())
+    out = []
+    for di, named in sorted(by.items()):
+        for j, to in enumerate(CS.RARE_NAMES[di::len(by)][:k]):
+            name, r = named[j % len(named)]
+            old = CS.NAMES[name]
+            p, c = r["prompt"].replace(old, to), r["completion"].replace(old, to)
+            if old not in r["prompt"] or any(t in p + c for t in taken):
+                continue   # the name must be given, and no other told name may be left in the chat
+            out.append({**r, "id": f"told-rare-{di}-{j}-m", "prompt": p, "completion": c})
+    stats["told_rare_rows"] = len(out)
+    return out
+
+
 # Small talk where people say it: what the user says after the assistant has answered a greeting, "how are
 # you?" or a question (None: a Mayek general-knowledge seed question with its answer). Groups are
 # chat_seed.SMALLTALK's, by their first English question.
@@ -1025,6 +1052,8 @@ def main():
     ap.add_argument("--fix-spelling", action="store_true", help="correct the Mayek of every source, NUNG rule included (v5)")
     ap.add_argument("--told-names", type=int, default=0,
                     help="each name dialog this many times more with names only the training uses (0: none)")
+    ap.add_argument("--told-rare", type=int, default=0,
+                    help="each Mayek name dialog this many times more, each time with another rare name (at most 32; 0: none)")
     ap.add_argument("--register-twins", action="store_true",
                     help="add each seed question that says \"you\" in the other register too (ꯅꯍꯥꯛ/ꯅꯪ)")
     ap.add_argument("--web-spelling", type=float, default=0.0,
@@ -1083,6 +1112,9 @@ def main():
         rows += register_twins(rows, stats)
     if args.told_names:   # after the rows they copy, so that every random pick made for those stays as it was
         told = told_name_rows(rows, args.told_names, random.Random(8), stats)
+        rows += told + (register_twins(told, stats) if args.register_twins else [])
+    if args.told_rare:
+        told = told_rare_rows(rows, args.told_rare, stats)
         rows += told + (register_twins(told, stats) if args.register_twins else [])
     web = {}
     if args.web_spelling:

@@ -42,7 +42,7 @@ def test_told_items():
     its = eval_told.items()
     assert collections.Counter(x["form"] for x in its) == {"call": 50, "myname": 50, "hello": 50}
     assert len({x["id"] for x in its}) == len(its)
-    trained = set(CS.NAMES.values()) | set(CS.EXTRA_NAMES.values())
+    trained = set(CS.NAMES.values()) | set(CS.EXTRA_NAMES.values()) | set(CS.RARE_NAMES)
     held = [m for m, _ in eval_told.HELD_OUT.values()]
     assert not set(eval_told.HELD_OUT) & (set(CS.NAMES) | set(CS.EXTRA_NAMES))
     for n in held:
