@@ -1,7 +1,7 @@
 # Pilot results
 
 LoRA arms on MeiteiLon-2B v4, run on a 4-core CPU (see `pilots/README.md` for what each arm and test is).
-Arms A to I finished on 2026-12-22, K to S and the control O2 on 2026-12-23, T and U on 2026-12-24.
+Arms A to I finished on 2026-12-22, K to S and the control O2 on 2026-12-23, T, U and V on 2026-12-24.
 
 | arm | T1 as written | T1 reworded | T1 mistyped | T1 same, reworded | T1 same, mistyped | MayekQA know. | MayekQA behav. | para know. | para behav. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -25,6 +25,7 @@ Arms A to I finished on 2026-12-22, K to S and the control O2 on 2026-12-23, T a
 | O2 | | | | | | 14.3 | 100.0 | 11.8 | 100.0 |
 | T | | | | | | 11.4 | 100.0 | 9.0 | 100.0 |
 | U | | | | | | 8.6 | 100.0 | 6.3 | 94.1 |
+| V | | | | | | 10.5 | 90.0 | 7.1 | 94.1 |
 
 | arm | think know. | think behav. | read ok (know.) | names en→mni exact | chrF++ | names mni→en exact | chrF++ |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -1035,12 +1036,12 @@ letter written in full or the other way round, or a final ꯥ left off or added 
 ꯍꯦꯃꯟꯇ, ꯇꯝꯐꯥꯁꯅ for ꯇꯝꯐꯥꯁꯅꯥ). The table counts both, with the names given back exactly as written
 in brackets.
 
-| name given back | n | M | N | O | O2 | Q | R | S | T | U |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X) | 50 | 40 (36) | 17 (15) | 34 (31) | 19 (16) | 35 (33) | 34 (30) | 34 (31) | 40 (36) | 40 (38) |
-| "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ X ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫" (my name is X) | 50 | 47 (43) | 32 (30) | 45 (42) | 49 (43) | 45 (43) | 43 (40) | 44 (42) | 47 (44) | 45 (43) |
-| "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫" (hello, I am X) | 50 | 40 (36) | 41 (37) | 46 (44) | 41 (39) | 44 (42) | 45 (42) | 41 (37) | 44 (40) | 45 (43) |
-| all | 150 | 127 (115) | 90 (82) | 125 (117) | 109 (98) | 124 (118) | 122 (112) | 119 (110) | 131 (120) | 130 (124) |
+| name given back | n | M | N | O | O2 | Q | R | S | T | U | V |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| "ꯑꯩꯉꯣꯟꯗ X ꯀꯧꯔꯛꯎ꯫" (call me X) | 50 | 40 (36) | 17 (15) | 34 (31) | 19 (16) | 35 (33) | 34 (30) | 34 (31) | 40 (36) | 40 (38) | 23 (22) |
+| "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯁꯤ X ꯍꯥꯏꯅ ꯀꯧꯋꯤ꯫" (my name is X) | 50 | 47 (43) | 32 (30) | 45 (42) | 49 (43) | 45 (43) | 43 (40) | 44 (42) | 47 (44) | 45 (43) | 45 (42) |
+| "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫" (hello, I am X) | 50 | 40 (36) | 41 (37) | 46 (44) | 41 (39) | 44 (42) | 45 (42) | 41 (37) | 44 (40) | 45 (43) | 46 (44) |
+| all | 150 | 127 (115) | 90 (82) | 125 (117) | 109 (98) | 124 (118) | 122 (112) | 119 (110) | 131 (120) | 130 (124) | 114 (108) |
 
 * **"Call me X" fails one time in three.** Told this way, O, Q, R and S give the name back in 34 or 35 of
   the 50 chats, M in 40, and N and O2 in 17 and 19; on the who-test's 16 such chats O had 14. Told the
@@ -1068,17 +1069,17 @@ rarest, so the join and rarity could not be told apart. `eval_told.py --rare` pu
 tells, each in the Mayek web text 2 to 22 times: 20 whose last letter joins ꯅꯤ (ꯕꯤꯖꯨꯂꯤ is [ꯕꯤꯖ][ꯨꯂꯤ], ꯕꯤꯖꯨꯂꯤꯅꯤ
 [ꯕꯤꯖ][ꯨꯂ][ꯤꯅꯤ]) and 20 that keep their tokens, with the same spread of web counts and of tokens per name: 240
 chats. The table counts the names given back as written or respelt; exactly as written, O gives back 155, O2
-110, T 161 and U 169.
+110, T 161, U 169 and V 145.
 
-| name given back | n | O | O2 | T | U |
-|---|---:|---:|---:|---:|---:|
-| "call me X", the last letter joins ꯅꯤ | 40 | 25 | 4 | 24 | 28 |
-| "call me X", the name keeps its tokens | 40 | 20 | 8 | 25 | 32 |
-| "my name is X", joins | 40 | 33 | 23 | 30 | 29 |
-| "my name is X", keeps | 40 | 33 | 32 | 34 | 31 |
-| "hello, I am X", joins | 40 | 14 | 10 | 16 | 15 |
-| "hello, I am X", keeps | 40 | 32 | 33 | 33 | 35 |
-| all | 240 | 157 | 110 | 162 | 170 |
+| name given back | n | O | O2 | T | U | V |
+|---|---:|---:|---:|---:|---:|---:|
+| "call me X", the last letter joins ꯅꯤ | 40 | 25 | 4 | 24 | 28 | 13 |
+| "call me X", the name keeps its tokens | 40 | 20 | 8 | 25 | 32 | 19 |
+| "my name is X", joins | 40 | 33 | 23 | 30 | 29 | 26 |
+| "my name is X", keeps | 40 | 33 | 32 | 34 | 31 | 32 |
+| "hello, I am X", joins | 40 | 14 | 10 | 16 | 15 | 23 |
+| "hello, I am X", keeps | 40 | 32 | 33 | 33 | 35 | 32 |
+| all | 240 | 157 | 110 | 162 | 170 | 145 |
 
 * **The join costs names where the user writes it.** After "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫" the names that join come back in 34%
   of the four arms' chats and the others in 83% (p < 0.001, with each name as one case); after "my name is X" in
@@ -1088,7 +1089,7 @@ chats. The table counts the names given back as written or respelt; exactly as w
   the other half's 27 misses there do so). So the join hides the end of the name in the user's own message.
   Writing the join is no harder: after "call me X" the answer has to make it, and the two halves come back as
   often. On the first set, the joining names miss after "call me X" because they are its rarest.
-* **After "call me X", rare names come back one time in two.** O gives back 45 of 80, T 49, U 60 and O2 12. U
+* **After "call me X", rare names come back one time in two.** O gives back 45 of 80, T 49, U 60, V 32 and O2 12. U
   gives back 17 more than T and 6 fewer (p = 0.035), but U trains in another order than T, and O2, O's rows in
   another order, gives back 33 fewer than O and none more. Control W trains T's rows in U's order with no told
   rows (`pilots/README.md`).
@@ -1098,8 +1099,10 @@ chats. The table counts the names given back as written or respelt; exactly as w
   the same rare names miss: ꯅꯤꯉꯣꯝꯕꯤ, ꯉꯥꯡꯕꯤ, ꯇꯝꯐꯥꯁꯅꯥ and ꯂꯥꯟꯆꯦꯟꯕ are 16 of T's 20 misses and 11 of U's 13.
 
 U, which is T with 128 told rows more, all with common names, gives the name back after "call me X" in 40 of 50
-on the first set, as T does, and in 60 of 80 rare ones on the second (T 49): U section. Arm V gives the told
-rows rare names, 32 of them in the "hello" form, and control W holds U's and V's order with no told rows. Files:
+on the first set, as T does, and in 60 of 80 rare ones on the second (T 49): U section. V, whose told rows have
+rare names, gives back fewer after "call me X" (23 of 50 and 32 of 80) and says there it was not told a name,
+because its rows pair each way of giving the name with one question (V section); arm Y crosses them, and control
+W holds the order of U, V and Y with no told rows. Files:
 `told_lora<arm>.json` (every chat, its answer and how it was sorted) and `told_compare_<base><arm>.json`;
 `told_rare_lora<arm>.json` and `told_rare_compare_<base><arm>.json` for the second set; `told_lora<arm>q8.json`
 and `told_compare_<arm>q8.json` (4-bit against 8-bit) for the 8-bit file.
@@ -1256,6 +1259,62 @@ them opening "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫"; control W trains T's rows in the
 rows can be judged with the order held, and `--told-names` waits on them. Files: `*_loraU.*`,
 `*_compare_<base>U.json` (O, O2, S and T), `told_rare_compare_<base>U.json` (O, O2 and T) and
 `paired_TU_*.json`.
+
+## V: told rows with rare names
+
+V is T plus 128 told-name rows in Mayek: each of the seed's four name dialogs 32 times more, each time with
+another of 128 rare names from the web text, 86 of them names whose last letter joins ꯅꯤ in one token
+(`build_chat --told-rare 32`, 4,089 rows). It has U's row count, so U's order: T's rows where U has them, and its
+own told rows where U has U's. The question was whether told rows with rare names teach the model to give back
+any name whole, above all after "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫", where the join hides a name's last letter.
+
+| test | n | O | O2 | T | U | V |
+|---|---:|---:|---:|---:|---:|---:|
+| told-name test, name given back | 150 | 125 | 109 | 131 | 130 | 114 |
+| the same, after "call me X" | 50 | 34 | 19 | 40 | 40 | 23 |
+| told-name test, 40 rare names | 240 | 157 | 110 | 162 | 170 | 145 |
+| the same, after "call me X" | 80 | 45 | 12 | 49 | 60 | 32 |
+| the same, after "hello, I am X", names that join ꯅꯤ | 40 | 14 | 10 | 16 | 15 | 23 |
+| who-test | 167 | 158 | 156 | 163 | 162 | 152 |
+| small talk | 204 | 173 | 165 | 172 | 165 | 163 |
+| seed questions, taught answer kept | 282 | 120 | 121 | 146 | 146 | 145 |
+| the same, reworded | 261 | 90 | 101 | 120 | 123 | 130 |
+| Manipur items right | 227 | 41 | 45 | 56 | 53 | 53 |
+| MayekQA knowledge questions right | 105 | 11 | 15 | 12 | 9 | 11 |
+| the same, reworded | 255 | 24 | 30 | 23 | 16 | 18 |
+| web-spelt questions, answers with a misspelt word | 91 | 9 | 8 | 2 | 3 | 3 |
+
+* **After "call me X" it answers only the question its rows ask there.** V gives the name back in 114 of the
+  first set's 150 chats (T 131: 7 gained, 24 lost, p = 0.003) and after "call me X" in 23 of 50 (T 40: 2 gained,
+  19 lost, p < 0.001). Of its 27 misses after "call me X", 21 say the user has not told it a name ("ꯑꯗꯣꯝꯒꯤ ꯃꯃꯤꯡ
+  ꯑꯗꯨ ꯑꯩꯉꯣꯟꯗ ꯍꯥꯏꯗ꯭ꯔꯤꯕꯅ, …", since you have not told me your name, …). Each of the seed's name dialogs asks one
+  question after its way of giving the name: after "call me X" a yes-or-no one, "ꯑꯩꯒꯤ ꯃꯃꯤꯡ ꯑꯗꯨ ꯈꯪꯍꯧꯗ꯭ꯔꯥ?" (do you
+  remember my name?), and "what is my name?" only after "my name is X". V's rows repeat each pairing 32 times,
+  U's 16 times in Mayek and 16 in English, and T's own rows ask "what is my name?" after "call me X" in 5 chats.
+  After "call me X", V gives the name back to 18 of the test's 25 yes-or-no questions (T 20) and to 5 of the 25
+  that ask what the name is or who the user is (T 20); to 20 of those 25 it says it was not told.
+* **More of the joining names after "hello", perhaps.** After "ꯍꯦꯂꯣ, ꯑꯩ Xꯅꯤ꯫" V gives back 23 of the 40 chats
+  with a name that joins ꯅꯤ (T 16, U 15, O 14), and 21 of its 32 rows that open with that greeting have a joining
+  name. By name, after "hello" it gives back more than O for 8 of the 40 names and fewer for 1 (p = 0.039), but
+  against T 8 and 4 (p = 0.39).
+* **The who-test loses the told chats and gets stock answers.** V gets 152 of the who-test's 167 (T 163: 3
+  gained, 14 lost; U 162). Of its 15 misses, 4 say "you have not told me" after "call me X", 4 give back another
+  name in place of the one given (ꯆꯥꯎꯕ, one of the seed's names, twice, and ꯌꯨꯝꯅꯥꯝ and ꯏꯎꯔꯤ), and 6 answer "what
+  is your name?" and "what should I call you?" (twice each) and "who made you?" (twice, once after a name) with
+  the seed's answer to "do you love me?" ("I'm an AI, so I can't love like a person, but…"); U gave that answer,
+  or the one to "will you be my friend?", 3 times, and T never. U and V train in the same order, and W, T's rows
+  in that order, shows whether the order brings that answer. Small talk: 163 of 204 (T 172: 8 gained, 17 lost, p
+  = 0.11; U 165: 7 and 9).
+* **The rest as T's.** The seed test keeps 145 of 282 taught answers (T 146: 15 gained, 16 lost) and 130 of 261
+  reworded (T 120: 22 and 12, p = 0.12), and the Manipur items 53 of 227 (T 56: 7 and 10). MayekQA: 11 of 105 (T
+  12: 3 and 4) and 18 of 255 reworded (T 23: 6 and 11, p = 0.33; O2 30: 4 and 16, p = 0.012).
+
+So told rows that pair each way of giving the name with one question teach the pairing: after "call me X" V
+answers the question its rows ask there and, asked anything else, says it was not told a name. Arm Y keeps V's
+rows, names and order and asks every name dialog's question after each way of giving the name in turn
+(`build_chat --told-rare 32 --told-cross`); control W, T's rows in their order, is the yardstick for U, V and Y,
+by the rule `docs/PLAN_4B.md` set before their results. Files: `*_loraV.*`, `*_compare_<base>V.json` (O, O2, T
+and U), `told_rare_compare_<base>V.json` and `paired_UV_*.json`.
 
 ## Files
 

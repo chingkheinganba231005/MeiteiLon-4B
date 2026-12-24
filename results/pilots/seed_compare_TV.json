@@ -1,0 +1,163 @@
+{
+ "identity": {
+  "kept": {
+   "base": 38,
+   "other": 36,
+   "gained": 4,
+   "lost": 6,
+   "p": 0.754
+  },
+  "names_it": {
+   "base": 25,
+   "other": 23,
+   "gained": 0,
+   "lost": 2,
+   "p": 0.5
+  },
+  "chrf_diff": {
+   "mean": -5.52,
+   "ci95": [
+    -13.84,
+    2.11
+   ]
+  }
+ },
+ "who_am_i": {
+  "kept": {
+   "base": 8,
+   "other": 8,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "limits": {
+  "kept": {
+   "base": 6,
+   "other": 4,
+   "gained": 0,
+   "lost": 2,
+   "p": 0.5
+  },
+  "names_it": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": -6.0,
+   "ci95": [
+    -21.46,
+    6.23
+   ]
+  }
+ },
+ "smalltalk": {
+  "kept": {
+   "base": 50,
+   "other": 48,
+   "gained": 1,
+   "lost": 3,
+   "p": 0.625
+  },
+  "names_it": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": -3.99,
+   "ci95": [
+    -9.76,
+    0.99
+   ]
+  }
+ },
+ "manipur": {
+  "kept": {
+   "base": 24,
+   "other": 25,
+   "gained": 3,
+   "lost": 2,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 2,
+   "other": 2,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": -2.37,
+   "ci95": [
+    -5.79,
+    0.89
+   ]
+  }
+ },
+ "general": {
+  "kept": {
+   "base": 20,
+   "other": 24,
+   "gained": 7,
+   "lost": 3,
+   "p": 0.344
+  },
+  "names_it": {
+   "base": 0,
+   "other": 0,
+   "gained": 0,
+   "lost": 0,
+   "p": 1.0
+  },
+  "chrf_diff": {
+   "mean": 4.31,
+   "ci95": [
+    -1.14,
+    11.0
+   ]
+  }
+ },
+ "all": {
+  "kept": {
+   "base": 146,
+   "other": 145,
+   "gained": 15,
+   "lost": 16,
+   "p": 1.0
+  },
+  "names_it": {
+   "base": 27,
+   "other": 25,
+   "gained": 0,
+   "lost": 2,
+   "p": 0.5
+  },
+  "chrf_diff": {
+   "mean": -1.8,
+   "ci95": [
+    -4.54,
+    0.89
+   ]
+  }
+ }
+}

@@ -23,12 +23,12 @@ notebook upload the 4B.
 |---|---|
 | 1. Rehearse the GPU pipeline on CPU, with a real 0.8B and a 4B-shaped model | done |
 | 2. GPU notebook: resumable, checkpoints on Drive, uploads only if the 4B wins | drafted; waits on steps 3 and 4 |
-| 3. Choose the chat data (SFT v5) with LoRA pilots on v4 | 20 arms done; arm V (rare names) running, then W, J and a better 4-bit file, about 11 hours of CPU |
+| 3. Choose the chat data (SFT v5) with LoRA pilots on v4 | 21 arms done; control W running, then arm Y (V's told rows, fixed), J and a better 4-bit file: about 12 hours of CPU |
 | 4. Native-speaker sheets (`sheets/`) | waiting for the native speaker: none of the five back yet |
 | 5. Rebuild the data with 3 and 4, set the notebook, rehearse it again | after 3 and 4 |
 | 6. The GPU run, an estimated 18 hours on an A100 80GB | after 5 |
 
-What stands between now and the GPU run: the last pilots, about 11 hours of CPU, and the filled sheets.
+What stands between now and the GPU run: the last pilots, about 12 hours of CPU, and the filled sheets.
 
 What the pilots show so far: v4's 4-bit file as the apps run it, against the same file trained on the chat
 data chosen so far (arm T). The pilots choose the data; they do not predict the 4B's scores.

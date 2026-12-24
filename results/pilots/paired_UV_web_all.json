@@ -1,0 +1,50 @@
+{
+ "set": "web",
+ "n": 91,
+ "arms": {
+  "loraO": {
+   "right": 17
+  },
+  "loraT": {
+   "right": 21
+  },
+  "loraU": {
+   "right": 16
+  },
+  "loraV": {
+   "right": 18
+  }
+ },
+ "pairs": {
+  "loraO vs loraT": {
+   "only loraO": 1,
+   "only loraT": 5,
+   "sign_test_p": 0.219
+  },
+  "loraO vs loraU": {
+   "only loraO": 2,
+   "only loraU": 1,
+   "sign_test_p": 1.0
+  },
+  "loraO vs loraV": {
+   "only loraO": 1,
+   "only loraV": 2,
+   "sign_test_p": 1.0
+  },
+  "loraT vs loraU": {
+   "only loraT": 5,
+   "only loraU": 0,
+   "sign_test_p": 0.062
+  },
+  "loraT vs loraV": {
+   "only loraT": 5,
+   "only loraV": 2,
+   "sign_test_p": 0.453
+  },
+  "loraU vs loraV": {
+   "only loraU": 1,
+   "only loraV": 3,
+   "sign_test_p": 0.625
+  }
+ }
+}
