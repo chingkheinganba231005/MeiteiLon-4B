@@ -169,7 +169,8 @@ decided (`SFT_V5_ARGS`). What it does:
    (`pilots/eval_dose.py drill`, a permutation test over the words, p < 0.05; measured the same way, I's six
    drills gave 23 points), and if it costs no more than I did: chrF++ on those sentences at most one point
    below A's, nothing lost against A at p < 0.05 on MayekQA's knowledge or behaviour questions or on the names
-   test, and at least 95% of MayekQA's answers in Mayek.
+   test, and at least 95% of MayekQA's answers in Mayek. `pilots/drill_rule.py` applies it, taking MayekQA
+   asked plainly and with thinking on, and the names in each direction, each on its own.
    K comes from what v4 was taught. Asked the 282 Mayek seed questions as it trained on them, v4 gives
    few of the taught answers back closely (10 at chrF++ 70 or more), and some misses are about itself:
    asked ꯑꯩ ꯀꯅꯥꯅꯣ? (who am I?) or ꯑꯩꯒꯤ ꯃꯤꯡ ꯀꯔꯤꯅꯣ? (what is my name?), it says it is MeiteiLon AI in 5

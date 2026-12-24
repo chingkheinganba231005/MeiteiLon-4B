@@ -126,6 +126,9 @@ python pilots/eval_told.py compare $PILOT_OUT/told_loraT.json $PILOT_OUT/told_lo
 python pilots/eval_told.py http://127.0.0.1:8090 loraU $PILOT_OUT/told_rare_loraU.json --rare   # 40 rare names
 # the rule docs/PLAN_4B.md set for the told rows: control first, then the arms
 python pilots/told_rule.py W U V Y   # --dir results/pilots reads the copies in the repo
+# arm J (make_drill_pilot.py: A's rows and the whole glossary, eight drills a word), and the rule set for it
+python pilots/eval_dose.py drill $PILOT_OUT/dose_loraA.json $PILOT_OUT/dose_loraJ.json $PILOT_OUT/drill_words.json
+python pilots/drill_rule.py A J
 # an importance matrix that also reads the seed's conversations
 python pilots/calib_text.py ${SFT_V4%.jsonl}.val.jsonl calib2.txt --seed-rows $SFT_V4
 ```

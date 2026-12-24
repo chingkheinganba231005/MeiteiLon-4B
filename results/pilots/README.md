@@ -307,7 +307,7 @@ answer, bare or with a case ending (`pilots/eval_dose.py`). A was run on the sam
   contain Latin letters, as in "map: ꯃꯦꯞ"; v4's and A's contain none.
 * **It costs a little translation quality.** chrF++ of the 415 sentence translations is 40.7 for I, 42.0
   for A and 41.9 for v4. Counting each of the 273 distinct sentences once, I is 1.0 below A (95% bootstrap
-  interval -2.2 to +0.1). It scores below A on 216 of the 415 translations and above on 178. Four of its
+  interval -2.1 to +0.1). It scores below A on 216 of the 415 translations and above on 178. Four of its
   273 distinct translations leave English words in Latin letters ("paymentꯒꯤ"), where A's and v4's leave
   none, and one falls into a loop.
 
