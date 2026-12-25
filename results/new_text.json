@@ -1,0 +1,146 @@
+{
+ "hplt2_check": {
+  "corpus_v3_hplt2_lines": 31275,
+  "reproduced": 31271
+ },
+ "corpus_v3_lines_keyed": 2718191,
+ "hplt3_mni_beng": {
+  "docs_in": 7573,
+  "chars_in": 36438363,
+  "chars_filtered": 32469055,
+  "docs_out": 3289,
+  "chars_out": 4397718,
+  "chars_dup": 27805751,
+  "docs_short": 4279,
+  "lines_contaminated": 976,
+  "docs_empty": 5,
+  "by_quality_bin": {
+   "5": {
+    "docs_in": 714,
+    "chars_in": 2513966,
+    "chars_dup": 1380660,
+    "docs_out": 183,
+    "chars_out": 193319
+   },
+   "6": {
+    "docs_in": 647,
+    "chars_in": 2742012,
+    "chars_dup": 1935090,
+    "docs_out": 219,
+    "chars_out": 266357
+   },
+   "7": {
+    "docs_in": 1346,
+    "chars_in": 4497953,
+    "chars_dup": 3336694,
+    "docs_out": 542,
+    "chars_out": 585095
+   },
+   "8": {
+    "docs_in": 2757,
+    "chars_in": 10089594,
+    "chars_dup": 7841786,
+    "docs_out": 1237,
+    "chars_out": 1379705
+   },
+   "9": {
+    "docs_in": 2079,
+    "chars_in": 16165285,
+    "chars_dup": 12948633,
+    "docs_out": 1098,
+    "chars_out": 1936253
+   },
+   "10": {
+    "docs_in": 30,
+    "chars_in": 429553,
+    "docs_out": 10,
+    "chars_out": 36989,
+    "chars_dup": 362888
+   }
+  },
+  "dup_chars_by_source": {
+   "joyson117_mono": 8481977,
+   "hplt2": 8041778,
+   "fineweb2_mni_beng": 6149960,
+   "sangraha_verified": 3237481,
+   "joyson117_pib": 1386864,
+   "manipurigpt_v11_beng": 310668,
+   "itself": 165666,
+   "mwirelabs": 29140,
+   "fineweb2_mni_mtei_removed": 1095,
+   "fineweb2_mni_mtei": 516,
+   "indiccorp_v2": 460,
+   "mniwiki_2026_12": 146
+  },
+  "new_chars_by_site": {
+   "pib.gov.in": 2001582,
+   "narendramodi.in": 1354168,
+   "manipurimirror.com": 369923,
+   "lakhipuronline.in": 195569,
+   "bible.is": 112904,
+   "mni.vikaspedia.in": 107814,
+   "mni.wikipedia.org": 107578,
+   "pmindia.gov.in": 44974,
+   "web.kheloindia.gov.in": 38783,
+   "tipitaka.org": 8033,
+   "xn--p5b8algs5c5alfceb.xn--45brj9c": 5814,
+   "tamenglong.nic.in": 3823
+  }
+ },
+ "glotcc_mni_beng": {
+  "docs_in": 505,
+  "chars_in": 3348942,
+  "chars_filtered": 3116593,
+  "chars_dup": 2870561,
+  "docs_short": 137,
+  "docs_out": 368,
+  "chars_out": 235076,
+  "dup_chars_by_source": {
+   "joyson117_mono": 1291940,
+   "hplt2": 654738,
+   "fineweb2_mni_beng": 400790,
+   "sangraha_verified": 222587,
+   "itself": 175938,
+   "joyson117_pib": 105582,
+   "manipurigpt_v11_beng": 18507,
+   "mwirelabs": 479
+  },
+  "new_chars_by_site": {
+   "pib.gov.in": 75466,
+   "mni.vikaspedia.in": 59915,
+   "lakhipuronline.in": 37602,
+   "tamenglong.nic.in": 26698,
+   "manipurimirror.com": 14978,
+   "thoubal.nic.in": 4918,
+   "imphaleast.nic.in": 3200,
+   "yourmudra.com": 2491,
+   "kamjong.nic.in": 2216,
+   "chandel.nic.in": 2095,
+   "ukhrul.nic.in": 1715,
+   "imphalwest.nic.in": 1141
+  }
+ },
+ "glotcc_mni_mtei": {
+  "docs_in": 19,
+  "chars_in": 102058,
+  "chars_filtered": 96614,
+  "chars_dup": 64119,
+  "docs_out": 18,
+  "chars_out": 32276,
+  "docs_short": 1,
+  "dup_chars_by_source": {
+   "fineweb2_mni_mtei_removed": 23462,
+   "fineweb2_mni_mtei": 21717,
+   "indiccorp_v2": 11402,
+   "mniwiki_2026_12": 5885,
+   "itself": 1653
+  },
+  "new_chars_by_site": {
+   "mni.m.wikipedia.org": 21119,
+   "aivideo-app.com": 7387,
+   "mni.wikipedia.org": 2374,
+   "mni.bharatpedia.org": 1109,
+   "incubator.m.wikimedia.org": 287
+  }
+ }
+}

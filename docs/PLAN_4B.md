@@ -1,6 +1,6 @@
 # MeiteiLon-4B plan
 
-Last updated 23 Dec 2026.
+Last updated 25 Dec 2026.
 
 ## Goal
 
@@ -344,15 +344,25 @@ in the pretraining text too, and of the six such items v4 answers one right (the
 4. **Many ways of asking.** The sentence-structure sheet: native ways of saying each sentence, casual and
    formal. Its T rows stay test-only.
 5. **More native Meitei Mayek text.** Only about 14M characters are written directly in Mayek, against about
-   26 times as much transliterated text. Any new native source is probably the largest single gain.
-   HPLT 3.0 has none: its Manipuri is in Bengali script only, about 17.5 MB compressed against the 5 MB of
-   the HPLT 2.0 file used now, and how much of it the other web sources already hold is not measured.
+   26 times as much transliterated text. Any new native source is probably the largest single gain, and the
+   open web corpora have none left: HPLT 3.0's Manipuri is in Bengali script only, and GlotCC-V1 has 19 Mayek
+   pages, most of them Wikipedia text the dump already holds. Their Bengali-script text is mostly in corpus v3
+   already. Through the corpus pipeline's own steps, 27.8M of the 32.5M characters HPLT 3.0 keeps after the
+   line filters are lines corpus v3 holds (from joyson117, HPLT 2.0, FineWeb-2 and Sangraha). 4.4M new
+   characters in 3,289 documents remain, three quarters of them press releases and speeches from pib.gov.in
+   and narendramodi.in, and GlotCC-V1 adds 0.24M more. That is about 1.1M tokens, 1.2% of the transliterated
+   stream, which the 200M-token run reads about once (92M of its 94M tokens), so neither goes in
+   (`data_pipeline/new_text.py`, `results/new_text.json`; the rebuilt transliterator reproduces 31,271 of
+   corpus v3's 31,275 HPLT 2.0 lines, so the counts are the pipeline's own). The run repeats the native text
+   about five times and the parallel text about four and a half, so new text of those two kinds is what
+   would count.
 
 ## Next steps
 
-1. Finish the pilots and choose the SFT v5 mix from them.
-2. Read in the filled sheets (`sheets/README.md`): the sentence sheet for `build_chat --ways` and the two
+The pilots are done and SFT v5's options chosen (`SFT_V5_ARGS`).
+
+1. Read in the filled sheets (`sheets/README.md`): the sentence sheet for `build_chat --ways` and the two
    native tests, the seed, chat, phrase and spelling checks for `build_chat --native`. Fix the
    transliteration if the spelling ruling asks for it.
-3. Rebuild the data, set the notebook's v5 options and rehearse it.
-4. One GPU run.
+2. Rebuild the data, set the notebook's v5 options and rehearse it.
+3. One GPU run.

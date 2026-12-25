@@ -297,6 +297,12 @@ as described above.
 * `MaLA-LM/mala-monolingual-{split,filter}` `mni_Mtei` (ODC-By): Manipuri Wikipedia/Incubator pages;
   after deduplication against the native corpus only 0.13M new Mayek characters, mostly page markup.
 * `cis-lmu/Glot500`: no Manipuri subset.
+* HPLT 3.0 `mni_Beng` (CC0-1.0; 7,573 documents, 36.4M characters, Bengali script only; no `mni_Mtei`):
+  through the corpus pipeline 4.4M characters in 3,289 documents are new to corpus v3, three quarters of
+  them PIB press releases and the Prime Minister's speeches; corpus v3 already holds the rest
+  (`data_pipeline/new_text.py`, `results/new_text.json`). About 1% more transliterated text.
+* `cis-lmu/GlotCC-V1` `mni-Beng` and `mni-Mtei` (CC0-1.0; 505 and 19 documents): 0.24M new Bengali-script
+  characters; the Mayek pages are mostly Wikipedia text the dump already holds.
 * `ai4bharat/sangraha`: only the verified Bengali-script `mni` part exists (used).
 * CrossSum `mni`: transliterated English, not Manipuri.
 * joyson117 monolingual set 3 (1.4 GB): its card says it was converted from legacy glyph fonts and is
