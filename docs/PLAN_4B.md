@@ -355,7 +355,9 @@ in the pretraining text too, and of the six such items v4 answers one right (the
    (`data_pipeline/new_text.py`, `results/new_text.json`; the rebuilt transliterator reproduces 31,271 of
    corpus v3's 31,275 HPLT 2.0 lines, so the counts are the pipeline's own). The run repeats the native text
    about five times and the parallel text about four and a half, so new text of those two kinds is what
-   would count.
+   would count. The one public English-Manipuri parallel set not yet used, PMIndia (7,419 pairs), is press
+   releases in Bengali script: a sixteenth more pairs than BPCC's, transliterated rather than written in
+   Mayek, so it stays out too.
 
 ## Next steps
 

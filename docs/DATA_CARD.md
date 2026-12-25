@@ -303,6 +303,8 @@ as described above.
   (`data_pipeline/new_text.py`, `results/new_text.json`). About 1% more transliterated text.
 * `cis-lmu/GlotCC-V1` `mni-Beng` and `mni-Mtei` (CC0-1.0; 505 and 19 documents): 0.24M new Bengali-script
   characters; the Mayek pages are mostly Wikipedia text the dump already holds.
+* PMIndia v1 `mni-en` (7,419 pairs, Manipuri in Bengali script): as parallel data a sixteenth more pairs
+  than BPCC's, all government press releases, and transliterated rather than written in Mayek.
 * `ai4bharat/sangraha`: only the verified Bengali-script `mni` part exists (used).
 * CrossSum `mni`: transliterated English, not Manipuri.
 * joyson117 monolingual set 3 (1.4 GB): its card says it was converted from legacy glyph fonts and is
