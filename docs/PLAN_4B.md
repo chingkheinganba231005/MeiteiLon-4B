@@ -10,7 +10,7 @@ target is to get close to the best open Chinese models when they answer in Meite
 
 Recipe: the same as MeiteiLon-2B, on Qwen3.5-4B-Base:
 
-1. add the 16,384 Meitei Mayek tokens;
+1. add the 16,000 Meitei Mayek tokens;
 2. train only the new embeddings;
 3. continued pretraining on the same 200M-token mix;
 4. SFT on a new chat dataset (v5).
@@ -63,8 +63,15 @@ The notebook is drafted: `notebooks/meiteilon_4b_gpu.ipynb`. It refuses to run u
 decided (`SFT_V5_ARGS`). What it does:
 
 * Checkpoints go to Google Drive, one at a time. A 4B checkpoint with AdamW is about 25 GB, so it asks for
-  about 60 GB free. After a disconnect, Run all skips finished stages and resumes training from the newest
-  complete checkpoint; one cut off mid-save is skipped.
+  about 70 GB free: two checkpoints exist while one is saved, and the stage before keeps its final model.
+  After a disconnect, Run all skips finished stages and resumes training from the newest complete
+  checkpoint; one cut off mid-save is skipped.
+* Files deleted through Colab's Drive go to Drive's trash, and the trash counts against the quota until it is
+  emptied. The run deletes 14 checkpoints and the embedding stage's model, so without emptying, the trash
+  would hold about 330 GB by the end. Run all asks once for Google access, and a background thread deletes for
+  good, every 10 minutes, what is in the trash from the notebook's checkpoint folder and nothing else
+  (`training/drive_trash.py`, tested against a fake Drive). If that access is refused, the notebook says so
+  and the trash has to be emptied by hand during the run.
 * At the end it tests the 4B and v4 side by side the way the apps run them, in llama.cpp with misspelt
   tokens blocked, file for file: Q8_0 (the server app's) and Q4_K_M (the web and phone apps'), on MayekQA,
   MayekQA-para, MayekQA-web, the pilots' 415 words, the who-test and the small-talk test and, on Q8_0, the
@@ -105,6 +112,15 @@ decided (`SFT_V5_ARGS`). What it does:
   carry the same metadata (chat template, tokenizer, shapes) apart from the model's name and the path of
   its own matrix. Its full pretraining step does not fit in 16 GB. That step is the one GPU-only stage, and
   the 0.8B ran the same code.
+* The notebook itself (`rehearsal/run_notebook.py`): its own cells, run in IPython with Colab and the Hub
+  faked and a tiny Qwen3.5 in place of the 4B, through five Run alls. A fresh start, cut off during
+  pretraining with a second checkpoint cut off mid-save; a runtime reset, after which pretraining resumed from
+  the complete checkpoint and every later stage ran, up to the tables and the upload rule; the upload cell
+  with `FORCE = True` (three GGUF files and the results); a reset with every stage finished, where nothing was
+  trained, built or converted again; and the SFT model only on the Hub, where the second pass, its files and
+  its tests ran again. The v5 file the notebook built was byte for byte the one tested here. The run found one
+  bug, now fixed: after a reset with every stage finished, the table cell read the v5 chat data from the
+  runtime's disk, where it no longer was; every cell that reads it now builds it again first.
 
 **Knowledge ceilings** (above) and the v4 baselines in `results/`.
 

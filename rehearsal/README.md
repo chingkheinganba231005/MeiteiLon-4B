@@ -14,3 +14,20 @@ does (peak 8.0 GB). The 4B-shaped model (`mk_mini4b.py`: real widths, heads, tie
 `pilots/lora_train.py --merge`), and GGUF with the notebook's importance matrix and llama-server for the SFT
 model and the merged one. Its full pretraining step needs more than 16 GB, and the 0.8B rehearsal covers that
 code. `peak.sh` prints each stage's peak memory.
+
+## The notebook itself
+
+`run_notebook.py` runs the GPU notebook's own code cells in order, as Colab's Run all does, in IPython on this
+machine: Drive is a local folder, the Hub is a fake that records uploads, and a tiny Qwen3.5 (4 layers, 256
+wide, random weights, the 4B's tokenizer) stands in for the 4B. The notebook's text changes only where the
+script's `edits` say (sizes, step counts), and each edit must match exactly once. It goes through five Run
+alls: a fresh start cut off during pretraining; a runtime reset, after which pretraining resumes from the
+complete checkpoint and every later stage runs, up to the tables and the upload rule; the upload with
+`FORCE = True`; a reset with everything finished, where nothing is redone; and the SFT model only on the Hub,
+where the second pass and its tests run again.
+
+```
+python rehearsal/run_notebook.py /tmp/nb --mm-data $MM_DATA --llama /path/to/llama.cpp --tree
+```
+
+It needs IPython. The last run passed every check in about 40 minutes on this 4-core machine.

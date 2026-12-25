@@ -12,7 +12,7 @@ its code, data pipeline and benchmarks.
 
 ## Progress
 
-Updated 24 Dec 2026.
+Updated 25 Dec 2026.
 
 **The finish line** is one GPU run whose 4B beats MeiteiLon-2B v4 in the notebook's final test, both as 8-bit
 files: more of the knowledge questions right in MayekQA and in its reworded set, the behaviour questions at
@@ -22,7 +22,7 @@ notebook upload the 4B.
 | step | state |
 |---|---|
 | 1. Rehearse the GPU pipeline on CPU, with a real 0.8B and a 4B-shaped model | done |
-| 2. GPU notebook: resumable, checkpoints on Drive, uploads only if the 4B wins | drafted; waits on step 4 |
+| 2. GPU notebook: resumable, checkpoints on Drive, uploads only if the 4B wins | drafted; its own cells ran on CPU with a tiny model, through runtime resets, the tests and the upload (`rehearsal/run_notebook.py`); waits on step 4 |
 | 3. Choose the chat data (SFT v5) with LoRA pilots on v4 | done: 24 arms; the told-name rows (arm Y) go in, the glossary drill (arm J) stays out, and the 4-bit file's importance matrix reads the seed's conversations too |
 | 4. Native-speaker sheets (`sheets/`) | waiting for the native speaker: none of the five back yet |
 | 5. Rebuild the data with 3 and 4, set the notebook, rehearse it again | after 3 and 4 |
