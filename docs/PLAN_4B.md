@@ -62,10 +62,20 @@ Adam.
 The notebook is drafted: `notebooks/meiteilon_4b_gpu.ipynb`. It refuses to run until the v5 chat data is
 decided (`SFT_V5_ARGS`). What it does:
 
-* Checkpoints go to Google Drive, one at a time. A 4B checkpoint with AdamW is about 25 GB, so it asks for
-  about 70 GB free: two checkpoints exist while one is saved, and the stage before keeps its final model.
-  After a disconnect, Run all skips finished stages and resumes training from the newest complete
-  checkpoint; one cut off mid-save is skipped.
+* Checkpoints go to Google Drive, two per stage (`KEEP = 2`; a 4B checkpoint with AdamW is about 25 GB), so
+  the notebook asks for about 85 GB free: three exist while one is saved, and the stage before keeps its final
+  model. Drive uploads a file in the minutes after it is written, not in the order written, so a runtime that
+  stops then can leave a checkpoint with its trainer_state.json and without its optimizer.pt, and transformers
+  resumes from such a checkpoint with a new optimizer and learning-rate schedule without a word (it loads them
+  only if both files are there). Every checkpoint and final model therefore gets a manifest.json with each
+  file's size, written last (`training/checkpoints.py`). After a disconnect, Run all skips finished stages,
+  training resumes from the newest checkpoint whose files are all there at those sizes and removes newer ones
+  that are not, and a final model that is not all on Drive is taken from the Hub, where pretraining and SFT
+  push theirs (the embedding stage and the second pass, minutes each, run again). The same goes for what comes
+  after training: a model's GGUF files are made again unless all three (Q8_0, Q4_K_M and the importance
+  matrix) are on Drive, and a test is run again unless its answers are there as well as its done-marker. With
+  `KEEP = 1` (about 60 GB) the checkpoint before is already gone while the newest uploads, so a disconnect
+  then would start the stage again.
 * Files deleted through Colab's Drive go to Drive's trash, and the trash counts against the quota until it is
   emptied. The run deletes 14 checkpoints and the embedding stage's model, so without emptying, the trash
   would hold about 330 GB by the end. Run all asks once for Google access, and a background thread deletes for
@@ -114,13 +124,16 @@ decided (`SFT_V5_ARGS`). What it does:
   the 0.8B ran the same code.
 * The notebook itself (`rehearsal/run_notebook.py`): its own cells, run in IPython with Colab and the Hub
   faked and a tiny Qwen3.5 in place of the 4B, through five Run alls. A fresh start, cut off during
-  pretraining with a second checkpoint cut off mid-save; a runtime reset, after which pretraining resumed from
-  the complete checkpoint and every later stage ran, up to the tables and the upload rule; the upload cell
-  with `FORCE = True` (three GGUF files and the results); a reset with every stage finished, where nothing was
-  trained, built or converted again; and the SFT model only on the Hub, where the second pass, its files and
-  its tests ran again. The v5 file the notebook built was byte for byte the one tested here. The run found one
-  bug, now fixed: after a reset with every stage finished, the table cell read the v5 chat data from the
-  runtime's disk, where it no longer was; every cell that reads it now builds it again first.
+  pretraining, after which a newer checkpoint is added as Drive would leave one the runtime stopped uploading
+  (no optimizer.pt) and another cut off mid-save; a runtime reset, after which pretraining resumed from the
+  complete checkpoint, removed the other two, and every later stage ran, up to the tables and the upload rule;
+  the upload cell with `FORCE = True` (three GGUF files and the results); a reset with every stage finished,
+  where nothing was trained, built or converted again; and the SFT model half uploaded to Drive (DONE there,
+  its weights not), where it came from the Hub and the second pass, its files and its tests ran again, as did
+  an importance matrix and a test's answers that Drive lacked. The v5 file the notebook built was byte for
+  byte the one tested here. The first run found one bug, now fixed: after a reset with every stage finished,
+  the table cell read the v5 chat data from the runtime's disk, where it no longer was; every cell that reads
+  it now builds it again first.
 
 **Knowledge ceilings** (above) and the v4 baselines in `results/`.
 

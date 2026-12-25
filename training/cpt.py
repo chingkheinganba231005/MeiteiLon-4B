@@ -32,6 +32,8 @@ import torch.nn.functional as F
 from torch.utils.checkpoint import checkpoint
 from torch.utils.data import Dataset, IterableDataset, get_worker_info
 
+from training.checkpoints import last_checkpoint, write_manifest  # noqa: F401 (sft.py takes last_checkpoint from here)
+
 # native Mayek is ~3.7M tokens: 0.10 of a 200M-token run is ~5 epochs (the Track B scarcity ablation shows heavy
 # repetition collapses held-out quality); BPCC en<->mni parallel documents carry another ~5M Mayek tokens
 DEFAULT_MIX = "native=0.10,translit=0.46,parallel=0.12,bridge=0.02,replay-en=0.20,replay-math=0.10"
@@ -124,14 +126,18 @@ def build_trainer_cls():
     return CPTTrainer
 
 
-def last_checkpoint(out: str) -> str | None:
-    """The newest complete checkpoint in `out`. The trainer writes trainer_state.json after the weights and the
-    optimizer, so a checkpoint cut off by a runtime reset (no trainer_state.json) is skipped."""
-    if not os.path.isdir(out):
-        return None
-    ck = [d for d in os.listdir(out) if d.startswith("checkpoint-")
-          and os.path.exists(os.path.join(out, d, "trainer_state.json"))]
-    return os.path.join(out, max(ck, key=lambda d: int(d.split("-")[1]))) if ck else None
+def manifest_callback():
+    """A trainer callback that writes manifest.json into each checkpoint once the trainer has saved all of it, so
+    a resumed run can tell a whole checkpoint from one cut off while Drive was uploading it
+    (training/checkpoints.py)."""
+    from transformers import TrainerCallback
+
+    class Manifest(TrainerCallback):
+        def on_save(self, args, state, control, **kwargs):
+            if state.is_world_process_zero:
+                write_manifest(os.path.join(args.output_dir, f"checkpoint-{state.global_step}"))
+
+    return Manifest()
 
 
 def load_model(path, dtype=torch.bfloat16, attn="sdpa", trust_remote_code=False, load_4bit=False, adapter=None):
@@ -280,7 +286,8 @@ def main():
     )
     trainer = build_trainer_cls()(model=model, args=targs, train_dataset=train_ds, eval_dataset=eval_ds,
                                   bytes_per_token=bpt)
-    last = last_checkpoint(args.out)
+    trainer.add_callback(manifest_callback())
+    last = last_checkpoint(args.out, clean=True)
     if last:
         print("resuming from", last, flush=True)
     else:
@@ -289,6 +296,7 @@ def main():
     final = os.path.join(args.out, "final")
     trainer.save_model(final)
     tok.save_pretrained(final)
+    write_manifest(final)
     if args.push:
         model.push_to_hub(args.push, private=True)
         tok.push_to_hub(args.push, private=True)

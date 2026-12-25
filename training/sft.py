@@ -17,7 +17,7 @@ import sys
 import torch
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from training.cpt import chunked_lm_loss, last_checkpoint, load_model  # noqa: E402
+from training.cpt import chunked_lm_loss, last_checkpoint, load_model, manifest_callback, write_manifest  # noqa: E402
 
 
 def build_trainer_cls(chunked: bool):
@@ -92,13 +92,15 @@ def main():
     trainer = build_trainer_cls(args.chunked_loss)(
         model=model, args=cfg, train_dataset=ds["train"], eval_dataset=ds.get("validation"),
         processing_class=tok)
-    last = last_checkpoint(args.out)
+    trainer.add_callback(manifest_callback())
+    last = last_checkpoint(args.out, clean=True)
     if last:
         print("resuming from", last, flush=True)
     trainer.train(resume_from_checkpoint=last)
     final = os.path.join(args.out, "final")
     trainer.save_model(final)
     tok.save_pretrained(final)
+    write_manifest(final)
     if args.push:
         trainer.model.push_to_hub(args.push, private=True)
         tok.push_to_hub(args.push, private=True)

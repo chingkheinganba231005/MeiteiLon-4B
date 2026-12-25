@@ -10,11 +10,16 @@ parallel, bench and eval_sets files (pilots/env.sh's MM_DATA), --llama a CPU bui
 notebook's commit, --config Qwen3.5-4B-Base's config.json and tokenizer files (downloaded when not given).
 --tree runs the working tree instead of the last commit. The run goes through five Run alls:
 
-  1. a fresh start, with pretraining cut off after its first checkpoint and a second one cut off mid-save;
-  2. after a runtime reset: pretraining resumes from the complete checkpoint and everything else runs;
+  1. a fresh start, with pretraining cut off after its first checkpoint; then a newer checkpoint is added as
+     Drive would leave one the runtime stopped uploading (trainer_state.json and manifest, no optimizer.pt), and
+     one cut off mid-save;
+  2. after a runtime reset: pretraining resumes from the complete checkpoint, the other two are removed, and
+     everything else runs;
   3. the upload cell again with FORCE = True;
   4. after another reset, with everything finished: nothing is redone and the tables print again;
-  5. with the SFT model gone from Drive and only on the Hub: the second pass, its files and tests run again.
+  5. with the SFT model half uploaded to Drive (DONE there, its weights not): it comes from the Hub, and the
+     second pass, its files and tests run again; so do a GGUF file and a test's answers missing next to files
+     made after them.
 
 A tiny Qwen3.5 (4 layers, 256 wide, random weights, the 4B's tokenizer) stands in for the 4B, with 128-token
 windows and a few steps per stage. The notebook's text is changed only as `edits` lists, and each edit must
@@ -31,6 +36,8 @@ from types import SimpleNamespace
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO_DIR = os.path.dirname(HERE)
+sys.path.insert(0, REPO_DIR)
+from training.checkpoints import complete  # noqa: E402
 NB = os.path.join(REPO_DIR, "notebooks", "meiteilon_4b_gpu.ipynb")
 DATASET = "Chingkheinganba/mayek-llm-data"
 CPT = "cpt/qwen35-mayek16k"
@@ -249,7 +256,7 @@ def edits(a, tiny, proxy):
          "pass  # rehearsal: installed here already"),
         ('run("pip install -q flash-linear-attention causal-conv1d --no-build-isolation")', "pass  # CUDA only"),
         ("--max-steps 400 --lr 3e-4", "--max-steps 2 --lr 3e-4"),
-        ("--eval-every 100 --save-every 200 --keep 1", "--eval-every 1 --save-every 1 --keep 1"),
+        ("--eval-every 100 --save-every 200 --keep {KEEP}", "--eval-every 1 --save-every 1 --keep {KEEP}"),
         ('f"--push {HF_USER}/{TAG}-cpt"', 'f""'),
         ('f"--push {HF_USER}/{TAG}-sft-v5"', 'f""'),
         ("--epochs 2 --lr 1e-5", "--epochs 2 --max-steps 4 --max-train-rows 256 --lr 1e-5"),
@@ -380,7 +387,7 @@ def main():
     reset(keep_drive=False)
 
     def cut():
-        target = f"{st['cpt']}/checkpoint-{SAVE}/trainer_state.json"
+        target = f"{st['cpt']}/checkpoint-{SAVE}/manifest.json"
         while not os.path.exists(target):
             time.sleep(0.05)
         subprocess.run(["pkill", "-9", "-f", "training.cpt --model .* --stage full"])
@@ -391,17 +398,24 @@ def main():
     check(not any(n.startswith("checkpoint-") for n in os.listdir(st["embed"])),
           "1: the embedding stage keeps only its final model on Drive")
     check(os.path.exists(f"{st['embed']}/DONE") and not os.path.exists(f"{st['cpt']}/DONE")
-          and os.path.exists(f"{st['cpt']}/checkpoint-{SAVE}/trainer_state.json"),
+          and complete(f"{st['embed']}/final") and complete(f"{st['cpt']}/checkpoint-{SAVE}"),
           "1: the embedding stage finished; pretraining stopped with a complete checkpoint")
-    os.makedirs(f"{st['cpt']}/checkpoint-{SAVE + 1}")   # a second checkpoint cut off mid-save
-    open(f"{st['cpt']}/checkpoint-{SAVE + 1}/model.safetensors", "wb").write(b"\0" * 64)
+    # a newer checkpoint that the runtime left half uploaded (Drive has its trainer_state.json and manifest, not its
+    # optimizer.pt), and one cut off while it was being saved
+    shutil.copytree(f"{st['cpt']}/checkpoint-{SAVE}", f"{st['cpt']}/checkpoint-{SAVE + 1}")
+    os.remove(f"{st['cpt']}/checkpoint-{SAVE + 1}/optimizer.pt")
+    os.makedirs(f"{st['cpt']}/checkpoint-{SAVE + 3}")
+    open(f"{st['cpt']}/checkpoint-{SAVE + 3}/model.safetensors", "wb").write(b"\0" * 64)
     report.append("1 fresh start, cut off after a checkpoint")
 
     # 2. runtime reset, Run all: resume, then every later stage
     reset()
     _, log = run_all(cs, "2 resume", tee)
-    check(f"resuming from {st['cpt']}/checkpoint-{SAVE}" in log, "2: pretraining resumed from the complete checkpoint")
-    check(all(os.path.exists(f"{st[s]}/DONE") for s in ("cpt", "sft-v5", "sft-v5-top")), "2: all stages finished")
+    check(f"resuming from {st['cpt']}/checkpoint-{SAVE}" in log
+          and all(f"removing {st['cpt']}/checkpoint-{n}" in log for n in (SAVE + 1, SAVE + 3)),
+          "2: pretraining resumed from the complete checkpoint; the half-uploaded and cut-off ones were removed")
+    check(all(os.path.exists(f"{st[s]}/DONE") and complete(f"{st[s]}/final") for s in ("cpt", "sft-v5", "sft-v5-top")),
+          "2: all stages finished, each final model with its manifest")
     check(not os.path.exists(st["embed"]) and not any(n.startswith("checkpoint-") for s in ("cpt", "sft-v5")
                                                         for n in os.listdir(st[s])),
           "2: the embedding stage and the checkpoints were removed from Drive")
@@ -427,10 +441,15 @@ def main():
     check("upload:" in log, "4: the tables and the upload rule ran again")
     report.append("4 reset after the end: nothing redone")
 
-    # 5. the SFT model only on the Hub: the second pass and its files are made again from it
-    hub.models[f"Chingkheinganba/{tag}-sft-v5"] = f"{st['sft-v5']}/final"
-    os.remove(f"{st['sft-v5']}/DONE")
+    # 5. the runtime stopped while Drive was uploading the SFT model: DONE is there, its weights are not. The SFT
+    #    model comes from the Hub (pushed before DONE), and the second pass and its files are made again from it
+    shutil.copytree(f"{st['sft-v5']}/final", f"{root}/hub/{tag}-sft-v5", dirs_exist_ok=True)
+    hub.models[f"Chingkheinganba/{tag}-sft-v5"] = f"{root}/hub/{tag}-sft-v5"
+    os.remove(f"{st['sft-v5']}/final/model.safetensors")
     shutil.rmtree(st["sft-v5-top"])
+    # and Drive got the 4B's Q4_K_M and one test's .done marker, not the 4B's importance matrix or that test's answers
+    os.remove(f"{out}/meiteilon-4b-imatrix.gguf")
+    os.remove(f"{res}/who_4b-q8.json")
     for f in os.listdir(out):
         if f.startswith("meiteilon-4b-top-"):
             os.remove(f"{out}/{f}")
@@ -439,9 +458,12 @@ def main():
             os.remove(f"{res}/{f}")
     reset()
     _, log = run_all(cs, "5 SFT from the Hub", tee)
-    check(os.path.exists(f"{work}/{tag}-sft-v5/config.json") and os.path.exists(f"{st['sft-v5-top']}/DONE")
-          and all(os.path.exists(f"{out}/{f}") for f in gg), "5: the second pass made again from the Hub's SFT model")
-    report.append("5 SFT model from the Hub: second pass, its files and tests made again")
+    check("not all of it is on Drive" in log and os.path.exists(f"{work}/{tag}-sft-v5/model.safetensors")
+          and os.path.exists(f"{st['sft-v5-top']}/DONE"),
+          "5: the half-uploaded SFT model was taken from the Hub, and the second pass made again from it")
+    check(all(os.path.exists(f"{out}/{f}") for f in gg) and os.path.exists(f"{res}/who_4b-q8.json"),
+          "5: the GGUF files and the test answers missing from Drive were made again")
+    report.append("5 SFT model half uploaded to Drive: taken from the Hub; second pass, its files and tests made again")
 
     sys.stdout = tee.s
     print("\nREHEARSAL OK\n" + "\n".join(report))

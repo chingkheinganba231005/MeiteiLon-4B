@@ -61,17 +61,52 @@ def test_export_hf_matches_trackb_logits():
         assert (tb(x) - hf(x).logits).abs().max() < 1e-4
 
 
-def test_last_checkpoint_skips_unfinished(tmp_path):
-    from training.cpt import last_checkpoint
+def test_last_checkpoint_takes_the_newest_whole_one(tmp_path):
+    import os
+
+    from training.checkpoints import complete, last_checkpoint, write_manifest
 
     assert last_checkpoint(str(tmp_path / "none")) is None
-    for step, done in ((200, True), (400, True), (600, False)):   # 600 was cut off before trainer_state.json
+    full = {"model.safetensors": 64, "optimizer.pt": 128, "scheduler.pt": 8, "trainer_state.json": 4}
+
+    def ck(step, files=full, manifest=True):
         d = tmp_path / f"checkpoint-{step}"
         d.mkdir()
-        if done:
-            (d / "trainer_state.json").write_text("{}")
+        for f, n in files.items():
+            (d / f).write_bytes(b"\0" * n)
+        if manifest:
+            write_manifest(str(d))
+        return d
+
+    ck(200), ck(400)
+    (ck(600) / "optimizer.pt").unlink()   # the runtime stopped before Drive had uploaded it
+    (ck(800) / "optimizer.pt").write_bytes(b"\0" * 5)   # or with part of it
+    ck(1000, {"model.safetensors": 64}, manifest=False)   # cut off while being saved
     (tmp_path / "final").mkdir()
-    assert last_checkpoint(str(tmp_path)) == str(tmp_path / "checkpoint-400")
+    assert complete(str(tmp_path / "checkpoint-400")) and not complete(str(tmp_path / "checkpoint-600"))
+    assert last_checkpoint(str(tmp_path)) == str(tmp_path / "checkpoint-400") and len(os.listdir(tmp_path)) == 6
+    assert last_checkpoint(str(tmp_path), clean=True) == str(tmp_path / "checkpoint-400")
+    assert sorted(os.listdir(tmp_path)) == ["checkpoint-200", "checkpoint-400", "final"]
+
+    for d in ("checkpoint-200", "checkpoint-400"):   # nothing whole: every checkpoint goes
+        os.remove(tmp_path / d / "manifest.json")
+    assert last_checkpoint(str(tmp_path), clean=True) is None and os.listdir(tmp_path) == ["final"]
+    (tmp_path / "final" / "manifest.json").write_text("[]")
+    assert not complete(str(tmp_path / "final"))
+
+
+def test_manifest_callback_writes_into_the_saved_checkpoint(tmp_path):
+    from types import SimpleNamespace
+
+    from training.checkpoints import complete
+    from training.cpt import manifest_callback
+
+    d = tmp_path / "checkpoint-7"
+    d.mkdir()
+    (d / "trainer_state.json").write_text("{}")
+    manifest_callback().on_save(SimpleNamespace(output_dir=str(tmp_path)),
+                                SimpleNamespace(global_step=7, is_world_process_zero=True), None)
+    assert complete(str(d))
 
 
 class _FakeDrive:
