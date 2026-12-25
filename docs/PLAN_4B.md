@@ -64,7 +64,7 @@ decided (`SFT_V5_ARGS`). What it does:
 
 * Checkpoints go to Google Drive, two per stage (`KEEP = 2`; a 4B checkpoint with AdamW is about 25 GB), so
   the notebook asks for about 85 GB free: three exist while one is saved, and the stage before keeps its final
-  model. Drive uploads a file in the minutes after it is written, not in the order written, so a runtime that
+  model. Drive uploads a file in the minutes after it is written, in no order it promises, so a runtime that
   stops then can leave a checkpoint with its trainer_state.json and without its optimizer.pt, and transformers
   resumes from such a checkpoint with a new optimizer and learning-rate schedule without a word (it loads them
   only if both files are there). Every checkpoint and final model therefore gets a manifest.json with each

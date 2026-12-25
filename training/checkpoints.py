@@ -1,7 +1,7 @@
 """Which checkpoints and final models are whole.
 
 On Colab, checkpoints and final models are written to Google Drive's mount, and Drive uploads each file in the
-minutes after it is written, not in the order written. A runtime that stops while Drive is uploading can leave on
+minutes after it is written, in no order it promises. A runtime that stops while Drive is uploading can leave on
 Drive a checkpoint with trainer_state.json and without, say, optimizer.pt: the trainer would resume from it and,
 finding no optimizer or scheduler there, start both again without a word. So every checkpoint and final model gets
 a manifest.json, written after everything else, with each file's size, and only one whose files are all there at
